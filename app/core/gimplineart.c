@@ -220,6 +220,9 @@ static GArray        * gimp_lineart_curvature_extremums        (gfloat          
 static gint            gimp_spline_candidate_cmp               (const SplineCandidate  *a,
                                                                 const SplineCandidate  *b,
                                                                 gpointer                user_data);
+static gint            gimp_keypoint_y_cmp                     (const gint             *a,
+                                                                const gint             *b,
+                                                                GArray                 *max_positions);
 static GList         * gimp_lineart_find_spline_candidates     (GArray                 *max_positions,
                                                                 gfloat                 *normals,
                                                                 gint                    width,
@@ -1951,6 +1954,22 @@ gimp_spline_candidate_cmp (const SplineCandidate *a,
     return 0;
 }
 
+static gint
+gimp_keypoint_y_cmp (const gint *a,
+                     const gint *b,
+                     GArray     *max_positions)
+{
+  const gdouble ya = g_array_index (max_positions, Pixel, *a).y;
+  const gdouble yb = g_array_index (max_positions, Pixel, *b).y;
+
+  if (ya < yb)
+    return -1;
+  else if (ya > yb)
+    return 1;
+  else
+    return 0;
+}
+
 static GList *
 gimp_lineart_find_spline_candidates (GArray    *max_positions,
                                      gfloat    *normals,
@@ -1961,11 +1980,20 @@ gimp_lineart_find_spline_candidates (GArray    *max_positions,
 {
   GList       *candidates = NULL;
   const float  CosMin     = cosf (M_PI * (max_angle_deg / 180.0));
+  gint        *order;
   gint         i;
+
+  order = g_new (gint, max_positions->len);
+
+  for (i = 0; i < max_positions->len; i++)
+    order[i] = i;
+
+  g_qsort_with_data (order, max_positions->len, sizeof (gint),
+                     (GCompareDataFunc) gimp_keypoint_y_cmp, max_positions);
 
   for (i = 0; i < max_positions->len; i++)
     {
-      Pixel p1 = g_array_index (max_positions, Pixel, i);
+      Pixel p1 = g_array_index (max_positions, Pixel, order[i]);
       gint  j;
 
       if (gimp_async_is_canceled (async))
@@ -1973,14 +2001,20 @@ gimp_lineart_find_spline_candidates (GArray    *max_positions,
           gimp_async_abort (async);
 
           g_list_free_full (candidates, g_free);
+          g_free (order);
 
           return NULL;
         }
 
       for (j = i + 1; j < max_positions->len; j++)
         {
-          Pixel       p2 = g_array_index (max_positions, Pixel, j);
-          const float distance = gimp_vector2_length_val (gimp_vector2_sub_val (p1, p2));
+          Pixel p2 = g_array_index (max_positions, Pixel, order[j]);
+          float distance;
+
+          if (p2.y - p1.y > distance_threshold)
+            break;
+
+          distance = gimp_vector2_length_val (gimp_vector2_sub_val (p1, p2));
 
           if (distance <= distance_threshold)
             {
@@ -2018,14 +2052,17 @@ gimp_lineart_find_spline_candidates (GArray    *max_positions,
                   candidate->p2      = p2;
                   candidate->quality = quality;
 
-                  candidates = g_list_insert_sorted_with_data (candidates, candidate,
-                                                               (GCompareDataFunc) gimp_spline_candidate_cmp,
-                                                               NULL);
+                  candidates = g_list_prepend (candidates, candidate);
                 }
             }
         }
     }
-  return candidates;
+
+  g_free (order);
+
+  return g_list_sort_with_data (candidates,
+                                (GCompareDataFunc) gimp_spline_candidate_cmp,
+                                NULL);
 }
 
 static GArray *
