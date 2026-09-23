@@ -100,29 +100,36 @@ struct _GimpDynamicsOutputPrivate
         ((GimpDynamicsOutputPrivate *) gimp_dynamics_output_get_instance_private ((GimpDynamicsOutput *) (output)))
 
 
-static void   gimp_dynamics_output_finalize     (GObject           *object);
-static void   gimp_dynamics_output_set_property (GObject           *object,
-                                                 guint              property_id,
-                                                 const GValue      *value,
-                                                 GParamSpec        *pspec);
-static void   gimp_dynamics_output_get_property (GObject           *object,
-                                                 guint              property_id,
-                                                 GValue            *value,
-                                                 GParamSpec        *pspec);
-static void   gimp_dynamics_output_copy_curve   (GimpCurve          *src,
-                                                 GimpCurve          *dest);
+static void        gimp_dynamics_output_config_iface_init  (GimpConfigInterface *iface);
+static gboolean    gimp_dynamics_output_serialize_property (GimpConfig          *config,
+                                                            guint                property_id,
+                                                            const GValue        *value,
+                                                            GParamSpec          *pspec,
+                                                            GimpConfigWriter    *writer);
 
-static GimpCurve *
-              gimp_dynamics_output_create_curve (GimpDynamicsOutput *output,
-                                                 const gchar        *name);
-static void   gimp_dynamics_output_curve_dirty  (GimpCurve          *curve,
-                                                 GimpDynamicsOutput *output);
+static void        gimp_dynamics_output_finalize           (GObject             *object);
+static void        gimp_dynamics_output_set_property       (GObject             *object,
+                                                            guint                property_id,
+                                                            const GValue        *value,
+                                                            GParamSpec          *pspec);
+static void        gimp_dynamics_output_get_property       (GObject             *object,
+                                                            guint                property_id,
+                                                            GValue              *value,
+                                                            GParamSpec          *pspec);
+static void        gimp_dynamics_output_copy_curve         (GimpCurve           *src,
+                                                            GimpCurve           *dest);
+
+static GimpCurve * gimp_dynamics_output_create_curve       (GimpDynamicsOutput  *output,
+                                                            const gchar         *name);
+static void        gimp_dynamics_output_curve_dirty        (GimpCurve           *curve,
+                                                            GimpDynamicsOutput  *output);
 
 
 G_DEFINE_TYPE_WITH_CODE (GimpDynamicsOutput, gimp_dynamics_output,
                          GIMP_TYPE_OBJECT,
                          G_ADD_PRIVATE (GimpDynamicsOutput)
-                         G_IMPLEMENT_INTERFACE (GIMP_TYPE_CONFIG, NULL))
+                         G_IMPLEMENT_INTERFACE (GIMP_TYPE_CONFIG,
+                                                gimp_dynamics_output_config_iface_init))
 
 #define parent_class gimp_dynamics_output_parent_class
 
@@ -148,49 +155,57 @@ gimp_dynamics_output_class_init (GimpDynamicsOutputClass *klass)
                             "use-pressure",
                             NULL, NULL,
                             DEFAULT_USE_PRESSURE,
-                            GIMP_PARAM_STATIC_STRINGS);
+                            GIMP_PARAM_STATIC_STRINGS |
+                            GIMP_CONFIG_PARAM_DEFAULTS);
 
   GIMP_CONFIG_PROP_BOOLEAN (object_class, PROP_USE_VELOCITY,
                             "use-velocity",
                             NULL, NULL,
                             DEFAULT_USE_VELOCITY,
-                            GIMP_PARAM_STATIC_STRINGS);
+                            GIMP_PARAM_STATIC_STRINGS |
+                            GIMP_CONFIG_PARAM_DEFAULTS);
 
   GIMP_CONFIG_PROP_BOOLEAN (object_class, PROP_USE_DIRECTION,
                             "use-direction",
                             NULL, NULL,
                             DEFAULT_USE_DIRECTION,
-                            GIMP_PARAM_STATIC_STRINGS);
+                            GIMP_PARAM_STATIC_STRINGS |
+                            GIMP_CONFIG_PARAM_DEFAULTS);
 
   GIMP_CONFIG_PROP_BOOLEAN (object_class, PROP_USE_TILT,
                             "use-tilt",
                             NULL, NULL,
                             DEFAULT_USE_TILT,
-                            GIMP_PARAM_STATIC_STRINGS);
+                            GIMP_PARAM_STATIC_STRINGS |
+                            GIMP_CONFIG_PARAM_DEFAULTS);
 
   GIMP_CONFIG_PROP_BOOLEAN (object_class, PROP_USE_WHEEL,
                             "use-wheel",
                             NULL, NULL,
                             DEFAULT_USE_WHEEL,
-                            GIMP_PARAM_STATIC_STRINGS);
+                            GIMP_PARAM_STATIC_STRINGS |
+                            GIMP_CONFIG_PARAM_DEFAULTS);
 
   GIMP_CONFIG_PROP_BOOLEAN (object_class, PROP_USE_ROTATION,
                             "use-rotation",
                             NULL, NULL,
                             DEFAULT_USE_ROTATION,
-                            GIMP_PARAM_STATIC_STRINGS);
+                            GIMP_PARAM_STATIC_STRINGS |
+                            GIMP_CONFIG_PARAM_DEFAULTS);
 
   GIMP_CONFIG_PROP_BOOLEAN (object_class, PROP_USE_RANDOM,
                             "use-random",
                             NULL, NULL,
                             DEFAULT_USE_RANDOM,
-                            GIMP_PARAM_STATIC_STRINGS);
+                            GIMP_PARAM_STATIC_STRINGS |
+                            GIMP_CONFIG_PARAM_DEFAULTS);
 
   GIMP_CONFIG_PROP_BOOLEAN (object_class, PROP_USE_FADE,
                             "use-fade",
                             NULL, NULL,
                             DEFAULT_USE_FADE,
-                            GIMP_PARAM_STATIC_STRINGS);
+                            GIMP_PARAM_STATIC_STRINGS |
+                            GIMP_CONFIG_PARAM_DEFAULTS);
 
   GIMP_CONFIG_PROP_OBJECT (object_class, PROP_PRESSURE_CURVE,
                            "pressure-curve",
@@ -239,6 +254,38 @@ gimp_dynamics_output_class_init (GimpDynamicsOutputClass *klass)
                             NULL, NULL,
                            GIMP_TYPE_CURVE,
                            GIMP_CONFIG_PARAM_AGGREGATE);
+}
+
+static void
+gimp_dynamics_output_config_iface_init (GimpConfigInterface *iface)
+{
+  iface->serialize_property = gimp_dynamics_output_serialize_property;
+}
+
+static gboolean
+gimp_dynamics_output_serialize_property (GimpConfig       *config,
+                                         guint             property_id,
+                                         const GValue     *value,
+                                         GParamSpec       *pspec,
+                                         GimpConfigWriter *writer)
+{
+  GimpCurve *fresh;
+  gboolean   skip;
+
+  if (! g_type_is_a (G_PARAM_SPEC_VALUE_TYPE (pspec), GIMP_TYPE_CURVE))
+    return FALSE;
+
+  /* a curve nobody touched loads back the same when left out, so skip
+   * it. anything edited is written, even with its input switched off.
+   */
+  fresh = GIMP_CURVE (gimp_curve_new (pspec->name));
+
+  skip = gimp_config_is_equal_to (GIMP_CONFIG (g_value_get_object (value)),
+                                  GIMP_CONFIG (fresh));
+
+  g_object_unref (fresh);
+
+  return skip;
 }
 
 static void
