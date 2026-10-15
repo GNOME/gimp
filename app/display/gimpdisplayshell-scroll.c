@@ -45,7 +45,43 @@
 #include "gimpdisplayshell-transform.h"
 
 
-#define OVERPAN_FACTOR 0.5
+/* private functions */
+
+
+/**
+ * Helper function to calculate the allowed overscroll range
+ * given an image in a display.
+ * Note it only calculates one dimension at a time.
+ **/
+static void
+gimp_display_shell_get_overscroll (gint  display_size,
+                                   gint  box_size,
+                                   gint  box_origin,
+                                   gint *minimum,
+                                   gint *maximum)
+{
+  g_return_if_fail (minimum || maximum); /* caller error */
+
+  if (box_size > display_size)
+    {
+      if (minimum)
+        *minimum = box_origin - display_size * OVERPAN_FACTOR;
+
+      if (maximum)
+        *maximum = box_origin + box_size - display_size * (1.0 - OVERPAN_FACTOR);
+    }
+  else
+    {
+      if (minimum)
+        *minimum = box_origin - display_size + box_size * (1.0 - OVERPAN_FACTOR);
+
+      if (maximum)
+        *maximum = box_origin + box_size * OVERPAN_FACTOR;
+    }
+}
+
+
+/* public functions */
 
 
 /**
@@ -191,7 +227,8 @@ gimp_display_shell_scroll_set_offset (GimpDisplayShell *shell,
  * @shell:
  *
  * Helper function for calling two functions that are commonly called
- * in pairs.
+ * in pairs anyway: clamps the display shell by OVERPAN_FACTOR then
+ * syncs the image scrollbars to it.
  **/
 void
 gimp_display_shell_scroll_clamp_and_update (GimpDisplayShell *shell)
@@ -225,45 +262,19 @@ gimp_display_shell_scroll_clamp_and_update (GimpDisplayShell *shell)
                                                      &bounds_width,
                                                      &bounds_height);
 
-          if (shell->disp_width < bounds_width)
-            {
-              min_offset_x = bounds_x -
-                             shell->disp_width * OVERPAN_FACTOR;
-              max_offset_x = bounds_x + bounds_width -
-                             shell->disp_width * (1.0 - OVERPAN_FACTOR);
-            }
-          else
-            {
-              gint overpan_amount;
+          /* X limits */
+          gimp_display_shell_get_overscroll (shell->disp_width,
+                                             bounds_width,
+                                             bounds_x,
+                                             &min_offset_x,
+                                             &max_offset_x);
 
-              overpan_amount = shell->disp_width -
-                               bounds_width * (1.0 - OVERPAN_FACTOR);
-
-              min_offset_x = bounds_x -
-                             overpan_amount;
-              max_offset_x = bounds_x + bounds_width - shell->disp_width +
-                             overpan_amount;
-            }
-
-          if (shell->disp_height < bounds_height)
-            {
-              min_offset_y = bounds_y -
-                             shell->disp_height * OVERPAN_FACTOR;
-              max_offset_y = bounds_y + bounds_height -
-                             shell->disp_height * (1.0 - OVERPAN_FACTOR);
-            }
-          else
-            {
-              gint overpan_amount;
-
-              overpan_amount = shell->disp_height -
-                               bounds_height * (1.0 - OVERPAN_FACTOR);
-
-              min_offset_y = bounds_y -
-                             overpan_amount;
-              max_offset_y = bounds_y + bounds_height +
-                             overpan_amount - shell->disp_height;
-            }
+          /* Y limits */
+          gimp_display_shell_get_overscroll (shell->disp_height,
+                                             bounds_height,
+                                             bounds_y,
+                                             &min_offset_y,
+                                             &max_offset_y);
 
           /* Clamp */
 
@@ -277,24 +288,6 @@ gimp_display_shell_scroll_clamp_and_update (GimpDisplayShell *shell)
 
               gimp_display_shell_rotate_update_transform (shell);
             }
-
-          /* Set scrollbar stepper sensitiity */
-
-          gimp_display_shell_scrollbars_update_steppers (shell,
-                                                         min_offset_x,
-                                                         max_offset_x,
-                                                         min_offset_y,
-                                                         max_offset_y);
-        }
-      else
-        {
-          /* Set scrollbar stepper sensitiity */
-
-          gimp_display_shell_scrollbars_update_steppers (shell,
-                                                         G_MININT,
-                                                         G_MAXINT,
-                                                         G_MININT,
-                                                         G_MAXINT);
         }
     }
   else

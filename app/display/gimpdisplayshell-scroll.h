@@ -18,6 +18,10 @@
 #pragma once
 
 
+/* Total amount of overscroll we allow, as a scalar */
+#define OVERPAN_FACTOR 0.5
+
+
 void   gimp_display_shell_scroll                     (GimpDisplayShell *shell,
                                                       gint              x_offset,
                                                       gint              y_offset);

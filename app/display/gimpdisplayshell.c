@@ -2050,7 +2050,6 @@ gimp_display_shell_set_show_all (GimpDisplayShell *shell,
           gimp_display_shell_update_show_canvas (shell);
 
           gimp_display_shell_scroll_clamp_and_update (shell);
-          gimp_display_shell_scrollbars_update (shell);
 
           gimp_display_shell_expose_full (shell);
 

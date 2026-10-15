@@ -970,10 +970,16 @@ gimp_scrolled_preview_thaw (GimpScrolledPreview *preview)
 /**
  * gimp_scroll_adjustment_values:
  * @sevent: A #GdkEventScroll
- * @hadj: (nullable): Horizontal adjustment
- * @vadj: (nullable): Vertical adjustment
+ * @hadj: (nullable): Horizontal #GtkAdjustment
+ * @vadj: (nullable): Vertical #GtkAdjustment
  * @hvalue: (out) (optional): Return location for horizontal value, or %NULL
  * @vvalue: (out) (optional): Return location for vertical value, or %NULL
+ *
+ * Converts a scroll event's delta values into a movement vector.
+ * When @hadj and @vadj are supplied, the return values will be scaled and
+ * clamped to the allowed ranges of those widgets (i.e. suitable for
+ * assigning directly to them). Otherwise, the return values are relative
+ * to (0,0) and measured typically in symbolic units (mousewheel clicks).
  */
 void
 gimp_scroll_adjustment_values (GdkEventScroll *sevent,
@@ -1055,6 +1061,9 @@ gimp_scroll_adjustment_values (GdkEventScroll *sevent,
         }
     }
 
+  /* FIXME: we should not be clamping these values here;
+   * the receiving widget can/will do that on its own.
+   */
   if (adj_x)
     value_x = CLAMP (value_x +
                      gtk_adjustment_get_value (adj_x),
