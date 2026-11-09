@@ -29,6 +29,7 @@
 #include <gdk/gdkwin32.h>
 #endif
 #ifdef GDK_WINDOWING_QUARTZ
+#include <AvailabilityMacros.h>
 #include <gdk/quartz/gdkquartz-cocoa-access.h>
 #endif
 
@@ -137,7 +138,7 @@ static gboolean        gimp_dock_window_delete_event              (GtkWidget    
                                                                    GdkEventAny                *event);
 static gboolean        gimp_dock_window_key_press_event           (GtkWidget                  *widget,
                                                                    GdkEventKey                *event);
-#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || defined (GDK_WINDOWING_QUARTZ)
+#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || (defined (GDK_WINDOWING_QUARTZ) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1070)
 static void            gimp_dock_window_realize                   (GimpDockWindow             *dock_window,
                                                                    gpointer                    data);
 static void            gimp_dock_window_map                       (GimpDockWindow             *dock_window,
@@ -168,7 +169,7 @@ static void            gimp_dock_window_image_flush               (GimpImage    
                                                                    GimpDockWindow             *dock_window);
 static void            gimp_dock_window_update_title              (GimpDockWindow             *dock_window);
 static gboolean        gimp_dock_window_update_title_idle         (GimpDockWindow             *dock_window);
-#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || defined (GDK_WINDOWING_QUARTZ)
+#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || (defined (GDK_WINDOWING_QUARTZ) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1070)
 static gboolean        gimp_dock_window_update_focus_idle         (gpointer                    data);
 #endif
 static gchar         * gimp_dock_window_get_description           (GimpDockWindow             *dock_window,
@@ -287,7 +288,7 @@ gimp_dock_window_init (GimpDockWindow *dock_window)
   gtk_window_set_focus_on_map (GTK_WINDOW (dock_window), FALSE);
   gtk_window_set_skip_taskbar_hint (GTK_WINDOW (dock_window), FALSE);
 
-#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || defined (GDK_WINDOWING_QUARTZ)
+#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || (defined (GDK_WINDOWING_QUARTZ) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1070)
   g_signal_connect (dock_window, "realize",
                     G_CALLBACK (gimp_dock_window_realize),
                     NULL);
@@ -769,7 +770,7 @@ gimp_dock_window_key_press_event (GtkWidget   *widget,
   return handled;
 }
 
-#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || defined (GDK_WINDOWING_QUARTZ)
+#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || (defined (GDK_WINDOWING_QUARTZ) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1070)
 static void
 gimp_dock_window_realize (GimpDockWindow *dock_window,
                           gpointer        data)
@@ -779,6 +780,7 @@ gimp_dock_window_realize (GimpDockWindow *dock_window,
 #ifdef GDK_WINDOWING_QUARTZ
   NSWindow      *ns_window;
   NSUInteger     minimize_mask;
+  NSButton      *minimize_button;
   NSButton      *maximize_button;
 #endif
 
@@ -816,14 +818,134 @@ gimp_dock_window_realize (GimpDockWindow *dock_window,
           ns_window = gdk_quartz_window_get_nswindow (gtk_widget_get_window (GTK_WIDGET (dock_window)));
           if (ns_window)
             {
-              /* keep dockable window transient (since gimp_widget_set_auto_transient don't work well
-                 here: e.g. it makes dockables in front of main window dialogs, which is wrong)*/
-              NSWindow *main_window = [NSApp mainWindow];
-              g_object_set_data (G_OBJECT (dock_window), "osx-parent-window", main_window);
+              /* keep dockable window on top of image windows (NSFloatingWindowLevel - 1)
+                 while leaving NSFloatingWindowLevel above it for child dialogs and plug-ins
+                 (that is why gimp_widget_set_auto_transient is not used here) */
+              static BOOL observers_added = NO;
               /* do NOT call gimp_dock_window_update_focus_idle here to avoid glitches */
-              [main_window addChildWindow:ns_window ordered:NSWindowAbove];
+              [ns_window setLevel:NSFloatingWindowLevel - 1];
+              /* do NOT hide on deactivate so dockables stay visible below plug-ins */
+              [ns_window setHidesOnDeactivate:NO];
+              [ns_window setIdentifier:@"gimp-dock-window"];
 
-              /* keep dockable window transient when restored */
+              if (! observers_added)
+                {
+                  NSNotificationCenter *center = [NSNotificationCenter defaultCenter];
+                  void (^raise_above_main)(NSNotification *) = ^(NSNotification *note) {
+                    NSWindow       *key_window     = [NSApp keyWindow];
+                    NSWindow       *image_window   = [key_window parentWindow];
+                    NSMutableArray *dock_windows   = [NSMutableArray array];
+                    BOOL            resigning_app  = ([[note name] isEqualToString:NSApplicationWillResignActiveNotification] || ! [NSApp isActive]);
+                    BOOL            activating_app = [[note name] isEqualToString:NSApplicationDidBecomeActiveNotification];
+
+                    /* dockable windows (back to front to preserve z-order) */
+                    for (NSWindow *win in [[NSApp orderedWindows] reverseObjectEnumerator])
+                      if ([win isVisible] && [[win identifier] isEqualToString:@"gimp-dock-window"])
+                        [dock_windows addObject:win];
+
+                    /* gimp main window (use frontmost image window since [NSApp mainWindow] may be another image) */
+                    while ([image_window parentWindow])
+                      image_window = [image_window parentWindow];
+                    if (image_window && [image_window level] != NSNormalWindowLevel)
+                      image_window = nil;
+                    if (! image_window && key_window && ! [key_window isSheet] &&
+                        [key_window level] == NSNormalWindowLevel && [key_window canBecomeMainWindow] &&
+                        ! [[key_window identifier] isEqualToString:@"gimp-dock-window"])
+                      image_window = key_window;
+                    if (! image_window)
+                      {
+                        for (NSWindow *win in [NSApp orderedWindows])
+                          if ([win isVisible] && ! [win parentWindow] && ! [win isSheet] &&
+                              [win level] == NSNormalWindowLevel && [win canBecomeMainWindow] &&
+                              ! [[win identifier] isEqualToString:@"gimp-dock-window"])
+                            {
+                              image_window = win;
+                              break;
+                            }
+                      }
+
+                    /* child dialog window, show on top of dockables when its parent main window is active */
+                    for (NSWindow *win in [NSApp windows])
+                      if ([win parentWindow] && ! [win isSheet] &&
+                          ! [[win identifier] isEqualToString:@"gimp-dock-window"] &&
+                          ([win level] == NSNormalWindowLevel || [win level] == NSFloatingWindowLevel))
+                        {
+                          NSWindow *root = [win parentWindow];
+
+                          while ([root parentWindow])
+                            root = [root parentWindow];
+
+                          if (! resigning_app && [win isVisible] &&
+                              (root == image_window || [root level] == NSFloatingWindowLevel))
+                            {
+                              if ([win level] != NSFloatingWindowLevel)
+                                [win setLevel:NSFloatingWindowLevel];
+                            }
+                          else if ([win level] != NSNormalWindowLevel)
+                            {
+                              [win setLevel:NSNormalWindowLevel];
+                            }
+                        }
+
+                    if ([dock_windows count] == 0)
+                      return;
+
+                    /* gimp main window is not active, show dockable dialog below plug-ins and other apps */
+                    if (resigning_app)
+                      {
+                        for (NSWindow *dock_window in [dock_windows reverseObjectEnumerator])
+                          {
+                            [dock_window setLevel:NSNormalWindowLevel];
+                            if (image_window)
+                              [dock_window orderWindow:NSWindowAbove relativeTo:[image_window windowNumber]];
+                          }
+                      }
+                    /* gimp main window is active, show dockable dialog on top always */
+                    else
+                      {
+                        for (NSWindow *dock_window in dock_windows)
+                          if ([dock_window level] != NSFloatingWindowLevel - 1 || activating_app)
+                            {
+                              [dock_window setLevel:NSFloatingWindowLevel - 1];
+                              [dock_window orderFront:nil];
+                            }
+                      }
+                  };
+
+
+                  /* gimp main window or child dialog is focused, update levels (deferred until GTK sets parent) */
+                  [center addObserverForName:NSWindowDidBecomeKeyNotification
+                                      object:nil
+                                       queue:[NSOperationQueue mainQueue]
+                                  usingBlock:^(NSNotification *note) {
+                    dispatch_async (dispatch_get_main_queue (), ^{ raise_above_main (note); });
+                  }];
+                  [center addObserverForName:NSWindowDidBecomeMainNotification
+                                      object:nil
+                                       queue:[NSOperationQueue mainQueue]
+                                  usingBlock:^(NSNotification *note) {
+                    dispatch_async (dispatch_get_main_queue (), ^{ raise_above_main (note); });
+                  }];
+
+                  /* gimp main window is not active, lower dockable windows below plug-ins and other apps */
+                  [center addObserverForName:NSApplicationWillResignActiveNotification
+                                      object:nil
+                                       queue:nil
+                                  usingBlock:^(NSNotification *note) {
+                    raise_above_main (note);
+                  }];
+
+                  /* gimp main window is active, show dockable windows on top always */
+                  [center addObserverForName:NSApplicationDidBecomeActiveNotification
+                                      object:nil
+                                       queue:[NSOperationQueue mainQueue]
+                                  usingBlock:^(NSNotification *note) {
+                    raise_above_main (note);
+                  }];
+                  observers_added = YES;
+                }
+
+              /* keep dockable window on top when restored */
               [[NSNotificationCenter defaultCenter] addObserverForName:NSWindowDidDeminiaturizeNotification
                                                     object:nil
                                                     queue:[NSOperationQueue mainQueue]
@@ -833,8 +955,8 @@ gimp_dock_window_realize (GimpDockWindow *dock_window,
                                  g_object_ref (dock_window), g_object_unref);
               }];
 
-              /* keep dockable window transient when app becomes active
-                 (e.g. after opening gimp from terminal )*/
+              /* keep dockable window on top when app becomes active
+                 (e.g. after opening gimp from terminal) */
               [[NSNotificationCenter defaultCenter] addObserverForName:NSApplicationDidBecomeActiveNotification
                                                     object:nil
                                                     queue:[NSOperationQueue mainQueue]
@@ -846,14 +968,20 @@ gimp_dock_window_realize (GimpDockWindow *dock_window,
 
               /* remove minimize button */
               minimize_mask = [ns_window styleMask];
+#if MAC_OS_X_VERSION_MIN_REQUIRED >= 101200
               minimize_mask &= ~NSWindowStyleMaskMiniaturizable;
+#else
+              minimize_mask &= ~NSMiniaturizableWindowMask;
+#endif
               [ns_window setStyleMask:minimize_mask];
+              minimize_button = [ns_window standardWindowButton:NSWindowMiniaturizeButton];
+              if (minimize_button)
+                [minimize_button setHidden:YES];
 
               /* disable maximize button (while still preserving resizable attribute) */
               maximize_button = [ns_window standardWindowButton:NSWindowZoomButton];
               if (maximize_button)
-                /* do NOT use setHidden:YES since it breaks addChildWindow */
-                [maximize_button setEnabled:NO];
+                [maximize_button setHidden:YES];
             }
 #endif
         }
@@ -1111,7 +1239,7 @@ gimp_dock_window_update_title_idle (GimpDockWindow *dock_window)
   return FALSE;
 }
 
-#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || defined (GDK_WINDOWING_QUARTZ)
+#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || (defined (GDK_WINDOWING_QUARTZ) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1070)
 static gboolean
 gimp_dock_window_update_focus_idle (gpointer data)
 {
@@ -1211,23 +1339,14 @@ gimp_dock_window_update_focus_idle (gpointer data)
   ns_window = gdk_quartz_window_get_nswindow (gtk_widget_get_window (GTK_WIDGET (dock_window)));
   if (ns_window)
     {
-      NSWindow *new_parent = (NSWindow *) g_object_get_data (G_OBJECT (dock_window), "osx-parent-window");
-      if (new_parent)
-        g_object_set_data (G_OBJECT (dock_window), "osx-parent-window", NULL);
-      else
-        new_parent = [NSApp mainWindow];
+      NSWindow *image_window = [NSApp mainWindow];
 
-      if (new_parent && new_parent != ns_window && [new_parent level] == NSNormalWindowLevel)
-        {
-          NSWindow *old_parent = [ns_window parentWindow];
-          if (old_parent)
-            [old_parent removeChildWindow:ns_window];
-
-          [new_parent addChildWindow:ns_window ordered:NSWindowAbove];
-
-          if (refocus_main)
-            [new_parent makeKeyWindow];
-        }
+      /* gimp main window is active, show dockable window on top without reparenting */
+      if ([NSApp isActive] && [ns_window level] != NSFloatingWindowLevel - 1)
+        [ns_window setLevel:NSFloatingWindowLevel - 1];
+      if (refocus_main && image_window && image_window != ns_window &&
+          [image_window level] == NSNormalWindowLevel)
+        [image_window makeKeyWindow];
     }
 #endif
 
@@ -1282,7 +1401,7 @@ gimp_dock_window_factory_display_changed (GimpContext *context,
   if (display && dock_window->p->auto_follow_active)
     gimp_context_set_display (dock_window->p->context, display);
 
-#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || defined (GDK_WINDOWING_QUARTZ)
+#if defined (GDK_WINDOWING_WAYLAND) || defined (G_OS_WIN32) || (defined (GDK_WINDOWING_QUARTZ) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1070)
   if (gtk_widget_get_realized (GTK_WIDGET (dock_window)))
     {
       if (dock_window->p->context && dock_window->p->context->gimp)
