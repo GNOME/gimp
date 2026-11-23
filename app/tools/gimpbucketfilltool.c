@@ -33,6 +33,7 @@
 #include "core/gimpdrawable-bucket-fill.h"
 #include "core/gimpdrawable-edit.h"
 #include "core/gimpdrawablefilter.h"
+#include "core/gimpdrawable-filters.h"
 #include "core/gimperror.h"
 #include "core/gimpfilloptions.h"
 #include "core/gimpimage.h"
@@ -483,6 +484,8 @@ gimp_bucket_fill_tool_preview (GimpBucketFillTool *tool,
         }
       if (fill)
         {
+          GimpContainer *filter_stack;
+
           gegl_node_set (tool->priv->fill_node,
                          "buffer", fill,
                          NULL);
@@ -491,6 +494,14 @@ gimp_bucket_fill_tool_preview (GimpBucketFillTool *tool,
                          "y", y,
                          NULL);
           gimp_drawable_filter_apply (tool->priv->filter, NULL);
+          /* Move to bottom of filter stack */
+          filter_stack = gimp_drawable_get_filters (drawable);
+          if (filter_stack)
+            gimp_container_reorder (filter_stack, GIMP_OBJECT (tool->priv->filter),
+                                    gimp_container_get_n_children (filter_stack) - 1);
+
+          gimp_drawable_filter_commit (tool->priv->filter, FALSE, NULL, FALSE);
+
           g_object_unref (fill);
         }
     }
