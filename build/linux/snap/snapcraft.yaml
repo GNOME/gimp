@@ -296,11 +296,7 @@ parts:
       - -usr/share/doc
       - -usr/share/doc-base
       - -usr/share/fontconfig
-      - -usr/share/fonts/cmap
-      - -usr/share/fonts/cMap
-      - -usr/share/fonts/opentype
-      - -usr/share/fonts/truetype
-      - -usr/share/fonts/X11
+      - -usr/share/fonts #we custom copy them to libwmf/fonts like on AppImage
       - -usr/share/ghostscript/fonts
       - -usr/share/ghostscript/*.*.*/lib
       - -usr/share/ghostscript/*.*.*/Resource/CIDFont
@@ -332,6 +328,9 @@ parts:
       for myb in $(find "$CRAFT_PRIME/usr/share/mypaint-data/2.0/brushes/Dieterle" -iname "*.myb"); do
         sed -i -e 's|surfacemap_x|gridmap_x|g' -e 's|surfacemap_y|gridmap_y|g' $myb;
       done
+      # file-wmf.c expects fonts in share/libwmf/fonts on relocatable builds
+      mkdir -p $CRAFT_PRIME/usr/share/libwmf/fonts
+      cp -a $CRAFT_STAGE/usr/share/fonts/type1/urw-base35/Nimbus* $CRAFT_STAGE/usr/share/fonts/type1/urw-base35/StandardSymbols* $CRAFT_PRIME/usr/share/libwmf/fonts/
 
   command-chain-plugins:
     plugin: nil
