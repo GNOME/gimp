@@ -203,6 +203,10 @@ gimp_devices_get_from_event (Gimp            *gimp,
                              GdkDevice      **grab_device)
 {
   GdkDevice *device;
+#ifdef GDK_WINDOWING_QUARTZ
+  /* last tablet event timestamp to filter stray mouse motion after pen/eraser toggle */
+  static gint64 last_tablet_time = 0;
+#endif
 
   g_return_val_if_fail (GIMP_IS_GIMP (gimp), NULL);
   g_return_val_if_fail (event != NULL, NULL);
@@ -247,6 +251,18 @@ gimp_devices_get_from_event (Gimp            *gimp,
       switch (gdk_device_get_device_type (device))
         {
         case GDK_DEVICE_TYPE_MASTER:
+#ifdef GDK_WINDOWING_QUARTZ
+          /* on Quartz, GDK has no "slave" mouse like Linux and Windows, so let's
+             use the "master" mouse (Core Pointer), otherwise we get stuck on tablet */
+          if (event->type == GDK_BUTTON_PRESS  ||
+              event->type == GDK_2BUTTON_PRESS ||
+              event->type == GDK_3BUTTON_PRESS ||
+              event->type == GDK_BUTTON_RELEASE ||
+              /* last_tablet_time ignore stray mouse motion to avoid glitches */
+              (event->type == GDK_MOTION_NOTIFY &&
+               g_get_monotonic_time () - last_tablet_time > 150 * G_TIME_SPAN_MILLISECOND))
+            return device;
+#endif
           /*  this can only happen for synthesized events which have
            *  no actual source, so return NULL to indicate that we
            *  cannot do anything with the event's device information
@@ -267,6 +283,10 @@ gimp_devices_get_from_event (Gimp            *gimp,
               return gdk_device_get_associated_device (device);
             }
 
+#ifdef GDK_WINDOWING_QUARTZ
+          /* record tablet activity so stray mouse motion right after doesn't glitch */
+          last_tablet_time = g_get_monotonic_time ();
+#endif
           return device;
 
         case GDK_DEVICE_TYPE_FLOATING:
