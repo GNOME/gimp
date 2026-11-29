@@ -44,6 +44,7 @@ struct _GimpColorEditor
   gboolean          edit_bg;
 
   GtkWidget        *hbox;
+  GtkWidget        *vbox;
   GtkWidget        *notebook;
   GtkWidget        *fg_bg;
   GtkWidget        *hex_entry;
