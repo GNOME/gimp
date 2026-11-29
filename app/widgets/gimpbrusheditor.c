@@ -106,6 +106,7 @@ static void
 gimp_brush_editor_init (GimpBrushEditor *editor)
 {
   GimpDataEditor *data_editor = GIMP_DATA_EDITOR (editor);
+  GtkWidget      *scrolled_window;
   GtkWidget      *frame;
   GtkWidget      *hbox;
   GtkWidget      *label;
@@ -128,10 +129,21 @@ gimp_brush_editor_init (GimpBrushEditor *editor)
   gtk_container_add (GTK_CONTAINER (frame), data_editor->view);
   gtk_widget_set_visible (data_editor->view, TRUE);
 
+  scrolled_window = gtk_scrolled_window_new (NULL, NULL);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (scrolled_window),
+                                  GTK_POLICY_NEVER,
+                                  GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_overlay_scrolling (GTK_SCROLLED_WINDOW (scrolled_window),
+                                             FALSE);
+  gtk_scrolled_window_set_propagate_natural_height (GTK_SCROLLED_WINDOW (scrolled_window),
+                                                    TRUE);
+  gtk_box_pack_start (GTK_BOX (editor), scrolled_window, FALSE, FALSE, 0);
+  gtk_widget_set_visible (scrolled_window, TRUE);
+
   editor->shape_group = NULL;
 
   editor->options_box = gtk_box_new (GTK_ORIENTATION_VERTICAL, 2);
-  gtk_box_pack_start (GTK_BOX (editor), editor->options_box, FALSE, FALSE, 0);
+  gtk_container_add (GTK_CONTAINER (scrolled_window), editor->options_box);
   gtk_widget_set_visible (editor->options_box, TRUE);
 
   /* Stock Box for the brush shape */
