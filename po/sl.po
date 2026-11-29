@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-19 20:42+0000\n"
-"PO-Revision-Date: 2026-11-20 07:54+0100\n"
+"POT-Creation-Date: 2026-11-28 22:06+0000\n"
+"PO-Revision-Date: 2026-11-29 07:23+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language: sl\n"
@@ -331,11 +331,11 @@ msgstr "Pokaži stran nastavitev s poskusnimi funkcionalnostmi"
 msgid "Show an image submenu with debug actions"
 msgstr "Pokaži podmeni slike z dejanji razhroščevanja"
 
-#: app/main.c:893
+#: app/main.c:890
 msgid "[FILE|URI...]"
 msgstr "[DATOTEKA|URI...]"
 
-#: app/main.c:923
+#: app/main.c:920
 msgid ""
 "GIMP could not initialize the graphical user interface.\n"
 "Make sure a proper setup for your display environment exists."
@@ -343,11 +343,11 @@ msgstr ""
 "GIMP ne more inicializirati grafičnega uporabniškega vmesnika.\n"
 "Prepričajte se, da obstaja prava nastavitev za vaše zaslonsko okolje."
 
-#: app/main.c:1027
+#: app/main.c:1024
 msgid "Another GIMP instance is already running."
 msgstr "GIMP je že zagnan."
 
-#: app/main.c:1111
+#: app/main.c:1108
 #, c-format
 msgid "(Type any character to close this window)\n"
 msgstr "(Pritisnite katero koli tipko, da zaprete to okno)\n"
@@ -1120,7 +1120,7 @@ msgstr[2] "Spusti kanala na dno"
 msgstr[3] "Spusti kanale na dno"
 
 #: app/actions/channels-commands.c:401 app/core/gimpimage-new.c:535
-#: app/display/gimpdisplayshell-dnd.c:784 app/widgets/gimpchanneltreeview.c:260
+#: app/display/gimpdisplayshell-dnd.c:787 app/widgets/gimpchanneltreeview.c:260
 #: app/widgets/gimplayertreeview.c:906
 #, c-format
 msgid "%s Channel Copy"
@@ -2556,13 +2556,13 @@ msgid "Enter a description for the marker"
 msgstr "Vnesite opis oznake"
 
 #: app/actions/data-commands.c:90 app/actions/documents-commands.c:418
-#: app/actions/edit-commands.c:790 app/actions/edit-commands.c:812
+#: app/actions/edit-commands.c:794 app/actions/edit-commands.c:820
 #: app/actions/file-commands.c:234 app/dialogs/file-open-dialog.c:254
 #: app/dialogs/file-open-dialog.c:300
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2497 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2537 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -4000,7 +4000,7 @@ msgstr "Plast kopirana na odložišče."
 msgid "Copied pixels to the clipboard."
 msgstr "Slikovne točke kopirane na odložišče."
 
-#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:927
+#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:935
 #: app/tools/gimpseamlessclonetool.c:304
 msgid "There is no image data in the clipboard to paste."
 msgstr "Na odložišču ni nikakršnih slikovnih podatkov za lepljenje."
@@ -4035,30 +4035,30 @@ msgstr "Kanal alfa izbrane plasti je zaklenjen."
 msgid "Drop layers"
 msgstr "Spusti plasti"
 
-#: app/actions/edit-commands.c:884
+#: app/actions/edit-commands.c:892
 msgid ""
 "Pasted as new layer because the target is not a single layer or layer mask."
 msgstr ""
 "Prilepljeno kot nova plast, ker cilj ni posamična plast ali maska plasti."
 
-#: app/actions/edit-commands.c:891
+#: app/actions/edit-commands.c:899
 msgid "Pasted as new layer because the target is a layer group."
 msgstr "Prilepljeno kot nova plast, ker je cilj skupina plasti."
 
-#: app/actions/edit-commands.c:898
+#: app/actions/edit-commands.c:906
 msgid "Pasted as new layer because the target's pixels are locked."
 msgstr "Prilepljeno kot nova plast, ker so slikovne točke cilja zaklenjene."
 
-#: app/actions/edit-commands.c:944
+#: app/actions/edit-commands.c:952
 msgid "There are no selected layers or channels to cut from."
 msgstr "Ni izbrane plasti ali kanala, da bi z njih izrezali."
 
-#: app/actions/edit-commands.c:949 app/actions/edit-commands.c:982
-#: app/actions/edit-commands.c:1007
+#: app/actions/edit-commands.c:957 app/actions/edit-commands.c:990
+#: app/actions/edit-commands.c:1015
 msgid "(Unnamed Buffer)"
 msgstr "(neimenovan medpomnilnik)"
 
-#: app/actions/edit-commands.c:977
+#: app/actions/edit-commands.c:985
 msgid "There are no selected layers or channels to copy from."
 msgstr "Ni izbrane plasti ali kanala, da bi z njih kopirali."
 
@@ -4432,695 +4432,695 @@ msgstr ""
 "\n"
 "%s"
 
-#: app/actions/filters-actions.c:78
+#: app/actions/filters-actions.c:81
 msgctxt "filters-action"
 msgid "_Antialias"
 msgstr "_Zgladi robove"
 
-#: app/actions/filters-actions.c:83
+#: app/actions/filters-actions.c:86
 msgctxt "filters-action"
 msgid "_Color Enhance"
 msgstr "_Barvno izboljšaj"
 
-#: app/actions/filters-actions.c:88
+#: app/actions/filters-actions.c:91
 msgctxt "filters-action"
 msgid "L_inear Invert"
 msgstr "Preobrni l_inearno"
 
-#: app/actions/filters-actions.c:93
+#: app/actions/filters-actions.c:96
 msgctxt "filters-action"
 msgid "In_vert"
 msgstr "Preo_brni"
 
-#: app/actions/filters-actions.c:98
+#: app/actions/filters-actions.c:101
 msgctxt "filters-action"
 msgid "_Value Invert"
 msgstr "Preobrni _vrednosti"
 
-#: app/actions/filters-actions.c:103
+#: app/actions/filters-actions.c:106
 msgctxt "filters-action"
 msgid "_Stretch Contrast HSV"
 msgstr "Ra_ztegni kontrast HSV"
 
-#: app/actions/filters-actions.c:111
+#: app/actions/filters-actions.c:114
 msgctxt "filters-action"
 msgid "_Dilate"
 msgstr "Ra_zlij"
 
-#: app/actions/filters-actions.c:112
+#: app/actions/filters-actions.c:115
 msgctxt "filters-action"
 msgid "Grow lighter areas of the image"
 msgstr "Povečaj svetlejša območja slike"
 
-#: app/actions/filters-actions.c:127
+#: app/actions/filters-actions.c:130
 msgctxt "filters-action"
 msgid "_Erode"
 msgstr "_Razjedi"
 
-#: app/actions/filters-actions.c:128
+#: app/actions/filters-actions.c:131
 msgctxt "filters-action"
 msgid "Grow darker areas of the image"
 msgstr "Povečaj temnejša območja slike"
 
-#: app/actions/filters-actions.c:146
+#: app/actions/filters-actions.c:149
 msgctxt "filters-action"
 msgid "_Alien Map..."
 msgstr "Poslikaj _napis …"
 
-#: app/actions/filters-actions.c:151
+#: app/actions/filters-actions.c:154
 msgctxt "filters-action"
 msgid "_Apply Canvas..."
 msgstr "_Uveljavi platno ..."
 
-#: app/actions/filters-actions.c:156
+#: app/actions/filters-actions.c:159
 msgctxt "filters-action"
 msgid "Apply _Lens..."
 msgstr "Uveljavi _objektiv ..."
 
-#: app/actions/filters-actions.c:161
+#: app/actions/filters-actions.c:164
 msgctxt "filters-action"
 msgid "_Bayer Matrix..."
 msgstr "_Bayerjeva matrika …"
 
-#: app/actions/filters-actions.c:166
+#: app/actions/filters-actions.c:169
 msgctxt "filters-action"
 msgid "_Bloom..."
 msgstr "_Razcvet …"
 
-#: app/actions/filters-actions.c:171
+#: app/actions/filters-actions.c:174
 msgctxt "filters-action"
 msgid "B_rightness-Contrast..."
 msgstr "_Svetlost-kontrast ..."
 
-#: app/actions/filters-actions.c:176
+#: app/actions/filters-actions.c:179
 msgctxt "filters-action"
 msgid "_Bump Map..."
 msgstr "_Poslikaj odtis …"
 
-#: app/actions/filters-actions.c:181
+#: app/actions/filters-actions.c:184
 msgctxt "filters-action"
 msgid "_Color to Gray..."
 msgstr "_Barva v sivino ..."
 
-#: app/actions/filters-actions.c:186
+#: app/actions/filters-actions.c:189
 msgctxt "filters-action"
 msgid "Ca_rtoon..."
 msgstr "S_trip ..."
 
-#: app/actions/filters-actions.c:191
+#: app/actions/filters-actions.c:194
 msgctxt "filters-action"
 msgid "_Channel Mixer..."
 msgstr "Mešalec _kanalov …"
 
-#: app/actions/filters-actions.c:196
+#: app/actions/filters-actions.c:199
 msgctxt "filters-action"
 msgid "_Checkerboard..."
 msgstr "_Šahovnica …"
 
-#: app/actions/filters-actions.c:201
+#: app/actions/filters-actions.c:204
 msgctxt "filters-action"
 msgid "Color _Balance..."
 msgstr "_Uravnavanje barv ..."
 
-#: app/actions/filters-actions.c:206
+#: app/actions/filters-actions.c:209
 msgctxt "filters-action"
 msgid "_Color Exchange..."
 msgstr "_Izbemnjava barv ..."
 
-#: app/actions/filters-actions.c:211
+#: app/actions/filters-actions.c:214
 msgctxt "filters-action"
 msgid "Colori_ze..."
 msgstr "Pre_barvaj ..."
 
-#: app/actions/filters-actions.c:216
+#: app/actions/filters-actions.c:219
 msgctxt "filters-action"
 msgid "Dithe_r..."
 msgstr "St_resanje …"
 
-#: app/actions/filters-actions.c:221
+#: app/actions/filters-actions.c:224
 msgctxt "filters-action"
 msgid "_Rotate Colors..."
 msgstr "_Zasukaj barve ..."
 
-#: app/actions/filters-actions.c:226
+#: app/actions/filters-actions.c:229
 msgctxt "filters-action"
 msgid "Color T_emperature..."
 msgstr "Barvna t_emperatura ..."
 
-#: app/actions/filters-actions.c:231
+#: app/actions/filters-actions.c:234
 msgctxt "filters-action"
 msgid "Color to _Alpha..."
 msgstr "Barva v _alfo ..."
 
-#: app/actions/filters-actions.c:236
+#: app/actions/filters-actions.c:239
 msgctxt "filters-action"
 msgid "_Extract Component..."
 msgstr "_Izvleci komponento ..."
 
-#: app/actions/filters-actions.c:241
+#: app/actions/filters-actions.c:244
 msgctxt "filters-action"
 msgid "_Convolution Matrix..."
 msgstr "_Konvolucijska matrika …"
 
-#: app/actions/filters-actions.c:246
+#: app/actions/filters-actions.c:249
 msgctxt "filters-action"
 msgid "_Cubism..."
 msgstr "_Kubizem ..."
 
-#: app/actions/filters-actions.c:251
+#: app/actions/filters-actions.c:254
 msgctxt "filters-action"
 msgid "_Curves..."
 msgstr "_Krivulje ..."
 
-#: app/actions/filters-actions.c:256
+#: app/actions/filters-actions.c:259
 msgctxt "filters-action"
 msgid "_Deinterlace..."
 msgstr "_Razpleti …"
 
-#: app/actions/filters-actions.c:261
+#: app/actions/filters-actions.c:264
 msgctxt "filters-action"
 msgid "_Desaturate..."
 msgstr "_Zmanjšaj nasičenost …"
 
-#: app/actions/filters-actions.c:266
+#: app/actions/filters-actions.c:269
 msgctxt "filters-action"
 msgid "Difference of _Gaussians..."
 msgstr "Razlika _Gaussovih zabrisanosti ..."
 
-#: app/actions/filters-actions.c:271
+#: app/actions/filters-actions.c:274
 msgctxt "filters-action"
 msgid "D_iffraction Patterns..."
 msgstr "Vzorci l_oma …"
 
-#: app/actions/filters-actions.c:276
+#: app/actions/filters-actions.c:279
 msgctxt "filters-action"
 msgid "_Displace..."
 msgstr "Za_makni …"
 
-#: app/actions/filters-actions.c:281
+#: app/actions/filters-actions.c:284
 msgctxt "filters-action"
 msgid "Distance _Map..."
 msgstr "_Zemljevid oddaljenosti …"
 
-#: app/actions/filters-actions.c:286
+#: app/actions/filters-actions.c:289
 msgctxt "filters-action"
 msgid "_Drop Shadow..."
 msgstr "Vrzi sen_co …"
 
-#: app/actions/filters-actions.c:291
+#: app/actions/filters-actions.c:294
 msgctxt "filters-action"
 msgid "_Edge..."
 msgstr "_Rob …"
 
-#: app/actions/filters-actions.c:296
+#: app/actions/filters-actions.c:299
 msgctxt "filters-action"
 msgid "_Laplace..."
 msgstr "_Laplace …"
 
-#: app/actions/filters-actions.c:301
+#: app/actions/filters-actions.c:304
 msgctxt "filters-action"
 msgid "_Neon..."
 msgstr "_Neon ..."
 
-#: app/actions/filters-actions.c:306
+#: app/actions/filters-actions.c:309
 msgctxt "filters-action"
 msgid "_Sobel..."
 msgstr "_Sobel..."
 
-#: app/actions/filters-actions.c:311
+#: app/actions/filters-actions.c:314
 msgctxt "filters-action"
 msgid "_Emboss..."
 msgstr "_Reliefno okrasi …"
 
-#: app/actions/filters-actions.c:316
+#: app/actions/filters-actions.c:319
 msgctxt "filters-action"
 msgid "En_grave..."
 msgstr "V_graviraj …"
 
-#: app/actions/filters-actions.c:321
+#: app/actions/filters-actions.c:324
 msgctxt "filters-action"
 msgid "E_xposure..."
 msgstr "_Osvet_litev …"
 
-#: app/actions/filters-actions.c:326
+#: app/actions/filters-actions.c:329
 msgctxt "filters-action"
 msgid "_Fattal et al. 2002..."
 msgstr "_Fattal et al. 2002 ..."
 
-#: app/actions/filters-actions.c:331
+#: app/actions/filters-actions.c:334
 msgctxt "filters-action"
 msgid "_Focus Blur..."
 msgstr "_Zabrisanost ostrine ..."
 
-#: app/actions/filters-actions.c:336
+#: app/actions/filters-actions.c:339
 msgctxt "filters-action"
 msgid "_Fractal Trace..."
 msgstr "_Sledenje fraktala …"
 
-#: app/actions/filters-actions.c:341
+#: app/actions/filters-actions.c:344
 msgctxt "filters-action"
 msgid "_Gaussian Blur..."
 msgstr "_Gaussova zabrisanost ..."
 
-#: app/actions/filters-actions.c:346
+#: app/actions/filters-actions.c:349
 msgctxt "filters-action"
 msgid "_Selective Gaussian Blur..."
 msgstr "_Selektivno Gaussovo zabrisanje …"
 
-#: app/actions/filters-actions.c:351
+#: app/actions/filters-actions.c:354
 msgctxt "filters-action"
 msgid "_GEGL Graph..."
 msgstr "Grafikon _GEGL ..."
 
-#: app/actions/filters-actions.c:356
+#: app/actions/filters-actions.c:359
 msgctxt "filters-action"
 msgid "_Grid..."
 msgstr "_Mreža …"
 
-#: app/actions/filters-actions.c:361
+#: app/actions/filters-actions.c:364
 msgctxt "filters-action"
 msgid "_High Pass..."
 msgstr "_Visoki prehod …"
 
-#: app/actions/filters-actions.c:366
+#: app/actions/filters-actions.c:369
 msgctxt "filters-action"
 msgid "Hue-_Chroma..."
 msgstr "Obarvanost in _kroma …"
 
-#: app/actions/filters-actions.c:371
+#: app/actions/filters-actions.c:374
 msgctxt "filters-action"
 msgid "Hue-_Saturation..."
 msgstr "Obarvanost-_nasičenost ..."
 
-#: app/actions/filters-actions.c:376
+#: app/actions/filters-actions.c:379
 msgctxt "filters-action"
 msgid "_Illusion..."
 msgstr "_Iluzija …"
 
-#: app/actions/filters-actions.c:381
+#: app/actions/filters-actions.c:384
 msgctxt "filters-action"
 msgid "_Image Gradient..."
 msgstr "Prel_iv slike ..."
 
-#: app/actions/filters-actions.c:386
+#: app/actions/filters-actions.c:389
 msgctxt "filters-action"
 msgid "_Kaleidoscope..."
 msgstr "_Kalejdoskop ..."
 
-#: app/actions/filters-actions.c:391
+#: app/actions/filters-actions.c:394
 msgctxt "filters-action"
 msgid "Le_ns Blur..."
 msgstr "Zabrisanost _objektiva ..."
 
-#: app/actions/filters-actions.c:396
+#: app/actions/filters-actions.c:399
 msgctxt "filters-action"
 msgid "Le_ns Distortion..."
 msgstr "_Popačenje leč ..."
 
-#: app/actions/filters-actions.c:401
+#: app/actions/filters-actions.c:404
 msgctxt "filters-action"
 msgid "Lens _Flare..."
 msgstr "_Odblesk objektiva …"
 
-#: app/actions/filters-actions.c:406
+#: app/actions/filters-actions.c:409
 msgctxt "filters-action"
 msgid "_Levels..."
 msgstr "_Ravni ..."
 
-#: app/actions/filters-actions.c:411
+#: app/actions/filters-actions.c:414
 msgctxt "filters-action"
 msgid "_Linear Sinusoid..."
 msgstr "_Linearna sinusoida …"
 
-#: app/actions/filters-actions.c:416
+#: app/actions/filters-actions.c:419
 msgctxt "filters-action"
 msgid "_Little Planet..."
 msgstr "_Majhen planet …"
 
-#: app/actions/filters-actions.c:421
+#: app/actions/filters-actions.c:424
 msgctxt "filters-action"
 msgid "_Long Shadow..."
 msgstr "Vrzi sen_co …"
 
-#: app/actions/filters-actions.c:426
+#: app/actions/filters-actions.c:429
 msgctxt "filters-action"
 msgid "_Mantiuk 2006..."
 msgstr "_Mantiuk 2006 ..."
 
-#: app/actions/filters-actions.c:431
+#: app/actions/filters-actions.c:434
 msgctxt "filters-action"
 msgid "_Maze..."
 msgstr "_Blodnjak …"
 
-#: app/actions/filters-actions.c:436
+#: app/actions/filters-actions.c:439
 msgctxt "filters-action"
 msgid "Mean C_urvature Blur..."
 msgstr "Zabrisanost srednje _ukrivljenosti ..."
 
-#: app/actions/filters-actions.c:441
+#: app/actions/filters-actions.c:444
 msgctxt "filters-action"
 msgid "_Median Blur..."
 msgstr "Zabrisanost _mediane ..."
 
-#: app/actions/filters-actions.c:446
+#: app/actions/filters-actions.c:449
 msgctxt "filters-action"
 msgid "_Mono Mixer..."
 msgstr "_Mono mešalec ..."
 
-#: app/actions/filters-actions.c:451
+#: app/actions/filters-actions.c:454
 msgctxt "filters-action"
 msgid "_Mosaic..."
 msgstr "_Mozaik ..."
 
-#: app/actions/filters-actions.c:456
+#: app/actions/filters-actions.c:459
 msgctxt "filters-action"
 msgid "_Circular Motion Blur..."
 msgstr "_Krožna zabrisanost v gibanju …"
 
-#: app/actions/filters-actions.c:461
+#: app/actions/filters-actions.c:464
 msgctxt "filters-action"
 msgid "_Linear Motion Blur..."
 msgstr "_Linearna zabrisanost v gibanju …"
 
-#: app/actions/filters-actions.c:466
+#: app/actions/filters-actions.c:469
 msgctxt "filters-action"
 msgid "_Zoom Motion Blur..."
 msgstr "_Zabrisanost v gibanju s približevanjem ..."
 
-#: app/actions/filters-actions.c:471
+#: app/actions/filters-actions.c:474
 msgctxt "filters-action"
 msgid "_Cell Noise..."
 msgstr "_Celični šum …"
 
-#: app/actions/filters-actions.c:476
+#: app/actions/filters-actions.c:479
 msgctxt "filters-action"
 msgid "_Newsprint..."
 msgstr "_Časopisni tisk …"
 
-#: app/actions/filters-actions.c:481
+#: app/actions/filters-actions.c:484
 msgctxt "filters-action"
 msgid "_CIE lch Noise..."
 msgstr "Šum _CIE Ich …"
 
-#: app/actions/filters-actions.c:486
+#: app/actions/filters-actions.c:489
 msgctxt "filters-action"
 msgid "HS_V Noise..."
 msgstr "Šum HS_V ..."
 
-#: app/actions/filters-actions.c:491
+#: app/actions/filters-actions.c:494
 msgctxt "filters-action"
 msgid "_Hurl..."
 msgstr "_Vrženo ..."
 
-#: app/actions/filters-actions.c:496
+#: app/actions/filters-actions.c:499
 msgctxt "filters-action"
 msgid "Perlin _Noise..."
 msgstr "Šum _Perlin …"
 
-#: app/actions/filters-actions.c:501
+#: app/actions/filters-actions.c:504
 msgctxt "filters-action"
 msgid "_Pick..."
 msgstr "_Naberi ..."
 
-#: app/actions/filters-actions.c:506
+#: app/actions/filters-actions.c:509
 msgctxt "filters-action"
 msgid "_RGB Noise..."
 msgstr "Šum R_GB ..."
 
-#: app/actions/filters-actions.c:511
+#: app/actions/filters-actions.c:514
 msgctxt "filters-action"
 msgid "Noise R_eduction..."
 msgstr "R_edukcija šuma ..."
 
-#: app/actions/filters-actions.c:516
+#: app/actions/filters-actions.c:519
 msgctxt "filters-action"
 msgid "_Simplex Noise..."
 msgstr "Šum _simpleks ..."
 
-#: app/actions/filters-actions.c:521
+#: app/actions/filters-actions.c:524
 msgctxt "filters-action"
 msgid "_Slur..."
 msgstr "_Nerazločno ..."
 
-#: app/actions/filters-actions.c:526
+#: app/actions/filters-actions.c:529
 msgctxt "filters-action"
 msgid "_Solid Noise..."
 msgstr "_Enakomeren šum …"
 
-#: app/actions/filters-actions.c:531
+#: app/actions/filters-actions.c:534
 msgctxt "filters-action"
 msgid "Sp_read..."
 msgstr "Raz_širi …"
 
-#: app/actions/filters-actions.c:536
+#: app/actions/filters-actions.c:539
 msgctxt "filters-action"
 msgid "_Normal Map..."
 msgstr "_Poslikaj navadno …"
 
-#: app/actions/filters-actions.c:541
+#: app/actions/filters-actions.c:544
 msgctxt "filters-action"
 msgid "_Offset..."
 msgstr "_Zamik ..."
 
-#: app/actions/filters-actions.c:546
+#: app/actions/filters-actions.c:549
 msgctxt "filters-action"
 msgid "Oili_fy..."
 msgstr "Na_olji …"
 
-#: app/actions/filters-actions.c:551
+#: app/actions/filters-actions.c:554
 msgctxt "filters-action"
 msgid "_Panorama Projection..."
 msgstr "_Panoramska projekcija ..."
 
-#: app/actions/filters-actions.c:556
+#: app/actions/filters-actions.c:559
 msgctxt "filters-action"
 msgid "_Photocopy..."
 msgstr "_Fotokopiraj ..."
 
-#: app/actions/filters-actions.c:561
+#: app/actions/filters-actions.c:564
 msgctxt "filters-action"
 msgid "_Pixelize..."
 msgstr "_Pikseliziraj ..."
 
-#: app/actions/filters-actions.c:566
+#: app/actions/filters-actions.c:569
 msgctxt "filters-action"
 msgid "_Plasma..."
 msgstr "_Plazma …"
 
-#: app/actions/filters-actions.c:571
+#: app/actions/filters-actions.c:574
 msgctxt "filters-action"
 msgid "P_olar Coordinates..."
 msgstr "P_olarne koordinate ..."
 
-#: app/actions/filters-actions.c:576
+#: app/actions/filters-actions.c:579
 msgctxt "filters-action"
 msgid "_Posterize..."
 msgstr "_Posteriziraj …"
 
-#: app/actions/filters-actions.c:581
+#: app/actions/filters-actions.c:584
 msgctxt "filters-action"
 msgid "_Recursive Transform..."
 msgstr "_Rekurzivno preoblikovanje …"
 
-#: app/actions/filters-actions.c:586
+#: app/actions/filters-actions.c:589
 msgctxt "filters-action"
 msgid "_Red Eye Removal..."
 msgstr "Odstrani _rdeče oči …"
 
-#: app/actions/filters-actions.c:591
+#: app/actions/filters-actions.c:594
 msgctxt "filters-action"
 msgid "_Reinhard 2005..."
 msgstr "_Reinhard 2005 ..."
 
-#: app/actions/filters-actions.c:596
+#: app/actions/filters-actions.c:599
 msgctxt "filters-action"
 msgid "RGB _Clip..."
 msgstr "Pore_ži RGB ..."
 
-#: app/actions/filters-actions.c:601
+#: app/actions/filters-actions.c:604
 msgctxt "filters-action"
 msgid "_Ripple..."
 msgstr "_Valovanje ..."
 
-#: app/actions/filters-actions.c:606
+#: app/actions/filters-actions.c:609
 msgctxt "filters-action"
 msgid "Sat_uration..."
 msgstr "Nasi_čenost …"
 
-#: app/actions/filters-actions.c:611
+#: app/actions/filters-actions.c:614
 msgctxt "filters-action"
 msgid "_Semi-Flatten..."
 msgstr "_Napol splošči ..."
 
-#: app/actions/filters-actions.c:616
+#: app/actions/filters-actions.c:619
 msgctxt "filters-action"
 msgid "_Sepia..."
 msgstr "_Sepija …"
 
-#: app/actions/filters-actions.c:621
+#: app/actions/filters-actions.c:624
 msgctxt "filters-action"
 msgid "S_hadows-Highlights..."
 msgstr "Sen_ce-svetli toni …"
 
-#: app/actions/filters-actions.c:626
+#: app/actions/filters-actions.c:629
 msgctxt "filters-action"
 msgid "_Shift..."
 msgstr "_Zamakni …"
 
-#: app/actions/filters-actions.c:631
+#: app/actions/filters-actions.c:634
 msgctxt "filters-action"
 msgid "_Sinus..."
 msgstr "_Sinus …"
 
-#: app/actions/filters-actions.c:636
+#: app/actions/filters-actions.c:639
 msgctxt "filters-action"
 msgid "_Simple Linear Iterative Clustering..."
 msgstr "_Enostavno linearno iterativno grozdenje ..."
 
-#: app/actions/filters-actions.c:641
+#: app/actions/filters-actions.c:644
 msgctxt "filters-action"
 msgid "_Symmetric Nearest Neighbor..."
 msgstr "_Simetrično najbližji sosed ..."
 
-#: app/actions/filters-actions.c:646
+#: app/actions/filters-actions.c:649
 msgctxt "filters-action"
 msgid "_Softglow..."
 msgstr "_Mehko žarenje ..."
 
-#: app/actions/filters-actions.c:651
+#: app/actions/filters-actions.c:654
 msgctxt "filters-action"
 msgid "Spheri_ze..."
 msgstr "_Kockaj ..."
 
-#: app/actions/filters-actions.c:656
+#: app/actions/filters-actions.c:659
 msgctxt "filters-action"
 msgid "S_piral..."
 msgstr "S_pirala …"
 
-#: app/actions/filters-actions.c:661
+#: app/actions/filters-actions.c:664
 msgctxt "filters-action"
 msgid "_Stretch Contrast..."
 msgstr "_Raztegni kontrast ..."
 
-#: app/actions/filters-actions.c:666
+#: app/actions/filters-actions.c:669
 msgctxt "filters-action"
 msgid "_Stress..."
 msgstr "_Stres ..."
 
-#: app/actions/filters-actions.c:671
+#: app/actions/filters-actions.c:674
 msgctxt "filters-action"
 msgid "Super_nova..."
 msgstr "_Super_nova …"
 
-#: app/actions/filters-actions.c:676
+#: app/actions/filters-actions.c:679
 msgctxt "filters-action"
 msgid "_Threshold..."
 msgstr "_Prag ..."
 
-#: app/actions/filters-actions.c:681
+#: app/actions/filters-actions.c:684
 msgctxt "filters-action"
 msgid "_Threshold Alpha..."
 msgstr "_Prag alfe ..."
 
-#: app/actions/filters-actions.c:686
+#: app/actions/filters-actions.c:689
 msgctxt "filters-action"
 msgid "_Glass Tile..."
 msgstr "Tlakovanje s _steklom …"
 
-#: app/actions/filters-actions.c:691
+#: app/actions/filters-actions.c:694
 msgctxt "filters-action"
 msgid "_Paper Tile..."
 msgstr "Tlakuj kot _papir …"
 
-#: app/actions/filters-actions.c:696
+#: app/actions/filters-actions.c:699
 msgctxt "filters-action"
 msgid "_Tile Seamless..."
 msgstr "_Tlakuj neopazno …"
 
-#: app/actions/filters-actions.c:701
+#: app/actions/filters-actions.c:704
 msgctxt "filters-action"
 msgid "Sharpen (_Unsharp Mask)..."
 msgstr "Izostri (maska ne_ostrine) ..."
 
-#: app/actions/filters-actions.c:706
+#: app/actions/filters-actions.c:709
 msgctxt "filters-action"
 msgid "_Value Propagate..."
 msgstr "Raz_širi vrednost …"
 
-#: app/actions/filters-actions.c:711
+#: app/actions/filters-actions.c:714
 msgctxt "filters-action"
 msgid "_Variable Blur..."
 msgstr "_Spremenljiva zabrisanost ..."
 
-#: app/actions/filters-actions.c:716
+#: app/actions/filters-actions.c:719
 msgctxt "filters-action"
 msgid "Vi_deo Degradation..."
 msgstr "Degradacija _videa ..."
 
-#: app/actions/filters-actions.c:721
+#: app/actions/filters-actions.c:724
 msgctxt "filters-action"
 msgid "_Vignette..."
 msgstr "_Vinjetiranje …"
 
-#: app/actions/filters-actions.c:726
+#: app/actions/filters-actions.c:729
 msgctxt "filters-action"
 msgid "_Waterpixels..."
 msgstr "_Vodene slikovne točke ..."
 
-#: app/actions/filters-actions.c:731
+#: app/actions/filters-actions.c:734
 msgctxt "filters-action"
 msgid "_Waves..."
 msgstr "_Valovanje …"
 
-#: app/actions/filters-actions.c:736
+#: app/actions/filters-actions.c:739
 msgctxt "filters-action"
 msgid "W_hirl and Pinch..."
 msgstr "_Vrtinči in odščipni …"
 
-#: app/actions/filters-actions.c:741
+#: app/actions/filters-actions.c:744
 msgctxt "filters-action"
 msgid "W_ind..."
 msgstr "V_eter …"
 
-#: app/actions/filters-actions.c:749
+#: app/actions/filters-actions.c:752
 msgctxt "filters-action"
 msgid "Re_peat Last"
 msgstr "Po_novi zadnje"
 
-#: app/actions/filters-actions.c:751
+#: app/actions/filters-actions.c:754
 msgctxt "filters-action"
 msgid "Rerun the last used filter using the same settings"
 msgstr "Ponovno poženi nazadnje uporabljen filter z enakimi nastavitvami"
 
-#: app/actions/filters-actions.c:756
+#: app/actions/filters-actions.c:759
 msgctxt "filters-action"
 msgid "R_e-Show Last"
 msgstr "Ponovno pokaži _zadnje"
 
-#: app/actions/filters-actions.c:757
+#: app/actions/filters-actions.c:760
 msgctxt "filters-action"
 msgid "Show the last used filter dialog again"
 msgstr "Pokaži znova pogovorno okno nazadnje uporabljenega filtra"
 
-#: app/actions/filters-actions.c:1117
+#: app/actions/filters-actions.c:1122
 #, c-format
 msgid "Re_peat \"%s\""
 msgstr "_Ponovi »%s«"
 
-#: app/actions/filters-actions.c:1118
+#: app/actions/filters-actions.c:1123
 #, c-format
 msgid "R_e-Show \"%s\""
 msgstr "Ponovno po_kaži »%s«"
 
-#: app/actions/filters-actions.c:1156
+#: app/actions/filters-actions.c:1161
 msgid "Repeat Last"
 msgstr "Ponovi zadnjega"
 
-#: app/actions/filters-actions.c:1158
+#: app/actions/filters-actions.c:1163
 msgid "Re-Show Last"
 msgstr "Ponovno pokaži zadnjega"
 
-#: app/actions/filters-actions.c:1161 app/actions/filters-actions.c:1163
+#: app/actions/filters-actions.c:1166 app/actions/filters-actions.c:1168
 msgid "No last used filters"
 msgstr "Ni nazadnje uporabljenih filtrov"
 
@@ -5128,10 +5128,30 @@ msgstr "Ni nazadnje uporabljenih filtrov"
 #. * which we append "..." as the standardized labelling to indicate
 #. * that this action raises a dialog.
 #.
-#: app/actions/filters-actions.c:1352
+#: app/actions/filters-actions.c:1357
 #, c-format
 msgid "%s..."
 msgstr "%s ..."
+
+#: app/actions/filters-actions.c:1422
+msgid "This filter only works on color layers, not grayscale items"
+msgstr "Ta filter deluje le na barvnih slojih, ne na sivinskih elementih."
+
+#: app/actions/filters-actions.c:1424
+msgid "This filter only works on color layers, not channels"
+msgstr "Ta filter deluje le na barvnih slojih, ne na kanalih."
+
+#: app/actions/filters-actions.c:1437
+msgid ""
+"This filter only works on items with transparency.\n"
+"Add an alpha channel first"
+msgstr ""
+"Ta filter deluje le na elementih s prosojnostjo.\n"
+"Najprej dodajte kanal alfa."
+
+#: app/actions/filters-actions.c:1440
+msgid "This filter only works on layers with transparency"
+msgstr "Ta filter deluje le na slojih s prosojnostjo."
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:335 app/tools/gimppainttool.c:355
@@ -15686,7 +15706,7 @@ msgstr "Vrsta slike"
 msgid "Precision"
 msgstr "Natančnost"
 
-#: app/core/gimptemplate.c:212 app/widgets/gimphistogrameditor.c:128
+#: app/core/gimptemplate.c:212 app/widgets/gimphistogrameditor.c:134
 msgid "Linear/Perceptual"
 msgstr "Linearno/zaznavno"
 
@@ -15791,29 +15811,29 @@ msgstr "Martin Srebotnjak"
 msgid "_Help"
 msgstr "Po_moč"
 
-#: app/dialogs/about-dialog.c:565
+#: app/dialogs/about-dialog.c:556
 msgid "Update available!"
 msgstr "Na voljo je posodobitev!"
 
 #. This is actually a new revision of current version.
-#: app/dialogs/about-dialog.c:595
+#: app/dialogs/about-dialog.c:586
 #, c-format
 msgid "Download GIMP %s revision %d (released on %s)\n"
 msgstr "Prenesi GIMP %s rev. %d (datum izdaje %s)\n"
 
 #. Translators: <> tags are Pango markup. Please keep these
 #. * markups in your translation.
-#: app/dialogs/about-dialog.c:605
+#: app/dialogs/about-dialog.c:596
 #, c-format
 msgid "<u>Release comment</u>: <i>%s</i>"
 msgstr "<u>Opomba ob izdaji</u>: <i>%s</i>"
 
-#: app/dialogs/about-dialog.c:610
+#: app/dialogs/about-dialog.c:601
 #, c-format
 msgid "Download GIMP %s (released on %s)\n"
 msgstr "Prenesi GIMP %s (datum izdaje %s)\n"
 
-#: app/dialogs/about-dialog.c:635 app/dialogs/about-dialog.c:658
+#: app/dialogs/about-dialog.c:626 app/dialogs/about-dialog.c:649
 msgid "Check for updates"
 msgstr "Preveri obstoj posodobitev"
 
@@ -15821,7 +15841,7 @@ msgstr "Preveri obstoj posodobitev"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:679
+#: app/dialogs/about-dialog.c:670
 #, c-format
 msgid "Last checked on %s at %s"
 msgstr "Nazadnje preverjeno %s ob %s"
@@ -15830,29 +15850,29 @@ msgstr "Nazadnje preverjeno %s ob %s"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:685
+#: app/dialogs/about-dialog.c:676
 #, c-format
 msgid "Up to date as of %s at %s"
 msgstr "Posodobljeno glede na stanje %s ob %s"
 
-#: app/dialogs/about-dialog.c:913
+#: app/dialogs/about-dialog.c:904
 msgid "GIMP is brought to you by"
 msgstr "GIMPa vam zagotavlja"
 
-#: app/dialogs/about-dialog.c:986
+#: app/dialogs/about-dialog.c:977
 msgid "This is a test release build"
 msgstr "To je preskusna različica"
 
-#: app/dialogs/about-dialog.c:988
+#: app/dialogs/about-dialog.c:979
 msgid "This is a development build"
 msgstr "To je razvojna različica"
 
-#: app/dialogs/about-dialog.c:994 app/display/gimpdisplayshell-callbacks.c:667
+#: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:667
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "Zahteva za združitev !%d – objavek %s"
 
-#: app/dialogs/about-dialog.c:996
+#: app/dialogs/about-dialog.c:987
 #, c-format
 msgid ""
 "%s\n"
@@ -15861,12 +15881,12 @@ msgstr ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: app/dialogs/about-dialog.c:999 app/display/gimpdisplayshell-callbacks.c:670
+#: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:670
 #, c-format
 msgid "Commit %s"
 msgstr "Objavek %s"
 
-#: app/dialogs/about-dialog.c:1000
+#: app/dialogs/about-dialog.c:991
 #, c-format
 msgid ""
 "%s\n"
@@ -15875,65 +15895,65 @@ msgstr ""
 "%s\n"
 "%s"
 
-#: app/dialogs/about-dialog.c:1111
+#: app/dialogs/about-dialog.c:1102
 msgid "built from source"
 msgstr "gradnja iz izvorne kode"
 
 #. Translators: build id, revision number
-#: app/dialogs/about-dialog.c:1114
+#: app/dialogs/about-dialog.c:1105
 #, c-format
 msgid "%s revision %d"
 msgstr "%s, rev. %d"
 
-#: app/dialogs/about-dialog.c:1121 app/dialogs/module-dialog.c:366
+#: app/dialogs/about-dialog.c:1112 app/dialogs/module-dialog.c:366
 msgid "Version:"
 msgstr "Različica:"
 
-#: app/dialogs/about-dialog.c:1123
+#: app/dialogs/about-dialog.c:1114
 msgid "OS:"
 msgstr "Operacijski sistem:"
 
-#: app/dialogs/about-dialog.c:1125 app/dialogs/about-dialog.c:1156
+#: app/dialogs/about-dialog.c:1116 app/dialogs/about-dialog.c:1147
 msgid "unknown"
 msgstr "neznano"
 
 #. Translators: total RAM, then how much of it is free
-#: app/dialogs/about-dialog.c:1142 app/dialogs/about-dialog.c:1149
-#: app/dialogs/about-dialog.c:1156
+#: app/dialogs/about-dialog.c:1133 app/dialogs/about-dialog.c:1140
+#: app/dialogs/about-dialog.c:1147
 msgid "Memory:"
 msgstr "Pomnilnik:"
 
-#: app/dialogs/about-dialog.c:1143
+#: app/dialogs/about-dialog.c:1134
 #, c-format
 msgid "%s (%s free)"
 msgstr "%s (prosto %s)"
 
-#: app/dialogs/about-dialog.c:1178
+#: app/dialogs/about-dialog.c:1169
 msgid "Swap:"
 msgstr "Izmenjalna datoteka:"
 
-#: app/dialogs/about-dialog.c:1179
+#: app/dialogs/about-dialog.c:1170
 #, c-format
 msgid "%s free on partition"
 msgstr "%s prostora na razdelku"
 
-#: app/dialogs/about-dialog.c:1189
+#: app/dialogs/about-dialog.c:1180
 msgid "Library Versions:"
 msgstr "Različice knjižnic:"
 
-#: app/dialogs/about-dialog.c:1263 app/dialogs/about-dialog.c:1321
+#: app/dialogs/about-dialog.c:1254 app/dialogs/about-dialog.c:1312
 msgid "Copy Version Information"
 msgstr "Kopiraj podatke o različici"
 
-#: app/dialogs/about-dialog.c:1318
+#: app/dialogs/about-dialog.c:1309
 msgid "Version Information"
 msgstr "Podatki o različici"
 
-#: app/dialogs/about-dialog.c:1320
+#: app/dialogs/about-dialog.c:1311
 msgid "_Copy"
 msgstr "_Kopiraj"
 
-#: app/dialogs/about-dialog.c:1376
+#: app/dialogs/about-dialog.c:1367
 msgid "Copied Version Information"
 msgstr "Podatki o različici kopirani"
 
@@ -16059,8 +16079,8 @@ msgid "Select Destination Profile"
 msgstr "Izberite ciljni profil"
 
 #: app/dialogs/color-profile-dialog.c:485
-#: app/widgets/gimpwidgets-constructors.c:86
-#: app/widgets/gimpwidgets-constructors.c:97
+#: app/widgets/gimpwidgets-constructors.c:87
+#: app/widgets/gimpwidgets-constructors.c:98
 msgctxt "profile"
 msgid "None"
 msgstr "Brez"
@@ -16169,7 +16189,7 @@ msgstr "Pretvorba kodiranja"
 #. gamma
 #: app/dialogs/convert-precision-dialog.c:176
 #: app/operations/gimplevelsconfig.c:160 app/operations/gimplevelsconfig.c:161
-#: app/tools/gimplevelstool.c:520
+#: app/tools/gimplevelstool.c:527
 msgid "Gamma"
 msgstr "Gama"
 
@@ -16330,7 +16350,7 @@ msgstr "Odpiranje »%s« ni uspelo."
 #: app/display/gimpcursorview.c:742 app/display/gimpcursorview.c:744
 #: app/display/gimpcursorview.c:746 app/display/gimpcursorview.c:826
 #: app/display/gimpcursorview.c:827 app/display/gimpcursorview.c:828
-#: app/display/gimpcursorview.c:829 app/widgets/gimphistogrameditor.c:820
+#: app/display/gimpcursorview.c:829 app/widgets/gimphistogrameditor.c:877
 msgid "n/a"
 msgstr "ni na voljo"
 
@@ -16711,7 +16731,7 @@ msgstr "S_hrani z absolutno potjo"
 msgid "_Associated path:"
 msgstr "Pove_zana pot:"
 
-#: app/dialogs/layer-options-dialog.c:477 app/dialogs/resize-dialog.c:515
+#: app/dialogs/layer-options-dialog.c:477 app/dialogs/resize-dialog.c:513
 #: app/widgets/gimptemplateeditor.c:489
 msgid "_Fill with:"
 msgstr "_Napolni z:"
@@ -18753,11 +18773,11 @@ msgstr "Pona_stavi"
 msgid "_Resize"
 msgstr "_Spremeni velikost"
 
-#: app/dialogs/resize-dialog.c:296
+#: app/dialogs/resize-dialog.c:294
 msgid "Reset the template selection"
 msgstr "Ponastavi izbor predloge"
 
-#: app/dialogs/resize-dialog.c:303
+#: app/dialogs/resize-dialog.c:301
 msgid ""
 "Template and image print resolution don't match.\n"
 "Choose how to scale the canvas:"
@@ -18768,47 +18788,47 @@ msgstr ""
 #. offset frame
 #. The offset frame
 #. offset frame
-#: app/dialogs/resize-dialog.c:380 app/operations/gimpoperationoffset.c:119
+#: app/dialogs/resize-dialog.c:378 app/operations/gimpoperationoffset.c:119
 #: app/tools/gimpgradientoptions.c:90 app/tools/gimpoffsettool.c:130
 #: app/tools/gimpoffsettool.c:472 app/tools/gimptransform3dtool.c:342
 #: app/widgets/gimpgrideditor.c:216
 msgid "Offset"
 msgstr "Zamik"
 
-#: app/dialogs/resize-dialog.c:403 app/tools/gimpoffsettool.c:496
+#: app/dialogs/resize-dialog.c:401 app/tools/gimpoffsettool.c:496
 #: app/tools/gimptransform3dtool.c:270 app/tools/gimptransform3dtool.c:382
 msgid "_X:"
 msgstr "_X:"
 
-#: app/dialogs/resize-dialog.c:404 app/tools/gimpoffsettool.c:498
+#: app/dialogs/resize-dialog.c:402 app/tools/gimpoffsettool.c:498
 #: app/tools/gimptransform3dtool.c:271 app/tools/gimptransform3dtool.c:387
 msgid "_Y:"
 msgstr "_Y:"
 
 #. Button to center the image on canvas just below the preview.
-#: app/dialogs/resize-dialog.c:449
+#: app/dialogs/resize-dialog.c:447
 msgid "C_enter"
 msgstr "Sr_edinsko"
 
-#: app/dialogs/resize-dialog.c:475
+#: app/dialogs/resize-dialog.c:473
 msgid "Resize _layers:"
 msgstr "Spremeni velikost _plasti:"
 
-#: app/dialogs/resize-dialog.c:525
+#: app/dialogs/resize-dialog.c:523
 msgid "Resize _text layers"
 msgstr "Spremeni velikost plastem z _besedilom"
 
-#: app/dialogs/resize-dialog.c:538
+#: app/dialogs/resize-dialog.c:536
 msgid "Resizing text layers will make them uneditable"
 msgstr ""
 "Stresanje plasti besedila bo povzročilo, da jih ne bo več mogoče urejati"
 
-#: app/dialogs/resize-dialog.c:773
+#: app/dialogs/resize-dialog.c:771
 #, c-format
 msgid "Scale template to %.2f ppi"
 msgstr "Umeri predlogo na %.2f ppi"
 
-#: app/dialogs/resize-dialog.c:778
+#: app/dialogs/resize-dialog.c:776
 #, c-format
 msgid "Set image to %.2f ppi"
 msgstr "Nastavi sliko na %.2f ppi"
@@ -19456,8 +19476,8 @@ msgid "The image has been exported to '%s'."
 msgstr "Slika izvožena v »%s«."
 
 #: app/display/gimpdisplayshell-dnd.c:257
-#: app/display/gimpdisplayshell-dnd.c:787
-#: app/display/gimpdisplayshell-dnd.c:846
+#: app/display/gimpdisplayshell-dnd.c:790
+#: app/display/gimpdisplayshell-dnd.c:849
 msgid "Drop New Layer"
 msgstr "Spusti novo plast"
 
@@ -19507,9 +19527,9 @@ msgctxt "undo-type"
 msgid "Drop color to layer"
 msgstr "Spusti barvo na plast"
 
-#: app/display/gimpdisplayshell-dnd.c:820
-#: app/display/gimpdisplayshell-dnd.c:837 app/widgets/gimplayertreeview.c:932
-#: app/widgets/gimptoolbox-dnd.c:296
+#: app/display/gimpdisplayshell-dnd.c:823
+#: app/display/gimpdisplayshell-dnd.c:840 app/widgets/gimplayertreeview.c:932
+#: app/widgets/gimptoolbox-dnd.c:298
 msgid "Dropped Buffer"
 msgstr "Spuščen medpomnilnik"
 
@@ -19601,7 +19621,7 @@ msgstr "(čisto)"
 msgid "(none)"
 msgstr "(brez)"
 
-#: app/display/gimpdisplayshell-tool-events.c:1860
+#: app/display/gimpdisplayshell-tool-events.c:1866
 #, c-format
 msgid "Layer picked: '%s'"
 msgstr "Izbrana plast: »%s«"
@@ -20950,8 +20970,8 @@ msgid "Writing curves file failed: "
 msgstr "Pisanje datoteke krivulj je spodletelo: "
 
 #: app/operations/gimpcurvesconfig.c:805 app/operations/gimpcurvesconfig.c:808
-#: app/tools/gimpcurvestool.c:761 app/tools/gimpcurvestool.c:764
-#: app/tools/gimplevelstool.c:805 app/tools/gimplevelstool.c:808
+#: app/tools/gimpcurvestool.c:766 app/tools/gimpcurvestool.c:769
+#: app/tools/gimplevelstool.c:812 app/tools/gimplevelstool.c:815
 #, c-format
 msgid "Could not read header: "
 msgstr "Ni mogoče brati glave: "
@@ -21016,17 +21036,17 @@ msgstr "Spni izhod"
 msgid "Clamp final output values."
 msgstr "Spni končne izhodne vrednosti."
 
-#: app/operations/gimplevelsconfig.c:884
+#: app/operations/gimplevelsconfig.c:888
 msgid "not a GIMP Levels file"
 msgstr "ni datoteka ravni GIMP"
 
-#: app/operations/gimplevelsconfig.c:968 app/operations/gimplevelsconfig.c:1101
-#: app/operations/gimplevelsconfig.c:1104
+#: app/operations/gimplevelsconfig.c:972 app/operations/gimplevelsconfig.c:1105
+#: app/operations/gimplevelsconfig.c:1108
 #, c-format
 msgid "parse error"
 msgstr "napaka razčlenjevanja"
 
-#: app/operations/gimplevelsconfig.c:1003
+#: app/operations/gimplevelsconfig.c:1007
 msgid "Writing levels file failed: "
 msgstr "Pisanje datoteke ravni je spodletelo: "
 
@@ -23147,11 +23167,11 @@ msgstr "Nekaterih pisav ni mogoče naložiti: %s"
 msgid "Add Text Layer"
 msgstr "Dodaj plast besedila"
 
-#: app/text/gimptext-parasite.c:184
+#: app/text/gimptext-parasite.c:185
 msgid "Invalid markup format in text parasite"
 msgstr "Nepravilna oblika označevanja v besedilnem parazitu"
 
-#: app/text/gimptext-parasite.c:218
+#: app/text/gimptext-parasite.c:219
 msgid "Empty text parasite"
 msgstr "Sprazni parazit besedila"
 
@@ -23431,15 +23451,15 @@ msgstr "_Svetlost-kontrast ..."
 msgid "Adjust Brightness and Contrast"
 msgstr "Prilagajanje svetlosti in kontrasta"
 
-#: app/tools/gimpbrightnesscontrasttool.c:283
+#: app/tools/gimpbrightnesscontrasttool.c:289
 msgid "_Brightness"
 msgstr "_Svetlost"
 
-#: app/tools/gimpbrightnesscontrasttool.c:291
+#: app/tools/gimpbrightnesscontrasttool.c:297
 msgid "_Contrast"
 msgstr "Kon_trast"
 
-#: app/tools/gimpbrightnesscontrasttool.c:297
+#: app/tools/gimpbrightnesscontrasttool.c:303
 msgid "Edit these Settings as Levels"
 msgstr "Uredi te nastavitve kot ravni"
 
@@ -23619,7 +23639,7 @@ msgid "Cannot fill multiple layers. Select only one layer."
 msgstr "Več plasti ni mogoče zapolniti naenkrat. Izberite samo eno plast."
 
 #: app/tools/gimpbucketfilltool.c:601 app/tools/gimpcagetool.c:231
-#: app/tools/gimpcurvestool.c:217 app/tools/gimpfiltertool.c:312
+#: app/tools/gimpcurvestool.c:215 app/tools/gimpfiltertool.c:312
 #: app/tools/gimpforegroundselecttool.c:297 app/tools/gimplevelstool.c:213
 #: app/tools/gimpoffsettool.c:191 app/tools/gimppainttool.c:300
 #: app/tools/gimpperspectiveclonetool.c:224 app/tools/gimpthresholdtool.c:160
@@ -23986,61 +24006,61 @@ msgstr[3] "Spremeni velikost %d plasti"
 msgid "_Curves..."
 msgstr "_Krivulje ..."
 
-#: app/tools/gimpcurvestool.c:215 app/tools/gimpfiltertool.c:308
+#: app/tools/gimpcurvestool.c:213 app/tools/gimpfiltertool.c:308
 #: app/tools/gimplevelstool.c:211 app/tools/gimpoffsettool.c:189
 #: app/tools/gimpthresholdtool.c:158
 msgid "Cannot modify multiple drawables. Select only one."
 msgstr ""
 "Več risanih predmetov ni mogoče spremeniti hkrati. Izberite samo enega."
 
-#: app/tools/gimpcurvestool.c:408
+#: app/tools/gimpcurvestool.c:406
 msgid "Click to add a control point"
 msgstr "Kliknite za dodatek kontrolne točke"
 
-#: app/tools/gimpcurvestool.c:413
+#: app/tools/gimpcurvestool.c:411
 msgid "Click to add control points to all channels"
 msgstr "Kliknite za dodajanje nadzornih točk vsem kanalom"
 
-#: app/tools/gimpcurvestool.c:418
+#: app/tools/gimpcurvestool.c:416
 msgid "Click to locate on curve"
 msgstr "Kliknite za lociranje na krivulji."
 
-#: app/tools/gimpcurvestool.c:420
+#: app/tools/gimpcurvestool.c:418
 #, c-format
 msgid "%s: add control point"
 msgstr "%s: doda nadzorno točko"
 
-#: app/tools/gimpcurvestool.c:421
+#: app/tools/gimpcurvestool.c:419
 #, c-format
 msgid "%s: add control points to all channels"
 msgstr "%s: doda nadzorne točke vsem kanalom"
 
-#: app/tools/gimpcurvestool.c:438
+#: app/tools/gimpcurvestool.c:436
 msgid "Adjust Color Curves"
 msgstr "Prilagodi krivulje barv"
 
-#: app/tools/gimpcurvestool.c:481 app/tools/gimplevelstool.c:369
+#: app/tools/gimpcurvestool.c:484 app/tools/gimplevelstool.c:374
 #: app/tools/gimpthresholdtool.c:247
 msgid "Cha_nnel:"
 msgstr "Ka_nal:"
 
-#: app/tools/gimpcurvestool.c:510 app/tools/gimplevelstool.c:396
+#: app/tools/gimpcurvestool.c:513 app/tools/gimplevelstool.c:401
 msgid "R_eset Channel"
 msgstr "Po_nastavi kanal"
 
-#: app/tools/gimpcurvestool.c:617
+#: app/tools/gimpcurvestool.c:622
 msgid "_Input:"
 msgstr "_Vhod:"
 
-#: app/tools/gimpcurvestool.c:631
+#: app/tools/gimpcurvestool.c:636
 msgid "O_utput:"
 msgstr "I_zhod:"
 
-#: app/tools/gimpcurvestool.c:645
+#: app/tools/gimpcurvestool.c:650
 msgid "T_ype:"
 msgstr "_Vrsta:"
 
-#: app/tools/gimpcurvestool.c:664 app/widgets/gimpdeviceinfoeditor.c:341
+#: app/tools/gimpcurvestool.c:669 app/widgets/gimpdeviceinfoeditor.c:341
 msgid "Curve _type:"
 msgstr "Vrsta _krivulje:"
 
@@ -24351,7 +24371,7 @@ msgid "Color of selection preview mask"
 msgstr "Barva maske predogleda izbora"
 
 #: app/tools/gimpforegroundselectoptions.c:124
-#: app/tools/gimpforegroundselectoptions.c:355
+#: app/tools/gimpforegroundselectoptions.c:353
 msgid "Engine"
 msgstr "Pogon"
 
@@ -24384,8 +24404,8 @@ msgstr "Ponovitve"
 msgid "Number of iterations to perform"
 msgstr "Število ponovitev za izvesti"
 
-#: app/tools/gimpforegroundselectoptions.c:332
-#: app/tools/gimppaintselectoptions.c:199
+#: app/tools/gimpforegroundselectoptions.c:330
+#: app/tools/gimppaintselectoptions.c:197
 msgid "Reset stroke width native size"
 msgstr "Ponastavi širino poteze na osnovno"
 
@@ -24900,41 +24920,41 @@ msgid "Pick white point for the selected channel"
 msgstr "Izberi belo točko za izbrani kanal"
 
 #. Input levels frame
-#: app/tools/gimplevelstool.c:428
+#: app/tools/gimplevelstool.c:435
 msgid "Input Levels"
 msgstr "Vhodne ravni"
 
-#: app/tools/gimplevelstool.c:513
+#: app/tools/gimplevelstool.c:520
 msgid "Clamp _input"
 msgstr "Spni _vhod"
 
 #. Output levels frame
-#: app/tools/gimplevelstool.c:552
+#: app/tools/gimplevelstool.c:559
 msgid "Output Levels"
 msgstr "Izhodne ravni"
 
-#: app/tools/gimplevelstool.c:601
+#: app/tools/gimplevelstool.c:608
 msgid "Clamp outpu_t"
 msgstr "Spni i_zhod"
 
 #. all channels frame
-#: app/tools/gimplevelstool.c:615
+#: app/tools/gimplevelstool.c:622
 msgid "All Channels"
 msgstr "Vsi kanali"
 
-#: app/tools/gimplevelstool.c:627
+#: app/tools/gimplevelstool.c:634
 msgid "_Auto Input Levels"
 msgstr "_Samodejne vhodne ravni"
 
-#: app/tools/gimplevelstool.c:630
+#: app/tools/gimplevelstool.c:637
 msgid "Adjust levels for all channels automatically"
 msgstr "Samodejno prilagodi ravni za vse kanale"
 
-#: app/tools/gimplevelstool.c:657
+#: app/tools/gimplevelstool.c:664
 msgid "Edit these Settings as Curves"
 msgstr "Te nastavitve urejaj kot krivulje"
 
-#: app/tools/gimplevelstool.c:1049 app/tools/gimpthresholdtool.c:429
+#: app/tools/gimplevelstool.c:1056 app/tools/gimpthresholdtool.c:429
 msgid "Calculating histogram..."
 msgstr "Izračun histograma je v teku …"
 
@@ -25270,7 +25290,7 @@ msgstr "Možnosti pojemanja"
 msgid "Color Options"
 msgstr "Možnosti barv"
 
-#: app/tools/gimppaintoptions-gui.c:615
+#: app/tools/gimppaintoptions-gui.c:613
 msgid "Link to brush default"
 msgstr "Poveži s privzeto vrednostjo čopiča"
 
@@ -26067,7 +26087,7 @@ msgstr "Ni plasti."
 msgid "Exactly one path must be selected."
 msgstr "Izbrana mora biti natanko ena pot."
 
-#: app/tools/gimptexttool-editor.c:1560
+#: app/tools/gimptexttool-editor.c:1563
 msgid "GIMP Text Editor"
 msgstr "Urejevalnik besedila GIMP"
 
@@ -28454,35 +28474,35 @@ msgstr ""
 msgid "Read _Online"
 msgstr "P_reberi na spletu"
 
-#: app/widgets/gimphistogrameditor.c:148
+#: app/widgets/gimphistogrameditor.c:154
 msgid "Mean: "
 msgstr "Povprečje: "
 
-#: app/widgets/gimphistogrameditor.c:149
+#: app/widgets/gimphistogrameditor.c:155
 msgid "Std dev: "
 msgstr "Std dev: "
 
-#: app/widgets/gimphistogrameditor.c:150
+#: app/widgets/gimphistogrameditor.c:156
 msgid "Median: "
 msgstr "Mediana: "
 
-#: app/widgets/gimphistogrameditor.c:151
+#: app/widgets/gimphistogrameditor.c:157
 msgid "Pixels: "
 msgstr "Slikovnih točk: "
 
-#: app/widgets/gimphistogrameditor.c:152
+#: app/widgets/gimphistogrameditor.c:158
 msgid "Count: "
 msgstr "Števec: "
 
-#: app/widgets/gimphistogrameditor.c:153
+#: app/widgets/gimphistogrameditor.c:159
 msgid "Percentile: "
 msgstr "Percentil: "
 
-#: app/widgets/gimphistogrameditor.c:179
+#: app/widgets/gimphistogrameditor.c:185
 msgid "Histogram channel"
 msgstr "Kanal histograma"
 
-#: app/widgets/gimphistogrameditor.c:242
+#: app/widgets/gimphistogrameditor.c:252
 msgid "Compute unique colors:"
 msgstr "Izračunaj edinstvene barve:"
 
@@ -29134,7 +29154,7 @@ msgstr "_Uporabi izbrano pisavo"
 msgid "Drag to move the text style editor"
 msgstr "Povlecite za premik urejevalnika sloga besedila"
 
-#: app/widgets/gimptextstyleeditor.c:279 app/widgets/gimptextstyleeditor.c:1485
+#: app/widgets/gimptextstyleeditor.c:279 app/widgets/gimptextstyleeditor.c:1484
 msgid "Change font of selected text"
 msgstr "Spremeni pisavo izbranega besedila"
 
@@ -29146,47 +29166,47 @@ msgstr "Spremeni velikost izbranega besedila"
 msgid "Change color of selected text"
 msgstr "Spremeni barvo izbranega besedila"
 
-#: app/widgets/gimptextstyleeditor.c:321
+#: app/widgets/gimptextstyleeditor.c:320
 msgid "Restore On-Canvas Editor Position"
 msgstr "Obnovi položaj urejevalnika na platnu"
 
-#: app/widgets/gimptextstyleeditor.c:343
+#: app/widgets/gimptextstyleeditor.c:342
 msgid "Clear style of selected text"
 msgstr "Počisti slog izbranega besedila"
 
-#: app/widgets/gimptextstyleeditor.c:363
+#: app/widgets/gimptextstyleeditor.c:362
 msgid "Change kerning of selected text"
 msgstr "Spremeni spodsekavanje izbranega besedila"
 
-#: app/widgets/gimptextstyleeditor.c:379
+#: app/widgets/gimptextstyleeditor.c:378
 msgid "Change baseline of selected text"
 msgstr "Spremeni osnovnico izbranega besedila"
 
-#: app/widgets/gimptextstyleeditor.c:420
+#: app/widgets/gimptextstyleeditor.c:419
 msgid "Bold"
 msgstr "Krepko"
 
-#: app/widgets/gimptextstyleeditor.c:423
+#: app/widgets/gimptextstyleeditor.c:422
 msgid "Italic"
 msgstr "Ležeče"
 
-#: app/widgets/gimptextstyleeditor.c:426
+#: app/widgets/gimptextstyleeditor.c:425
 msgid "Underline"
 msgstr "Podčrtano"
 
-#: app/widgets/gimptextstyleeditor.c:429
+#: app/widgets/gimptextstyleeditor.c:428
 msgid "Strikethrough"
 msgstr "Prečrtano"
 
-#: app/widgets/gimptextstyleeditor.c:473
+#: app/widgets/gimptextstyleeditor.c:472
 msgid "Left-to-Right"
 msgstr "Od leve proti desni"
 
-#: app/widgets/gimptextstyleeditor.c:485
+#: app/widgets/gimptextstyleeditor.c:484
 msgid "Right-to-Left"
 msgstr "Od desne proti levi"
 
-#: app/widgets/gimptextstyleeditor.c:1477
+#: app/widgets/gimptextstyleeditor.c:1476
 #, c-format
 msgid "Font \"%s\" unavailable on this system"
 msgstr "Pisava »%s« na tem sistemu ni na voljo"
