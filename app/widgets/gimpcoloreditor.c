@@ -171,6 +171,7 @@ gimp_color_editor_docked_iface_init (GimpDockedInterface *iface)
 static void
 gimp_color_editor_init (GimpColorEditor *editor)
 {
+  GtkWidget   *scrolled_window;
   GtkWidget   *notebook;
   GtkWidget   *hbox;
   GtkWidget   *button;
@@ -197,13 +198,26 @@ gimp_color_editor_init (GimpColorEditor *editor)
   gtk_box_pack_start (GTK_BOX (editor), editor->hbox, FALSE, FALSE, 0);
   gtk_widget_set_visible (editor->hbox, TRUE);
 
+  scrolled_window = gtk_scrolled_window_new (NULL, NULL);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (scrolled_window),
+                                  GTK_POLICY_NEVER,
+                                  GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_overlay_scrolling (GTK_SCROLLED_WINDOW (scrolled_window),
+                                             FALSE);
+  gtk_box_pack_start (GTK_BOX (editor), scrolled_window, TRUE, TRUE, 0);
+  gtk_widget_set_visible (scrolled_window, TRUE);
+
+  editor->vbox = gtk_box_new (GTK_ORIENTATION_VERTICAL, content_spacing);
+  gtk_container_add (GTK_CONTAINER (scrolled_window), editor->vbox);
+  gtk_widget_set_visible (editor->vbox, TRUE);
+
   color = gegl_color_new ("black");
   editor->notebook = gimp_color_selector_new (GIMP_TYPE_COLOR_NOTEBOOK, color,
                                               GIMP_COLOR_SELECTOR_HUE);
   g_object_unref (color);
   gimp_color_selector_set_show_alpha (GIMP_COLOR_SELECTOR (editor->notebook),
                                       FALSE);
-  gtk_box_pack_start (GTK_BOX (editor), editor->notebook,
+  gtk_box_pack_start (GTK_BOX (editor->vbox), editor->notebook,
                       TRUE, TRUE, content_spacing);
   gtk_widget_set_visible (editor->notebook, TRUE);
 
@@ -258,7 +272,7 @@ gimp_color_editor_init (GimpColorEditor *editor)
 
   hbox = gtk_box_new (GTK_ORIENTATION_HORIZONTAL, 6);
   gtk_box_set_homogeneous (GTK_BOX (hbox), FALSE);
-  gtk_box_pack_start (GTK_BOX (editor), hbox, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (editor->vbox), hbox, FALSE, FALSE, 0);
   gtk_widget_set_visible (hbox, TRUE);
 
   /*  FG/BG editor  */
@@ -305,7 +319,7 @@ gimp_color_editor_constructed (GObject *object)
 
   /* The color history */
   history = gimp_color_history_new (editor->context, 12);
-  gtk_box_pack_end (GTK_BOX (editor), history, FALSE, FALSE, 0);
+  gtk_box_pack_end (GTK_BOX (editor->vbox), history, FALSE, FALSE, 0);
   gtk_widget_set_visible (history, TRUE);
 
   g_signal_connect (history, "color-selected",
