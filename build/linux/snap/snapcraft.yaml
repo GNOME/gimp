@@ -26,7 +26,7 @@ apps:
       #JavaScript plug-ins support
       GI_TYPELIB_PATH: $SNAP/gnome-platform/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/gjs/girepository-1.0:$GI_TYPELIB_PATH
       #AVIF, HEIC and HEJ2 plug-ins support
-      LIBHEIF_PLUGIN_PATH: $SNAP/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libheif/plugins
+      LIBHEIF_PLUGIN_PATH: $SNAP/gnome-platform/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libheif/plugins:$SNAP/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libheif/plugins
       #PostScript plug-in support
       GS_LIB: $SNAP/usr/share/ghostscript/10.06.0/Resource/Init
       #Acessibility support
@@ -90,7 +90,7 @@ parts:
       - CXXFLAGS: -fdiagnostics-color=always
       - LD_LIBRARY_PATH: $CRAFT_STAGE/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR:$LD_LIBRARY_PATH
       - GI_TYPELIB_PATH: $CRAFT_STAGE/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/girepository-1.0:$GI_TYPELIB_PATH
-      - LIBHEIF_PLUGIN_PATH: $CRAFT_PART_INSTALL/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libheif/plugins
+      - LIBHEIF_PLUGIN_PATH: ${SNAPCRAFT_GNOME_SDK}usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libheif/plugins:$CRAFT_PART_INSTALL/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libheif/plugins
       #Needed to generate splash image because babl and gegl are moved by snapcraft a lot
       - BABL_PATH: $CRAFT_STAGE/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/babl-0.1
       - GEGL_PATH: $CRAFT_STAGE/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/gegl-0.4
@@ -245,10 +245,6 @@ parts:
       - gir1.2-gexiv2-0.10
       - libcfitsio10t64
       - libgs10
-      - libheif-plugin-dav1d
-      - libheif-plugin-aomenc
-      - libheif-plugin-libde265
-      - libheif-plugin-x265
       - libheif-plugin-j2kdec
       - libheif-plugin-j2kenc
       - libmng2
