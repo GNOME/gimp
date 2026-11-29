@@ -687,7 +687,10 @@ load_image (GFile                 *file,
               switch (color_encoding.color_space)
                 {
                 case JXL_COLOR_SPACE_RGB:
-                  profile = gimp_color_profile_new_rgb_srgb_linear ();
+                  if (color_encoding.primaries == JXL_PRIMARIES_SRGB)
+                    {
+                      profile = gimp_color_profile_new_rgb_srgb_linear ();
+                    }
                   break;
                 case JXL_COLOR_SPACE_GRAY:
                   profile = gimp_color_profile_new_d65_gray_linear ();
@@ -700,7 +703,10 @@ load_image (GFile                 *file,
               switch (color_encoding.color_space)
                 {
                 case JXL_COLOR_SPACE_RGB:
-                  profile = gimp_color_profile_new_rgb_srgb ();
+                  if (color_encoding.primaries == JXL_PRIMARIES_SRGB)
+                    {
+                      profile = gimp_color_profile_new_rgb_srgb ();
+                    }
                   break;
                 case JXL_COLOR_SPACE_GRAY:
                   profile = gimp_color_profile_new_d65_gray_srgb_trc ();
