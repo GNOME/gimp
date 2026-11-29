@@ -32,8 +32,8 @@
 msgid ""
 msgstr "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-19 20:42+0000\n"
-"PO-Revision-Date: 2026-11-20 09:50+0100\n"
+"POT-Creation-Date: 2026-11-28 22:06+0000\n"
+"PO-Revision-Date: 2026-11-29 09:56+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -325,11 +325,11 @@ msgstr "Een pagina Voorkeuren tonen met experimentele functies"
 msgid "Show an image submenu with debug actions"
 msgstr "Een submenu tonen met acties voor foutopsporing"
 
-#: app/main.c:893
+#: app/main.c:890
 msgid "[FILE|URI...]"
 msgstr "[BESTAND|URI...]"
 
-#: app/main.c:923
+#: app/main.c:920
 msgid ""
 "GIMP could not initialize the graphical user interface.\n"
 "Make sure a proper setup for your display environment exists."
@@ -337,12 +337,12 @@ msgstr "GIMP kon de grafische gebruikersinterface niet initialiseren.\n"
 "Zorg ervoor dat er een juiste instelling voor uw weergaveomgeving bestaat."
 
 # Er is al een instantie van GIMP opgestart. technotalk
-#: app/main.c:1027
+#: app/main.c:1024
 msgid "Another GIMP instance is already running."
 msgstr "Er is al een andere sessie van GIMP actief."
 
 # elke willekeurige toets sluit dit venster
-#: app/main.c:1111
+#: app/main.c:1108
 #, c-format
 msgid "(Type any character to close this window)\n"
 msgstr "(Druk op een willekeurige toets om dit venster te sluiten)\n"
@@ -1113,7 +1113,7 @@ msgstr[0] "Kanaal onderaan"
 msgstr[1] "Kanalen onderaan"
 
 #: app/actions/channels-commands.c:401 app/core/gimpimage-new.c:535
-#: app/display/gimpdisplayshell-dnd.c:784 app/widgets/gimpchanneltreeview.c:260
+#: app/display/gimpdisplayshell-dnd.c:787 app/widgets/gimpchanneltreeview.c:260
 #: app/widgets/gimplayertreeview.c:906
 #, c-format
 msgid "%s Channel Copy"
@@ -2554,13 +2554,13 @@ msgid "Enter a description for the marker"
 msgstr "Geef een beschrijving van het markeerpunt"
 
 #: app/actions/data-commands.c:90 app/actions/documents-commands.c:418
-#: app/actions/edit-commands.c:790 app/actions/edit-commands.c:812
+#: app/actions/edit-commands.c:794 app/actions/edit-commands.c:820
 #: app/actions/file-commands.c:234 app/dialogs/file-open-dialog.c:254
 #: app/dialogs/file-open-dialog.c:300
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2497 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2537 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -4003,7 +4003,7 @@ msgstr "Laag naar het klembord gekopieerd."
 msgid "Copied pixels to the clipboard."
 msgstr "Pixels naar het klembord gekopieerd."
 
-#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:927
+#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:935
 #: app/tools/gimpseamlessclonetool.c:304
 msgid "There is no image data in the clipboard to paste."
 msgstr "Er staan in het klembord geen afbeeldingsgegevens om te plakken."
@@ -4039,29 +4039,29 @@ msgstr "Het alfakanaal van een geselecteerde laag is vergrendeld."
 msgid "Drop layers"
 msgstr "Lagen neerzetten"
 
-#: app/actions/edit-commands.c:884
+#: app/actions/edit-commands.c:892
 msgid ""
 "Pasted as new layer because the target is not a single layer or layer mask."
 msgstr "Geplakt als een nieuwe laag omdat het doel geen enkele laag of laagmasker is."
 
-#: app/actions/edit-commands.c:891
+#: app/actions/edit-commands.c:899
 msgid "Pasted as new layer because the target is a layer group."
 msgstr "Geplakt als een nieuwe laag omdat het doel een laaggroep is."
 
-#: app/actions/edit-commands.c:898
+#: app/actions/edit-commands.c:906
 msgid "Pasted as new layer because the target's pixels are locked."
 msgstr "Geplakt als nieuwe laag omdat doelpixels vergrendeld zijn."
 
-#: app/actions/edit-commands.c:944
+#: app/actions/edit-commands.c:952
 msgid "There are no selected layers or channels to cut from."
 msgstr "Er is geen geselecteerde laag of kanaal om van te knippen."
 
-#: app/actions/edit-commands.c:949 app/actions/edit-commands.c:982
-#: app/actions/edit-commands.c:1007
+#: app/actions/edit-commands.c:957 app/actions/edit-commands.c:990
+#: app/actions/edit-commands.c:1015
 msgid "(Unnamed Buffer)"
 msgstr "(Naamloze buffer)"
 
-#: app/actions/edit-commands.c:977
+#: app/actions/edit-commands.c:985
 msgid "There are no selected layers or channels to copy from."
 msgstr "Er is geen geselecteerde laag of kanaal om van te kopiëren."
 
@@ -4432,697 +4432,697 @@ msgstr "Teruggaan naar ‘%s’ is mislukt:\n"
 "\n"
 "%s"
 
-#: app/actions/filters-actions.c:78
+#: app/actions/filters-actions.c:81
 msgctxt "filters-action"
 msgid "_Antialias"
 msgstr "Randen _glad maken"
 
-#: app/actions/filters-actions.c:83
+#: app/actions/filters-actions.c:86
 msgctxt "filters-action"
 msgid "_Color Enhance"
 msgstr "Kle_urverbetering"
 
-#: app/actions/filters-actions.c:88
+#: app/actions/filters-actions.c:91
 msgctxt "filters-action"
 msgid "L_inear Invert"
 msgstr "L_ineair omkeren"
 
-#: app/actions/filters-actions.c:93
+#: app/actions/filters-actions.c:96
 msgctxt "filters-action"
 msgid "In_vert"
 msgstr "_Omkeren"
 
-#: app/actions/filters-actions.c:98
+#: app/actions/filters-actions.c:101
 msgctxt "filters-action"
 msgid "_Value Invert"
 msgstr "Omkeren op _waarde"
 
-#: app/actions/filters-actions.c:103
+#: app/actions/filters-actions.c:106
 msgctxt "filters-action"
 msgid "_Stretch Contrast HSV"
 msgstr "Contra_st uitrekken HSV"
 
-#: app/actions/filters-actions.c:111
+#: app/actions/filters-actions.c:114
 msgctxt "filters-action"
 msgid "_Dilate"
 msgstr "Lichtere _delen lichter maken"
 
-#: app/actions/filters-actions.c:112
+#: app/actions/filters-actions.c:115
 msgctxt "filters-action"
 msgid "Grow lighter areas of the image"
 msgstr "Lichtere delen van het beeld groter maken"
 
-#: app/actions/filters-actions.c:127
+#: app/actions/filters-actions.c:130
 msgctxt "filters-action"
 msgid "_Erode"
 msgstr "Donkere delen donkerder _maken"
 
-#: app/actions/filters-actions.c:128
+#: app/actions/filters-actions.c:131
 msgctxt "filters-action"
 msgid "Grow darker areas of the image"
 msgstr "Donkere delen van het beeld groter maken"
 
-#: app/actions/filters-actions.c:146
+#: app/actions/filters-actions.c:149
 msgctxt "filters-action"
 msgid "_Alien Map..."
 msgstr "Kleurversc_huivingen..."
 
-#: app/actions/filters-actions.c:151
+#: app/actions/filters-actions.c:154
 msgctxt "filters-action"
 msgid "_Apply Canvas..."
 msgstr "C_anvas toepassen..."
 
-#: app/actions/filters-actions.c:156
+#: app/actions/filters-actions.c:159
 msgctxt "filters-action"
 msgid "Apply _Lens..."
 msgstr "_Objectief toepassen..."
 
-#: app/actions/filters-actions.c:161
+#: app/actions/filters-actions.c:164
 msgctxt "filters-action"
 msgid "_Bayer Matrix..."
 msgstr "_Bayermatrix..."
 
-#: app/actions/filters-actions.c:166
+#: app/actions/filters-actions.c:169
 msgctxt "filters-action"
 msgid "_Bloom..."
 msgstr "_Bloeien..."
 
-#: app/actions/filters-actions.c:171
+#: app/actions/filters-actions.c:174
 msgctxt "filters-action"
 msgid "B_rightness-Contrast..."
 msgstr "_Helderheid/contrast..."
 
-#: app/actions/filters-actions.c:176
+#: app/actions/filters-actions.c:179
 msgctxt "filters-action"
 msgid "_Bump Map..."
 msgstr "O_neffenheden aanbrengen..."
 
-#: app/actions/filters-actions.c:181
+#: app/actions/filters-actions.c:184
 msgctxt "filters-action"
 msgid "_Color to Gray..."
 msgstr "Kleur naar _grijs..."
 
-#: app/actions/filters-actions.c:186
+#: app/actions/filters-actions.c:189
 msgctxt "filters-action"
 msgid "Ca_rtoon..."
 msgstr "Ca_rtoon..."
 
-#: app/actions/filters-actions.c:191
+#: app/actions/filters-actions.c:194
 msgctxt "filters-action"
 msgid "_Channel Mixer..."
 msgstr "Kanalen_mixer..."
 
-#: app/actions/filters-actions.c:196
+#: app/actions/filters-actions.c:199
 msgctxt "filters-action"
 msgid "_Checkerboard..."
 msgstr "S_chaakbord..."
 
-#: app/actions/filters-actions.c:201
+#: app/actions/filters-actions.c:204
 msgctxt "filters-action"
 msgid "Color _Balance..."
 msgstr "_Kleurbalans..."
 
-#: app/actions/filters-actions.c:206
+#: app/actions/filters-actions.c:209
 msgctxt "filters-action"
 msgid "_Color Exchange..."
 msgstr "Kleuruit_wisseling..."
 
-#: app/actions/filters-actions.c:211
+#: app/actions/filters-actions.c:214
 msgctxt "filters-action"
 msgid "Colori_ze..."
 msgstr "_Verkleuren..."
 
-#: app/actions/filters-actions.c:216
+#: app/actions/filters-actions.c:219
 msgctxt "filters-action"
 msgid "Dithe_r..."
 msgstr "_Rasteren..."
 
-#: app/actions/filters-actions.c:221
+#: app/actions/filters-actions.c:224
 msgctxt "filters-action"
 msgid "_Rotate Colors..."
 msgstr "Kleuren r_oteren..."
 
-#: app/actions/filters-actions.c:226
+#: app/actions/filters-actions.c:229
 msgctxt "filters-action"
 msgid "Color T_emperature..."
 msgstr "Kleurt_emperatuur..."
 
-#: app/actions/filters-actions.c:231
+#: app/actions/filters-actions.c:234
 msgctxt "filters-action"
 msgid "Color to _Alpha..."
 msgstr "Kleur naar _alfa..."
 
-#: app/actions/filters-actions.c:236
+#: app/actions/filters-actions.c:239
 msgctxt "filters-action"
 msgid "_Extract Component..."
 msgstr "Extr_aheer component..."
 
-#: app/actions/filters-actions.c:241
+#: app/actions/filters-actions.c:244
 msgctxt "filters-action"
 msgid "_Convolution Matrix..."
 msgstr "Convolutiematri_x..."
 
-#: app/actions/filters-actions.c:246
+#: app/actions/filters-actions.c:249
 msgctxt "filters-action"
 msgid "_Cubism..."
 msgstr "_Kubisme..."
 
-#: app/actions/filters-actions.c:251
+#: app/actions/filters-actions.c:254
 msgctxt "filters-action"
 msgid "_Curves..."
 msgstr "_Curves…"
 
-#: app/actions/filters-actions.c:256
+#: app/actions/filters-actions.c:259
 msgctxt "filters-action"
 msgid "_Deinterlace..."
 msgstr "O_ntvlechten..."
 
-#: app/actions/filters-actions.c:261
+#: app/actions/filters-actions.c:264
 msgctxt "filters-action"
 msgid "_Desaturate..."
 msgstr "Naar _grijswaarden..."
 
-#: app/actions/filters-actions.c:266
+#: app/actions/filters-actions.c:269
 msgctxt "filters-action"
 msgid "Difference of _Gaussians..."
 msgstr "Ga_ussiaanse verschillen..."
 
-#: app/actions/filters-actions.c:271
+#: app/actions/filters-actions.c:274
 msgctxt "filters-action"
 msgid "D_iffraction Patterns..."
 msgstr "D_iffractiepatronen..."
 
-#: app/actions/filters-actions.c:276
+#: app/actions/filters-actions.c:279
 msgctxt "filters-action"
 msgid "_Displace..."
 msgstr "Ver_plaatsen..."
 
-#: app/actions/filters-actions.c:281
+#: app/actions/filters-actions.c:284
 msgctxt "filters-action"
 msgid "Distance _Map..."
 msgstr "Afstands_kaart..."
 
-#: app/actions/filters-actions.c:286
+#: app/actions/filters-actions.c:289
 msgctxt "filters-action"
 msgid "_Drop Shadow..."
 msgstr "_Slagschaduw..."
 
-#: app/actions/filters-actions.c:291
+#: app/actions/filters-actions.c:294
 msgctxt "filters-action"
 msgid "_Edge..."
 msgstr "_Rand..."
 
-#: app/actions/filters-actions.c:296
+#: app/actions/filters-actions.c:299
 msgctxt "filters-action"
 msgid "_Laplace..."
 msgstr "_Laplace..."
 
-#: app/actions/filters-actions.c:301
+#: app/actions/filters-actions.c:304
 msgctxt "filters-action"
 msgid "_Neon..."
 msgstr "_Neon..."
 
-#: app/actions/filters-actions.c:306
+#: app/actions/filters-actions.c:309
 msgctxt "filters-action"
 msgid "_Sobel..."
 msgstr "_Sobel..."
 
-#: app/actions/filters-actions.c:311
+#: app/actions/filters-actions.c:314
 msgctxt "filters-action"
 msgid "_Emboss..."
 msgstr "Di_epte..."
 
-#: app/actions/filters-actions.c:316
+#: app/actions/filters-actions.c:319
 msgctxt "filters-action"
 msgid "En_grave..."
 msgstr "_Graveren..."
 
-#: app/actions/filters-actions.c:321
+#: app/actions/filters-actions.c:324
 msgctxt "filters-action"
 msgid "E_xposure..."
 msgstr "_Belichting..."
 
-#: app/actions/filters-actions.c:326
+#: app/actions/filters-actions.c:329
 msgctxt "filters-action"
 msgid "_Fattal et al. 2002..."
 msgstr "_Fattal et al. 2002…"
 
-#: app/actions/filters-actions.c:331
+#: app/actions/filters-actions.c:334
 msgctxt "filters-action"
 msgid "_Focus Blur..."
 msgstr "_Focus vervaging…"
 
-#: app/actions/filters-actions.c:336
+#: app/actions/filters-actions.c:339
 msgctxt "filters-action"
 msgid "_Fractal Trace..."
 msgstr "F_ractalsporen…"
 
-#: app/actions/filters-actions.c:341
+#: app/actions/filters-actions.c:344
 msgctxt "filters-action"
 msgid "_Gaussian Blur..."
 msgstr "_Gaussiaanse vervaging..."
 
-#: app/actions/filters-actions.c:346
+#: app/actions/filters-actions.c:349
 msgctxt "filters-action"
 msgid "_Selective Gaussian Blur..."
 msgstr "_Selectieve Gaussiaanse vervaging..."
 
-#: app/actions/filters-actions.c:351
+#: app/actions/filters-actions.c:354
 msgctxt "filters-action"
 msgid "_GEGL Graph..."
 msgstr "_GEGL-Grafiek..."
 
-#: app/actions/filters-actions.c:356
+#: app/actions/filters-actions.c:359
 msgctxt "filters-action"
 msgid "_Grid..."
 msgstr "_Raster..."
 
-#: app/actions/filters-actions.c:361
+#: app/actions/filters-actions.c:364
 msgctxt "filters-action"
 msgid "_High Pass..."
 msgstr "Hoog_doorlaatfilter..."
 
-#: app/actions/filters-actions.c:366
+#: app/actions/filters-actions.c:369
 msgctxt "filters-action"
 msgid "Hue-_Chroma..."
 msgstr "Tint/_Chroma..."
 
-#: app/actions/filters-actions.c:371
+#: app/actions/filters-actions.c:374
 msgctxt "filters-action"
 msgid "Hue-_Saturation..."
 msgstr "Tint/Ver_zadiging..."
 
-#: app/actions/filters-actions.c:376
+#: app/actions/filters-actions.c:379
 msgctxt "filters-action"
 msgid "_Illusion..."
 msgstr "_Illusie..."
 
-#: app/actions/filters-actions.c:381
+#: app/actions/filters-actions.c:384
 msgctxt "filters-action"
 msgid "_Image Gradient..."
 msgstr "Beeld_verloop..."
 
-#: app/actions/filters-actions.c:386
+#: app/actions/filters-actions.c:389
 msgctxt "filters-action"
 msgid "_Kaleidoscope..."
 msgstr "_Caleidoscoop..."
 
-#: app/actions/filters-actions.c:391
+#: app/actions/filters-actions.c:394
 msgctxt "filters-action"
 msgid "Le_ns Blur..."
 msgstr "Le_nsvervaging..."
 
-#: app/actions/filters-actions.c:396
+#: app/actions/filters-actions.c:399
 msgctxt "filters-action"
 msgid "Le_ns Distortion..."
 msgstr "Le_nsvervorming..."
 
-#: app/actions/filters-actions.c:401
+#: app/actions/filters-actions.c:404
 msgctxt "filters-action"
 msgid "Lens _Flare..."
 msgstr "Lens_schittering..."
 
-#: app/actions/filters-actions.c:406
+#: app/actions/filters-actions.c:409
 msgctxt "filters-action"
 msgid "_Levels..."
 msgstr "_Niveaus..."
 
-#: app/actions/filters-actions.c:411
+#: app/actions/filters-actions.c:414
 msgctxt "filters-action"
 msgid "_Linear Sinusoid..."
 msgstr "_Lineaire sinusoïde..."
 
-#: app/actions/filters-actions.c:416
+#: app/actions/filters-actions.c:419
 msgctxt "filters-action"
 msgid "_Little Planet..."
 msgstr "K_leine planeet..."
 
-#: app/actions/filters-actions.c:421
+#: app/actions/filters-actions.c:424
 msgctxt "filters-action"
 msgid "_Long Shadow..."
 msgstr "_Lange schaduw..."
 
-#: app/actions/filters-actions.c:426
+#: app/actions/filters-actions.c:429
 msgctxt "filters-action"
 msgid "_Mantiuk 2006..."
 msgstr "_Mantiuk 2006..."
 
-#: app/actions/filters-actions.c:431
+#: app/actions/filters-actions.c:434
 msgctxt "filters-action"
 msgid "_Maze..."
 msgstr "_Doolhof..."
 
-#: app/actions/filters-actions.c:436
+#: app/actions/filters-actions.c:439
 msgctxt "filters-action"
 msgid "Mean C_urvature Blur..."
 msgstr "Ver_vaging gemiddelde kromming..."
 
-#: app/actions/filters-actions.c:441
+#: app/actions/filters-actions.c:444
 msgctxt "filters-action"
 msgid "_Median Blur..."
 msgstr "Me_diaanvervaging..."
 
-#: app/actions/filters-actions.c:446
+#: app/actions/filters-actions.c:449
 msgctxt "filters-action"
 msgid "_Mono Mixer..."
 msgstr "_Monochrome mixer..."
 
-#: app/actions/filters-actions.c:451
+#: app/actions/filters-actions.c:454
 msgctxt "filters-action"
 msgid "_Mosaic..."
 msgstr "Mo_zaïek..."
 
-#: app/actions/filters-actions.c:456
+#: app/actions/filters-actions.c:459
 msgctxt "filters-action"
 msgid "_Circular Motion Blur..."
 msgstr "_Circulaire bewegingsvervaging..."
 
-#: app/actions/filters-actions.c:461
+#: app/actions/filters-actions.c:464
 msgctxt "filters-action"
 msgid "_Linear Motion Blur..."
 msgstr "_Lineaire bewegingsvervaging..."
 
-#: app/actions/filters-actions.c:466
+#: app/actions/filters-actions.c:469
 msgctxt "filters-action"
 msgid "_Zoom Motion Blur..."
 msgstr "_Zoomvervaging..."
 
-#: app/actions/filters-actions.c:471
+#: app/actions/filters-actions.c:474
 msgctxt "filters-action"
 msgid "_Cell Noise..."
 msgstr "_Celruis..."
 
-#: app/actions/filters-actions.c:476
+#: app/actions/filters-actions.c:479
 msgctxt "filters-action"
 msgid "_Newsprint..."
 msgstr "Kra_ntendruk..."
 
-#: app/actions/filters-actions.c:481
+#: app/actions/filters-actions.c:484
 msgctxt "filters-action"
 msgid "_CIE lch Noise..."
 msgstr "_CIE lch-ruis..."
 
-#: app/actions/filters-actions.c:486
+#: app/actions/filters-actions.c:489
 msgctxt "filters-action"
 msgid "HS_V Noise..."
 msgstr "HS_V-ruis..."
 
-#: app/actions/filters-actions.c:491
+#: app/actions/filters-actions.c:494
 msgctxt "filters-action"
 msgid "_Hurl..."
 msgstr "Goo_ien..."
 
-#: app/actions/filters-actions.c:496
+#: app/actions/filters-actions.c:499
 msgctxt "filters-action"
 msgid "Perlin _Noise..."
 msgstr "Perli_nruis..."
 
 # Waar zit die Pick...?
 # pm
-#: app/actions/filters-actions.c:501
+#: app/actions/filters-actions.c:504
 msgctxt "filters-action"
 msgid "_Pick..."
 msgstr "_Pik..."
 
-#: app/actions/filters-actions.c:506
+#: app/actions/filters-actions.c:509
 msgctxt "filters-action"
 msgid "_RGB Noise..."
 msgstr "_RGB-ruis..."
 
-#: app/actions/filters-actions.c:511
+#: app/actions/filters-actions.c:514
 msgctxt "filters-action"
 msgid "Noise R_eduction..."
 msgstr "Ruisv_ermindering..."
 
-#: app/actions/filters-actions.c:516
+#: app/actions/filters-actions.c:519
 msgctxt "filters-action"
 msgid "_Simplex Noise..."
 msgstr "Simple_x ruis..."
 
-#: app/actions/filters-actions.c:521
+#: app/actions/filters-actions.c:524
 msgctxt "filters-action"
 msgid "_Slur..."
 msgstr "Bedoe_zelen..."
 
-#: app/actions/filters-actions.c:526
+#: app/actions/filters-actions.c:529
 msgctxt "filters-action"
 msgid "_Solid Noise..."
 msgstr "_Solide ruis..."
 
-#: app/actions/filters-actions.c:531
+#: app/actions/filters-actions.c:534
 msgctxt "filters-action"
 msgid "Sp_read..."
 msgstr "Ve_rspreiden..."
 
-#: app/actions/filters-actions.c:536
+#: app/actions/filters-actions.c:539
 msgctxt "filters-action"
 msgid "_Normal Map..."
 msgstr "_Normale kaart..."
 
-#: app/actions/filters-actions.c:541
+#: app/actions/filters-actions.c:544
 msgctxt "filters-action"
 msgid "_Offset..."
 msgstr "Ver_schuiving..."
 
-#: app/actions/filters-actions.c:546
+#: app/actions/filters-actions.c:549
 msgctxt "filters-action"
 msgid "Oili_fy..."
 msgstr "Olie_verven..."
 
-#: app/actions/filters-actions.c:551
+#: app/actions/filters-actions.c:554
 msgctxt "filters-action"
 msgid "_Panorama Projection..."
 msgstr "_Panoramaprojectie..."
 
-#: app/actions/filters-actions.c:556
+#: app/actions/filters-actions.c:559
 msgctxt "filters-action"
 msgid "_Photocopy..."
 msgstr "_Fotokopie..."
 
-#: app/actions/filters-actions.c:561
+#: app/actions/filters-actions.c:564
 msgctxt "filters-action"
 msgid "_Pixelize..."
 msgstr "Verpi_xelen..."
 
-#: app/actions/filters-actions.c:566
+#: app/actions/filters-actions.c:569
 msgctxt "filters-action"
 msgid "_Plasma..."
 msgstr "_Plasma..."
 
-#: app/actions/filters-actions.c:571
+#: app/actions/filters-actions.c:574
 msgctxt "filters-action"
 msgid "P_olar Coordinates..."
 msgstr "P_oolcoördinaten..."
 
-#: app/actions/filters-actions.c:576
+#: app/actions/filters-actions.c:579
 msgctxt "filters-action"
 msgid "_Posterize..."
 msgstr "_Posterkleuren..."
 
-#: app/actions/filters-actions.c:581
+#: app/actions/filters-actions.c:584
 msgctxt "filters-action"
 msgid "_Recursive Transform..."
 msgstr "Omgekee_rde transformatie..."
 
-#: app/actions/filters-actions.c:586
+#: app/actions/filters-actions.c:589
 msgctxt "filters-action"
 msgid "_Red Eye Removal..."
 msgstr "_Rode ogen verwijderen..."
 
-#: app/actions/filters-actions.c:591
+#: app/actions/filters-actions.c:594
 msgctxt "filters-action"
 msgid "_Reinhard 2005..."
 msgstr "_Reinhard 2005..."
 
-#: app/actions/filters-actions.c:596
+#: app/actions/filters-actions.c:599
 msgctxt "filters-action"
 msgid "RGB _Clip..."
 msgstr "RGB _knippen..."
 
-#: app/actions/filters-actions.c:601
+#: app/actions/filters-actions.c:604
 msgctxt "filters-action"
 msgid "_Ripple..."
 msgstr "_Rimpeling..."
 
-#: app/actions/filters-actions.c:606
+#: app/actions/filters-actions.c:609
 msgctxt "filters-action"
 msgid "Sat_uration..."
 msgstr "_Verzadiging..."
 
-#: app/actions/filters-actions.c:611
+#: app/actions/filters-actions.c:614
 msgctxt "filters-action"
 msgid "_Semi-Flatten..."
 msgstr "_Semi-vlak maken..."
 
-#: app/actions/filters-actions.c:616
+#: app/actions/filters-actions.c:619
 msgctxt "filters-action"
 msgid "_Sepia..."
 msgstr "_Sepia..."
 
-#: app/actions/filters-actions.c:621
+#: app/actions/filters-actions.c:624
 msgctxt "filters-action"
 msgid "S_hadows-Highlights..."
 msgstr "Sc_haduwen/hoge lichten..."
 
-#: app/actions/filters-actions.c:626
+#: app/actions/filters-actions.c:629
 msgctxt "filters-action"
 msgid "_Shift..."
 msgstr "Versc_huiving..."
 
-#: app/actions/filters-actions.c:631
+#: app/actions/filters-actions.c:634
 msgctxt "filters-action"
 msgid "_Sinus..."
 msgstr "Sinus_oïde..."
 
-#: app/actions/filters-actions.c:636
+#: app/actions/filters-actions.c:639
 msgctxt "filters-action"
 msgid "_Simple Linear Iterative Clustering..."
 msgstr "Lineair _clusteren..."
 
-#: app/actions/filters-actions.c:641
+#: app/actions/filters-actions.c:644
 msgctxt "filters-action"
 msgid "_Symmetric Nearest Neighbor..."
 msgstr "_Symmetrisch naaste buur..."
 
-#: app/actions/filters-actions.c:646
+#: app/actions/filters-actions.c:649
 msgctxt "filters-action"
 msgid "_Softglow..."
 msgstr "_Zachte gloed..."
 
-#: app/actions/filters-actions.c:651
+#: app/actions/filters-actions.c:654
 msgctxt "filters-action"
 msgid "Spheri_ze..."
 msgstr "_Bolprojectie..."
 
-#: app/actions/filters-actions.c:656
+#: app/actions/filters-actions.c:659
 msgctxt "filters-action"
 msgid "S_piral..."
 msgstr "S_piraal..."
 
-#: app/actions/filters-actions.c:661
+#: app/actions/filters-actions.c:664
 msgctxt "filters-action"
 msgid "_Stretch Contrast..."
 msgstr "Contrast _uitrekken..."
 
-#: app/actions/filters-actions.c:666
+#: app/actions/filters-actions.c:669
 msgctxt "filters-action"
 msgid "_Stress..."
 msgstr "_Stress..."
 
-#: app/actions/filters-actions.c:671
+#: app/actions/filters-actions.c:674
 msgctxt "filters-action"
 msgid "Super_nova..."
 msgstr "Super_nova..."
 
-#: app/actions/filters-actions.c:676
+#: app/actions/filters-actions.c:679
 msgctxt "filters-action"
 msgid "_Threshold..."
 msgstr "_Drempelwaarde..."
 
-#: app/actions/filters-actions.c:681
+#: app/actions/filters-actions.c:684
 msgctxt "filters-action"
 msgid "_Threshold Alpha..."
 msgstr "Alfa_drempel..."
 
-#: app/actions/filters-actions.c:686
+#: app/actions/filters-actions.c:689
 msgctxt "filters-action"
 msgid "_Glass Tile..."
 msgstr "_Glazen tegel..."
 
-#: app/actions/filters-actions.c:691
+#: app/actions/filters-actions.c:694
 msgctxt "filters-action"
 msgid "_Paper Tile..."
 msgstr "_Papieren tegel..."
 
-#: app/actions/filters-actions.c:696
+#: app/actions/filters-actions.c:699
 msgctxt "filters-action"
 msgid "_Tile Seamless..."
 msgstr "_Naadloos tegelen..."
 
-#: app/actions/filters-actions.c:701
+#: app/actions/filters-actions.c:704
 msgctxt "filters-action"
 msgid "Sharpen (_Unsharp Mask)..."
 msgstr "Verscherpen (_Onscherp masker)..."
 
-#: app/actions/filters-actions.c:706
+#: app/actions/filters-actions.c:709
 msgctxt "filters-action"
 msgid "_Value Propagate..."
 msgstr "Waarde_doorgifte..."
 
-#: app/actions/filters-actions.c:711
+#: app/actions/filters-actions.c:714
 msgctxt "filters-action"
 msgid "_Variable Blur..."
 msgstr "_Variabele vervaging..."
 
-#: app/actions/filters-actions.c:716
+#: app/actions/filters-actions.c:719
 msgctxt "filters-action"
 msgid "Vi_deo Degradation..."
 msgstr "V_ideodegradatie..."
 
-#: app/actions/filters-actions.c:721
+#: app/actions/filters-actions.c:724
 msgctxt "filters-action"
 msgid "_Vignette..."
 msgstr "_Vignettering..."
 
-#: app/actions/filters-actions.c:726
+#: app/actions/filters-actions.c:729
 msgctxt "filters-action"
 msgid "_Waterpixels..."
 msgstr "_Waterpixels..."
 
-#: app/actions/filters-actions.c:731
+#: app/actions/filters-actions.c:734
 msgctxt "filters-action"
 msgid "_Waves..."
 msgstr "_Golven..."
 
-#: app/actions/filters-actions.c:736
+#: app/actions/filters-actions.c:739
 msgctxt "filters-action"
 msgid "W_hirl and Pinch..."
 msgstr "Golven en _indrukken..."
 
-#: app/actions/filters-actions.c:741
+#: app/actions/filters-actions.c:744
 msgctxt "filters-action"
 msgid "W_ind..."
 msgstr "W_ind..."
 
-#: app/actions/filters-actions.c:749
+#: app/actions/filters-actions.c:752
 msgctxt "filters-action"
 msgid "Re_peat Last"
 msgstr "Laatste _herhalen"
 
-#: app/actions/filters-actions.c:751
+#: app/actions/filters-actions.c:754
 msgctxt "filters-action"
 msgid "Rerun the last used filter using the same settings"
 msgstr "De laatst gebruikte plug-in opnieuw uitvoeren met dezelfde instellingen"
 
-#: app/actions/filters-actions.c:756
+#: app/actions/filters-actions.c:759
 msgctxt "filters-action"
 msgid "R_e-Show Last"
 msgstr "Laatste _opnieuw tonen"
 
-#: app/actions/filters-actions.c:757
+#: app/actions/filters-actions.c:760
 msgctxt "filters-action"
 msgid "Show the last used filter dialog again"
 msgstr "Het dialoogvenster van de laatst gebruikte plug-in opnieuw tonen"
 
-#: app/actions/filters-actions.c:1117
+#: app/actions/filters-actions.c:1122
 #, c-format
 msgid "Re_peat \"%s\""
 msgstr "\"%s\" herhalen"
 
-#: app/actions/filters-actions.c:1118
+#: app/actions/filters-actions.c:1123
 #, c-format
 msgid "R_e-Show \"%s\""
 msgstr "Opni_euw tonen \"%s\""
 
-#: app/actions/filters-actions.c:1156
+#: app/actions/filters-actions.c:1161
 msgid "Repeat Last"
 msgstr "Laatste herhalen"
 
-#: app/actions/filters-actions.c:1158
+#: app/actions/filters-actions.c:1163
 msgid "Re-Show Last"
 msgstr "Laatste opnieuw tonen"
 
-#: app/actions/filters-actions.c:1161 app/actions/filters-actions.c:1163
+#: app/actions/filters-actions.c:1166 app/actions/filters-actions.c:1168
 msgid "No last used filters"
 msgstr "Geen laatst gebruikte filters"
 
@@ -5130,10 +5130,29 @@ msgstr "Geen laatst gebruikte filters"
 #. * which we append "..." as the standardized labelling to indicate
 #. * that this action raises a dialog.
 #.
-#: app/actions/filters-actions.c:1352
+#: app/actions/filters-actions.c:1357
 #, c-format
 msgid "%s..."
 msgstr "%s..."
+
+#: app/actions/filters-actions.c:1422
+msgid "This filter only works on color layers, not grayscale items"
+msgstr "Dit filter werkt alleen op kleurlagen, niet op items van grijswaarden"
+
+#: app/actions/filters-actions.c:1424
+msgid "This filter only works on color layers, not channels"
+msgstr "Dit filter werkt alleen op kleurlagen, niet op kanalen"
+
+#: app/actions/filters-actions.c:1437
+msgid ""
+"This filter only works on items with transparency.\n"
+"Add an alpha channel first"
+msgstr "Dit filter werkt alleen op items met transparantie.\n"
+"Voeg eerst een alfakanaal toe"
+
+#: app/actions/filters-actions.c:1440
+msgid "This filter only works on layers with transparency"
+msgstr "Dit filter werkt alleen op lagen met transparantie"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:335 app/tools/gimppainttool.c:355
@@ -13696,7 +13715,7 @@ msgstr "Kon gegevens niet laden:\n"
 #: app/core/gimpdrawable.c:703 app/tools/gimpscaletool.c:121
 msgctxt "undo-type"
 msgid "Scale"
-msgstr "Schalen"
+msgstr "Schaal"
 
 #: app/core/gimpdrawable-bucket-fill.c:92
 msgctxt "undo-type"
@@ -15486,7 +15505,7 @@ msgstr "Afbeeldingstype"
 msgid "Precision"
 msgstr "Bitdiepte"
 
-#: app/core/gimptemplate.c:212 app/widgets/gimphistogrameditor.c:128
+#: app/core/gimptemplate.c:212 app/widgets/gimphistogrameditor.c:134
 msgid "Linear/Perceptual"
 msgstr "Lineair/Perceptueel"
 
@@ -15615,29 +15634,29 @@ msgid "_Help"
 msgstr "_Hulp"
 
 # types/typen/soorten
-#: app/dialogs/about-dialog.c:565
+#: app/dialogs/about-dialog.c:556
 msgid "Update available!"
 msgstr "Update beschikbaar!"
 
 #. This is actually a new revision of current version.
-#: app/dialogs/about-dialog.c:595
+#: app/dialogs/about-dialog.c:586
 #, c-format
 msgid "Download GIMP %s revision %d (released on %s)\n"
 msgstr "Download GIMP %s versie %d (uitgegeven op %s)\n"
 
 #. Translators: <> tags are Pango markup. Please keep these
 #. * markups in your translation.
-#: app/dialogs/about-dialog.c:605
+#: app/dialogs/about-dialog.c:596
 #, c-format
 msgid "<u>Release comment</u>: <i>%s</i>"
 msgstr "<u>opmerkingen bij deze versie</u>: <i>%s</i>"
 
-#: app/dialogs/about-dialog.c:610
+#: app/dialogs/about-dialog.c:601
 #, c-format
 msgid "Download GIMP %s (released on %s)\n"
 msgstr "Download GIMP %s (van %s)\n"
 
-#: app/dialogs/about-dialog.c:635 app/dialogs/about-dialog.c:658
+#: app/dialogs/about-dialog.c:626 app/dialogs/about-dialog.c:649
 msgid "Check for updates"
 msgstr "Controleren op nieuwe versie"
 
@@ -15645,7 +15664,7 @@ msgstr "Controleren op nieuwe versie"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:679
+#: app/dialogs/about-dialog.c:670
 #, c-format
 msgid "Last checked on %s at %s"
 msgstr "Laatste controle was op %s om %s"
@@ -15654,29 +15673,29 @@ msgstr "Laatste controle was op %s om %s"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:685
+#: app/dialogs/about-dialog.c:676
 #, c-format
 msgid "Up to date as of %s at %s"
 msgstr "Up-to-date vanaf %s om %s"
 
-#: app/dialogs/about-dialog.c:913
+#: app/dialogs/about-dialog.c:904
 msgid "GIMP is brought to you by"
 msgstr "GIMP is gemaakt door"
 
-#: app/dialogs/about-dialog.c:986
+#: app/dialogs/about-dialog.c:977
 msgid "This is a test release build"
 msgstr "Dit is een testuitgave"
 
-#: app/dialogs/about-dialog.c:988
+#: app/dialogs/about-dialog.c:979
 msgid "This is a development build"
 msgstr "Dit is een ontwikkelingsversie"
 
-#: app/dialogs/about-dialog.c:994 app/display/gimpdisplayshell-callbacks.c:667
+#: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:667
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "Merge Request !%d - Commit %s"
 
-#: app/dialogs/about-dialog.c:996
+#: app/dialogs/about-dialog.c:987
 #, c-format
 msgid ""
 "%s\n"
@@ -15684,12 +15703,12 @@ msgid ""
 msgstr "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: app/dialogs/about-dialog.c:999 app/display/gimpdisplayshell-callbacks.c:670
+#: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:670
 #, c-format
 msgid "Commit %s"
 msgstr "Commit %s"
 
-#: app/dialogs/about-dialog.c:1000
+#: app/dialogs/about-dialog.c:991
 #, c-format
 msgid ""
 "%s\n"
@@ -15697,67 +15716,67 @@ msgid ""
 msgstr "%s\n"
 "%s"
 
-#: app/dialogs/about-dialog.c:1111
+#: app/dialogs/about-dialog.c:1102
 msgid "built from source"
 msgstr "gebouwd uit bron"
 
 #. Translators: build id, revision number
-#: app/dialogs/about-dialog.c:1114
+#: app/dialogs/about-dialog.c:1105
 #, c-format
 msgid "%s revision %d"
 msgstr "%s revisie %d"
 
-#: app/dialogs/about-dialog.c:1121 app/dialogs/module-dialog.c:366
+#: app/dialogs/about-dialog.c:1112 app/dialogs/module-dialog.c:366
 msgid "Version:"
 msgstr "Versie:"
 
-#: app/dialogs/about-dialog.c:1123
+#: app/dialogs/about-dialog.c:1114
 msgid "OS:"
 msgstr "Besturingssysteem:"
 
-#: app/dialogs/about-dialog.c:1125 app/dialogs/about-dialog.c:1156
+#: app/dialogs/about-dialog.c:1116 app/dialogs/about-dialog.c:1147
 msgid "unknown"
 msgstr "onbekend"
 
 #. Translators: total RAM, then how much of it is free
-#: app/dialogs/about-dialog.c:1142 app/dialogs/about-dialog.c:1149
-#: app/dialogs/about-dialog.c:1156
+#: app/dialogs/about-dialog.c:1133 app/dialogs/about-dialog.c:1140
+#: app/dialogs/about-dialog.c:1147
 msgid "Memory:"
 msgstr "Geheugen:"
 
-#: app/dialogs/about-dialog.c:1143
+#: app/dialogs/about-dialog.c:1134
 #, c-format
 msgid "%s (%s free)"
 msgstr "%s (%s vrij)"
 
-#: app/dialogs/about-dialog.c:1178
+#: app/dialogs/about-dialog.c:1169
 msgid "Swap:"
 msgstr "Wisselgeheugen:"
 
-#: app/dialogs/about-dialog.c:1179
+#: app/dialogs/about-dialog.c:1170
 #, c-format
 msgid "%s free on partition"
 msgstr "%s vrij op partitie"
 
-#: app/dialogs/about-dialog.c:1189
+#: app/dialogs/about-dialog.c:1180
 msgid "Library Versions:"
 msgstr "Versies bibliotheek:"
 
-#: app/dialogs/about-dialog.c:1263 app/dialogs/about-dialog.c:1321
+#: app/dialogs/about-dialog.c:1254 app/dialogs/about-dialog.c:1312
 msgid "Copy Version Information"
 msgstr "Versie-informatie kopiëren"
 
 # muisaanwijzer/pointer
-#: app/dialogs/about-dialog.c:1318
+#: app/dialogs/about-dialog.c:1309
 msgid "Version Information"
 msgstr "Versie-informatie"
 
-#: app/dialogs/about-dialog.c:1320
+#: app/dialogs/about-dialog.c:1311
 msgid "_Copy"
 msgstr "_Kopiëren"
 
 # muisaanwijzer/pointer
-#: app/dialogs/about-dialog.c:1376
+#: app/dialogs/about-dialog.c:1367
 msgid "Copied Version Information"
 msgstr "Versie-informatie gekopieerd"
 
@@ -15892,8 +15911,8 @@ msgid "Select Destination Profile"
 msgstr "Doelprofiel selecteren"
 
 #: app/dialogs/color-profile-dialog.c:485
-#: app/widgets/gimpwidgets-constructors.c:86
-#: app/widgets/gimpwidgets-constructors.c:97
+#: app/widgets/gimpwidgets-constructors.c:87
+#: app/widgets/gimpwidgets-constructors.c:98
 msgctxt "profile"
 msgid "None"
 msgstr "Geen"
@@ -16004,7 +16023,7 @@ msgstr "Codering conversie"
 #. gamma
 #: app/dialogs/convert-precision-dialog.c:176
 #: app/operations/gimplevelsconfig.c:160 app/operations/gimplevelsconfig.c:161
-#: app/tools/gimplevelstool.c:520
+#: app/tools/gimplevelstool.c:527
 msgid "Gamma"
 msgstr "Gamma"
 
@@ -16165,7 +16184,7 @@ msgstr "Openen van ‘%s’ mislukt."
 #: app/display/gimpcursorview.c:742 app/display/gimpcursorview.c:744
 #: app/display/gimpcursorview.c:746 app/display/gimpcursorview.c:826
 #: app/display/gimpcursorview.c:827 app/display/gimpcursorview.c:828
-#: app/display/gimpcursorview.c:829 app/widgets/gimphistogrameditor.c:820
+#: app/display/gimpcursorview.c:829 app/widgets/gimphistogrameditor.c:877
 msgid "n/a"
 msgstr "niet beschikbaar"
 
@@ -16527,7 +16546,7 @@ msgid "_Associated path:"
 msgstr "_Verbonden pad:"
 
 # opvullen
-#: app/dialogs/layer-options-dialog.c:477 app/dialogs/resize-dialog.c:515
+#: app/dialogs/layer-options-dialog.c:477 app/dialogs/resize-dialog.c:513
 #: app/widgets/gimptemplateeditor.c:489
 msgid "_Fill with:"
 msgstr "_Vullen met:"
@@ -18594,11 +18613,11 @@ msgstr "Terug_zetten"
 msgid "_Resize"
 msgstr "G_rootte wijzigen"
 
-#: app/dialogs/resize-dialog.c:296
+#: app/dialogs/resize-dialog.c:294
 msgid "Reset the template selection"
 msgstr "De sjabloonselectie opnieuw instellen"
 
-#: app/dialogs/resize-dialog.c:303
+#: app/dialogs/resize-dialog.c:301
 msgid ""
 "Template and image print resolution don't match.\n"
 "Choose how to scale the canvas:"
@@ -18608,46 +18627,46 @@ msgstr "Sjabloon en afdrukresolutie van de afbeelding komen niet overeen.\n"
 #. offset frame
 #. The offset frame
 #. offset frame
-#: app/dialogs/resize-dialog.c:380 app/operations/gimpoperationoffset.c:119
+#: app/dialogs/resize-dialog.c:378 app/operations/gimpoperationoffset.c:119
 #: app/tools/gimpgradientoptions.c:90 app/tools/gimpoffsettool.c:130
 #: app/tools/gimpoffsettool.c:472 app/tools/gimptransform3dtool.c:342
 #: app/widgets/gimpgrideditor.c:216
 msgid "Offset"
 msgstr "Verschuiving"
 
-#: app/dialogs/resize-dialog.c:403 app/tools/gimpoffsettool.c:496
+#: app/dialogs/resize-dialog.c:401 app/tools/gimpoffsettool.c:496
 #: app/tools/gimptransform3dtool.c:270 app/tools/gimptransform3dtool.c:382
 msgid "_X:"
 msgstr "_X:"
 
-#: app/dialogs/resize-dialog.c:404 app/tools/gimpoffsettool.c:498
+#: app/dialogs/resize-dialog.c:402 app/tools/gimpoffsettool.c:498
 #: app/tools/gimptransform3dtool.c:271 app/tools/gimptransform3dtool.c:387
 msgid "_Y:"
 msgstr "_Y:"
 
 #. Button to center the image on canvas just below the preview.
-#: app/dialogs/resize-dialog.c:449
+#: app/dialogs/resize-dialog.c:447
 msgid "C_enter"
 msgstr "C_entreer"
 
-#: app/dialogs/resize-dialog.c:475
+#: app/dialogs/resize-dialog.c:473
 msgid "Resize _layers:"
 msgstr "Grootte _lagen wijzigen:"
 
-#: app/dialogs/resize-dialog.c:525
+#: app/dialogs/resize-dialog.c:523
 msgid "Resize _text layers"
 msgstr "Grootte _tekstlaag wijzigen"
 
-#: app/dialogs/resize-dialog.c:538
+#: app/dialogs/resize-dialog.c:536
 msgid "Resizing text layers will make them uneditable"
 msgstr "Het wijzigen van de grootte van tekstlagen maakt ze onbewerkbaar"
 
-#: app/dialogs/resize-dialog.c:773
+#: app/dialogs/resize-dialog.c:771
 #, c-format
 msgid "Scale template to %.2f ppi"
 msgstr "Sjabloon schalen naar %.2f ppi"
 
-#: app/dialogs/resize-dialog.c:778
+#: app/dialogs/resize-dialog.c:776
 #, c-format
 msgid "Set image to %.2f ppi"
 msgstr "Afbeelding instellen op %.2f ppi"
@@ -19281,8 +19300,8 @@ msgstr "De afbeelding is geëxporteerd naar ‘%s’."
 
 # Drag and drop
 #: app/display/gimpdisplayshell-dnd.c:257
-#: app/display/gimpdisplayshell-dnd.c:787
-#: app/display/gimpdisplayshell-dnd.c:846
+#: app/display/gimpdisplayshell-dnd.c:790
+#: app/display/gimpdisplayshell-dnd.c:849
 msgid "Drop New Layer"
 msgstr "Nieuwe laag neerzetten"
 
@@ -19334,9 +19353,9 @@ msgctxt "undo-type"
 msgid "Drop color to layer"
 msgstr "Kleur naar laag neerzetten"
 
-#: app/display/gimpdisplayshell-dnd.c:820
-#: app/display/gimpdisplayshell-dnd.c:837 app/widgets/gimplayertreeview.c:932
-#: app/widgets/gimptoolbox-dnd.c:296
+#: app/display/gimpdisplayshell-dnd.c:823
+#: app/display/gimpdisplayshell-dnd.c:840 app/widgets/gimplayertreeview.c:932
+#: app/widgets/gimptoolbox-dnd.c:298
 msgid "Dropped Buffer"
 msgstr "Neergezette buffer"
 
@@ -19432,7 +19451,7 @@ msgstr "(ongewijzigd)"
 msgid "(none)"
 msgstr "(geen)"
 
-#: app/display/gimpdisplayshell-tool-events.c:1860
+#: app/display/gimpdisplayshell-tool-events.c:1866
 #, c-format
 msgid "Layer picked: '%s'"
 msgstr "Gekozen laag: ‘%s’"
@@ -20796,8 +20815,8 @@ msgid "Writing curves file failed: "
 msgstr "Wegschrijven curvebestand is mislukt: "
 
 #: app/operations/gimpcurvesconfig.c:805 app/operations/gimpcurvesconfig.c:808
-#: app/tools/gimpcurvestool.c:761 app/tools/gimpcurvestool.c:764
-#: app/tools/gimplevelstool.c:805 app/tools/gimplevelstool.c:808
+#: app/tools/gimpcurvestool.c:766 app/tools/gimpcurvestool.c:769
+#: app/tools/gimplevelstool.c:812 app/tools/gimplevelstool.c:815
 #, c-format
 msgid "Could not read header: "
 msgstr "Kon header niet lezen: "
@@ -20862,17 +20881,17 @@ msgstr "Uitvoer vastzetten"
 msgid "Clamp final output values."
 msgstr "Finale uitvoerwaarden vastzetten."
 
-#: app/operations/gimplevelsconfig.c:884
+#: app/operations/gimplevelsconfig.c:888
 msgid "not a GIMP Levels file"
 msgstr "geen GIMP Niveaus-bestand"
 
-#: app/operations/gimplevelsconfig.c:968 app/operations/gimplevelsconfig.c:1101
-#: app/operations/gimplevelsconfig.c:1104
+#: app/operations/gimplevelsconfig.c:972 app/operations/gimplevelsconfig.c:1105
+#: app/operations/gimplevelsconfig.c:1108
 #, c-format
 msgid "parse error"
 msgstr "verwerkfout"
 
-#: app/operations/gimplevelsconfig.c:1003
+#: app/operations/gimplevelsconfig.c:1007
 msgid "Writing levels file failed: "
 msgstr "Schrijven van Niveaus-bestand is mislukt: "
 
@@ -22820,7 +22839,7 @@ msgstr "Schaduwen"
 
 #: app/propgui/gimppropgui-shadows-highlights.c:78
 msgid "Highlights"
-msgstr "Hoge lichten"
+msgstr "Hooglichten"
 
 #: app/propgui/gimppropgui-shadows-highlights.c:94
 msgid "Common"
@@ -22948,11 +22967,11 @@ msgstr "Sommige lettertypen konden niet worden geladen:%s"
 msgid "Add Text Layer"
 msgstr "Tekstlaag toevoegen"
 
-#: app/text/gimptext-parasite.c:184
+#: app/text/gimptext-parasite.c:185
 msgid "Invalid markup format in text parasite"
 msgstr "Ongeldige opmaak in tekst parasiet"
 
-#: app/text/gimptext-parasite.c:218
+#: app/text/gimptext-parasite.c:219
 msgid "Empty text parasite"
 msgstr "Lege tekstparasiet"
 
@@ -23218,15 +23237,15 @@ msgstr "Helde_rheid/contrast..."
 msgid "Adjust Brightness and Contrast"
 msgstr "Helderheid en contrast aanpassen"
 
-#: app/tools/gimpbrightnesscontrasttool.c:283
+#: app/tools/gimpbrightnesscontrasttool.c:289
 msgid "_Brightness"
 msgstr "_Helderheid"
 
-#: app/tools/gimpbrightnesscontrasttool.c:291
+#: app/tools/gimpbrightnesscontrasttool.c:297
 msgid "_Contrast"
 msgstr "_Contrast"
 
-#: app/tools/gimpbrightnesscontrasttool.c:297
+#: app/tools/gimpbrightnesscontrasttool.c:303
 msgid "Edit these Settings as Levels"
 msgstr "Deze instellingen als niveaus bewerken"
 
@@ -23400,7 +23419,7 @@ msgid "Cannot fill multiple layers. Select only one layer."
 msgstr "Kan meerdere lagen niet vullen. Selecteer slechts een laag."
 
 #: app/tools/gimpbucketfilltool.c:601 app/tools/gimpcagetool.c:231
-#: app/tools/gimpcurvestool.c:217 app/tools/gimpfiltertool.c:312
+#: app/tools/gimpcurvestool.c:215 app/tools/gimpfiltertool.c:312
 #: app/tools/gimpforegroundselecttool.c:297 app/tools/gimplevelstool.c:213
 #: app/tools/gimpoffsettool.c:191 app/tools/gimppainttool.c:300
 #: app/tools/gimpperspectiveclonetool.c:224 app/tools/gimpthresholdtool.c:160
@@ -23672,7 +23691,7 @@ msgstr "Alles buiten de selectie dimmen"
 
 #: app/tools/gimpcropoptions.c:88 app/tools/gimprectangleselectoptions.c:87
 msgid "Highlight opacity"
-msgstr "Helderheid buiten selectie"
+msgstr "Dekking hooglichten"
 
 #: app/tools/gimpcropoptions.c:89 app/tools/gimprectangleselectoptions.c:88
 msgid "How much to dim everything outside selection"
@@ -23754,61 +23773,61 @@ msgstr[1] "Grootte %d lagen wijzigen"
 msgid "_Curves..."
 msgstr "_Curves…"
 
-#: app/tools/gimpcurvestool.c:215 app/tools/gimpfiltertool.c:308
+#: app/tools/gimpcurvestool.c:213 app/tools/gimpfiltertool.c:308
 #: app/tools/gimplevelstool.c:211 app/tools/gimpoffsettool.c:189
 #: app/tools/gimpthresholdtool.c:158
 msgid "Cannot modify multiple drawables. Select only one."
 msgstr "Kan meerdere tekenbare objecten niet aanpassen. Selecteer er slechts een."
 
-#: app/tools/gimpcurvestool.c:408
+#: app/tools/gimpcurvestool.c:406
 msgid "Click to add a control point"
 msgstr "Klik om een controlepunt toe te voegen"
 
-#: app/tools/gimpcurvestool.c:413
+#: app/tools/gimpcurvestool.c:411
 msgid "Click to add control points to all channels"
 msgstr "Klik om controlepunten toe te voegen aan alle kanalen"
 
-#: app/tools/gimpcurvestool.c:418
+#: app/tools/gimpcurvestool.c:416
 msgid "Click to locate on curve"
 msgstr "Klik om punt op curve te lokaliseren"
 
-#: app/tools/gimpcurvestool.c:420
+#: app/tools/gimpcurvestool.c:418
 #, c-format
 msgid "%s: add control point"
 msgstr "%s: voeg controlepunt toe"
 
-#: app/tools/gimpcurvestool.c:421
+#: app/tools/gimpcurvestool.c:419
 #, c-format
 msgid "%s: add control points to all channels"
 msgstr "%s: voeg controlepunten toe aan alle kanalen"
 
-#: app/tools/gimpcurvestool.c:438
+#: app/tools/gimpcurvestool.c:436
 msgid "Adjust Color Curves"
 msgstr "Kleurcurves aanpassen"
 
-#: app/tools/gimpcurvestool.c:481 app/tools/gimplevelstool.c:369
+#: app/tools/gimpcurvestool.c:484 app/tools/gimplevelstool.c:374
 #: app/tools/gimpthresholdtool.c:247
 msgid "Cha_nnel:"
 msgstr "_Kanaal:"
 
 # opnieuw instellen/herstellen
-#: app/tools/gimpcurvestool.c:510 app/tools/gimplevelstool.c:396
+#: app/tools/gimpcurvestool.c:513 app/tools/gimplevelstool.c:401
 msgid "R_eset Channel"
 msgstr "Kanaal _terugzetten"
 
-#: app/tools/gimpcurvestool.c:617
+#: app/tools/gimpcurvestool.c:622
 msgid "_Input:"
 msgstr "_Invoer:"
 
-#: app/tools/gimpcurvestool.c:631
+#: app/tools/gimpcurvestool.c:636
 msgid "O_utput:"
 msgstr "_Uitvoer:"
 
-#: app/tools/gimpcurvestool.c:645
+#: app/tools/gimpcurvestool.c:650
 msgid "T_ype:"
 msgstr "T_ype:"
 
-#: app/tools/gimpcurvestool.c:664 app/widgets/gimpdeviceinfoeditor.c:341
+#: app/tools/gimpcurvestool.c:669 app/widgets/gimpdeviceinfoeditor.c:341
 msgid "Curve _type:"
 msgstr "Curve_type:"
 
@@ -24114,7 +24133,7 @@ msgid "Color of selection preview mask"
 msgstr "Kleur van masker voor selectievoorbeeld"
 
 #: app/tools/gimpforegroundselectoptions.c:124
-#: app/tools/gimpforegroundselectoptions.c:355
+#: app/tools/gimpforegroundselectoptions.c:353
 msgid "Engine"
 msgstr "Methode"
 
@@ -24149,8 +24168,8 @@ msgstr "Herhalingen"
 msgid "Number of iterations to perform"
 msgstr "Aantal herhalingen"
 
-#: app/tools/gimpforegroundselectoptions.c:332
-#: app/tools/gimppaintselectoptions.c:199
+#: app/tools/gimpforegroundselectoptions.c:330
+#: app/tools/gimppaintselectoptions.c:197
 msgid "Reset stroke width native size"
 msgstr "Penseel terugzetten op standaardgrootte"
 
@@ -24659,41 +24678,41 @@ msgid "Pick white point for the selected channel"
 msgstr "Kies witpunt voor het geselecteerde kanaal"
 
 #. Input levels frame
-#: app/tools/gimplevelstool.c:428
+#: app/tools/gimplevelstool.c:435
 msgid "Input Levels"
 msgstr "Invoerniveaus"
 
-#: app/tools/gimplevelstool.c:513
+#: app/tools/gimplevelstool.c:520
 msgid "Clamp _input"
 msgstr "_Invoer vastzetten"
 
 #. Output levels frame
-#: app/tools/gimplevelstool.c:552
+#: app/tools/gimplevelstool.c:559
 msgid "Output Levels"
 msgstr "Uitvoerniveaus"
 
-#: app/tools/gimplevelstool.c:601
+#: app/tools/gimplevelstool.c:608
 msgid "Clamp outpu_t"
 msgstr "Ui_tvoer vastzetten"
 
 #. all channels frame
-#: app/tools/gimplevelstool.c:615
+#: app/tools/gimplevelstool.c:622
 msgid "All Channels"
 msgstr "Alle kanalen"
 
-#: app/tools/gimplevelstool.c:627
+#: app/tools/gimplevelstool.c:634
 msgid "_Auto Input Levels"
 msgstr "_Automatische niveaus"
 
-#: app/tools/gimplevelstool.c:630
+#: app/tools/gimplevelstool.c:637
 msgid "Adjust levels for all channels automatically"
 msgstr "Niveaus automatisch aanpassen"
 
-#: app/tools/gimplevelstool.c:657
+#: app/tools/gimplevelstool.c:664
 msgid "Edit these Settings as Curves"
 msgstr "Deze instellingen als curves bewerken"
 
-#: app/tools/gimplevelstool.c:1049 app/tools/gimpthresholdtool.c:429
+#: app/tools/gimplevelstool.c:1056 app/tools/gimpthresholdtool.c:429
 msgid "Calculating histogram..."
 msgstr "Histogram berekenen..."
 
@@ -24904,7 +24923,7 @@ msgstr "Raster tonen"
 #: app/tools/gimptransformgridoptions.c:574
 #: app/tools/gimptransformgridoptions.c:585
 msgid "Scale"
-msgstr "Schalen"
+msgstr "Schaal"
 
 #: app/tools/gimpnpointdeformationoptions.c:228
 msgid "Rigid (Rubber)"
@@ -25035,7 +25054,7 @@ msgstr "Uitvloeiingsopties"
 msgid "Color Options"
 msgstr "Kleuropties"
 
-#: app/tools/gimppaintoptions-gui.c:615
+#: app/tools/gimppaintoptions-gui.c:613
 msgid "Link to brush default"
 msgstr "Koppelen aan standaard penseel"
 
@@ -25824,7 +25843,7 @@ msgstr "Geen laag."
 msgid "Exactly one path must be selected."
 msgstr "U moet precies één pad selecteren."
 
-#: app/tools/gimptexttool-editor.c:1560
+#: app/tools/gimptexttool-editor.c:1563
 msgid "GIMP Text Editor"
 msgstr "GIMP-tekstbewerker"
 
@@ -28207,35 +28226,35 @@ msgstr "U kunt het extra hulppakket installeren of aangeven dat u de online-vers
 msgid "Read _Online"
 msgstr "_Online lezen"
 
-#: app/widgets/gimphistogrameditor.c:148
+#: app/widgets/gimphistogrameditor.c:154
 msgid "Mean: "
 msgstr "Gemiddelde: "
 
-#: app/widgets/gimphistogrameditor.c:149
+#: app/widgets/gimphistogrameditor.c:155
 msgid "Std dev: "
 msgstr "Standaardafwijking: "
 
-#: app/widgets/gimphistogrameditor.c:150
+#: app/widgets/gimphistogrameditor.c:156
 msgid "Median: "
 msgstr "Mediaan: "
 
-#: app/widgets/gimphistogrameditor.c:151
+#: app/widgets/gimphistogrameditor.c:157
 msgid "Pixels: "
 msgstr "Beeldpunten: "
 
-#: app/widgets/gimphistogrameditor.c:152
+#: app/widgets/gimphistogrameditor.c:158
 msgid "Count: "
 msgstr "Aantal: "
 
-#: app/widgets/gimphistogrameditor.c:153
+#: app/widgets/gimphistogrameditor.c:159
 msgid "Percentile: "
 msgstr "Percentiel: "
 
-#: app/widgets/gimphistogrameditor.c:179
+#: app/widgets/gimphistogrameditor.c:185
 msgid "Histogram channel"
 msgstr "Histogramkanaal"
 
-#: app/widgets/gimphistogrameditor.c:242
+#: app/widgets/gimphistogrameditor.c:252
 msgid "Compute unique colors:"
 msgstr "Unieke kleuren berekenen:"
 
@@ -28881,7 +28900,7 @@ msgstr "Geselecteerd lettertype gebr_uiken"
 msgid "Drag to move the text style editor"
 msgstr "Slepen om de bewerker voor de tekstopmaak te verplaatsen"
 
-#: app/widgets/gimptextstyleeditor.c:279 app/widgets/gimptextstyleeditor.c:1485
+#: app/widgets/gimptextstyleeditor.c:279 app/widgets/gimptextstyleeditor.c:1484
 msgid "Change font of selected text"
 msgstr "Lettertype van geselecteerde tekst wijzigen"
 
@@ -28893,47 +28912,47 @@ msgstr "De grootte van de geselecteerde tekst wijzigen"
 msgid "Change color of selected text"
 msgstr "Kleur van de geselecteerde tekst wijzigen"
 
-#: app/widgets/gimptextstyleeditor.c:321
+#: app/widgets/gimptextstyleeditor.c:320
 msgid "Restore On-Canvas Editor Position"
 msgstr "Positie voor op canvas bewerken herstellen"
 
-#: app/widgets/gimptextstyleeditor.c:343
+#: app/widgets/gimptextstyleeditor.c:342
 msgid "Clear style of selected text"
 msgstr "Stijl van geselecteerde tekst wissen"
 
-#: app/widgets/gimptextstyleeditor.c:363
+#: app/widgets/gimptextstyleeditor.c:362
 msgid "Change kerning of selected text"
 msgstr "Kerning van geselecteerde tekst wijzigen"
 
-#: app/widgets/gimptextstyleeditor.c:379
+#: app/widgets/gimptextstyleeditor.c:378
 msgid "Change baseline of selected text"
 msgstr "Basislijn van geselecteerde tekst wijzigen"
 
-#: app/widgets/gimptextstyleeditor.c:420
+#: app/widgets/gimptextstyleeditor.c:419
 msgid "Bold"
 msgstr "Vet"
 
-#: app/widgets/gimptextstyleeditor.c:423
+#: app/widgets/gimptextstyleeditor.c:422
 msgid "Italic"
 msgstr "Cursief"
 
-#: app/widgets/gimptextstyleeditor.c:426
+#: app/widgets/gimptextstyleeditor.c:425
 msgid "Underline"
 msgstr "Onderstreept"
 
-#: app/widgets/gimptextstyleeditor.c:429
+#: app/widgets/gimptextstyleeditor.c:428
 msgid "Strikethrough"
 msgstr "Doorhalen"
 
-#: app/widgets/gimptextstyleeditor.c:473
+#: app/widgets/gimptextstyleeditor.c:472
 msgid "Left-to-Right"
 msgstr "Links-naar-rechts"
 
-#: app/widgets/gimptextstyleeditor.c:485
+#: app/widgets/gimptextstyleeditor.c:484
 msgid "Right-to-Left"
 msgstr "Rechts-naar-links"
 
-#: app/widgets/gimptextstyleeditor.c:1477
+#: app/widgets/gimptextstyleeditor.c:1476
 #, c-format
 msgid "Font \"%s\" unavailable on this system"
 msgstr "Lettertype ‘%s’ niet beschikbaar"
