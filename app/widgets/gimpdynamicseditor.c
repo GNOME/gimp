@@ -101,6 +101,7 @@ static void
 gimp_dynamics_editor_init (GimpDynamicsEditor *editor)
 {
   GimpDataEditor *data_editor = GIMP_DATA_EDITOR (editor);
+  GtkWidget      *scrolled_window;
 
   editor->dynamics_model = g_object_new (GIMP_TYPE_DYNAMICS, NULL);
 
@@ -114,10 +115,17 @@ gimp_dynamics_editor_init (GimpDynamicsEditor *editor)
                       FALSE, FALSE, 0);
   gtk_widget_set_visible (editor->view_selector, TRUE);
 
+  scrolled_window = gtk_scrolled_window_new (NULL, NULL);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (scrolled_window),
+                                  GTK_POLICY_NEVER,
+                                  GTK_POLICY_AUTOMATIC);
+  gtk_box_pack_start (GTK_BOX (editor), scrolled_window, TRUE, TRUE, 0);
+  gtk_widget_set_visible (scrolled_window, TRUE);
+
   editor->notebook = gtk_notebook_new ();
   gtk_notebook_set_show_border (GTK_NOTEBOOK (editor->notebook), FALSE);
   gtk_notebook_set_show_tabs (GTK_NOTEBOOK (editor->notebook), FALSE);
-  gtk_box_pack_start (GTK_BOX (editor), editor->notebook, TRUE, TRUE, 0);
+  gtk_container_add (GTK_CONTAINER (scrolled_window), editor->notebook);
   gtk_widget_set_visible (editor->notebook, TRUE);
 }
 
