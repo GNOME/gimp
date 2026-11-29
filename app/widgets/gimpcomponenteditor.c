@@ -113,13 +113,19 @@ gimp_component_editor_class_init (GimpComponentEditorClass *klass)
 static void
 gimp_component_editor_init (GimpComponentEditor *editor)
 {
-  GtkWidget    *frame;
+  GtkWidget    *scrolled_window;
   GtkListStore *list;
 
-  frame = gtk_frame_new (NULL);
-  gtk_frame_set_shadow_type (GTK_FRAME (frame), GTK_SHADOW_IN);
-  gtk_box_pack_start (GTK_BOX (editor), frame, FALSE, FALSE, 0);
-  gtk_widget_set_visible (frame, TRUE);
+  scrolled_window = gtk_scrolled_window_new (NULL, NULL);
+  gtk_scrolled_window_set_shadow_type (GTK_SCROLLED_WINDOW (scrolled_window),
+                                       GTK_SHADOW_IN);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (scrolled_window),
+                                  GTK_POLICY_NEVER,
+                                  GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_propagate_natural_height (GTK_SCROLLED_WINDOW (scrolled_window),
+                                                    TRUE);
+  gtk_box_pack_start (GTK_BOX (editor), scrolled_window, TRUE, TRUE, 0);
+  gtk_widget_set_visible (scrolled_window, TRUE);
 
   list = gtk_list_store_new (N_COLUMNS,
                              G_TYPE_INT,
@@ -161,7 +167,7 @@ gimp_component_editor_init (GimpComponentEditor *editor)
                                                "text", COLUMN_NAME,
                                                NULL);
 
-  gtk_container_add (GTK_CONTAINER (frame), GTK_WIDGET (editor->view));
+  gtk_container_add (GTK_CONTAINER (scrolled_window), GTK_WIDGET (editor->view));
   gtk_widget_set_visible (GTK_WIDGET (editor->view), TRUE);
 
   g_signal_connect (editor->view, "button-press-event",
