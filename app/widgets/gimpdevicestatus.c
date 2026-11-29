@@ -151,12 +151,21 @@ gimp_device_status_class_init (GimpDeviceStatusClass *klass)
 static void
 gimp_device_status_init (GimpDeviceStatus *status)
 {
+  GtkWidget *scrolled_window;
+
   status->gimp           = NULL;
   status->current_device = NULL;
 
+  scrolled_window = gtk_scrolled_window_new (NULL, NULL);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (scrolled_window),
+                                  GTK_POLICY_NEVER,
+                                  GTK_POLICY_AUTOMATIC);
+  gtk_box_pack_start (GTK_BOX (status), scrolled_window, TRUE, TRUE, 0);
+  gtk_widget_set_visible (scrolled_window, TRUE);
+
   status->vbox = gtk_box_new (GTK_ORIENTATION_VERTICAL, 0);
   gtk_container_set_border_width (GTK_CONTAINER (status->vbox), 2);
-  gtk_box_pack_start (GTK_BOX (status), status->vbox, TRUE, TRUE, 0);
+  gtk_container_add (GTK_CONTAINER (scrolled_window), status->vbox);
   gtk_widget_set_visible (status->vbox, TRUE);
 
   status->save_button =
