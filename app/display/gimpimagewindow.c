@@ -147,6 +147,9 @@ struct _GimpImageWindowPrivate
   GtkWidget         *notebook;
   GtkWidget         *right_docks;
 
+  gint               left_docks_width;
+  gint               right_docks_width;
+
   GHashTable        *pad_controllers;
 
   GdkWindowState     window_state;
@@ -1324,8 +1327,9 @@ gimp_image_window_set_right_docks_width (GtkPaned      *paned,
 
   g_return_if_fail (GTK_IS_PANED (paned));
 
+  /* clamp position to avoid negative values before full window allocation */
   if (width > 0)
-    gtk_paned_set_position (paned, allocation->width - width);
+    gtk_paned_set_position (paned, MAX (0, allocation->width - width));
   else
     gtk_paned_set_position (paned, - width);
 
@@ -1575,6 +1579,22 @@ gimp_image_window_get_right_docks (GimpImageWindow  *window)
   private = GIMP_IMAGE_WINDOW_GET_PRIVATE (window);
 
   return GIMP_DOCK_COLUMNS (private->right_docks);
+}
+
+void
+gimp_image_window_set_docks_width (GimpImageWindow *window,
+                                   gint             left_width,
+                                   gint             right_width)
+{
+  GimpImageWindowPrivate *private;
+
+  g_return_if_fail (GIMP_IS_IMAGE_WINDOW (window));
+
+  private = GIMP_IMAGE_WINDOW_GET_PRIVATE (window);
+
+  /* store dock widths to apply when entering single-window mode */
+  private->left_docks_width  = left_width;
+  private->right_docks_width = right_width;
 }
 
 void
@@ -2660,6 +2680,38 @@ gimp_image_window_session_apply (GimpImageWindow *window,
 
   gtk_window_unmaximize (GTK_WINDOW (window));
   gtk_window_resize (GTK_WINDOW (window), width, height);
+
+  /* override stale SWM session widths with dock widths from MWM. See: #444 */
+  if (strcmp (entry_id, GIMP_SINGLE_IMAGE_WINDOW_ENTRY_ID) == 0)
+    {
+      if (private->left_docks_width > 0)
+        {
+          gtk_paned_set_position (GTK_PANED (private->left_hpane),
+                                  private->left_docks_width);
+          private->left_docks_width = 0;
+        }
+
+      if (private->right_docks_width > 0)
+        {
+          GdkWindow *handle       = gtk_paned_get_handle_window (GTK_PANED (private->right_hpane));
+          gint       handle_width = handle ? gdk_window_get_width (handle) : 0;
+
+          g_signal_handlers_disconnect_matched (private->right_hpane,
+                                                G_SIGNAL_MATCH_FUNC,
+                                                0, 0, NULL,
+                                                gimp_image_window_set_right_docks_width,
+                                                NULL);
+          g_signal_connect_data (private->right_hpane, "size-allocate",
+                                 G_CALLBACK (gimp_image_window_set_right_docks_width),
+                                 GINT_TO_POINTER (private->right_docks_width +
+                                                  handle_width),
+                                 NULL, G_CONNECT_AFTER);
+          /* ensure size-allocate fires even if left_hpane and window size didn't change */
+          gtk_widget_queue_resize (private->right_hpane);
+
+          private->right_docks_width = 0;
+        }
+    }
 }
 
 static void
