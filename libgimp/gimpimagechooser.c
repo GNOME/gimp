@@ -20,6 +20,10 @@
 
 #include "config.h"
 
+#ifdef PLATFORM_OSX
+#import <AppKit/AppKit.h>
+#endif
+
 #include <gegl.h>
 #include <gtk/gtk.h>
 
@@ -447,6 +451,10 @@ gimp_image_select_remove_after_run (const gchar *procedure_name)
 static void
 gimp_image_chooser_clicked (GimpImageChooser *chooser)
 {
+#ifdef PLATFORM_OSX
+  NSRunningApplication *gimp_app;
+#endif
+
   if (chooser->callback)
     {
       /* Popup already created.  Calling setter raises the popup. */
@@ -497,6 +505,28 @@ gimp_image_chooser_clicked (GimpImageChooser *chooser)
         }
       gimp_images_set_popup (chooser->callback, chooser->image);
     }
+
+#ifdef PLATFORM_OSX
+  /* activate the parent GIMP process so the image dialog appears on top */
+  gimp_app = [NSRunningApplication runningApplicationWithProcessIdentifier:getppid()];
+  if (gimp_app)
+    {
+#if __MAC_OS_X_VERSION_MAX_ALLOWED >= 140000
+      if (@available(macOS 14.0, *))
+        {
+          [[NSApplication sharedApplication] yieldActivationToApplication:gimp_app];
+          [gimp_app activateFromApplication:[NSRunningApplication currentApplication] options:0];
+        }
+      else
+#endif
+        {
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
+          [gimp_app activateWithOptions:NSApplicationActivateIgnoringOtherApps];
+#pragma clang diagnostic pop
+        }
+    }
+#endif
 }
 
 static void
