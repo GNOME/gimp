@@ -27,6 +27,7 @@
 
 #include "libgimpbase/gimpbase.h"
 #include "libgimpwidgets/gimpwidgets.h"
+#include "libgimpwidgets/gimpwidgets-private.h"
 
 #include "gui-types.h"
 
@@ -405,6 +406,12 @@ gui_message_error_dialog (Gimp                *gimp,
       g_signal_connect (dialog, "response",
                         G_CALLBACK (gtk_widget_destroy),
                         NULL);
+
+#ifdef PLATFORM_OSX
+      /* since `dialog` is not created with gimp_dialog_new, drop minimize manually */
+      gtk_widget_realize (dialog);
+      gimp_widget_drop_title_bar_min (dialog);
+#endif
 
       gtk_widget_set_visible (dialog, TRUE);
 
