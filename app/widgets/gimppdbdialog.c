@@ -143,9 +143,14 @@ static void
 gimp_pdb_dialog_init (GimpPdbDialog *dialog)
 {
   gtk_dialog_add_button (GTK_DIALOG (dialog),
-                         _("_OK"), GTK_RESPONSE_OK);
-  gtk_dialog_add_button (GTK_DIALOG (dialog),
                          _("_Cancel"), GTK_RESPONSE_CANCEL);
+  gtk_dialog_add_button (GTK_DIALOG (dialog),
+                         _("_OK"), GTK_RESPONSE_OK);
+
+  gimp_dialog_set_alternative_button_order (GTK_DIALOG (dialog),
+                                            GTK_RESPONSE_OK,
+                                            GTK_RESPONSE_CANCEL,
+                                            -1);
 }
 
 static void
