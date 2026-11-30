@@ -1,6 +1,6 @@
-From 6fa00045b3bf60062c03fbe6d823fd0d12253987 Mon Sep 17 00:00:00 2001
+From c654f42392fb1b19a4e685181056f56151c783da Mon Sep 17 00:00:00 2001
 From: Bruno Lopes <brunvonlope@outlook.com>
-Date: Fri, 12 Jun 2026 11:50:58 -0300
+Date: Mon, 30 Nov 2026 15:52:46 -0300
 Subject: [PATCH] build/macos: Do not require gexiv2-0.14 on homebrew
 
 ---
@@ -15,10 +15,10 @@ Subject: [PATCH] build/macos: Do not require gexiv2-0.14 on homebrew
  8 files changed, 18 insertions(+), 8 deletions(-)
 
 diff --git a/app/core/meson.build b/app/core/meson.build
-index 656d36a9c2..375eafd877 100644
+index 73fb01ef8c..4efd900a28 100644
 --- a/app/core/meson.build
 +++ b/app/core/meson.build
-@@ -274,7 +274,10 @@ libappcore_sources = [
+@@ -277,7 +277,10 @@ libappcore_sources = [
  libappcore = static_library('appcore',
    libappcore_sources,
    include_directories: [ rootInclude, rootAppInclude, ],
@@ -31,7 +31,7 @@ index 656d36a9c2..375eafd877 100644
      cairo,
      gegl,
 diff --git a/app/dialogs/meson.build b/app/dialogs/meson.build
-index 672cd934eb..dc919b8bf0 100644
+index 518efbbcd6..325c0e160d 100644
 --- a/app/dialogs/meson.build
 +++ b/app/dialogs/meson.build
 @@ -74,7 +74,10 @@ libappdialogs_sources += [
@@ -47,7 +47,7 @@ index 672cd934eb..dc919b8bf0 100644
      appstream,
      gegl,
 diff --git a/libgimp/meson.build b/libgimp/meson.build
-index eb82b4e41c..33f176e2e9 100644
+index 011c790216..434aae93eb 100644
 --- a/libgimp/meson.build
 +++ b/libgimp/meson.build
 @@ -399,7 +399,7 @@ libgimp_deps_table = [
@@ -81,10 +81,10 @@ index 2d82a1f79d..669cc4c976 100644
    vs_module_defs: libgimpbase_def,
    install: true,
 diff --git a/meson.build b/meson.build
-index 5559e84126..0e416f802f 100644
+index 2631a7649f..40c989e4a6 100644
 --- a/meson.build
 +++ b/meson.build
-@@ -467,9 +467,8 @@ gegl_minver       = '0.4.66'
+@@ -469,9 +469,8 @@ gegl_minver       = '0.4.66'
  gegl              = dependency('gegl-0.4',           version: '>='+gegl_minver)
  exiv2_minver      = '0.27.4'
  exiv2             = dependency('exiv2',              version: '>='+exiv2_minver)
@@ -96,7 +96,7 @@ index 5559e84126..0e416f802f 100644
  
  gio               = dependency('gio-2.0')
  gio_specific_name = platform_windows ? 'gio-windows-2.0' : 'gio-unix-2.0'
-@@ -1809,7 +1808,6 @@ install_conf.set('GDK_PIXBUF_REQUIRED_VERSION',   gdk_pixbuf_minver)
+@@ -1813,7 +1812,6 @@ install_conf.set('GDK_PIXBUF_REQUIRED_VERSION',   gdk_pixbuf_minver)
  install_conf.set('GEGL_REQUIRED_VERSION',         gegl_minver)
  install_conf.set('EXIV2_REQUIRED_VERSION',        exiv2_minver)
  install_conf.set('GEXIV2_REQUIRED_VERSION',       gexiv2_minver)
@@ -105,10 +105,10 @@ index 5559e84126..0e416f802f 100644
  install_conf.set('GTK_REQUIRED_VERSION',          gtk3_minver)
  install_conf.set('HARFBUZZ_REQUIRED_VERSION',     harfbuzz_minver)
 diff --git a/plug-ins/common/meson.build b/plug-ins/common/meson.build
-index 7da18b276d..ef3db6d880 100644
+index e29f3d0829..742d2e5cd4 100644
 --- a/plug-ins/common/meson.build
 +++ b/plug-ins/common/meson.build
-@@ -93,6 +93,7 @@ endif
+@@ -98,6 +98,7 @@ endif
  if have_heif
    common_plugins_list += { 'name': 'file-heif',
      'deps': [ libheif, lcms, ],
@@ -116,7 +116,7 @@ index 7da18b276d..ef3db6d880 100644
    }
  endif
  
-@@ -106,6 +107,7 @@ if libjxl.found() and libjxl_threads.found()
+@@ -111,6 +112,7 @@ if libjxl.found() and libjxl_threads.found()
    common_plugins_list += {
      'name': 'file-jpegxl',
      'deps': [ libjxl, libjxl_threads, ],
@@ -125,30 +125,30 @@ index 7da18b276d..ef3db6d880 100644
  endif
  
 diff --git a/plug-ins/file-tiff/meson.build b/plug-ins/file-tiff/meson.build
-index 72fb118d25..aadb4a8790 100644
+index 7e8ce39415..79615c0234 100644
 --- a/plug-ins/file-tiff/meson.build
 +++ b/plug-ins/file-tiff/meson.build
-@@ -28,6 +28,7 @@ plugin_exe = executable(plugin_name,
-                           gexiv2,
-                           libtiff,
+@@ -37,6 +37,7 @@ plugin_exe = executable(plugin_name,
                          ],
+                         link_args: plugin_link_args,
+                         link_depends: plugin_link_depends,
 +                        c_args: [ '-Wno-deprecated-declarations', ],
                          win_subsystem: 'windows',
                          install: true,
                          install_dir: gimpplugindir / 'plug-ins' / plugin_name)
 diff --git a/plug-ins/metadata/meson.build b/plug-ins/metadata/meson.build
-index 4691ef4852..6987d367cd 100644
+index 7ff6fd05c3..2ef9b9cbfe 100644
 --- a/plug-ins/metadata/meson.build
 +++ b/plug-ins/metadata/meson.build
-@@ -33,6 +33,7 @@ plugin_exe = executable(plugin_name,
-                           libgimpui_dep,
-                           gexiv2,
+@@ -43,6 +43,7 @@ plugin_exe = executable(plugin_name,
                          ],
+                         link_args: plugin_link_args,
+                         link_depends: plugin_link_depends,
 +                        c_args: [ '-Wno-deprecated-declarations', ],
                          win_subsystem: 'windows',
                          install: true,
                          install_dir: gimpplugindir / 'plug-ins' / plugin_name)
-@@ -80,6 +81,7 @@ plugin_exe = executable(plugin_name,
+@@ -98,6 +99,7 @@ plugin_exe = executable(plugin_name,
                          dependencies: [
                            gtk3, gegl, gexiv2,
                          ],
@@ -157,5 +157,5 @@ index 4691ef4852..6987d367cd 100644
                            libgimp,
                            libgimpbase,
 -- 
-2.50.1 (Apple Git-155)
+2.54.0 (Apple Git-157)
 
