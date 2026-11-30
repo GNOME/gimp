@@ -32,8 +32,8 @@
 msgid ""
 msgstr "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-28 22:06+0000\n"
-"PO-Revision-Date: 2026-11-29 09:56+0100\n"
+"POT-Creation-Date: 2026-11-29 21:42+0000\n"
+"PO-Revision-Date: 2026-11-30 13:27+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -13864,7 +13864,7 @@ msgstr "Verzachten van omtrekranden inschakelen"
 #: app/core/gimpfilloptions.c:168 app/paint/gimpmybrushoptions.c:108
 #: app/tools/gimpbucketfilloptions.c:200 app/tools/gimpcoloroptions.c:86
 #: app/tools/gimprectangleselectoptions.c:101
-#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:160
+#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:172
 msgid "Radius"
 msgstr "Straal"
 
@@ -21224,11 +21224,11 @@ msgstr "Grootte inktvlek"
 #. angle frame
 #: app/paint/gimpinkoptions.c:81 app/paint/gimpinkoptions.c:120
 #: app/paint/gimppaintoptions.c:227 app/tools/gimptransform3dtool.c:321
-#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:200
+#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:212
 msgid "Angle"
 msgstr "Hoek"
 
-#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:164
+#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:172
 #: app/widgets/gimpdynamicsoutputeditor.c:73
 msgid "Tilt"
 msgstr "Helling"
@@ -21241,7 +21241,7 @@ msgstr "Helling"
 msgid "Shape"
 msgstr "Vorm"
 
-#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:190
+#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:202
 msgid "Aspect ratio"
 msgstr "Verhouding"
 
@@ -21274,7 +21274,7 @@ msgid "Base Opacity"
 msgstr "Basisondoorzichtigheid"
 
 #: app/paint/gimpmybrushoptions.c:122 app/paint/gimppaintoptions.c:241
-#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:180
+#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:192
 msgid "Hardness"
 msgstr "Hardheid"
 
@@ -21329,7 +21329,7 @@ msgid "Aspect Ratio"
 msgstr "Verhouding"
 
 #: app/paint/gimppaintoptions.c:234 app/tools/gimpwarpoptions.c:113
-#: app/widgets/gimpbrusheditor.c:210 app/widgets/gimpbrushfactoryview.c:102
+#: app/widgets/gimpbrusheditor.c:222 app/widgets/gimpbrushfactoryview.c:102
 #: app/widgets/gimpgrideditor.c:181
 msgid "Spacing"
 msgstr "Tussenruimte"
@@ -24725,7 +24725,7 @@ msgid "Resize image window to accommodate new zoom level"
 msgstr "Grootte afbeeldingsvenster aanpassen aan nieuw zoomniveau"
 
 #: app/tools/gimpmagnifyoptions.c:92 app/tools/gimpshapeoptions.c:689
-#: app/tools/gimptransformoptions.c:97 app/widgets/gimpdynamicseditor.c:163
+#: app/tools/gimptransformoptions.c:97 app/widgets/gimpdynamicseditor.c:171
 #: app/widgets/gimpdynamicsoutputeditor.c:72
 msgid "Direction"
 msgstr "Richting"
@@ -26620,16 +26620,16 @@ msgstr "Alt+%d wordt gebruikt om te schakelen naar beeldscherm %d en kan niet aa
 msgid "Changing shortcut failed."
 msgstr "Wijzigen sneltoets is mislukt."
 
-#: app/widgets/gimpbrusheditor.c:142
+#: app/widgets/gimpbrusheditor.c:154
 msgid "Shape:"
 msgstr "Vorm:"
 
 # spaken
-#: app/widgets/gimpbrusheditor.c:170
+#: app/widgets/gimpbrusheditor.c:182
 msgid "Spikes"
 msgstr "Punten"
 
-#: app/widgets/gimpbrusheditor.c:215 app/widgets/gimpbrushfactoryview.c:106
+#: app/widgets/gimpbrusheditor.c:227 app/widgets/gimpbrushfactoryview.c:106
 msgid "Percentage of width of brush"
 msgstr "Percentage van breedte van penseel"
 
@@ -27739,7 +27739,7 @@ msgid ""
 msgstr "U staat op het punt om de voor dit apparaat opgeslagen instellingen te wissen.\n"
 "De volgende keer als dit apparaat wordt aangekoppeld, zullen de standaard instellingen worden gebruikt."
 
-#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:161
+#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:169
 #: app/widgets/gimpdynamicsoutputeditor.c:70
 msgid "Pressure"
 msgstr "Druk"
@@ -27759,7 +27759,7 @@ msgstr "Helling Y"
 #. * TODO: this should be actually tested with a device having such
 #. * feature.
 #.
-#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:165
+#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:173
 #: app/widgets/gimpdynamicsoutputeditor.c:74
 msgid "Wheel"
 msgstr "Wiel"
@@ -27768,7 +27768,7 @@ msgstr "Wiel"
 msgid "Distance"
 msgstr "Afstand"
 
-#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:166
+#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:174
 #: app/widgets/gimpdynamicsoutputeditor.c:75
 msgid "Rotation"
 msgstr "Draaiing"
@@ -27859,26 +27859,26 @@ msgstr "Reep %d"
 msgid "Select Pad Event Action"
 msgstr "Touchpadacties selecteren"
 
-#: app/widgets/gimpdevicestatus.c:164
+#: app/widgets/gimpdevicestatus.c:173
 msgid "Save device status"
 msgstr "Apparaatstatus opslaan"
 
-#: app/widgets/gimpdevicestatus.c:632
+#: app/widgets/gimpdevicestatus.c:641
 #, c-format
 msgid "Foreground: %d, %d, %d (in color space of \"%s\")"
 msgstr "Voorgrond: %d, %d, %d (in kleurruimte van ‘%s’)"
 
-#: app/widgets/gimpdevicestatus.c:636
+#: app/widgets/gimpdevicestatus.c:645
 #, c-format
 msgid "Foreground: %d, %d, %d (in sRGB)"
 msgstr "Voorgrond: %d, %d, %d (in sRGB)"
 
-#: app/widgets/gimpdevicestatus.c:643
+#: app/widgets/gimpdevicestatus.c:652
 #, c-format
 msgid "Background: %d, %d, %d (in color space of \"%s\")"
 msgstr "Achtergrond: %d, %d, %d (in kleurruimte van ‘%s’)"
 
-#: app/widgets/gimpdevicestatus.c:647
+#: app/widgets/gimpdevicestatus.c:656
 #, c-format
 msgid "Background: %d, %d, %d (in sRGB)"
 msgstr "Achtergrond: %d, %d, %d (in sRGB)"
@@ -27992,26 +27992,26 @@ msgstr "Uitgeschakeld, omdat filters niet kunnen worden samengevoegd op groepsla
 msgid "Cannot reorder a filter that is being edited."
 msgstr "Kan een filter dat bewerkt wordt niet herschikken."
 
-#: app/widgets/gimpdynamicseditor.c:162
+#: app/widgets/gimpdynamicseditor.c:170
 #: app/widgets/gimpdynamicsoutputeditor.c:71
 msgid "Velocity"
 msgstr "Snelheid"
 
-#: app/widgets/gimpdynamicseditor.c:167
+#: app/widgets/gimpdynamicseditor.c:175
 #: app/widgets/gimpdynamicsoutputeditor.c:76
 msgid "Random"
 msgstr "Willekeurig"
 
-#: app/widgets/gimpdynamicseditor.c:168
+#: app/widgets/gimpdynamicseditor.c:176
 #: app/widgets/gimpdynamicsoutputeditor.c:77
 msgid "Fade"
 msgstr "Uitvloeien"
 
-#: app/widgets/gimpdynamicseditor.c:181
+#: app/widgets/gimpdynamicseditor.c:189
 msgid "Mapping matrix"
 msgstr "Toewijzingsmatrix"
 
-#: app/widgets/gimpdynamicseditor.c:314 app/widgets/gimptoolpreseteditor.c:152
+#: app/widgets/gimpdynamicseditor.c:322 app/widgets/gimptoolpreseteditor.c:165
 msgid "Icon:"
 msgstr "Pictogram:"
 
@@ -29082,7 +29082,7 @@ msgstr "Gereedschapsvoorinstelling herstellen..."
 msgid "Delete Tool Preset..."
 msgstr "Gereedschapsvoorinstelling verwijderen…"
 
-#: app/widgets/gimptoolpreseteditor.c:322
+#: app/widgets/gimptoolpreseteditor.c:335
 #, c-format
 msgid "%s Preset"
 msgstr "Opties %s"
@@ -29881,7 +29881,7 @@ msgstr "Ontwikkeling"
 #: menus/image-menu.ui.in.in:856
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
-msgstr "Plug-in _Voorbeelden"
+msgstr "Plug-in _voorbeelden"
 
 #: menus/image-menu.ui.in.in:859
 msgctxt "filters-action"
