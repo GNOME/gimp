@@ -192,8 +192,10 @@ static void
 gimp_ui_configurer_move_docks_to_columns (GimpUIConfigurer *ui_configurer,
                                           GimpImageWindow  *uber_image_window)
 {
-  GList *dialogs     = NULL;
-  GList *dialog_iter = NULL;
+  GList *dialogs           = NULL;
+  GList *dialog_iter       = NULL;
+  gint   left_docks_width  = 0;
+  gint   right_docks_width = 0;
 
   dialogs =
     g_list_copy (gimp_dialog_factory_get_open_dialogs (gimp_dialog_factory_get_singleton ()));
@@ -205,6 +207,7 @@ gimp_ui_configurer_move_docks_to_columns (GimpUIConfigurer *ui_configurer,
       GimpDockColumns   *dock_columns;
       GList             *docks;
       GList             *dock_iter;
+      gboolean           left;
 
       if (!GIMP_IS_DOCK_WINDOW (dialog_iter->data))
         continue;
@@ -216,8 +219,10 @@ gimp_ui_configurer_move_docks_to_columns (GimpUIConfigurer *ui_configurer,
        * right side, move the docks to the right side of the image
        * window.
        */
-      if (gimp_ui_configurer_get_relative_window_pos (GTK_WINDOW (uber_image_window),
-                                                      GTK_WINDOW (dock_window)) == GIMP_ALIGN_LEFT)
+      left = (gimp_ui_configurer_get_relative_window_pos (GTK_WINDOW (uber_image_window),
+                                                          GTK_WINDOW (dock_window)) == GIMP_ALIGN_LEFT);
+
+      if (left)
         dock_columns = gimp_image_window_get_left_docks (uber_image_window);
       else
         dock_columns = gimp_image_window_get_right_docks (uber_image_window);
@@ -228,6 +233,20 @@ gimp_ui_configurer_move_docks_to_columns (GimpUIConfigurer *ui_configurer,
                                  (gpointer) &dock_window);
 
       docks = gimp_dock_container_get_docks (dock_container);
+
+      /* accumulate dock window widths before removing them to preserve size in SWM. See: #444 */
+      if (docks)
+        {
+          gint width = 0;
+
+          gtk_window_get_size (GTK_WINDOW (dock_window), &width, NULL);
+
+          if (left)
+            left_docks_width += width;
+          else
+            right_docks_width += width;
+        }
+
       for (dock_iter = docks; dock_iter; dock_iter = dock_iter->next)
         {
           GimpDock *dock = GIMP_DOCK (dock_iter->data);
@@ -266,6 +285,10 @@ gimp_ui_configurer_move_docks_to_columns (GimpUIConfigurer *ui_configurer,
           g_list_free (docks);
         }
     }
+
+  gimp_image_window_set_docks_width (uber_image_window,
+                                     left_docks_width,
+                                     right_docks_width);
 
   g_list_free (dialogs);
 }
@@ -415,10 +438,12 @@ gimp_ui_configurer_move_docks_to_window (GimpUIConfigurer  *ui_configurer,
   gtk_window_set_gravity (GTK_WINDOW (dock_window), gravity);
   gtk_window_move (GTK_WINDOW (dock_window), x, y);
 
-  /* Try to keep the same size */
-  gtk_window_set_default_size (GTK_WINDOW (dock_window),
-                               original_size.width,
-                               original_size.height);
+  /* Try to keep the same size. Use resize instead of set_default_size so
+     session-restored docks keep SWM size. See: #444 */
+  if (original_size.width > 1 && original_size.height > 1)
+    gtk_window_resize (GTK_WINDOW (dock_window),
+                       original_size.width,
+                       original_size.height);
 
   /* Don't forget to show the window */
   gtk_widget_set_visible (dock_window, TRUE);
