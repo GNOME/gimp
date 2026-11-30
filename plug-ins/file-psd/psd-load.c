@@ -3437,15 +3437,17 @@ add_merged_image (GimpImage     *image,
    * so we need to reset the index to grab it again */
   if (img_a->color_mode == PSD_MULTICHANNEL)
     {
-      base_channels  = 0;
-      extra_channels = img_a->alpha_id_count;
+      base_channels = 0;
+
+      extra_channels = MIN (img_a->alpha_id_count, total_channels);
+      extra_channels = MIN (extra_channels, MAX_CHANNELS);
     }
 
   /* ----- Draw extra alpha channels ----- */
   if (extra_channels && image)         /* Extra alpha channels */
     {
       IFDBG(2) g_debug ("Add extra channels");
-      pixels = g_malloc(0);
+      pixels = g_malloc (0);
 
       /* Get channel resource data */
       if (img_a->transparency)
@@ -3457,8 +3459,10 @@ add_merged_image (GimpImage     *image,
       IFDBG(2) g_debug ("Number of channels: %d", extra_channels);
       for (gint i = 0; i < extra_channels; ++i)
         {
+          gsize alloc;
+
           /* Alpha channel name */
-          alpha_name = NULL;
+          alpha_name    = NULL;
           alpha_visible = FALSE;
           /* Quick mask channel*/
           if (img_a->quick_mask_id)
@@ -3499,8 +3503,18 @@ add_merged_image (GimpImage     *image,
             }
 
           cidx = base_channels + i;
-          pixels = g_realloc (pixels, (gsize) chn_a[cidx].columns * chn_a[cidx].rows * bps);
-          memcpy (pixels, chn_a[cidx].data, (gsize) chn_a[cidx].columns * chn_a[cidx].rows * bps);
+          if (cidx >= MAX_CHANNELS                               ||
+              ! g_size_checked_mul (&alloc, chn_a[cidx].columns,
+                                    chn_a[cidx].rows)            ||
+              ! g_size_checked_mul (&alloc, alloc, bps)          ||
+              ! (pixels = g_try_realloc (pixels, alloc)))
+            {
+              if (cidx < MAX_CHANNELS)
+                g_free (chn_a[cidx].data);
+              continue;
+            }
+
+          memcpy (pixels, chn_a[cidx].data, alloc);
           channel = gimp_channel_new (image, alpha_name,
                                       chn_a[cidx].columns, chn_a[cidx].rows,
                                       alpha_opacity, alpha_rgb);
