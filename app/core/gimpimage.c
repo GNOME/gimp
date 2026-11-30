@@ -1692,8 +1692,7 @@ gimp_image_get_pixel_average (GimpPickable        *pickable,
 {
   GeglBuffer *buffer = gimp_pickable_get_buffer (pickable);
 
-  return gimp_gegl_average_color (buffer, rect, TRUE, GEGL_ABYSS_NONE, format,
-                                  pixel);
+  gimp_gegl_average_color (buffer, rect, TRUE, GEGL_ABYSS_NONE, format, pixel);
 }
 
 static GeglRectangle

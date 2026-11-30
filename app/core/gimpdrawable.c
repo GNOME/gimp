@@ -934,8 +934,8 @@ gimp_drawable_get_pixel_average (GimpPickable        *pickable,
 {
   GimpDrawable *drawable = GIMP_DRAWABLE (pickable);
 
-  return gimp_gegl_average_color (gimp_drawable_get_buffer (drawable),
-                                  rect, TRUE, GEGL_ABYSS_NONE, format, pixel);
+  gimp_gegl_average_color (gimp_drawable_get_buffer (drawable),
+                           rect, TRUE, GEGL_ABYSS_NONE, format, pixel);
 }
 
 static void
