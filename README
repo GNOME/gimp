@@ -50,8 +50,13 @@ articles of particular interest for newcomers could be:
 * Submit your first patch: https://developer.gimp.org/core/submit-patch/
 
 WARNING: no genAI-generated contents is allowed in any repository
-managed by the GIMP project (neither code nor text, images…). GIMP is a
-project for humans by humans.
+managed by the GIMP project (neither code nor text, images…). Please
+write reports and comments on Gitlab yourselves too (generated reports
+are horrible to read).
+GIMP is a project for humans by humans.
+
+Furthermore we won't credit anyone who used a bot to report something,
+even if the bug ends up existing. We only credit human work.
 
 
 3. Discussion Channels
