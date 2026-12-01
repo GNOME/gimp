@@ -581,7 +581,7 @@ while [ -n "$(echo "$pcs_to_process" | sed 's/[[:space:]]//g')" ]; do
   processed_pcs="$processed_pcs$current_pc "
 done
 ### Special-case
-bund_usr "$UNIX_PREFIX" "lib/glib-2.0"
+bund_usr "$UNIX_PREFIX" "lib/glib-2.0/include"
 bund_usr "$UNIX_PREFIX" "include/brotli"
 wipe_usr include/glob.h
 printf "\nif [ \"\$1\" = '--gimptool' ]; then\n  shift\n  exec \"\$APPDIR\"/usr/bin/gimptool-$GIMP_APP_VERSION \"\$@\"\nfi" >> "$APP_DIR/AppRun"
