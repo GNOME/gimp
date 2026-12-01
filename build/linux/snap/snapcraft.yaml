@@ -29,6 +29,8 @@ apps:
       LIBHEIF_PLUGIN_PATH: $SNAP/gnome-platform/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libheif/plugins:$SNAP/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libheif/plugins
       #PostScript plug-in support
       GS_LIB: $SNAP/usr/share/ghostscript/10.06.0/Resource/Init
+      #Image graph support
+      GVBINDIR: $SNAP/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/graphviz
       #Acessibility support
       GTK_MODULES: ""
     slots:
@@ -192,10 +194,14 @@ parts:
       - -usr/share/xml
     override-prime: |
       craftctl default
-      # generate graphviz config* file in the primed graphviz plugin directory
-      GVBINDIR="$CRAFT_PRIME/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/graphviz" \
-        LD_LIBRARY_PATH="$CRAFT_PRIME/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR:$CRAFT_STAGE/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR:${LD_LIBRARY_PATH:-}" \
+      # generate graphviz config* indexing both gimp's pango plugin and gnome's dot_layout plugin
+      gv_dir="$CRAFT_PRIME/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/graphviz"
+      ln -sf "${SNAPCRAFT_GNOME_SDK}usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/graphviz"/libgvplugin_dot_layout.so.[0-9]* "$gv_dir/"
+      GVBINDIR="$gv_dir" \
+        LD_LIBRARY_PATH="$CRAFT_PRIME/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR:$CRAFT_STAGE/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR:${SNAPCRAFT_GNOME_SDK}usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR:${LD_LIBRARY_PATH:-}" \
         "$CRAFT_PRIME/usr/bin/dot" -c
+      rm -f "$gv_dir"/libgvplugin_dot_layout.so.*
+      sed -i "s|^libgvplugin_dot_layout\.|../../../../gnome-platform/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/graphviz/&|" "$gv_dir"/config*
 
   gimp:
     after:
