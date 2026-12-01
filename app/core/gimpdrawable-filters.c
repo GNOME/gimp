@@ -319,12 +319,24 @@ gimp_drawable_merge_filters (GimpDrawable *drawable)
       if (filter)
         {
           GimpApplicator *applicator;
+          GimpLayerMask  *mask = NULL;
           GeglNode       *graph;
           GeglNode       *output;
           GeglRectangle   output_rect;
+          GeglRectangle   old_bounds;
 
-          if (GIMP_IS_LAYER (drawable) && add_alpha)
-            gimp_layer_add_alpha (GIMP_LAYER (drawable));
+          if (GIMP_IS_LAYER (drawable))
+            {
+              mask = gimp_layer_get_mask (GIMP_LAYER (drawable));
+
+              if (add_alpha)
+                gimp_layer_add_alpha (GIMP_LAYER (drawable));
+            }
+
+          old_bounds.x      = 0;
+          old_bounds.y      = 0;
+          old_bounds.width  = gimp_item_get_width (GIMP_ITEM (drawable));
+          old_bounds.height = gimp_item_get_height (GIMP_ITEM (drawable));
 
           graph       = gimp_filter_stack_get_graph (GIMP_FILTER_STACK (drawable->private->filter_stack));
           output      = gegl_node_get_output_proxy (graph, "output");
@@ -336,6 +348,17 @@ gimp_drawable_merge_filters (GimpDrawable *drawable)
           gimp_applicator_blit (applicator, gegl_buffer_get_extent (buffer));
           gimp_drawable_set_buffer (drawable, TRUE, NULL, buffer);
           g_clear_object (&buffer);
+
+          /* Some filters grow the layer, so resize its mask to match. */
+          if (mask != NULL &&
+              ! gegl_rectangle_equal (&old_bounds, &output_rect))
+            {
+              gimp_item_resize (GIMP_ITEM (mask),
+                                gimp_get_default_context (image->gimp),
+                                GIMP_FILL_TRANSPARENT,
+                                output_rect.width, output_rect.height,
+                                -output_rect.x, -output_rect.y);
+            }
         }
 
       /*  don't use a for() loop because we are deleting the list
