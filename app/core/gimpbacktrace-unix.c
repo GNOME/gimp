@@ -48,7 +48,7 @@
 #include <mach/mach.h>
 #endif
 
-#if defined(HAVE_LIBBACKTRACE) && !defined(__APPLE__)
+#if defined(HAVE_LIBBACKTRACE)
 #include <backtrace.h>
 #endif
 
@@ -137,7 +137,7 @@ static GimpBacktrace    *handler_backtrace;
 static gint              handler_n_remaining_threads;
 static gint              handler_lock;
 
-#if defined(HAVE_LIBBACKTRACE) && !defined(__APPLE__)
+#if defined(HAVE_LIBBACKTRACE)
 static struct backtrace_state *backtrace_state;
 #endif
 
@@ -424,6 +424,15 @@ gimp_backtrace_signal_handler (gint signum)
   g_atomic_int_dec_and_test (&handler_lock);
 }
 
+#if defined(HAVE_LIBBACKTRACE)
+static void
+gimp_backtrace_error_callback (void        *data,
+                               const gchar *msg,
+                               gint         errnum)
+{
+}
+#endif
+
 
 /*  public functions  */
 
@@ -431,8 +440,11 @@ gimp_backtrace_signal_handler (gint signum)
 void
 gimp_backtrace_init (void)
 {
-#if defined(HAVE_LIBBACKTRACE) && !defined(__APPLE__)
-  backtrace_state = backtrace_create_state (NULL, 0, NULL, NULL);
+#if defined(HAVE_LIBBACKTRACE)
+  /* enable thread safety and avoid NULL error callback crash. See #16947 */
+  backtrace_state = backtrace_create_state (NULL, 1,
+                                            gimp_backtrace_error_callback,
+                                            NULL);
 #endif
 }
 
@@ -771,7 +783,7 @@ gimp_backtrace_get_frame_address (GimpBacktrace *backtrace,
   return backtrace->threads[thread].frames[frame];
 }
 
-#if defined(HAVE_LIBBACKTRACE) && !defined(__APPLE__)
+#if defined(HAVE_LIBBACKTRACE)
 static void
 gimp_backtrace_syminfo_callback (GimpBacktraceAddressInfo *info,
                                  guintptr                  pc,
@@ -802,7 +814,7 @@ gimp_backtrace_pcinfo_callback (GimpBacktraceAddressInfo *info,
 
   return 0;
 }
-#endif /* defined(HAVE_LIBBACKTRACE) && !defined(__APPLE__) */
+#endif /* defined(HAVE_LIBBACKTRACE) */
 
 gboolean
 gimp_backtrace_get_address_info (guintptr                  address,
@@ -840,24 +852,24 @@ gimp_backtrace_get_address_info (guintptr                  address,
     result = TRUE;
   }
 
-#if defined(HAVE_LIBBACKTRACE) && !defined(__APPLE__)
+#if defined(HAVE_LIBBACKTRACE)
   if (backtrace_state)
     {
       backtrace_syminfo (
         backtrace_state, address,
         (backtrace_syminfo_callback) gimp_backtrace_syminfo_callback,
-        NULL,
+        gimp_backtrace_error_callback,
         info);
 
       backtrace_pcinfo (
         backtrace_state, address,
         (backtrace_full_callback) gimp_backtrace_pcinfo_callback,
-        NULL,
+        gimp_backtrace_error_callback,
         info);
 
       result = TRUE;
     }
-#endif /* defined(HAVE_LIBBACKTRACE) && !defined(__APPLE__) */
+#endif /* defined(HAVE_LIBBACKTRACE) */
 
 #ifdef HAVE_LIBUNWIND
 /* we use libunwind to get the symbol name, when available, even if dladdr() or
@@ -871,19 +883,21 @@ gimp_backtrace_get_address_info (guintptr                  address,
   if (! info->symbol_name[0])
 #endif
   {
-    unw_context_t context = {};
+    unw_context_t context;
     unw_cursor_t  cursor;
     unw_word_t    offset;
 
-      if (unw_init_local (&cursor, &context)         == 0 &&
-          unw_set_reg (&cursor, UNW_REG_IP, address) == 0 &&
-          unw_get_proc_name (&cursor,
-                             info->symbol_name, sizeof (info->symbol_name),
-                             &offset)                == 0)
-          {
-            info->symbol_address = address - offset;
+    /* initialize context with unw_getcontext() to avoid crash on Linux. See #16947 */
+    if (unw_getcontext (&context)                  == 0 &&
+        unw_init_local (&cursor, &context)         == 0 &&
+        unw_set_reg (&cursor, UNW_REG_IP, address) == 0 &&
+        unw_get_proc_name (&cursor,
+                           info->symbol_name, sizeof (info->symbol_name),
+                           &offset)                == 0)
+      {
+        info->symbol_address = address - offset;
 
-            result = TRUE;
+        result = TRUE;
       }
   }
 #endif /* HAVE_LIBUNWIND */

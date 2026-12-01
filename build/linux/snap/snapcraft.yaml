@@ -243,6 +243,7 @@ parts:
       - libmypaint-dev
       - libqoi-dev
       - libraw-dev
+      - libunwind-dev
       - libwmf-dev
       - libxmu-dev
       - libxpm-dev #FIXME: https://github.com/ubuntu/gnome-sdk/issues/319
@@ -256,6 +257,7 @@ parts:
       - libmng2
       - libmypaint-1.5-1
       - libraw23t64
+      - libunwind8
       - libwmf-0.2-7
       - libxmu6
       - mypaint-brushes

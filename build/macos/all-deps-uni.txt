@@ -33,6 +33,7 @@ iso-codes|homebrew:iso-codes \
 json-glib|homebrew:json-glib \
 lcms2|homebrew:lcms2 \
 libarchive|homebrew:libarchive \
+libbacktrace \
 libheif|homebrew:libheif #homebrew libheif-plugins is bloated with ffmpeg etc \
 libjpeg-turbo|homebrew:libjpeg-turbo \
 libjxl|homebrew:jpeg-xl \

@@ -714,7 +714,7 @@ libarchive = dependency('libarchive')
 # Check for detailed backtraces support
 
 ## Check for libbacktrace
-if get_option('libbacktrace') and platform_linux
+if get_option('libbacktrace') and not platform_windows
   libbacktrace = cc.find_library('backtrace', required: false)
 
   if libbacktrace.found()
@@ -723,12 +723,13 @@ if get_option('libbacktrace') and platform_linux
         #include <backtrace.h>
         #include <backtrace-supported.h>
 
-        #if ! BACKTRACE_SUPPORTED
-        #   error ! BACKTRACE_SUPPORTED
+        /* Thread support is required for async symbol resolution. See #16947 */
+        #if ! BACKTRACE_SUPPORTED || ! BACKTRACE_SUPPORTS_THREADS
+        #   error ! BACKTRACE_SUPPORTED || ! BACKTRACE_SUPPORTS_THREADS
         #endif
 
         int main() {
-          (void) backtrace_create_state (NULL, 0, NULL, NULL);
+          (void) backtrace_create_state (NULL, 1, NULL, NULL);
           return 0;
         }
       ''',
