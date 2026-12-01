@@ -1122,6 +1122,9 @@ libraw= dependency('libraw', required: get_option('camera-raw'))
 # Email sending
 email_message = false
 
+have_mapi = platform_windows ? cc.has_header('mapi.h', prefix: '#include <windows.h>', required: true) : false
+scriptingbridge = platform_osx ? dependency('appleframeworks', modules: 'ScriptingBridge', required: true) : no_dep
+
 sendmail_choice = get_option('with-sendmail')
 if not [ '', 'false', 'no', ].contains(sendmail_choice)
   if [ 'true', 'yes' ].contains(sendmail_choice)
@@ -1141,6 +1144,14 @@ if not [ '', 'false', 'no', ].contains(sendmail_choice)
 
   email_message = '@0@ (@1@)'.format(true, sendmail_path)
   conf.set_quoted('SENDMAIL', sendmail_path)
+elif platform_windows
+  if have_mapi
+    email_message = '@0@ (MAPI)'.format(true)
+  endif
+elif platform_osx
+  if scriptingbridge.found()
+    email_message = '@0@ (ScriptingBridge)'.format(true)
+  endif
 else
   xdg_email_path = 'xdg-email'
   xdg_email = find_program(xdg_email_path, required: false)
@@ -1153,7 +1164,6 @@ else
     warnings += mail_warning
   endif
 endif
-scriptingbridge = platform_osx ? dependency('appleframeworks', modules: 'ScriptingBridge', required: true) : no_dep
 
 
 ################################################################################
