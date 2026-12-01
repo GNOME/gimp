@@ -146,25 +146,31 @@ if flex.found() and bison.found()
     syntax_prefix =  syntax + '_'
     imapname = 'imap_' + syntax
 
-    if platform_windows and meson.version().version_compare('>=1.12')
+    if meson.version().version_compare('>=1.12')
       #avoid win_flex.EXE: error deleting file %TMP%\~flex_out_main_2
+      #and win_bison.exe:extern_stdin: ERROR: end of file in string
       lex_out = lex_gen.process(
                   imapname + '.l',
       extra_args: ['--prefix', syntax_prefix],
       depends: previous_syntax,
       )
-      previous_syntax = [lex_out]
-      plugin_sources += lex_out
+      parse_out = parse_gen.process(
+                  imapname + '.y',
+      extra_args: ['--name-prefix', syntax_prefix],
+      depends: previous_syntax,
+      )
+      previous_syntax = [lex_out, parse_out]
+      plugin_sources += previous_syntax
     else
       plugin_sources += lex_gen.process(
                   imapname + '.l',
       extra_args: ['--prefix', syntax_prefix],
       )
-    endif
-    plugin_sources += parse_gen.process(
+      plugin_sources += parse_gen.process(
                   imapname + '.y',
       extra_args: ['--name-prefix', syntax_prefix]
-    )
+      )
+    endif
   endforeach
 else
   foreach syntax : syntaxes
