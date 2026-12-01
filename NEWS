@@ -150,6 +150,11 @@ Graphical User Interface:
   * Store the localized path of menu models to show action's paths
     properly localized in the Action Search.
   * New GUI testing infrastructure using the dogtail framework.
+  * Filters will now give reasons when they are insensitive in menus
+    (through a tooltip) or in the Action Search (under the filter name
+    and description).
+  * Automatic scrollbars were added to various dockables so that they
+    fit on small displays when the contents grow.
 
 Plug-Ins:
 
@@ -299,6 +304,11 @@ Plug-Ins:
     - Add support for setting DataMining permissions.
     - Add missing Rejected value for Rating.
     - Various code cleanups and reorganization.
+  * CALS: new import support of Computer Aided Acquisition and
+    Logistics Support (CALS) images.
+  * Scanner: new scanner plug-in ("ik-acquire") for macOS.
+  * Print: the native print dialog is now used on macOS.
+  * KRA: Krita .kra images can now be loaded.
 
 API:
 
