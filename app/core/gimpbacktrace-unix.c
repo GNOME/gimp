@@ -52,7 +52,7 @@
 #include <backtrace.h>
 #endif
 
-#ifdef HAVE_LIBUNWIND
+#if defined(HAVE_LIBUNWIND) && !defined(__gnu_linux__)
 #define UNW_LOCAL_ONLY
 #include <libunwind.h>
 #endif
@@ -859,7 +859,7 @@ gimp_backtrace_get_address_info (guintptr                  address,
     }
 #endif /* defined(HAVE_LIBBACKTRACE) && !defined(__APPLE__) */
 
-#ifdef HAVE_LIBUNWIND
+#if defined(HAVE_LIBUNWIND) && !defined(__gnu_linux__)
 /* we use libunwind to get the symbol name, when available, even if dladdr() or
  * libbacktrace already found one, since it provides more descriptive names in
  * some cases, and, in particular, full symbol names for C++ lambdas.
@@ -886,7 +886,7 @@ gimp_backtrace_get_address_info (guintptr                  address,
             result = TRUE;
       }
   }
-#endif /* HAVE_LIBUNWIND */
+#endif /* defined(HAVE_LIBUNWIND) && !defined(__gnu_linux__) */
 
   return result;
 }

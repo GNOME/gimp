@@ -711,9 +711,11 @@ appstream = dependency('appstream', version: '>='+appstream_minver)
 libarchive = dependency('libarchive')
 
 ################################################################################
-# Check for detailed backtraces support
+# Check for decent backtraces support
 
 ## Check for libbacktrace
+# In most platforms, backtrace_*() functions usually come from GCC sources.
+# In macOS, it crashes when enabled.
 if get_option('libbacktrace') and platform_linux
   libbacktrace = cc.find_library('backtrace', required: false)
 
@@ -750,10 +752,11 @@ endif
 conf.set('HAVE_LIBBACKTRACE', libbacktrace.found())
 
 ## Check for libunwind
-# In most platforms, unw_*() functions are in the libunwind library.
+# In most platforms, unw_*() functions are in the libunwind library,
+# but unw_get_proc_name() crashes on some like Linux. See: #16947
 # In macOS, it is on libSystem (there we only need the SDK header).
 libunwind = no_dep
-if get_option('libunwind') and not platform_windows
+if get_option('libunwind') and platform_osx
   libunwind = dependency('libunwind', version: '>=1.1.0', required: false)
   libunwind_h = platform_osx ? cc.has_header('libunwind.h', required: false) : false
   have_unwind = libunwind.found() or libunwind_h
@@ -780,14 +783,10 @@ elif platform_windows
 elif platform_linux
   if not have_execinfo_h
     dashboard_backtrace='no (missing: execinfo.h)'
-  elif not libbacktrace.found() and not have_unwind
-    dashboard_backtrace='rough (missing: libbacktrace and libunwind)'
   elif not libbacktrace.found()
     dashboard_backtrace='partially detailed (missing: libbacktrace)'
-  elif not have_unwind
-    dashboard_backtrace='partially detailed (missing: libunwind)'
   else
-    dashboard_backtrace='detailed'
+    dashboard_backtrace='yes'
   endif
 endif
 
