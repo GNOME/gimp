@@ -430,6 +430,9 @@ gimp_backtrace_error_callback (void        *data,
                                const gchar *msg,
                                gint         errnum)
 {
+  fprintf (stderr, "[BT-DEBUG] libbacktrace error: %s (errnum=%d)\n",
+           msg ? msg : "(null)", errnum);
+  fflush (stderr);
 }
 #endif
 
@@ -445,6 +448,9 @@ gimp_backtrace_init (void)
   backtrace_state = backtrace_create_state (NULL, 1,
                                             gimp_backtrace_error_callback,
                                             NULL);
+  fprintf (stderr, "[BT-DEBUG] gimp_backtrace_init: backtrace_state=%p\n",
+           (void *) backtrace_state);
+  fflush (stderr);
 #endif
 }
 
@@ -833,6 +839,10 @@ gimp_backtrace_get_address_info (guintptr                  address,
   info->source_file[0] = '\0';
   info->source_line    = 0;
 
+  fprintf (stderr, "[BT-DEBUG] get_address_info: addr=0x%lx -> dladdr\n",
+           (unsigned long) address);
+  fflush (stderr);
+
   if (dladdr ((gpointer) address, &dl_info))
   {
     if (dl_info.dli_fname)
@@ -855,11 +865,19 @@ gimp_backtrace_get_address_info (guintptr                  address,
 #if defined(HAVE_LIBBACKTRACE)
   if (backtrace_state)
     {
+      fprintf (stderr, "[BT-DEBUG] addr=0x%lx -> backtrace_syminfo\n",
+               (unsigned long) address);
+      fflush (stderr);
+
       backtrace_syminfo (
         backtrace_state, address,
         (backtrace_syminfo_callback) gimp_backtrace_syminfo_callback,
         gimp_backtrace_error_callback,
         info);
+
+      fprintf (stderr, "[BT-DEBUG] addr=0x%lx -> backtrace_pcinfo\n",
+               (unsigned long) address);
+      fflush (stderr);
 
       backtrace_pcinfo (
         backtrace_state, address,
@@ -886,21 +904,50 @@ gimp_backtrace_get_address_info (guintptr                  address,
     unw_context_t context;
     unw_cursor_t  cursor;
     unw_word_t    offset;
+    int           ret;
 
     /* initialize context with unw_getcontext() to avoid crash on Linux. See #16947 */
-    if (unw_getcontext (&context)                  == 0 &&
-        unw_init_local (&cursor, &context)         == 0 &&
-        unw_set_reg (&cursor, UNW_REG_IP, address) == 0 &&
-        unw_get_proc_name (&cursor,
-                           info->symbol_name, sizeof (info->symbol_name),
-                           &offset)                == 0)
+    fprintf (stderr, "[BT-DEBUG] addr=0x%lx -> unw_getcontext\n",
+             (unsigned long) address);
+    fflush (stderr);
+    ret = unw_getcontext (&context);
+    if (ret == 0)
+      {
+        fprintf (stderr, "[BT-DEBUG] addr=0x%lx -> unw_init_local\n",
+                 (unsigned long) address);
+        fflush (stderr);
+        ret = unw_init_local (&cursor, &context);
+      }
+    if (ret == 0)
+      {
+        fprintf (stderr, "[BT-DEBUG] addr=0x%lx -> unw_set_reg\n",
+                 (unsigned long) address);
+        fflush (stderr);
+        ret = unw_set_reg (&cursor, UNW_REG_IP, address);
+      }
+    if (ret == 0)
+      {
+        fprintf (stderr, "[BT-DEBUG] addr=0x%lx -> unw_get_proc_name\n",
+                 (unsigned long) address);
+        fflush (stderr);
+        ret = unw_get_proc_name (&cursor,
+                                 info->symbol_name, sizeof (info->symbol_name),
+                                 &offset);
+      }
+    if (ret == 0)
       {
         info->symbol_address = address - offset;
 
         result = TRUE;
       }
+    fprintf (stderr, "[BT-DEBUG] addr=0x%lx -> libunwind done (ret=%d, sym=%s)\n",
+             (unsigned long) address, ret, info->symbol_name);
+    fflush (stderr);
   }
 #endif /* HAVE_LIBUNWIND */
+
+  fprintf (stderr, "[BT-DEBUG] addr=0x%lx -> done\n", (unsigned long) address);
+  fflush (stderr);
 
   return result;
 }
