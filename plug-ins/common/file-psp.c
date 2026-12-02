@@ -2447,6 +2447,8 @@ read_selection_block (FILE      *f,
   gint            width;
   gint            height;
   gsize           alloc;
+  gint            alloc_width;
+  gint            alloc_height;
 
   current_location = ftell (f);
   fseek (f, 0, SEEK_END);
@@ -2552,8 +2554,11 @@ read_selection_block (FILE      *f,
   selection = gimp_image_get_selection (image);
   buffer    = gimp_drawable_get_buffer (GIMP_DRAWABLE (selection));
 
-  if (! g_size_checked_mul (&alloc, gegl_buffer_get_width (buffer),
-                            gegl_buffer_get_height (buffer)) ||
+  /* Use the largest value for allocation */
+  alloc_width  = MAX (width, gegl_buffer_get_width (buffer));
+  alloc_height = MAX (height, gegl_buffer_get_height (buffer));
+
+  if (! g_size_checked_mul (&alloc, alloc_width, alloc_height) ||
       ! (pixels = g_try_malloc0 (alloc)))
     {
       g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
