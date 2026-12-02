@@ -35,6 +35,7 @@
 #include "config/gimpcoreconfig.h"
 #include "config/gimpdisplayconfig.h"
 #include "config/gimpdisplayoptions.h"
+#include "config/gimpguiconfig.h"
 
 #include "gegl/gimp-babl.h"
 
@@ -519,7 +520,14 @@ gimp_display_shell_constructed (GObject *object)
     }
   else
     {
-      shell_width  = -1;
+#ifdef GDK_WINDOWING_QUARTZ
+      /* on macOS, there is no in-window menubar to determine the width. See: #16945 */
+      if (! GIMP_GUI_CONFIG (shell->display->gimp->config)->single_window_mode)
+        shell_width = image_width / 3;
+      else
+#endif
+        shell_width = -1;
+
       shell_height = image_height;
     }
 

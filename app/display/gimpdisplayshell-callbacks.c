@@ -248,6 +248,17 @@ gimp_display_shell_canvas_tick (GtkWidget     *widget,
   return G_SOURCE_REMOVE;
 }
 
+static gboolean
+gimp_display_shell_canvas_empty_tick (GtkWidget     *widget,
+                                      GdkFrameClock *frame_clock,
+                                      gpointer       user_data)
+{
+  /* undo size request from gimp_display_shell_constructed() */
+  gtk_widget_set_size_request (widget, -1, -1);
+
+  return G_SOURCE_REMOVE;
+}
+
 void
 gimp_display_shell_canvas_size_allocate (GtkWidget        *widget,
                                          GtkAllocation    *allocation,
@@ -256,8 +267,17 @@ gimp_display_shell_canvas_size_allocate (GtkWidget        *widget,
   TickClosure *tick;
 
   /*  are we in destruction?  */
-  if (! shell->display || ! gimp_display_get_shell (shell->display) || ! gimp_display_get_image (shell->display))
+  if (! shell->display || ! gimp_display_get_shell (shell->display))
     return;
+
+  if (! gimp_display_get_image (shell->display))
+    {
+      /* clear initial size request so resizing or switching to SWM won't clip */
+      gtk_widget_add_tick_callback (widget,
+                                    gimp_display_shell_canvas_empty_tick,
+                                    NULL, NULL);
+      return;
+    }
 
   tick = g_new0 (TickClosure, 1);
 
