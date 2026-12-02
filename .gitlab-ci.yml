@@ -258,7 +258,6 @@ deps-debian-nonreloc:
             libsuitesparse-dev
             libumfpack6
             libtiff-dev
-            libunwind-dev
             libwebp-dev
             libwmf-dev
             libxmu-dev
