@@ -279,8 +279,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.26.zip",
-                            "sha256": "cc64b9177e8c7eed2d3960a3dd9b0aa061ddc4c43c9067af1209e208e4a8144f",
+                            "url": "https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.27.zip",
+                            "sha256": "4a583e179141ae5ff1ab18336daff56eaf35c67cdfd8c0a2c0f1f404bcb75976",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 242778,
