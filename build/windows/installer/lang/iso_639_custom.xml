@@ -206,6 +206,11 @@ To fill data for a new entry:
 		ms_code="hu"
 		name="Magyar nyelv" />
 	<iso_639_entry
+		dl_code="hy"
+		inno_code=""
+		ms_code="hy"
+		name="հայերեն" />
+	<iso_639_entry
 		dl_code="id"
 		inno_code="Languages\\Unofficial\\Indonesian.isl"
 		ms_code="id"
