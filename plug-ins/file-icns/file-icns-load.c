@@ -162,8 +162,8 @@ resource_get_next (IcnsResource *icns,
   if (! res->size)
     return FALSE;
 
-  icns->cursor += res->size;
-  if (icns->cursor > icns->size)
+  if (! g_uint_checked_add (&icns->cursor, icns->cursor, res->size) ||
+      icns->cursor > icns->size)
     {
       gchar typestring[5];
 
@@ -197,7 +197,7 @@ icns_load (IcnsResource *icns,
     {
       resources = g_list_append (resources, resource);
 
-      resource = g_new (IcnsResource, 1);
+      resource = g_new0 (IcnsResource, 1);
     }
 
   for (gint i = 0; iconTypes[i].type; i++)
@@ -470,23 +470,39 @@ icns_attach_image (GimpImage    *image,
   guchar         *dest;
   GimpLayer      *layer;
   GeglBuffer     *buffer;
-  guint           row;
-  guint           expected_size;
+  gsize           expected_size;
+  gsize           alloc;
   gboolean        layer_loaded = FALSE;
 
   g_strlcpy (layer_name, icontype->type, 5);
   layer_name[4] = '\0';
 
-  row = 4 * icontype->width;
-  dest = g_malloc (row * icontype->height);
+  if (! g_size_checked_mul (&alloc, icontype->width, 4)      ||
+      ! g_size_checked_mul (&alloc, alloc, icontype->height) ||
+      ! (dest = g_try_malloc0 (alloc)))
+    return;
 
-  expected_size =
-    (icontype->width * icontype->height * icontype->bits) / 8;
+  if (! g_size_checked_mul (&expected_size, icontype->width, icontype->height) ||
+      ! g_size_checked_mul (&expected_size, expected_size, icontype->bits))
+    {
+      g_free (dest);
+      return;
+    }
+  expected_size /= 8;
 
-  if (icns == mask)
-    expected_size *= 2;
+  if (icns == mask &&
+      ! g_size_checked_mul (&expected_size, expected_size, 2))
+    {
+      g_free (dest);
+      return;
+    }
 
-  expected_size += sizeof (IcnsResourceHeader);
+  if (! g_size_checked_add (&expected_size, expected_size,
+                            sizeof (IcnsResourceHeader)))
+    {
+      g_free (dest);
+      return;
+    }
 
   if (isOSX)
     {
@@ -549,33 +565,38 @@ icns_attach_image (GimpImage    *image,
                                             NULL);
         }
 
-      if (return_vals)
+      if (return_vals && gimp_value_array_length (return_vals) > 0)
         {
           temp_image = g_value_get_object (gimp_value_array_index (return_vals, 1));
 
-          layers = gimp_image_get_layers (temp_image);
-          new_layer = gimp_layer_new_from_drawable (GIMP_DRAWABLE (layers[0]), image);
-          gimp_item_set_name (GIMP_ITEM (new_layer), layer_name);
-          gimp_image_insert_layer (image, new_layer, NULL, 0);
-
-          layer_loaded = TRUE;
-
-          /* Use the first color profile we encounter */
-          if (! gimp_image_get_color_profile (image) &&
-              gimp_image_get_color_profile (temp_image))
+          if (temp_image)
             {
-              GimpColorProfile *profile;
+              layers = gimp_image_get_layers (temp_image);
+              new_layer =
+                gimp_layer_new_from_drawable (GIMP_DRAWABLE (layers[0]),
+                                              image);
+              gimp_item_set_name (GIMP_ITEM (new_layer), layer_name);
+              gimp_image_insert_layer (image, new_layer, NULL, 0);
 
-              profile = gimp_image_get_color_profile (temp_image);
-              gimp_image_set_color_profile (image, profile);
+              layer_loaded = TRUE;
 
-              g_object_unref (profile);
+              /* Use the first color profile we encounter */
+              if (! gimp_image_get_color_profile (image) &&
+                  gimp_image_get_color_profile (temp_image))
+                {
+                  GimpColorProfile *profile;
+
+                  profile = gimp_image_get_color_profile (temp_image);
+                  gimp_image_set_color_profile (image, profile);
+
+                  g_object_unref (profile);
+                }
+
+              g_file_delete (temp_file, NULL, NULL);
+              g_object_unref (temp_file);
+              g_free (layers);
+              gimp_image_delete (temp_image);
             }
-
-          g_file_delete (temp_file, NULL, NULL);
-          g_object_unref (temp_file);
-          g_free (layers);
-          gimp_image_delete (temp_image);
         }
       g_clear_pointer (&return_vals, gimp_value_array_unref);
     }
@@ -697,7 +718,7 @@ icns_load_thumbnail_image (GFile   *file,
     {
       resources = g_list_append (resources, resource);
 
-      resource = g_new (IcnsResource, 1);
+      resource = g_new0 (IcnsResource, 1);
     }
 
   *width  = 0;
