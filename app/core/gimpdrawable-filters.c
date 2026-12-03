@@ -332,11 +332,7 @@ gimp_drawable_merge_filters (GimpDrawable *drawable)
               if (add_alpha)
                 gimp_layer_add_alpha (GIMP_LAYER (drawable));
             }
-
-          old_bounds.x      = 0;
-          old_bounds.y      = 0;
-          old_bounds.width  = gimp_item_get_width (GIMP_ITEM (drawable));
-          old_bounds.height = gimp_item_get_height (GIMP_ITEM (drawable));
+          old_bounds = gimp_drawable_get_bounding_box (drawable);
 
           graph       = gimp_filter_stack_get_graph (GIMP_FILTER_STACK (drawable->private->filter_stack));
           output      = gegl_node_get_output_proxy (graph, "output");
