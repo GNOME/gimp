@@ -824,6 +824,33 @@ gimp_widget_set_auto_transient (GtkWidget *dialog)
 #endif
 }
 
+static void
+gimp_button_label_notify (GtkWidget  *button,
+                          GParamSpec *pspec,
+                          gpointer    user_data)
+{
+  GtkWidget *label = gtk_bin_get_child (GTK_BIN (button));
+
+  if (GTK_IS_LABEL (label))
+    {
+      gtk_label_set_line_wrap (GTK_LABEL (label), TRUE);
+      gtk_label_set_line_wrap_mode (GTK_LABEL (label), PANGO_WRAP_WORD_CHAR);
+      gtk_label_set_xalign (GTK_LABEL (label), 0.0);
+    }
+}
+
+void
+gimp_button_set_label_wrap (GtkWidget *button)
+{
+  g_return_if_fail (GTK_IS_BUTTON (button));
+
+  gimp_button_label_notify (button, NULL, NULL);
+
+  g_signal_connect (button, "notify::label",
+                    G_CALLBACK (gimp_button_label_notify),
+                    NULL);
+}
+
 /* clean up babl (in particular, so that the fish cache is constructed) if the
  * compiler supports destructors
  */

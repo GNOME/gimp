@@ -29,6 +29,7 @@
 #include "libgimpbase/gimpbase.h"
 
 #include "gimpwidgets.h"
+#include "gimpwidgets-private.h"
 
 #include "libgimp/libgimp-intl.h"
 
@@ -118,7 +119,10 @@ gimp_int_radio_group_new (gboolean         in_frame,
       item_ptr = GINT_TO_POINTER (item_data);
 
       if (label != GINT_TO_POINTER (1))
-        button = gtk_radio_button_new_with_mnemonic (group, label);
+        {
+          button = gtk_radio_button_new_with_mnemonic (group, label);
+          gimp_button_set_label_wrap (button);
+        }
       else
         button = gtk_radio_button_new (group);
 
