@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp gimp-2-6\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-07-25 20:40+0000\n"
-"PO-Revision-Date: 2026-07-29 13:18+0500\n"
+"POT-Creation-Date: 2026-11-27 01:03+0000\n"
+"PO-Revision-Date: 2026-12-03 20:26+0500\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh <kk_KZ@googlegroups.com>\n"
 "Language: kk\n"
@@ -16,32 +16,29 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: libgimp/gimpbrushchooser.c:134 libgimp/gimppatternchooser.c:129
 msgid "_Browse..."
 msgstr "_Шолу..."
 
-#: libgimp/gimpdrawablechooser.c:240 libgimp/gimpimagechooser.c:218
-#: libgimp/gimpitemchooser.c:237
+#: libgimp/gimpdrawablechooser.c:240 libgimp/gimpimagechooser.c:218 libgimp/gimpitemchooser.c:237
 msgid "Browse..."
 msgstr "Шолу..."
 
 #: libgimp/gimpexportoptions.c:347 libgimp/gimpexportoptions.c:383
 #, c-format
 msgid "%s plug-in can't handle layers"
-msgstr "%s плагині қабаттармен жұмыс істей алмайды"
+msgstr "%s плагині қабаттарды өңдей алмайды"
 
-#: libgimp/gimpexportoptions.c:348 libgimp/gimpexportoptions.c:357
-#: libgimp/gimpexportoptions.c:366 libgimp/gimpexportoptions.c:384
+#: libgimp/gimpexportoptions.c:348 libgimp/gimpexportoptions.c:357 libgimp/gimpexportoptions.c:366 libgimp/gimpexportoptions.c:384
 msgid "Merge Visible Layers"
 msgstr "Көрінетін қабаттарды біріктіру"
 
 #: libgimp/gimpexportoptions.c:356
 #, c-format
 msgid "%s plug-in can't handle layer offsets, size or opacity"
-msgstr ""
-"%s плагині қабат жылжытуларын, өлшемін немесе мөлдірлігін өңдей алмайды"
+msgstr "%s плагині қабаттардың ығысуын, өлшемін немесе мөлдір еместігін өңдей алмайды"
 
 #: libgimp/gimpexportoptions.c:365 libgimp/gimpexportoptions.c:374
 #, c-format
@@ -52,10 +49,9 @@ msgstr "%s плагині қабаттарды тек анимация кадр�
 msgid "Save as Animation"
 msgstr "Анимация ретінде сақтау"
 
-#: libgimp/gimpexportoptions.c:375 libgimp/gimpexportoptions.c:384
-#: libgimp/gimpexportoptions.c:393 libgimp/gimpexportoptions.c:411
+#: libgimp/gimpexportoptions.c:375 libgimp/gimpexportoptions.c:384 libgimp/gimpexportoptions.c:393 libgimp/gimpexportoptions.c:411
 msgid "Flatten Image"
-msgstr "Суретті тегістеу"
+msgstr "Суретті бір қабатқа біріктіру"
 
 #: libgimp/gimpexportoptions.c:392
 #, c-format
@@ -69,12 +65,12 @@ msgstr "%s плагині қабат эффектілерін өңдей алм�
 
 #: libgimp/gimpexportoptions.c:402
 msgid "Merge Layer Effects"
-msgstr "Қабат эффектілерін біріктіру"
+msgstr "Эффектілерді қабатпен біріктіру"
 
 #: libgimp/gimpexportoptions.c:410
 #, c-format
 msgid "%s plug-in can't handle transparent layers"
-msgstr "%s плагині мөлдір қабаттармен жұмыс істей алмайды"
+msgstr "%s плагині мөлдір қабаттарды өңдей алмайды"
 
 #: libgimp/gimpexportoptions.c:419
 #, c-format
@@ -83,72 +79,66 @@ msgstr "%s плагині қабат маскаларын өңдей алмай�
 
 #: libgimp/gimpexportoptions.c:420
 msgid "Apply Layer Masks"
-msgstr "Қабат маскаларын іске асыру"
+msgstr "Қабат маскаларын қолдану"
 
 #: libgimp/gimpexportoptions.c:428
 #, c-format
 msgid "%s plug-in can only handle RGB images"
-msgstr "%s плагині тек RGB суреттерін өңдей алады"
+msgstr "%s плагині тек RGB режиміндегі суреттерді өңдей алады"
 
-#: libgimp/gimpexportoptions.c:429 libgimp/gimpexportoptions.c:467
-#: libgimp/gimpexportoptions.c:476
+#: libgimp/gimpexportoptions.c:429 libgimp/gimpexportoptions.c:467 libgimp/gimpexportoptions.c:476
 msgid "Convert to RGB"
-msgstr "RGB пішіміне түрлендіру"
+msgstr "RGB режиміне түрлендіру"
 
 #: libgimp/gimpexportoptions.c:437
 #, c-format
 msgid "%s plug-in can only handle grayscale images"
-msgstr "%s плагині тек сұр түсті суреттерді өңдей алады"
+msgstr "%s плагині тек сұр реңкті суреттерді өңдей алады"
 
-#: libgimp/gimpexportoptions.c:438 libgimp/gimpexportoptions.c:467
-#: libgimp/gimpexportoptions.c:488
+#: libgimp/gimpexportoptions.c:438 libgimp/gimpexportoptions.c:467 libgimp/gimpexportoptions.c:488
 msgid "Convert to Grayscale"
-msgstr "Сұр түстер палитрасына түрлендіру"
+msgstr "Сұр реңкті режимге түрлендіру"
 
 #: libgimp/gimpexportoptions.c:446
 #, c-format
 msgid "%s plug-in can only handle indexed images"
 msgstr "%s плагині тек индекстелген суреттерді өңдей алады"
 
-#: libgimp/gimpexportoptions.c:447 libgimp/gimpexportoptions.c:476
-#: libgimp/gimpexportoptions.c:486
+#: libgimp/gimpexportoptions.c:447 libgimp/gimpexportoptions.c:476 libgimp/gimpexportoptions.c:486
 msgid ""
 "Convert to Indexed using default settings\n"
 "(Do it manually to tune the result)"
 msgstr ""
-"Бастапқы баптауларды қолданып, индекстелген пішімге түрлендіру\n"
-"(Нәтижені дәлдеу үшін оны қолмен орындаңыз)"
+"Үнсіз келісім бойынша берілген баптаулармен индекстелген режимге түрлендіру\n"
+"(Нәтижені баптау үшін қолмен түрлендіріңіз)"
 
 #: libgimp/gimpexportoptions.c:456
 #, c-format
 msgid "%s plug-in can only handle bitmap (two color) indexed images"
-msgstr ""
-"%s плагині тек биттік карталы (екі түсті) индекстелген суреттерді өңдей "
-"алады"
+msgstr "%s плагині тек биттік кескін түріндегі (екі түсті) индекстелген суреттерді өңдей алады"
 
 #: libgimp/gimpexportoptions.c:457
 msgid ""
 "Convert to Indexed using bitmap default settings\n"
 "(Do it manually to tune the result)"
 msgstr ""
-"Биттік картаның бастапқы баптауларын қолданып, индекстелген пішімге "
-"түрлендіру\n"
-"(Нәтижені дәлдеу үшін оны қолмен орындаңыз)"
+"Биттік кескінге арналған үнсіз келісім бойынша баптаулармен индекстелген режимге түрлендіру\n"
+"(Нәтижені баптау үшін қолмен түрлендіріңіз)"
 
 #: libgimp/gimpexportoptions.c:466
 #, c-format
 msgid "%s plug-in can only handle RGB or grayscale images"
-msgstr "%s плагині тек RGB немесе сұр түсті суреттерді өңдей алады"
+msgstr "%s плагині тек RGB немесе сұр реңкті суреттерді өңдей алады"
 
 #: libgimp/gimpexportoptions.c:475
 #, c-format
 msgid "%s plug-in can only handle RGB or indexed images"
-msgstr "%s плагині тек RGB немесе индекстелген суреттерді өңдей алады"
+msgstr "%s плагині тек RGB режиміндегі немесе индекстелген суреттерді өңдей алады"
 
 #: libgimp/gimpexportoptions.c:485
 #, c-format
 msgid "%s plug-in can only handle grayscale or indexed images"
-msgstr "%s плагині тек сұр түсті немесе индекстелген суреттерді өңдей алады"
+msgstr "%s плагині тек сұр реңкті немесе индекстелген суреттерді өңдей алады"
 
 #: libgimp/gimpexportoptions.c:496
 #, c-format
@@ -162,19 +152,19 @@ msgstr "Альфа-арнаны қосу"
 #: libgimp/gimpexportoptions.c:505
 #, c-format
 msgid "%s plug-in needs to crop the layers to the image bounds"
-msgstr "%s плагині қабаттарды сурет шекараларына дейін қиюы керек"
+msgstr "%s плагині қабаттарды сурет шекарасына сай қиып жіберуі керек"
 
 #: libgimp/gimpexportoptions.c:506
 msgid "Crop Layers"
-msgstr "Қабаттарды қиып алу"
+msgstr "Қабаттарды қиып жіберу"
 
 #: libgimp/gimpexportoptions.c:506
 msgid "Resize Image to Layers"
-msgstr "Сурет өлшемін қабаттарға дейін өзгерту"
+msgstr "Кенеп өлшемін барлық қабатты қамтитындай өзгерту"
 
 #: libgimp/gimpexportprocedure.c:553
 msgid "Save _Exif"
-msgstr "_Exif сақтау"
+msgstr "Exif _сақтау"
 
 #: libgimp/gimpexportprocedure.c:554
 msgid "Save Exif (Exchangeable image file format) metadata"
@@ -182,16 +172,15 @@ msgstr "Exif (Exchangeable image file format) метадеректерін са�
 
 #: libgimp/gimpexportprocedure.c:562
 msgid "Save _IPTC"
-msgstr "_IPTC сақтау"
+msgstr "IPTC с_ақтау"
 
 #: libgimp/gimpexportprocedure.c:563
 msgid "Save IPTC (International Press Telecommunications Council) metadata"
-msgstr ""
-"IPTC (International Press Telecommunications Council) метадеректерін сақтау"
+msgstr "IPTC (International Press Telecommunications Council) метадеректерін сақтау"
 
 #: libgimp/gimpexportprocedure.c:571
 msgid "Save _XMP"
-msgstr "_XMP сақтау"
+msgstr "XMP сақ_тау"
 
 #: libgimp/gimpexportprocedure.c:572
 msgid "Save XMP (Extensible Metadata Platform) metadata"
@@ -215,19 +204,19 @@ msgstr "Суреттің кішірейтілген көшірмесін мет�
 
 #: libgimp/gimpexportprocedure.c:598
 msgid "Save c_omment"
-msgstr "_Пікірді сақтау"
+msgstr "Түсіні_ктемені сақтау"
 
 #: libgimp/gimpexportprocedure.c:599
 msgid "Save a comment as metadata"
-msgstr "Пікірді метадерек ретінде сақтау"
+msgstr "Түсініктемені метадерек ретінде сақтау"
 
 #: libgimp/gimpexportprocedure.c:603
 msgid "Comment"
-msgstr "Пікір"
+msgstr "Түсініктеме"
 
 #: libgimp/gimpexportprocedure.c:604
 msgid "Image comment"
-msgstr "Сурет пікірі"
+msgstr "Сурет түсініктемесі"
 
 #: libgimp/gimpexportproceduredialog.c:156
 msgid "Metadata"
@@ -254,7 +243,7 @@ msgstr "Бұл пішім мөлдірлікті қолдамайды: %s"
 #: libgimp/gimpexportproceduredialog.c:502
 #, c-format
 msgid "Export Image as %s"
-msgstr "Суретті %s ретінде экспорттау"
+msgstr "Суретті %s пішімінде экспорттау"
 
 #: libgimp/gimpimagemetadata.c:203
 msgid "Background"
@@ -264,14 +253,10 @@ msgstr "Фон"
 msgid "GIMP"
 msgstr "GIMP"
 
-#: libgimp/gimploadprocedure.c:276 libgimp/gimpvectorloadprocedure.c:448
+#: libgimp/gimploadprocedure.c:248 libgimp/gimpvectorloadprocedure.c:420
 #, c-format
-msgid ""
-"This file loading plug-in returned SUCCESS as a status without an image. "
-"This is a bug in the plug-in code. Contact the plug-in developer."
-msgstr ""
-"Файлды жүктеу плагині суретсіз SUCCESS күйін қайтарды. Бұл плагин кодындағы "
-"қате. Плагин әзірлеушісіне хабарласыңыз."
+msgid "This file loading plug-in returned SUCCESS as a status without an image. This is a bug in the plug-in code. Contact the plug-in developer."
+msgstr "Файлды жүктеу плагині SUCCESS күйін қайтарды, бірақ сурет қайтармады. Бұл плагин кодындағы қате. Плагин әзірлеушісіне хабарласыңыз."
 
 #: libgimp/gimpparamspecs-desc.c:68
 msgid "Allowed values:"
@@ -280,7 +265,7 @@ msgstr "Рұқсат етілген мәндер:"
 #. procedure executed successfully
 #: libgimp/gimppdb.c:335
 msgid "success"
-msgstr "сәтті"
+msgstr "сәтті орындалды"
 
 #. procedure execution failed
 #: libgimp/gimppdb.c:339
@@ -295,7 +280,7 @@ msgstr "шақыру қатесі"
 #. procedure execution cancelled
 #: libgimp/gimppdb.c:347
 msgid "cancelled"
-msgstr "бас тартылған"
+msgstr "бас тартылды"
 
 #: libgimp/gimpprocbrowserdialog.c:152
 msgid "by name"
@@ -307,7 +292,7 @@ msgstr "сипаттамасы бойынша"
 
 #: libgimp/gimpprocbrowserdialog.c:154
 msgid "by help"
-msgstr "көмек бойынша"
+msgstr "көмек мәтіні бойынша"
 
 #: libgimp/gimpprocbrowserdialog.c:155
 msgid "by authors"
@@ -326,14 +311,13 @@ msgid "by type"
 msgstr "түрі бойынша"
 
 #. count label
-#: libgimp/gimpprocbrowserdialog.c:356 libgimp/gimpprocbrowserdialog.c:514
-#: libgimpwidgets/gimpbrowser.c:165
+#: libgimp/gimpprocbrowserdialog.c:356 libgimp/gimpprocbrowserdialog.c:514 libgimpwidgets/gimpbrowser.c:165
 msgid "No matches"
-msgstr "Сәйкестіктер жоқ"
+msgstr "Сәйкес нәтиже жоқ"
 
 #: libgimp/gimpprocbrowserdialog.c:359
 msgid "Search term invalid or incomplete"
-msgstr "Іздеу термині қате немесе толық емес"
+msgstr "Іздеу сұрауы жарамсыз немесе толық емес"
 
 #: libgimp/gimpprocbrowserdialog.c:368
 msgid "Searching"
@@ -349,11 +333,11 @@ msgstr "Сипаттамасы бойынша ізделуде"
 
 #: libgimp/gimpprocbrowserdialog.c:409
 msgid "Searching by help"
-msgstr "Көмек бойынша ізделуде"
+msgstr "Көмек мәтіні бойынша ізделуде"
 
 #: libgimp/gimpprocbrowserdialog.c:417
 msgid "Searching by authors"
-msgstr "Авторлар бойынша ізделуде"
+msgstr "Авторлары бойынша ізделуде"
 
 #: libgimp/gimpprocbrowserdialog.c:425
 msgid "Searching by copyright"
@@ -375,105 +359,77 @@ msgstr[0] "%d процедура"
 
 #: libgimp/gimpprocbrowserdialog.c:463
 msgid "No matches for your query"
-msgstr "Сұранысыңызға сәйкес ештеңе табылмады"
+msgstr "Сұрауыңызға сәйкес ештеңе табылмады"
 
 #: libgimp/gimpprocbrowserdialog.c:467
 #, c-format
 msgid "%d procedure matches your query"
 msgid_plural "%d procedures match your query"
-msgstr[0] "%d процедура сәйкес келеді"
+msgstr[0] "%d процедура сұрауыңызға сәйкес келеді"
 
-#: libgimp/gimpprocedure.c:2270
+#: libgimp/gimpprocedure.c:2292
 #, c-format
 msgid "Procedure '%s' returned no return values"
 msgstr "«%s» процедурасы ешқандай мән қайтармады"
 
-#: libgimp/gimpprocedure.c:2476
+#: libgimp/gimpprocedure.c:2498
 #, c-format
-msgid ""
-"Procedure '%s' returned a wrong value type for return value '%s' (#%d). "
-"Expected %s, got %s."
-msgstr ""
-"«%s» процедурасы «%s» қайтарылатын мәні (#%d) үшін қате мән түрін қайтарды. "
-"%s күтілді, бірақ %s алынды."
+msgid "Procedure '%s' returned a wrong value type for return value '%s' (#%d). Expected %s, got %s."
+msgstr "«%s» процедурасы «%s» (#%d) мәнін қате түрмен қайтарды. %s күтілді, бірақ %s алынды."
 
-#: libgimp/gimpprocedure.c:2488
+#: libgimp/gimpprocedure.c:2510
 #, c-format
-msgid ""
-"Procedure '%s' has been called with a wrong value type for argument '%s' "
-"(#%d). Expected %s, got %s."
-msgstr ""
-"«%s» процедурасы «%s» аргументі (#%d) үшін қате мән түрімен шақырылды. %s "
-"күтілді, бірақ %s алынды."
+msgid "Procedure '%s' has been called with a wrong value type for argument '%s' (#%d). Expected %s, got %s."
+msgstr "«%s» процедурасын шақырғанда «%s» аргументіне (#%d) қате түрдегі мән берілді. %s күтілді, бірақ %s алынды."
 
-#: libgimp/gimpprocedure.c:2523
+#: libgimp/gimpprocedure.c:2545
 #, c-format
-msgid ""
-"Procedure '%s' returned '%s' as return value '%s' (#%d, type %s). This "
-"value is out of range."
-msgstr ""
-"«%s» процедурасы «%s» қайтарылатын мәні «%s» мәнін (#%d, түрі %s) ретінде "
-"қайтарды. Бұл мән ауқымнан тыс."
+msgid "Procedure '%s' returned '%s' as return value '%s' (#%d, type %s). This value is out of range."
+msgstr "«%s» процедурасы «%s» мәнін «%s» (#%d, түрі %s) ретінде қайтарды. Бұл мән рұқсат етілген ауқымнан тыс."
 
-#: libgimp/gimpprocedure.c:2537
+#: libgimp/gimpprocedure.c:2559
 #, c-format
-msgid ""
-"Procedure '%s' has been called with value '%s' for argument '%s' (#%d, type "
-"%s). This value is out of range."
-msgstr ""
-"«%s» процедурасы «%s» мәнімен «%s» аргументі үшін (#%d, түрі %s) шақырылды. "
-"Бұл мән ауқымнан тыс."
+msgid "Procedure '%s' has been called with value '%s' for argument '%s' (#%d, type %s). This value is out of range."
+msgstr "«%s» процедурасын шақырғанда «%s» мәні «%s» аргументіне (#%d, түрі %s) берілді. Бұл мән рұқсат етілген ауқымнан тыс."
 
-#: libgimp/gimpprocedure.c:2581
+#: libgimp/gimpprocedure.c:2603
 #, c-format
 msgid "Procedure '%s' returned an invalid UTF-8 string for argument '%s'."
 msgstr "«%s» процедурасы «%s» аргументі үшін жарамсыз UTF-8 жолын қайтарды."
 
-#: libgimp/gimpprocedure.c:2591
+#: libgimp/gimpprocedure.c:2613
 #, c-format
-msgid ""
-"Procedure '%s' has been called with an invalid UTF-8 string for argument "
-"'%s'."
-msgstr ""
-"«%s» процедурасы «%s» аргументі үшін жарамсыз UTF-8 жолымен шақырылды."
+msgid "Procedure '%s' has been called with an invalid UTF-8 string for argument '%s'."
+msgstr "«%s» процедурасын шақырғанда «%s» аргументіне жарамсыз UTF-8 жолы берілді."
 
-#: libgimp/gimpproceduredialog.c:345 libgimp/gimpproceduredialog.c:651
-#: libgimpwidgets/gimpcolorprofilechooserdialog.c:183
+#: libgimp/gimpproceduredialog.c:345 libgimp/gimpproceduredialog.c:651 libgimpwidgets/gimpcolorprofilechooserdialog.c:183
 msgid "_Open"
-msgstr "А_шу"
+msgstr "_Ашу"
 
 #: libgimp/gimpproceduredialog.c:347 libgimp/gimpproceduredialog.c:653
 msgid "_Export"
-msgstr "Э_кспорт"
+msgstr "_Экспорттау"
 
-#: libgimp/gimpproceduredialog.c:349 libgimp/gimpproceduredialog.c:655
-#: libgimpwidgets/gimpcolorbutton.c:553 libgimpwidgets/gimpfilechooser.c:713
-#: libgimpwidgets/gimpfileentry.c:463 libgimpwidgets/gimpquerybox.c:276
-#: libgimpwidgets/gimpquerybox.c:339 libgimpwidgets/gimpquerybox.c:405
-#: libgimpwidgets/gimpquerybox.c:481
+#: libgimp/gimpproceduredialog.c:349 libgimp/gimpproceduredialog.c:655 libgimpwidgets/gimpcolorbutton.c:553 libgimpwidgets/gimpfilechooser.c:713 libgimpwidgets/gimpfileentry.c:464 libgimpwidgets/gimpquerybox.c:276 libgimpwidgets/gimpquerybox.c:339 libgimpwidgets/gimpquerybox.c:405 libgimpwidgets/gimpquerybox.c:481
 msgid "_OK"
 msgstr "_ОК"
 
 #: libgimp/gimpproceduredialog.c:357 libgimpwidgets/gimpcolorbutton.c:551
 msgid "_Reset"
-msgstr "_Тастау"
+msgstr "_Бастапқы күйге келтіру"
 
-#: libgimp/gimpproceduredialog.c:375 libgimpwidgets/gimpcolorbutton.c:552
-#: libgimpwidgets/gimpcolorprofilechooserdialog.c:172
-#: libgimpwidgets/gimpcolorprofilechooserdialog.c:182
-#: libgimpwidgets/gimpfilechooser.c:713 libgimpwidgets/gimpfileentry.c:463
-#: libgimpwidgets/gimpquerybox.c:276 libgimpwidgets/gimpquerybox.c:339
+#: libgimp/gimpproceduredialog.c:375 libgimpwidgets/gimpcolorbutton.c:552 libgimpwidgets/gimpcolorprofilechooserdialog.c:172 libgimpwidgets/gimpcolorprofilechooserdialog.c:182 libgimpwidgets/gimpfilechooser.c:713 libgimpwidgets/gimpfileentry.c:464 libgimpwidgets/gimpquerybox.c:276 libgimpwidgets/gimpquerybox.c:339
 #: libgimpwidgets/gimpquerybox.c:405 libgimpwidgets/gimpquerybox.c:481
 msgid "_Cancel"
-msgstr "Ба_с тарту"
+msgstr "Бас _тарту"
 
 #: libgimp/gimpproceduredialog.c:417
 msgid "_Load Saved Settings"
-msgstr "Сақталған баптауларды жүк_теу"
+msgstr "Сақталға_н баптауларды жүктеу"
 
 #: libgimp/gimpproceduredialog.c:418
 msgid "Load settings saved with \"Save Settings\" button"
-msgstr "«Баптауларды сақтау» батырмасымен сақталған баптауларды жүктеп алу"
+msgstr "«Баптауларды сақтау» батырмасымен сақталған баптауларды жүктеу"
 
 #: libgimp/gimpproceduredialog.c:430
 msgid "_Save Settings"
@@ -481,35 +437,35 @@ msgstr "Баптауларды _сақтау"
 
 #: libgimp/gimpproceduredialog.c:431
 msgid "Store current settings for later reuse"
-msgstr "Ағымдағы баптауларды кейін қайта пайдалану үшін сақтау"
+msgstr "Ағымдағы баптауларды кейін қайта қолдану үшін сақтау"
 
 #: libgimp/gimpproceduredialog.c:1024
 msgid "Brush Chooser"
-msgstr "Қылқалам таңдаушы"
+msgstr "Қылқалам таңдау"
 
 #: libgimp/gimpproceduredialog.c:1028
 msgid "Font Chooser"
-msgstr "Қаріп таңдаушы"
+msgstr "Қаріп таңдау"
 
 #: libgimp/gimpproceduredialog.c:1032
 msgid "Gradient Chooser"
-msgstr "Градиент таңдаушы"
+msgstr "Градиент таңдау"
 
 #: libgimp/gimpproceduredialog.c:1036
 msgid "Palette Chooser"
-msgstr "Палитра таңдаушы"
+msgstr "Палитра таңдау"
 
 #: libgimp/gimpproceduredialog.c:1040
 msgid "Pattern Chooser"
-msgstr "Өрнек таңдаушы"
+msgstr "Өрнек таңдау"
 
 #: libgimp/gimpproceduredialog.c:2957
 msgid "Reset to _Initial Values"
-msgstr "Бас_тапқы мәндерге тастау"
+msgstr "_Бастапқы мәндерге қайтару"
 
 #: libgimp/gimpproceduredialog.c:2966
 msgid "Reset to _Factory Defaults"
-msgstr "Зауыттық бап_тауларға тастау"
+msgstr "Зауыттық б_аптауларға қайтару"
 
 #: libgimp/gimpprocview.c:176
 msgid "Image types:"
@@ -517,7 +473,7 @@ msgstr "Сурет түрлері:"
 
 #: libgimp/gimpprocview.c:179
 msgid "Menu label:"
-msgstr "Мәзір белгісі:"
+msgstr "Мәзірдегі жазу:"
 
 #: libgimp/gimpprocview.c:187
 msgid "Menu path:"
@@ -545,7 +501,7 @@ msgstr "Күні:"
 
 #: libgimp/gimpprocview.c:269
 msgid "Copyright:"
-msgstr "Copyright:"
+msgstr "Авторлық құқық:"
 
 #: libgimp/gimppropwidgets.c:190
 #, c-format
@@ -575,28 +531,21 @@ msgstr "Элементті таңдау: %s"
 #: libgimp/gimppropwidgets.c:325
 #, c-format
 msgid "Choose drawable: %s"
-msgstr "Сурет нысанын таңдау: %s"
+msgstr "Сызылатын нысанды таңдау: %s"
 
 #: libgimp/gimpresolutionentry-private.c:136
-msgid ""
-"This unit is used to select the pixel density and show dimensions in "
-"physical unit"
-msgstr ""
-"Бұл юнит пиксель тығыздығын таңдау және физикалық өлшем бірліктерінде "
-"көрсету үшін қолданылады"
+msgid "This unit is used to select the pixel density and show dimensions in physical unit"
+msgstr "Бұл юнит пиксель тығыздығын орнатуға және өлшемдерді физикалық өлшем бірліктерімен көрсетуге арналған"
 
-#: libgimp/gimpresolutionentry-private.c:144
-#: libgimp/gimpvectorloadprocedure.c:126
+#: libgimp/gimpresolutionentry-private.c:144 libgimp/gimpvectorloadprocedure.c:126
 msgid "_Keep aspect ratio"
-msgstr "Жақтар арақатынасын _сақтау"
+msgstr "Арақатынасты _сақтау"
 
-#: libgimp/gimpresolutionentry-private.c:145
-#: libgimp/gimpvectorloadprocedure.c:127
+#: libgimp/gimpresolutionentry-private.c:145 libgimp/gimpvectorloadprocedure.c:127
 msgid "Force dimensions with aspect ratio"
-msgstr "Өлшемдерді қатынасты сақтай отырып мәжбүрлеу"
+msgstr "Өлшемдерді белгіленген арақатынасқа сай өзгерту"
 
-#: libgimp/gimpresolutionentry-private.c:199
-#: libgimp/gimpresolutionentry-private.c:200
+#: libgimp/gimpresolutionentry-private.c:199 libgimp/gimpresolutionentry-private.c:200
 #, c-format
 msgid "pixels/%a"
 msgstr "пиксель/%a"
@@ -611,11 +560,11 @@ msgstr "_Биіктігі (пиксель)"
 
 #: libgimp/gimpvectorloadprocedure.c:131
 msgid "_Prefer native dimensions"
-msgstr "_Өзіндік өлшемдерді қолдану"
+msgstr "Бастапқы файл өлшемдеріне б_асымдық беру"
 
 #: libgimp/gimpvectorloadprocedure.c:132
 msgid "Load and use dimensions from source file"
-msgstr "Өлшемдерді бастапқы файлдан жүктеп алу және қолдану"
+msgstr "Өлшемдерді бастапқы файлдан жүктеу және қолдану"
 
 #: libgimp/gimpvectorloadprocedure.c:142
 msgid "Resolu_tion"
@@ -623,99 +572,93 @@ msgstr "Ажыраты_мдылық"
 
 #: libgimp/gimpvectorloadprocedure.c:143
 msgid "Pixel Density: number of pixels per physical unit"
-msgstr "Пиксель тығыздығы: физикалық юнитке келетін пиксельдер саны"
+msgstr "Пиксель тығыздығы: бір физикалық өлшем бірлігіне шаққандағы пиксельдер саны"
 
 #: libgimp/gimpvectorloadprocedure.c:148
 msgid "Unit"
-msgstr "Өлшем бірлігі"
+msgstr "Юнит"
 
 #: libgimp/gimpvectorloadprocedure.c:149
 msgid "Physical unit"
 msgstr "Физикалық өлшем бірлігі"
 
-#: libgimp/gimpvectorloadprocedure.c:371
-msgid ""
-"dimensions could neither be extracted nor computed from the vector image's "
-"data."
-msgstr ""
-"векторлық сурет деректерінен өлшемдерді алу немесе есептеу мүмкін болмады."
+#: libgimp/gimpvectorloadprocedure.c:343
+msgid "dimensions could neither be extracted nor computed from the vector image's data."
+msgstr "векторлық суреттің өлшемдерін оның деректерінен алу да, есептеу де мүмкін болмады."
 
-#: libgimp/gimpvectorloadprocedure.c:376
+#: libgimp/gimpvectorloadprocedure.c:348
 msgid "Vector image loading plug-in failed: "
-msgstr "Векторлық суретті жүктеу плагині сәтсіз аяқталды: "
+msgstr "Векторлық суретті жүктейтін плагиннің қатесі: "
 
-#: libgimp/gimpvectorloadprocedure.c:400
-msgid ""
-"Dimensions cannot be 0 and no native dimensions could be extracted from the "
-"vector image."
-msgstr ""
-"Өлшемдер 0 бола алмайды және векторлық суреттен ешқандай өзіндік өлшемдер "
-"алынбады."
+#: libgimp/gimpvectorloadprocedure.c:372
+msgid "Dimensions cannot be 0 and no native dimensions could be extracted from the vector image."
+msgstr "Өлшемдер 0 болмауы керек, ал векторлық суреттен бастапқы өлшемдерді алу мүмкін болмады."
 
 #. TRANSLATORS: the %s is a vector format name, e.g. "SVG" or "PDF",
 #. * followed by 2D dimensions with unit, e.g. "200 inch x 400 inch"
+#.
 #: libgimp/gimpvectorloadproceduredialog.c:131
 #, c-format
 msgid "Source %s file size: %%.%df %s × %%.%df %s"
-msgstr "Бастапқы %s файл өлшемі: %%.%df %s × %%.%df %s"
+msgstr "Бастапқы %s файлының өлшемдері: %%.%df %s × %%.%df %s"
 
 #. TRANSLATOR: the %s is a vector format name, e.g. "SVG" or "PDF".
 #: libgimp/gimpvectorloadproceduredialog.c:168
 #, c-format
 msgid "Source %s file's aspect ratio: %%.%df × %%.%df"
-msgstr "Бастапқы %s файлдың қатынасы: %%.%df × %%.%df"
+msgstr "Бастапқы %s файлының арақатынасы: %%.%df × %%.%df"
 
 #: libgimp/gimpvectorloadproceduredialog.c:176
 #, c-format
 msgid "Approximated source %s file size: %%.%df %s × %%.%df %s"
-msgstr "Бастапқы %s файлдың шамаланған өлшемі: %%.%df %s × %%.%df %s"
+msgstr "Бастапқы %s файлының жуық өлшемдері: %%.%df %s × %%.%df %s"
 
 #. TRANSLATOR: the %s is a vector format name, e.g. "SVG" or "PDF".
 #: libgimp/gimpvectorloadproceduredialog.c:189
 #, c-format
 msgid "The source %s file does not specify a size!"
-msgstr "Бастапқы %s файлында өлшем көрсетілмеген!"
+msgstr "Бастапқы %s файлының өлшемі көрсетілмеген!"
 
 #. TRANSLATORS: %s will be a format name, e.g. "PNG" or "JPEG".
 #: libgimp/gimpvectorloadproceduredialog.c:330
 #, c-format
 msgid "Load %s Image"
-msgstr "%s суретін жүктеу"
+msgstr "%s пішіміндегі суретті жүктеу"
 
 #: libgimpbase/gimpbaseenums.c:30
 msgctxt "add-mask-type"
 msgid "_White (full opacity)"
-msgstr "_Ақ (толық мөлдірсіздік)"
+msgstr "_Ақ (толық мөлдір емес)"
 
 #: libgimpbase/gimpbaseenums.c:31
 msgctxt "add-mask-type"
 msgid "_Black (full transparency)"
-msgstr "_Қара (толық мөлдірлік)"
+msgstr "Қа_ра (толық мөлдір)"
 
 #: libgimpbase/gimpbaseenums.c:32
 msgctxt "add-mask-type"
 msgid "Layer's _alpha channel"
-msgstr "Қабаттың _альфа-арнасы"
+msgstr "Қабаттың аль_фа-арнасы"
 
 #: libgimpbase/gimpbaseenums.c:33
 msgctxt "add-mask-type"
 msgid "_Transfer layer's alpha channel"
-msgstr "Қабаттың альфа-арнасын ауыс_тыру"
+msgstr "Қабаттың альфа-арнасын _тасымалдау"
 
 #: libgimpbase/gimpbaseenums.c:34
 msgctxt "add-mask-type"
 msgid "_Selection"
-msgstr "Таң_далған"
+msgstr "Таң_дау"
 
 #: libgimpbase/gimpbaseenums.c:35
 msgctxt "add-mask-type"
 msgid "_Grayscale copy of layer"
-msgstr "Қабаттың сұр түсті көшір_месі"
+msgstr "Қабаттың сұр реңкті _көшірмесі"
 
 #: libgimpbase/gimpbaseenums.c:36
 msgctxt "add-mask-type"
 msgid "C_hannel"
-msgstr "А_рна"
+msgstr "Ар_на"
 
 #: libgimpbase/gimpbaseenums.c:66
 msgctxt "brush-generated-shape"
@@ -735,37 +678,37 @@ msgstr "Ромб"
 #: libgimpbase/gimpbaseenums.c:98
 msgctxt "cap-style"
 msgid "Butt"
-msgstr "Тік"
+msgstr "Тегіс ұш"
 
 #: libgimpbase/gimpbaseenums.c:99
 msgctxt "cap-style"
 msgid "Round"
-msgstr "Дөңгелек"
+msgstr "Дөңгелек ұш"
 
 #: libgimpbase/gimpbaseenums.c:100
 msgctxt "cap-style"
 msgid "Square"
-msgstr "Шаршы"
+msgstr "Шаршы ұш"
 
 #: libgimpbase/gimpbaseenums.c:131
 msgctxt "channel-ops"
 msgid "Add to the current selection"
-msgstr "Ағымдағы таңдалған аймаққа қосу"
+msgstr "Ағымдағы таңдауға қосу"
 
 #: libgimpbase/gimpbaseenums.c:132
 msgctxt "channel-ops"
 msgid "Subtract from the current selection"
-msgstr "Ағымдағы таңдалған аймақтан алу"
+msgstr "Ағымдағы таңдаудан алып тастау"
 
 #: libgimpbase/gimpbaseenums.c:133
 msgctxt "channel-ops"
 msgid "Replace the current selection"
-msgstr "Ағымдағы таңдалған аймақты ауыстыру"
+msgstr "Ағымдағы таңдауды алмастыру"
 
 #: libgimpbase/gimpbaseenums.c:134
 msgctxt "channel-ops"
 msgid "Intersect with the current selection"
-msgstr "Ағымдағы таңдалған аймақпен қиылыстыру"
+msgstr "Ағымдағы таңдаумен қиылыстыру"
 
 #: libgimpbase/gimpbaseenums.c:167
 msgctxt "channel-type"
@@ -800,7 +743,7 @@ msgstr "Альфа"
 #: libgimpbase/gimpbaseenums.c:202
 msgctxt "check-size"
 msgid "Small"
-msgstr "Кішкентай"
+msgstr "Кіші"
 
 #: libgimpbase/gimpbaseenums.c:203
 msgctxt "check-size"
@@ -820,12 +763,12 @@ msgstr "Ақшыл тор"
 #: libgimpbase/gimpbaseenums.c:239
 msgctxt "check-type"
 msgid "Mid-tone checks"
-msgstr "Орташа тор"
+msgstr "Орта реңкті тор"
 
 #: libgimpbase/gimpbaseenums.c:240
 msgctxt "check-type"
 msgid "Dark checks"
-msgstr "Қараңғы тор"
+msgstr "Қою реңкті тор"
 
 #: libgimpbase/gimpbaseenums.c:241
 msgctxt "check-type"
@@ -845,7 +788,7 @@ msgstr "Тек қара"
 #: libgimpbase/gimpbaseenums.c:244
 msgctxt "check-type"
 msgid "Custom checks"
-msgstr "Пайдаланушы торы"
+msgstr "Пайдаланушылық тор"
 
 #: libgimpbase/gimpbaseenums.c:273
 msgctxt "clone-type"
@@ -855,7 +798,7 @@ msgstr "Сурет"
 #: libgimpbase/gimpbaseenums.c:274
 msgctxt "clone-type"
 msgid "Pattern"
-msgstr "Шаблон"
+msgstr "Өрнек"
 
 #: libgimpbase/gimpbaseenums.c:310
 msgctxt "color-tag"
@@ -905,37 +848,37 @@ msgstr "Сұр"
 #: libgimpbase/gimpbaseenums.c:351
 msgctxt "component-type"
 msgid "8-bit integer"
-msgstr "8-биттік бүтін сан"
+msgstr "8 биттік бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:352
 msgctxt "component-type"
 msgid "16-bit integer"
-msgstr "16-биттік бүтін сан"
+msgstr "16 биттік бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:353
 msgctxt "component-type"
 msgid "32-bit integer"
-msgstr "32-биттік бүтін сан"
+msgstr "32 биттік бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:354
 msgctxt "component-type"
 msgid "16-bit floating point"
-msgstr "16-биттік жылжымалы нүктелі сан"
+msgstr "16 биттік қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:355
 msgctxt "component-type"
 msgid "32-bit floating point"
-msgstr "32-биттік жылжымалы нүктелі сан"
+msgstr "32 биттік қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:356
 msgctxt "component-type"
 msgid "64-bit floating point"
-msgstr "64-биттік жылжымалы нүктелі сан"
+msgstr "64 биттік қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:387
 msgctxt "convert-palette-type"
 msgid "_Generate optimum palette"
-msgstr "Оп_тималды палитраны жасау"
+msgstr "Оңт_айлы палитраны жасау"
 
 #: libgimpbase/gimpbaseenums.c:388
 msgctxt "convert-palette-type"
@@ -945,12 +888,12 @@ msgstr "_Веб үшін оңтайландырылған палитраны қ�
 #: libgimpbase/gimpbaseenums.c:389
 msgctxt "convert-palette-type"
 msgid "Use _black and white (1-bit) palette"
-msgstr "Ақ-қара (1-биттік) п_алитраны қолдану"
+msgstr "Ақ-қара (1 биттік) п_алитраны қолдану"
 
 #: libgimpbase/gimpbaseenums.c:390
 msgctxt "convert-palette-type"
 msgid "Use custom _palette"
-msgstr "Таңдаулы _палитраны қолдану"
+msgstr "Пайдаланушылық _палитраны қолдану"
 
 #: libgimpbase/gimpbaseenums.c:419
 msgctxt "convolve-type"
@@ -960,7 +903,7 @@ msgstr "Бұлдырату"
 #: libgimpbase/gimpbaseenums.c:420
 msgctxt "convolve-type"
 msgid "Sharpen"
-msgstr "Ашықтығын көтеру"
+msgstr "Айқындау"
 
 #: libgimpbase/gimpbaseenums.c:452
 msgctxt "desaturate-mode"
@@ -975,7 +918,7 @@ msgstr "Luma"
 #: libgimpbase/gimpbaseenums.c:454
 msgctxt "desaturate-mode"
 msgid "Average (HSI Intensity)"
-msgstr "Орташа (HSI қарқындылығы)"
+msgstr "Орташа мән (HSI қарқындылығы)"
 
 #: libgimpbase/gimpbaseenums.c:455
 msgctxt "desaturate-mode"
@@ -995,12 +938,12 @@ msgstr "Ағарту"
 #: libgimpbase/gimpbaseenums.c:486
 msgctxt "dodge-burn-type"
 msgid "Burn"
-msgstr "Burn"
+msgstr "Қарайту"
 
 #: libgimpbase/gimpbaseenums.c:519
 msgctxt "fill-type"
 msgid "Foreground color"
-msgstr "Алдыңғы жоспар түсі"
+msgstr "Алдыңғы план түсі"
 
 #: libgimpbase/gimpbaseenums.c:520
 msgctxt "fill-type"
@@ -1010,7 +953,7 @@ msgstr "Фон түсі"
 #: libgimpbase/gimpbaseenums.c:521
 msgctxt "fill-type"
 msgid "Middle Gray (CIELAB)"
-msgstr "Орташа сұр (CIELAB)"
+msgstr "Ортаңғы сұр (CIELAB)"
 
 #: libgimpbase/gimpbaseenums.c:522
 msgctxt "fill-type"
@@ -1020,17 +963,17 @@ msgstr "Ақ"
 #: libgimpbase/gimpbaseenums.c:523
 msgctxt "fill-type"
 msgid "Transparency"
-msgstr "Мөлдірлілігі"
+msgstr "Мөлдірлік"
 
 #: libgimpbase/gimpbaseenums.c:524
 msgctxt "fill-type"
 msgid "Pattern"
-msgstr "Шаблон"
+msgstr "Өрнек"
 
 #: libgimpbase/gimpbaseenums.c:582
 msgctxt "gradient-blend-color-space"
 msgid "Perceptual RGB"
-msgstr "Перцептивті RGB"
+msgstr "Перцептивтік RGB"
 
 #: libgimpbase/gimpbaseenums.c:583
 msgctxt "gradient-blend-color-space"
@@ -1050,10 +993,9 @@ msgstr "RGB"
 #: libgimpbase/gimpbaseenums.c:615
 msgctxt "gradient-segment-color"
 msgid "HSV (counter-clockwise hue)"
-msgstr "HSV (түсті сағат тіліне қарсы өзгерту)"
+msgstr "HSV (реңк сағат тіліне қарсы өзгереді)"
 
-#. Translators: this is an abbreviated version of "HSV (counter-clockwise
-#. hue)".
+#. Translators: this is an abbreviated version of "HSV (counter-clockwise hue)".
 #. Keep it short.
 #: libgimpbase/gimpbaseenums.c:618
 msgctxt "gradient-segment-color"
@@ -1063,7 +1005,7 @@ msgstr "HSV (с.т.қ.)"
 #: libgimpbase/gimpbaseenums.c:619
 msgctxt "gradient-segment-color"
 msgid "HSV (clockwise hue)"
-msgstr "HSV (түсті сағат тілімен өзгерту)"
+msgstr "HSV (реңк сағат тілімен өзгереді)"
 
 #. Translators: this is an abbreviated version of "HSV (clockwise hue)".
 #. Keep it short.
@@ -1085,7 +1027,7 @@ msgstr "Қисық"
 #: libgimpbase/gimpbaseenums.c:657
 msgctxt "gradient-segment-type"
 msgid "Sinusoidal"
-msgstr "Синусоидалы"
+msgstr "Синусоидалық"
 
 #: libgimpbase/gimpbaseenums.c:658
 msgctxt "gradient-segment-type"
@@ -1124,7 +1066,7 @@ msgstr "Сызықтық"
 #: libgimpbase/gimpbaseenums.c:705
 msgctxt "gradient-type"
 msgid "Bi-linear"
-msgstr "Бисызықты"
+msgstr "Бисызықтық"
 
 #: libgimpbase/gimpbaseenums.c:706
 msgctxt "gradient-type"
@@ -1192,8 +1134,7 @@ msgctxt "gradient-type"
 msgid "Spiral (counter-clockwise)"
 msgstr "Спираль (сағат тіліне қарсы)"
 
-#. Translators: this is an abbreviated version of "Spiral (counter-
-#. clockwise)".
+#. Translators: this is an abbreviated version of "Spiral (counter-clockwise)".
 #. Keep it short.
 #: libgimpbase/gimpbaseenums.c:726
 msgctxt "gradient-type"
@@ -1203,12 +1144,12 @@ msgstr "Спираль (с.т.қ.)"
 #: libgimpbase/gimpbaseenums.c:758
 msgctxt "grid-style"
 msgid "Intersections (dots)"
-msgstr "Қиылыстар (нүктелер)"
+msgstr "Қиылыстардағы нүктелер"
 
 #: libgimpbase/gimpbaseenums.c:759
 msgctxt "grid-style"
 msgid "Intersections (crosshairs)"
-msgstr "Қиылыстар (нысаналар)"
+msgstr "Қиылыстар (айқыштар)"
 
 #: libgimpbase/gimpbaseenums.c:760
 msgctxt "grid-style"
@@ -1218,12 +1159,12 @@ msgstr "Үзік сызықты"
 #: libgimpbase/gimpbaseenums.c:761
 msgctxt "grid-style"
 msgid "Double dashed"
-msgstr "Қос үзік сызықты"
+msgstr "Түстері кезектесетін үзік сызық"
 
 #: libgimpbase/gimpbaseenums.c:762
 msgctxt "grid-style"
 msgid "Solid"
-msgstr "Бүтін"
+msgstr "Тұтас сызықты"
 
 #: libgimpbase/gimpbaseenums.c:832
 msgctxt "icon-type"
@@ -1248,7 +1189,7 @@ msgstr "RGB түсі"
 #: libgimpbase/gimpbaseenums.c:865
 msgctxt "image-base-type"
 msgid "Grayscale"
-msgstr "Сұр түсті"
+msgstr "Сұр реңкті"
 
 #: libgimpbase/gimpbaseenums.c:866
 msgctxt "image-base-type"
@@ -1263,17 +1204,17 @@ msgstr "RGB"
 #: libgimpbase/gimpbaseenums.c:900
 msgctxt "image-type"
 msgid "RGB-alpha"
-msgstr "RGB-альфа"
+msgstr "Альфасы бар RGB"
 
 #: libgimpbase/gimpbaseenums.c:901
 msgctxt "image-type"
 msgid "Grayscale"
-msgstr "Сұр түсті"
+msgstr "Сұр реңкті"
 
 #: libgimpbase/gimpbaseenums.c:902
 msgctxt "image-type"
 msgid "Grayscale-alpha"
-msgstr "Сұр-альфа"
+msgstr "Альфасы бар сұр реңкті"
 
 #: libgimpbase/gimpbaseenums.c:903
 msgctxt "image-type"
@@ -1283,7 +1224,7 @@ msgstr "Индекстелген"
 #: libgimpbase/gimpbaseenums.c:904
 msgctxt "image-type"
 msgid "Indexed-alpha"
-msgstr "Индекстелген-альфа"
+msgstr "Альфасы бар индекстелген түс"
 
 #: libgimpbase/gimpbaseenums.c:934
 msgctxt "ink-blob-type"
@@ -1328,47 +1269,47 @@ msgstr "LoHalo"
 #: libgimpbase/gimpbaseenums.c:1002
 msgctxt "join-style"
 msgid "Miter"
-msgstr "Бұрыш"
+msgstr "Үшкір бұрыш"
 
 #: libgimpbase/gimpbaseenums.c:1003
 msgctxt "join-style"
 msgid "Round"
-msgstr "Дөңгелек"
+msgstr "Дөңгелек бұрыш"
 
 #: libgimpbase/gimpbaseenums.c:1004
 msgctxt "join-style"
 msgid "Bevel"
-msgstr "Қиық"
+msgstr "Қиық бұрыш"
 
 #: libgimpbase/gimpbaseenums.c:1065
 msgctxt "merge-type"
 msgid "Expanded as necessary"
-msgstr "Қажетінше кеңейтілген"
+msgstr "Қажетінше кеңейту"
 
 #: libgimpbase/gimpbaseenums.c:1066
 msgctxt "merge-type"
 msgid "Clipped to image"
-msgstr "Сурет шекарасына дейін қиылған"
+msgstr "Сурет шекарасымен шектеу"
 
 #: libgimpbase/gimpbaseenums.c:1067
 msgctxt "merge-type"
 msgid "Clipped to bottom layer"
-msgstr "Төменгі қабатқа дейін қиылған"
+msgstr "Төменгі қабаттың шекарасымен шектеу"
 
 #: libgimpbase/gimpbaseenums.c:1068
 msgctxt "merge-type"
 msgid "Flatten"
-msgstr "Біріктіру"
+msgstr "Суретті бір қабатқа біріктіру"
 
 #: libgimpbase/gimpbaseenums.c:1162
 msgctxt "orientation-type"
 msgid "Horizontal"
-msgstr "Жатық"
+msgstr "Горизонталды"
 
 #: libgimpbase/gimpbaseenums.c:1163
 msgctxt "orientation-type"
 msgid "Vertical"
-msgstr "Тік"
+msgstr "Вертикалды"
 
 #: libgimpbase/gimpbaseenums.c:1164
 msgctxt "orientation-type"
@@ -1378,17 +1319,17 @@ msgstr "Белгісіз"
 #: libgimpbase/gimpbaseenums.c:1193
 msgctxt "paint-application-mode"
 msgid "Constant"
-msgstr "Константа"
+msgstr "Тұрақты"
 
 #: libgimpbase/gimpbaseenums.c:1194
 msgctxt "paint-application-mode"
 msgid "Incremental"
-msgstr "Өспелі"
+msgstr "Біртіндеп күшейту"
 
 #: libgimpbase/gimpbaseenums.c:1255
 msgctxt "pdb-proc-type"
 msgid "Internal GIMP procedure"
-msgstr "Ішкі GIMP процедурасы"
+msgstr "GIMP-тің ішкі процедурасы"
 
 #: libgimpbase/gimpbaseenums.c:1256
 msgctxt "pdb-proc-type"
@@ -1398,7 +1339,7 @@ msgstr "GIMP плагині"
 #: libgimpbase/gimpbaseenums.c:1257
 msgctxt "pdb-proc-type"
 msgid "GIMP Persistent Plug-In"
-msgstr "GIMP тұрақты плагині"
+msgstr "GIMP-тің тұрақты плагині"
 
 #: libgimpbase/gimpbaseenums.c:1258
 msgctxt "pdb-proc-type"
@@ -1408,107 +1349,107 @@ msgstr "Уақытша процедура"
 #: libgimpbase/gimpbaseenums.c:1339
 msgctxt "precision"
 msgid "8-bit linear integer"
-msgstr "8-биттік сызықтық бүтін сан"
+msgstr "8 биттік сызықтық бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:1340
 msgctxt "precision"
 msgid "8-bit non-linear integer"
-msgstr "8-биттік сызықтық емес бүтін сан"
+msgstr "8 биттік сызықтық емес бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:1341
 msgctxt "precision"
 msgid "8-bit perceptual integer"
-msgstr "8-биттік перцептивті бүтін сан"
+msgstr "8 биттік перцептивтік бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:1342
 msgctxt "precision"
 msgid "16-bit linear integer"
-msgstr "16-биттік сызықтық бүтін сан"
+msgstr "16 биттік сызықтық бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:1343
 msgctxt "precision"
 msgid "16-bit non-linear integer"
-msgstr "16-биттік сызықтық емес бүтін сан"
+msgstr "16 биттік сызықтық емес бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:1344
 msgctxt "precision"
 msgid "16-bit perceptual integer"
-msgstr "16-биттік перцептивті бүтін сан"
+msgstr "16 биттік перцептивтік бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:1345
 msgctxt "precision"
 msgid "32-bit linear integer"
-msgstr "32-биттік сызықтық бүтін сан"
+msgstr "32 биттік сызықтық бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:1346
 msgctxt "precision"
 msgid "32-bit non-linear integer"
-msgstr "32-биттік сызықтық емес бүтін сан"
+msgstr "32 биттік сызықтық емес бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:1347
 msgctxt "precision"
 msgid "32-bit perceptual integer"
-msgstr "32-биттік перцептивті бүтін сан"
+msgstr "32 биттік перцептивтік бүтін сан"
 
 #: libgimpbase/gimpbaseenums.c:1348
 msgctxt "precision"
 msgid "16-bit linear floating point"
-msgstr "16-биттік сызықтық жылжымалы нүктелі сан"
+msgstr "16 биттік сызықтық қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:1349
 msgctxt "precision"
 msgid "16-bit non-linear floating point"
-msgstr "16-биттік сызықтық емес жылжымалы нүктелі сан"
+msgstr "16 биттік сызықтық емес қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:1350
 msgctxt "precision"
 msgid "16-bit perceptual floating point"
-msgstr "16-биттік перцептивті жылжымалы нүктелі сан"
+msgstr "16 биттік перцептивтік қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:1351
 msgctxt "precision"
 msgid "32-bit linear floating point"
-msgstr "32-биттік сызықтық жылжымалы нүктелі сан"
+msgstr "32 биттік сызықтық қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:1352
 msgctxt "precision"
 msgid "32-bit non-linear floating point"
-msgstr "32-биттік сызықтық емес жылжымалы нүктелі сан"
+msgstr "32 биттік сызықтық емес қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:1353
 msgctxt "precision"
 msgid "32-bit perceptual floating point"
-msgstr "32-биттік перцептивті жылжымалы нүктелі сан"
+msgstr "32 биттік перцептивтік қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:1354
 msgctxt "precision"
 msgid "64-bit linear floating point"
-msgstr "64-биттік сызықтық жылжымалы нүктелі сан"
+msgstr "64 биттік сызықтық қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:1355
 msgctxt "precision"
 msgid "64-bit non-linear floating point"
-msgstr "64-биттік сызықтық емес жылжымалы нүктелі сан"
+msgstr "64 биттік сызықтық емес қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:1356
 msgctxt "precision"
 msgid "64-bit perceptual floating point"
-msgstr "64-биттік перцептивті жылжымалы нүктелі сан"
+msgstr "64 биттік перцептивтік қалқымалы үтірлі сан"
 
 #: libgimpbase/gimpbaseenums.c:1461
 msgctxt "repeat-mode"
 msgid "None (extend)"
-msgstr "Жоқ (кеңейту)"
+msgstr "Қайталаусыз (шеткі түстерді созу)"
 
 #: libgimpbase/gimpbaseenums.c:1462
 msgctxt "repeat-mode"
 msgid "None (truncate)"
-msgstr "Жоқ (қию)"
+msgstr "Жоқ (шектеу)"
 
 #: libgimpbase/gimpbaseenums.c:1463
 msgctxt "repeat-mode"
 msgid "Sawtooth wave"
-msgstr "Ара тісті толқын"
+msgstr "Ара тісі тәрізді толқын"
 
 #: libgimpbase/gimpbaseenums.c:1464
 msgctxt "repeat-mode"
@@ -1533,7 +1474,7 @@ msgstr "Соңғы қолданылған мәндермен іске қосу"
 #: libgimpbase/gimpbaseenums.c:1566
 msgctxt "select-criterion"
 msgid "Composite"
-msgstr "Композитті"
+msgstr "Құрама"
 
 #: libgimpbase/gimpbaseenums.c:1567
 msgctxt "select-criterion"
@@ -1553,12 +1494,12 @@ msgstr "Көк"
 #: libgimpbase/gimpbaseenums.c:1570
 msgctxt "select-criterion"
 msgid "HSV Hue"
-msgstr "HSV түсі"
+msgstr "HSV реңкі"
 
 #: libgimpbase/gimpbaseenums.c:1571
 msgctxt "select-criterion"
 msgid "HSV Saturation"
-msgstr "HSV қанықтылығы"
+msgstr "HSV қанықтығы"
 
 #: libgimpbase/gimpbaseenums.c:1572
 msgctxt "select-criterion"
@@ -1573,12 +1514,12 @@ msgstr "LCh ашықтығы"
 #: libgimpbase/gimpbaseenums.c:1574
 msgctxt "select-criterion"
 msgid "LCh Chroma"
-msgstr "LCh түс қарқындылығы"
+msgstr "LCh түстілігі"
 
 #: libgimpbase/gimpbaseenums.c:1575
 msgctxt "select-criterion"
 msgid "LCh Hue"
-msgstr "LCh түсі"
+msgstr "LCh реңкі"
 
 #: libgimpbase/gimpbaseenums.c:1576
 msgctxt "select-criterion"
@@ -1588,22 +1529,22 @@ msgstr "Альфа"
 #: libgimpbase/gimpbaseenums.c:1605
 msgctxt "size-type"
 msgid "Pixels"
-msgstr "Пиксель"
+msgstr "Пиксельдер"
 
 #: libgimpbase/gimpbaseenums.c:1606
 msgctxt "size-type"
 msgid "Points"
-msgstr "Нүктелер"
+msgstr "Пункттер"
 
 #: libgimpbase/gimpbaseenums.c:1667
 msgctxt "stroke-method"
 msgid "Stroke line"
-msgstr "Сызықты жүргізу"
+msgstr "Сызықпен сызу"
 
 #: libgimpbase/gimpbaseenums.c:1668
 msgctxt "stroke-method"
 msgid "Stroke with a paint tool"
-msgstr "Сурет салу құралымен жүргізу"
+msgstr "Бояу сайманымен сызу"
 
 #: libgimpbase/gimpbaseenums.c:1701
 msgctxt "text-direction"
@@ -1618,22 +1559,22 @@ msgstr "Оңнан солға қарай"
 #: libgimpbase/gimpbaseenums.c:1703
 msgctxt "text-direction"
 msgid "Vertical, right to left (mixed orientation)"
-msgstr "Вертикалды, оңнан солға (аралас бағдар)"
+msgstr "Вертикалды, оңнан солға (таңбалардың бағдары аралас)"
 
 #: libgimpbase/gimpbaseenums.c:1704
 msgctxt "text-direction"
 msgid "Vertical, right to left (upright orientation)"
-msgstr "Вертикалды, оңнан солға (тік бағдар)"
+msgstr "Вертикалды, оңнан солға (таңбалар тік қалады)"
 
 #: libgimpbase/gimpbaseenums.c:1705
 msgctxt "text-direction"
 msgid "Vertical, left to right (mixed orientation)"
-msgstr "Вертикалды, солдан оңға (аралас бағдар)"
+msgstr "Вертикалды, солдан оңға (таңбалардың бағдары аралас)"
 
 #: libgimpbase/gimpbaseenums.c:1706
 msgctxt "text-direction"
 msgid "Vertical, left to right (upright orientation)"
-msgstr "Вертикалды, солдан оңға (тік бағдар)"
+msgstr "Вертикалды, солдан оңға (таңбалар тік қалады)"
 
 #: libgimpbase/gimpbaseenums.c:1737
 msgctxt "text-hint-style"
@@ -1643,7 +1584,7 @@ msgstr "Жоқ"
 #: libgimpbase/gimpbaseenums.c:1738
 msgctxt "text-hint-style"
 msgid "Slight"
-msgstr "Шағын"
+msgstr "Әлсіз"
 
 #: libgimpbase/gimpbaseenums.c:1739
 msgctxt "text-hint-style"
@@ -1658,22 +1599,22 @@ msgstr "Толық"
 #: libgimpbase/gimpbaseenums.c:1771
 msgctxt "text-justification"
 msgid "Left justified"
-msgstr "Сол жақ бойынша түзетілген"
+msgstr "Сол жаққа туралау"
 
 #: libgimpbase/gimpbaseenums.c:1772
 msgctxt "text-justification"
 msgid "Right justified"
-msgstr "Оң жақ бойынша түзетілген"
+msgstr "Оң жаққа туралау"
 
 #: libgimpbase/gimpbaseenums.c:1773
 msgctxt "text-justification"
 msgid "Centered"
-msgstr "Ортасына қарай"
+msgstr "Ортаға туралау"
 
 #: libgimpbase/gimpbaseenums.c:1774
 msgctxt "text-justification"
 msgid "Filled"
-msgstr "Толтыру"
+msgstr "Ені бойынша туралау"
 
 #: libgimpbase/gimpbaseenums.c:1804
 msgctxt "text-outline"
@@ -1703,7 +1644,7 @@ msgstr "Ішкі"
 #: libgimpbase/gimpbaseenums.c:1838
 msgctxt "text-outline-direction"
 msgid "Centered"
-msgstr "Ортасы бойынша"
+msgstr "Орталанған"
 
 #: libgimpbase/gimpbaseenums.c:1868
 msgctxt "transfer-mode"
@@ -1713,12 +1654,12 @@ msgstr "Көлеңкелер"
 #: libgimpbase/gimpbaseenums.c:1869
 msgctxt "transfer-mode"
 msgid "Midtones"
-msgstr "Орташа түстер"
+msgstr "Орта реңктер"
 
 #: libgimpbase/gimpbaseenums.c:1870
 msgctxt "transfer-mode"
 msgid "Highlights"
-msgstr "Ерекшелеу"
+msgstr "Жарық тұстар"
 
 #: libgimpbase/gimpbaseenums.c:1899
 msgctxt "transform-direction"
@@ -1728,27 +1669,27 @@ msgstr "Қалыпты (Алға)"
 #: libgimpbase/gimpbaseenums.c:1900
 msgctxt "transform-direction"
 msgid "Corrective (Backward)"
-msgstr "Түзету (Артқа)"
+msgstr "Түзетуші (артқа)"
 
 #: libgimpbase/gimpbaseenums.c:1931
 msgctxt "transform-resize"
 msgid "Adjust"
-msgstr "Келтіру"
+msgstr "Реттеу"
 
 #: libgimpbase/gimpbaseenums.c:1932
 msgctxt "transform-resize"
 msgid "Clip"
-msgstr "Қию"
+msgstr "Шектеу"
 
 #: libgimpbase/gimpbaseenums.c:1933
 msgctxt "transform-resize"
 msgid "Crop to result"
-msgstr "Нәтижеге дейін қию"
+msgstr "Нәтиже шекарасына сай қиып жіберу"
 
 #: libgimpbase/gimpbaseenums.c:1934
 msgctxt "transform-resize"
 msgid "Crop with aspect"
-msgstr "Қатынасты сақтай отырып қию"
+msgstr "Арақатынасты сақтап қиып жіберу"
 
 #: libgimpbase/gimpmetadata.c:1222
 #, c-format
@@ -1763,7 +1704,7 @@ msgstr "Метадеректерді тек жергілікті файлдар�
 #: libgimpbase/gimpmetadata.c:1327
 #, c-format
 msgid "Invalid Exif data size."
-msgstr "Exif деректер өлшемі жарамсыз."
+msgstr "Exif деректерінің көлемі жарамсыз."
 
 #: libgimpbase/gimpmetadata.c:1372
 #, c-format
@@ -1798,7 +1739,7 @@ msgstr "миллиметрлер"
 #: libgimpbase/gimpunit.c:102
 msgctxt "unit-plural"
 msgid "points"
-msgstr "нүктелер"
+msgstr "пункттер"
 
 #: libgimpbase/gimpunit.c:108
 msgctxt "unit-plural"
@@ -1816,11 +1757,11 @@ msgstr "(жарамсыз UTF-8 жолы)"
 
 #: libgimpbase/gimputils.c:398
 msgid "File path is NULL"
-msgstr "Файл жолы NULL болып тұр"
+msgstr "Файл жолының мәні NULL"
 
 #: libgimpbase/gimputils.c:406
 msgid "Error converting UTF-8 filename to wide char"
-msgstr "UTF-8 файл атын кең таңбаға түрлендіру қатесі"
+msgstr "UTF-8 файл атауын кең таңбалар пішіміне түрлендіру қатесі"
 
 #: libgimpbase/gimputils.c:414
 msgid "ILCreateFromPath() failed"
@@ -1829,7 +1770,7 @@ msgstr "ILCreateFromPath() сәтсіз аяқталды"
 #: libgimpbase/gimputils.c:453
 #, c-format
 msgid "Cannot convert '%s' into a valid NSURL."
-msgstr "«%s» мәнін жарамды NSURL ретінде түрлендіру мүмкін емес."
+msgstr "«%s» мәнін жарамды NSURL пішіміне түрлендіру мүмкін емес."
 
 #: libgimpbase/gimputils.c:481
 msgid "Connecting to org.freedesktop.FileManager1 failed: "
@@ -1837,29 +1778,29 @@ msgstr "org.freedesktop.FileManager1 қызметіне қосылу сәтсі�
 
 #: libgimpbase/gimputils.c:505
 msgid "Calling ShowItems failed: "
-msgstr "ShowItems шақыруы сәтсіз аяқталды: "
+msgstr "ShowItems әдісін шақыру сәтсіз аяқталды: "
 
 #: libgimpcolor/gimpcolorprofile.c:259
 #, c-format
 msgid "'%s' does not appear to be an ICC color profile"
-msgstr "«%s» жарамды ICC түс профиліне ұқсамайды"
+msgstr "«%s» ICC түс профиліне ұқсамайды"
 
 #: libgimpcolor/gimpcolorprofile.c:305
 msgid "Data does not appear to be an ICC color profile"
-msgstr "Деректер жарамды ICC түс профиліне ұқсамайды"
+msgstr "Деректер ICC түс профиліне ұқсамайды"
 
 #: libgimpcolor/gimpcolorprofile.c:362
 msgid "Could not save color profile to memory"
-msgstr "Түс профилін жадыға сақтау мүмкін болмады"
+msgstr "Түс профилін жадқа сақтау мүмкін болмады"
 
 #: libgimpcolor/gimpcolorprofile.c:579
 msgid "(unnamed profile)"
 msgstr "(атаусыз профиль)"
 
-#: libgimpcolor/gimpcolorprofile.c:621 libgimpwidgets/gimpcolorselect.c:2083
+#: libgimpcolor/gimpcolorprofile.c:621 libgimpwidgets/gimpcolorselect.c:2094
 #, c-format
 msgid "Model: %s"
-msgstr "Үлгі: %s"
+msgstr "Модель: %s"
 
 #: libgimpcolor/gimpcolorprofile.c:630
 #, c-format
@@ -1874,12 +1815,12 @@ msgstr "Авторлық құқық: %s"
 #: libgimpconfig/gimpconfigenums.c:25
 msgctxt "color-management-mode"
 msgid "No color management"
-msgstr "Түсті басқарусыз"
+msgstr "Түсті басқару өшірулі"
 
 #: libgimpconfig/gimpconfigenums.c:26
 msgctxt "color-management-mode"
 msgid "Color-managed display"
-msgstr "Түсі басқарылатын дисплей"
+msgstr "Түсті басқару арқылы көрсету"
 
 #: libgimpconfig/gimpconfigenums.c:27
 msgctxt "color-management-mode"
@@ -1889,7 +1830,7 @@ msgstr "Түс сынамасы"
 #: libgimpconfig/gimpconfigenums.c:58
 msgctxt "color-rendering-intent"
 msgid "Perceptual"
-msgstr "Перцептивті"
+msgstr "Перцептивтік"
 
 #: libgimpconfig/gimpconfigenums.c:59
 msgctxt "color-rendering-intent"
@@ -1899,7 +1840,7 @@ msgstr "Салыстырмалы колориметриялық"
 #: libgimpconfig/gimpconfigenums.c:60
 msgctxt "color-rendering-intent"
 msgid "Saturation"
-msgstr "Қаңықтылығы"
+msgstr "Қанықтық"
 
 #: libgimpconfig/gimpconfigenums.c:61
 msgctxt "color-rendering-intent"
@@ -1919,122 +1860,67 @@ msgstr "Суреттердің экранда қалай көрсетілеті�
 
 #: libgimpconfig/gimpcolorconfig.c:55
 msgid "The color profile of your (primary) monitor."
-msgstr "(негізгі) мониторыңыздың түс профилі."
+msgstr "(Негізгі) монитордың түс профилі."
 
 #: libgimpconfig/gimpcolorconfig.c:58
-msgid ""
-"When enabled, GIMP will try to use the display color profile from the "
-"windowing system.  The configured monitor profile is then only used as a "
-"fallback."
-msgstr ""
-"Іске қосылған кезде GIMP терезелік жүйеден дисплей түс профилін алуға "
-"тырысады. Бапталған монитор профилі тек қосымша нұсқа ретінде қолданылады."
+msgid "When enabled, GIMP will try to use the display color profile from the windowing system.  The configured monitor profile is then only used as a fallback."
+msgstr "Бұл опция қосылса, GIMP дисплейдің түс профилін терезелік жүйеден алуға тырысады. Бапталған монитор профилі жүйелік профильді алу мүмкін болмаса ғана қолданылады."
 
 #: libgimpconfig/gimpcolorconfig.c:63
-msgid ""
-"The preferred RGB working space color profile. It will be offered next to "
-"the built-in RGB profile when a color profile can be chosen."
-msgstr ""
-"Таңдаулы RGB жұмыс кеңістігінің түс профилі. Ол түс профилін таңдау "
-"мүмкіндігі болған кезде кірістірілген RGB профилімен бірге ұсынылады."
+msgid "The preferred RGB working space color profile. It will be offered next to the built-in RGB profile when a color profile can be chosen."
+msgstr "RGB жұмыс кеңістігінің таңдаулы түс профилі. Түс профилін таңдау кезінде ол кірістірілген RGB профилімен қатар ұсынылады."
 
 #: libgimpconfig/gimpcolorconfig.c:67
-msgid ""
-"The preferred grayscale working space color profile. It will be offered "
-"next to the built-in grayscale profile when a color profile can be chosen."
-msgstr ""
-"Таңдаулы сұр түсті жұмыс кеңістігінің түс профилі. Ол түс профилін таңдау "
-"мүмкіндігі болған кезде кірістірілген сұр түсті профильмен бірге ұсынылады."
+msgid "The preferred grayscale working space color profile. It will be offered next to the built-in grayscale profile when a color profile can be chosen."
+msgstr "Сұр реңкті жұмыс кеңістігінің таңдаулы түс профилі. Түс профилін таңдау кезінде ол кірістірілген сұр реңкті профильмен қатар ұсынылады."
 
 #: libgimpconfig/gimpcolorconfig.c:71
 msgid "The CMYK color profile used to convert between RGB and CMYK."
-msgstr "RGB және CMYK арасында түрлендіру үшін қолданылатын CMYK түс профилі."
+msgstr "RGB мен CMYK арасында түрлендіруге арналған CMYK түс профилі."
 
 #: libgimpconfig/gimpcolorconfig.c:74
-msgid ""
-"The color profile to use for soft-proofing from your image's color space to "
-"some other color space, including soft-proofing to a printer or other "
-"output device profile."
-msgstr ""
-"Суретіңіздің түс кеңістігінен басқа түс кеңістігіне (соның ішінде принтер "
-"немесе басқа шығыс құрылғысының профиліне) түс сынамасын жасау үшін "
-"қолданылатын түс профилі."
+msgid "The color profile to use for soft-proofing from your image's color space to some other color space, including soft-proofing to a printer or other output device profile."
+msgstr "Суреттің түстері басқа түс кеңістігінде қалай көрінетінін экранда сынауға арналған профиль. Мысалы, принтердің немесе басқа шығыс құрылғысының түс кеңістігін модельдеуге болады."
 
 #: libgimpconfig/gimpcolorconfig.c:79
-msgid ""
-"How colors are converted from your image's color space to your display "
-"device. Relative colorimetric is usually the best choice. Unless you use a "
-"LUT monitor profile (most monitor profiles are matrix), choosing perceptual "
-"intent really gives you relative colorimetric."
-msgstr ""
-"Түстерді суретіңіздің түс кеңістігінен дисплей құрылғысына қалай түрлендіру "
-"керек. Әдетте салыстырмалы колориметриялық ең жақсы таңдау болып табылады. "
-"Егер сіз LUT монитор профилін қолданбасаңыз (монитор профильдерінің көбі "
-"матрицалық), перцептивті мақсатты таңдау іс жүзінде салыстырмалы "
-"колориметриялық нәтижені береді."
+msgid "How colors are converted from your image's color space to your display device. Relative colorimetric is usually the best choice. Unless you use a LUT monitor profile (most monitor profiles are matrix), choosing perceptual intent really gives you relative colorimetric."
+msgstr "Суреттің түс кеңістігінен дисплейдің түс кеңістігіне түстерді түрлендіру тәсілі. Әдетте салыстырмалы колориметриялық тәсіл қолайлы. Монитордың LUT профилі қолданылмаса, перцептивтік тәсіл салыстырмалы колориметриялық нәтижемен бірдей болады (монитор профильдерінің көбі матрицалық)."
 
 #: libgimpconfig/gimpcolorconfig.c:86
-msgid ""
-"Do use black point compensation (unless you know you have a reason not to)."
-msgstr ""
-"Қара нүктені өтеуді қолданыңыз (егер оны қолданбауға нақты себеп болмаса)."
+msgid "Do use black point compensation (unless you know you have a reason not to)."
+msgstr "Қара нүкте компенсациясын қолданыңыз (оны сөндіруге нақты себеп болмаса)."
 
 #: libgimpconfig/gimpcolorconfig.c:90
-msgid ""
-"When disabled, image display might be of better quality at the cost of "
-"speed."
-msgstr ""
-"Сөндірілген кезде суретті көрсету сапасы жақсаруы мүмкін, бірақ жылдамдығы "
-"азаяды."
+msgid "When disabled, image display might be of better quality at the cost of speed."
+msgstr "Бұл опция сөндірілсе, сурет экранда сапалырақ көрінуі мүмкін, бірақ оны көрсету баяулайды."
 
 #: libgimpconfig/gimpcolorconfig.c:94
-msgid ""
-"How colors are converted from your image's color space to the output "
-"simulation device (usually your monitor). Try them all and choose what "
-"looks the best."
-msgstr ""
-"Түстерді суретіңіздің түс кеңістігінен шығыс симуляция құрылғысына (әдетте "
-"мониторға) қалай түрлендіру керек. Барлығын байқап көріп, ең жақсысын "
-"таңдаңыз."
+msgid "How colors are converted from your image's color space to the output simulation device (usually your monitor). Try them all and choose what looks the best."
+msgstr "Суреттің түс кеңістігінен шығысты модельдейтін құрылғыға (әдетте мониторға) түстерді түрлендіру тәсілі. Барлық тәсілді қолданып көріп, ең қолайлысын таңдаңыз."
 
 #: libgimpconfig/gimpcolorconfig.c:99
-msgid ""
-"Try with and without black point compensation and choose what looks best."
-msgstr ""
-"Қара нүктені өтеумен және онсыз байқап көріп, ең жақсы көрінетінін таңдаңыз."
+msgid "Try with and without black point compensation and choose what looks best."
+msgstr "Қара нүктені өтеуді қосып та, сөндіріп те көріп, нәтижесі жақсысын таңдаңыз."
 
 #: libgimpconfig/gimpcolorconfig.c:103
-msgid ""
-"When disabled, soft-proofing might be of better quality at the cost of "
-"speed."
-msgstr ""
-"Сөндірілген кезде түс сынамасының сапасы жақсаруы мүмкін, бірақ жылдамдығы "
-"азаяды."
+msgid "When disabled, soft-proofing might be of better quality at the cost of speed."
+msgstr "Бұл опция сөндірілсе, түс сынамасының сапасы жақсаруы мүмкін, бірақ оны көрсету баяулайды."
 
 #: libgimpconfig/gimpcolorconfig.c:107
-msgid ""
-"When enabled, the soft-proofing will mark colors which can not be "
-"represented in the target color space."
-msgstr ""
-"Іске қосылған кезде түс сынамасы нысаналы түс кеңістігінде көрсетілмейтін "
-"түстерді белгілейді."
+msgid "When enabled, the soft-proofing will mark colors which can not be represented in the target color space."
+msgstr "Бұл опция қосылса, түс сынамасы мақсатты түс кеңістігінде беріле алмайтын түстерді белгілейді."
 
 #: libgimpconfig/gimpcolorconfig.c:111
 msgid "The color to use for marking colors which are out of gamut."
-msgstr "Түс гаммасынан тыс түстерді белгілеу үшін қолданылатын түс."
+msgstr "Түс гаммасынан тыс түстерді белгілеуге арналған түс."
 
 #: libgimpconfig/gimpcolorconfig.c:114
-msgid ""
-"When enabled, set the color scales to display 0...255 instead of percentages"
-msgstr ""
-"Іске қосылған кезде түс шкалалары пайыздың орнына 0...255 мәндерін көрсетеді"
+msgid "When enabled, set the color scales to display 0...255 instead of percentages"
+msgstr "Бұл опция қосылса, түс шкалалары пайыздың орнына 0...255 аралығындағы мәндерді көрсетеді"
 
 #: libgimpconfig/gimpcolorconfig.c:118
-msgid ""
-"When enabled, set the color scales to display HSV blend mode instead of LCh"
-msgstr ""
-"Іске қосылған кезде түс шкалалары LCh орнына HSV араластыру режимін "
-"көрсетеді"
+msgid "When enabled, set the color scales to display HSV blend mode instead of LCh"
+msgstr "Бұл опция қосылса, түс шкалалары LCh моделінің орнына HSV моделін көрсетеді"
 
 #: libgimpconfig/gimpcolorconfig.c:225
 msgid "Mode of operation"
@@ -2046,7 +1932,7 @@ msgstr "Таңдаулы RGB профилі"
 
 #: libgimpconfig/gimpcolorconfig.c:240
 msgid "Preferred grayscale profile"
-msgstr "Таңдаулы сұр түсті профиль"
+msgstr "Таңдаулы сұр реңкті профиль"
 
 #: libgimpconfig/gimpcolorconfig.c:247
 msgid "CMYK profile"
@@ -2062,7 +1948,7 @@ msgstr "Жүйелік монитор профилін қолдану"
 
 #: libgimpconfig/gimpcolorconfig.c:268
 msgid "Simulation profile for soft-proofing"
-msgstr "Түс сынамасына арналған симуляция профилі"
+msgstr "Түс сынамасына арналған модельдеу профилі"
 
 #: libgimpconfig/gimpcolorconfig.c:275
 msgid "Display rendering intent"
@@ -2070,11 +1956,11 @@ msgstr "Дисплейдің түс беру мақсаты"
 
 #: libgimpconfig/gimpcolorconfig.c:283
 msgid "Use black point compensation for the display"
-msgstr "Дисплей үшін қара нүктені өтеуді қолдану"
+msgstr "Суретті көрсеткенде қара нүкте компенсациясын пайдалану"
 
 #: libgimpconfig/gimpcolorconfig.c:290
 msgid "Optimize display color transformations"
-msgstr "Дисплейдің түс түрлендірулерін оңтайландыру"
+msgstr "Экранда көрсетуге арналған түс түрлендірулерін оңтайландыру"
 
 #: libgimpconfig/gimpcolorconfig.c:297
 msgid "Soft-proofing rendering intent"
@@ -2082,7 +1968,7 @@ msgstr "Түс сынамасының түс беру мақсаты"
 
 #: libgimpconfig/gimpcolorconfig.c:305
 msgid "Use black point compensation for soft-proofing"
-msgstr "Түс сынамасы үшін қара нүктені өтеуді қолдану"
+msgstr "Түс сынамасы үшін қара нүкте компенсациясын пайдалану"
 
 #: libgimpconfig/gimpcolorconfig.c:312
 msgid "Optimize soft-proofing color transformations"
@@ -2094,15 +1980,15 @@ msgstr "Түс гаммасынан тыс түстерді белгілеу"
 
 #: libgimpconfig/gimpcolorconfig.c:326
 msgid "Out of gamut warning color"
-msgstr "Түс гаммасынан тыс түстер туралы ескерту түсі"
+msgstr "Түс гаммасынан тыс түстерді белгілейтін ескерту түсі"
 
 #: libgimpconfig/gimpcolorconfig.c:334
 msgid "Show RGB 0..255 scales"
-msgstr "RGB 0..255 шкалаларын көрсету"
+msgstr "0..255 аралығындағы RGB шкалаларын көрсету"
 
 #: libgimpconfig/gimpcolorconfig.c:341
 msgid "Show HSV instead of LCH"
-msgstr "LCH орнына HSV көрсету"
+msgstr "LCH орнына HSV моделін көрсету"
 
 #: libgimpconfig/gimpcolorconfig.c:706 libgimpconfig/gimpcolorconfig.c:895
 #, c-format
@@ -2145,20 +2031,18 @@ msgstr "%2$s токені үшін «%1$ld» мәні жарамсыз"
 msgid "while parsing token '%s': %s"
 msgstr "«%s» токенін талдау кезінде: %s"
 
-#: libgimpconfig/gimpconfig-iface.c:708 libgimpconfig/gimpconfig-iface.c:721
-#: libgimpconfig/gimpscanner.c:886 libgimpconfig/gimpscanner.c:964
-#: libgimpwidgets/gimpcolorprofilestore.c:756
+#: libgimpconfig/gimpconfig-iface.c:708 libgimpconfig/gimpconfig-iface.c:721 libgimpconfig/gimpscanner.c:886 libgimpconfig/gimpscanner.c:964 libgimpwidgets/gimpcolorprofilestore.c:756
 msgid "fatal parse error"
-msgstr "түзетілмейтін талдау қатесі"
+msgstr "талдауды тоқтатқан қате"
 
-#: libgimpconfig/gimpconfig-path.c:513
+#: libgimpconfig/gimpconfig-path.c:512
 msgid "File has no path representation"
-msgstr "Файлда жол көрсетілімі жоқ"
+msgstr "Файлдың жолын көрсету мүмкін емес"
 
-#: libgimpconfig/gimpconfig-path.c:600
+#: libgimpconfig/gimpconfig-path.c:599
 #, c-format
 msgid "Cannot expand ${%s}"
-msgstr "${%s} мәнін жаю мүмкін емес"
+msgstr "${%s} айнымалысын мәнімен алмастыру мүмкін емес"
 
 #: libgimpconfig/gimpconfigwriter.c:95 libgimpconfig/gimpconfigwriter.c:727
 #, c-format
@@ -2178,7 +2062,7 @@ msgstr "«%s» үшін уақытша файлды жасау мүмкін бо
 #: libgimpconfig/gimpconfigwriter.c:837
 #, c-format
 msgid "Error writing '%s': %s"
-msgstr "«%s» жазу қатесі: %s"
+msgstr "«%s» файлын жазу қатесі: %s"
 
 #: libgimpconfig/gimpscanner.c:424
 msgid "invalid UTF-8 string"
@@ -2193,11 +2077,9 @@ msgstr "логикалық токен үшін «yes» немесе «no» кү�
 #: libgimpconfig/gimpscanner.c:991
 #, c-format
 msgid "Error while parsing '%s' in line %d: %s"
-msgstr "«%s» файлын %d жолында талдау қатесі: %s"
+msgstr "«%s» файлының %d-жолын талдау қатесі: %s"
 
-#: libgimpmodule/gimpmodule.c:223 libgimpmodule/gimpmodule.c:241
-#: libgimpmodule/gimpmodule.c:515 libgimpmodule/gimpmodule.c:538
-#: libgimpmodule/gimpmodule.c:589
+#: libgimpmodule/gimpmodule.c:223 libgimpmodule/gimpmodule.c:241 libgimpmodule/gimpmodule.c:515 libgimpmodule/gimpmodule.c:538 libgimpmodule/gimpmodule.c:589
 #, c-format
 msgid "Module '%s' load error: %s"
 msgstr "«%s» модулін жүктеу қатесі: %s"
@@ -2224,13 +2106,13 @@ msgid ""
 "Cannot determine a valid thumbnails directory.\n"
 "Thumbnails will be stored in the folder for temporary files (%s) instead."
 msgstr ""
-"Жарамды нобайлар бумасын анықтау мүмкін болмады.\n"
-"Нобайлар уақытша файлдар бумасында (%s) сақталатын болады."
+"Нобайларға жарамды бума табылмады.\n"
+"Нобайлар уақытша файлдар бумасында (%s) сақталады."
 
 #: libgimpthumb/gimpthumb-utils.c:299 libgimpthumb/gimpthumb-utils.c:367
 #, c-format
 msgid "Failed to create thumbnail folder '%s'."
-msgstr "«%s» нобайлар бумасын жасау сәтсіз аяқталды."
+msgstr "Нобайлар үшін «%s» бумасын жасау мүмкін болмады."
 
 #: libgimpthumb/gimpthumbnail.c:523
 #, c-format
@@ -2240,11 +2122,11 @@ msgstr "Нобайда Thumb::URI тегі жоқ"
 #: libgimpthumb/gimpthumbnail.c:932
 #, c-format
 msgid "Could not create thumbnail for %s: %s"
-msgstr "%s үшін нобайды жасау мүмкін болмады: %s"
+msgstr "%s үшін нобай жасау мүмкін болмады: %s"
 
 #: libgimpwidgets/gimpcolorbutton.c:375
 msgid "_Foreground Color"
-msgstr "_Алдыңғы жоспар түсі"
+msgstr "Ал_дыңғы план түсі"
 
 #: libgimpwidgets/gimpcolorbutton.c:376
 msgid "_Background Color"
@@ -2259,12 +2141,8 @@ msgid "_White"
 msgstr "_Ақ"
 
 #: libgimpwidgets/gimpcolorhexentry.c:125
-msgid ""
-"Hexadecimal color notation as used in HTML and CSS.  This entry also "
-"accepts CSS color names."
-msgstr ""
-"HTML және CSS-те қолданылатын он алтылық түс жазбасы. Бұл өріс CSS түс "
-"атауларын да қабылдайды."
+msgid "Hexadecimal color notation as used in HTML and CSS.  This entry also accepts CSS color names."
+msgstr "HTML және CSS-те қолданылатын түстің он алтылық жазбасы. Бұл өріске CSS түс атауларын да енгізуге болады."
 
 #: libgimpwidgets/gimpcolorprofilechooserdialog.c:107
 msgid "All files (*.*)"
@@ -2278,23 +2156,22 @@ msgstr "ICC түс профилі (*.icc, *.icm)"
 msgid "_Save"
 msgstr "_Сақтау"
 
-#: libgimpwidgets/gimpcolorprofilechooserdialog.c:347
-#: libgimpwidgets/gimppatheditor.c:288
+#: libgimpwidgets/gimpcolorprofilechooserdialog.c:347 libgimpwidgets/gimppatheditor.c:288
 msgid "Folder"
 msgstr "Бума"
 
 #: libgimpwidgets/gimpcolorprofilechooserdialog.c:352
 msgid "Not a regular file."
-msgstr "Қалыпты файл емес."
+msgstr "Кәдімгі файл емес."
 
 #: libgimpwidgets/gimpcolorprofilestore.c:156
 msgid "Select color profile from disk..."
-msgstr "Түс профилін дисктен таңдау..."
+msgstr "Түс профилін дискіден таңдау..."
 
 #: libgimpwidgets/gimpcolorprofilestore.c:284
 msgctxt "profile"
 msgid "None"
-msgstr "Ешнәрсе"
+msgstr "Жоқ"
 
 #: libgimpwidgets/gimpcolorprofileview.c:168
 msgid "Manufacturer: "
@@ -2310,10 +2187,8 @@ msgstr "Шкалалар"
 
 #. TODO: in future, this could be a better thought localized
 #. * string, but for now, I had to preserve string freeze.
-#: libgimpwidgets/gimpcolorscales.c:359 libgimpwidgets/gimpcolorscales.c:691
-#: libgimpwidgets/gimpcolorselect.c:2094 modules/color-selector-water.c:206
-#: modules/color-selector-water.c:242 modules/color-selector-wheel.c:136
-#: modules/color-selector-wheel.c:175
+#.
+#: libgimpwidgets/gimpcolorscales.c:359 libgimpwidgets/gimpcolorscales.c:691 libgimpwidgets/gimpcolorselect.c:2105 modules/color-selector-water.c:206 modules/color-selector-water.c:242 modules/color-selector-wheel.c:136 modules/color-selector-wheel.c:175
 msgid "Profile: sRGB"
 msgstr "Профиль: sRGB"
 
@@ -2333,20 +2208,16 @@ msgstr "LCh"
 msgid "HSV"
 msgstr "HSV"
 
-#: libgimpwidgets/gimpcolorscales.c:708 libgimpwidgets/gimpcolorselect.c:2113
-#: modules/color-selector-cmyk.c:326 modules/color-selector-cmyk.c:410
-#: modules/color-selector-water.c:258 modules/color-selector-wheel.c:191
+#: libgimpwidgets/gimpcolorscales.c:708 libgimpwidgets/gimpcolorselect.c:2124 modules/color-selector-cmyk.c:326 modules/color-selector-cmyk.c:410 modules/color-selector-water.c:258 modules/color-selector-wheel.c:191
 #, c-format
 msgid "Profile: %s"
 msgstr "Профиль: %s"
 
-#: libgimpwidgets/gimpcolorscales.c:722 libgimpwidgets/gimpcolorselect.c:2126
-#: modules/color-selector-water.c:267 modules/color-selector-wheel.c:200
+#: libgimpwidgets/gimpcolorscales.c:722 libgimpwidgets/gimpcolorselect.c:2137 modules/color-selector-water.c:267 modules/color-selector-wheel.c:200
 msgid "Profile: <i>unknown</i>"
 msgstr "Профиль: <i>белгісіз</i>"
 
-#: libgimpwidgets/gimpcolorselect.c:530 libgimpwidgets/gimpcolorselect.c:809
-#: libgimpwidgets/gimpcolorselect.c:826
+#: libgimpwidgets/gimpcolorselect.c:530 libgimpwidgets/gimpcolorselect.c:809 libgimpwidgets/gimpcolorselect.c:826
 msgid "Soft-Proof Profile: <i>unknown</i>"
 msgstr "Түс сынамасының профилі: <i>белгісіз</i>"
 
@@ -2365,7 +2236,7 @@ msgstr "Ағымдағы:"
 
 #: libgimpwidgets/gimpcolorselection.c:242
 msgid "Old:"
-msgstr "Ескі:"
+msgstr "Бұрынғы:"
 
 #: libgimpwidgets/gimpcolorselection.c:327
 msgid "HTML _notation:"
@@ -2377,19 +2248,19 @@ msgstr "Контроллер атауы"
 
 #: libgimpwidgets/gimpcontroller.c:122
 msgid "The controller's state, as human-readable string"
-msgstr "Контроллер күйі, оқылатын жол ретінде"
+msgstr "Контроллердің адам оқи алатын мәтін түріндегі күйі"
 
-#: libgimpwidgets/gimpdialog.c:248
+#: libgimpwidgets/gimpdialog.c:270
 msgid "_Help"
 msgstr "_Көмек"
 
 #: libgimpwidgets/gimpfileentry.c:166
 msgid "Show file location in the file manager"
-msgstr "Файл орналасқан жерін файл менеджерінде көрсету"
+msgstr "Файлдың орналасқан жерін файл басқарушысында көрсету"
 
 #: libgimpwidgets/gimpfileentry.c:237
 msgid "Open a file selector to browse your folders"
-msgstr "Бумаларды шолу үшін файл таңдау терезесін ашу"
+msgstr "Бумаларды шолу үшін бума таңдау терезесін ашу"
 
 #: libgimpwidgets/gimpfileentry.c:238
 msgid "Open a file selector to browse your files"
@@ -2406,13 +2277,13 @@ msgstr "Файлдың бар-жоғын көрсетеді"
 #: libgimpwidgets/gimpfileentry.c:427
 #, c-format
 msgid "Can't show file in file manager: %s"
-msgstr "Файлды файл менеджерінде көрсету мүмкін емес: %s"
+msgstr "Файлды файл басқарушысында көрсету мүмкін емес: %s"
 
-#: libgimpwidgets/gimpfileentry.c:453
+#: libgimpwidgets/gimpfileentry.c:454
 msgid "Select Folder"
 msgstr "Буманы таңдау"
 
-#: libgimpwidgets/gimpfileentry.c:455
+#: libgimpwidgets/gimpfileentry.c:456
 msgid "Select File"
 msgstr "Файлды таңдау"
 
@@ -2422,6 +2293,7 @@ msgstr "Қосымша көмек алу үшін F1 пернесін басың
 
 #. This string appears in an empty menu as in
 #. * "nothing selected and nothing to select"
+#.
 #: libgimpwidgets/gimpintstore.c:256
 msgid "(Empty)"
 msgstr "(Бос)"
@@ -2448,35 +2320,34 @@ msgstr "Ашылатын беттер саны"
 
 #: libgimpwidgets/gimppageselector.c:196
 msgid "Target"
-msgstr "Мақсат"
+msgstr "Ашу тәсілі"
 
 #: libgimpwidgets/gimppageselector.c:197
 msgid "the target to open to"
-msgstr "ашу мақсаты"
+msgstr "Беттерді қабаттар немесе бөлек суреттер ретінде ашу тәсілі"
 
 #. Count label
-#: libgimpwidgets/gimppageselector.c:275
-#: libgimpwidgets/gimppageselector.c:1028
+#: libgimpwidgets/gimppageselector.c:275 libgimpwidgets/gimppageselector.c:1028
 msgid "Nothing selected"
-msgstr "Ешнәрсе таңдалмады"
+msgstr "Ештеңе таңдалмады"
 
 #: libgimpwidgets/gimppageselector.c:289
 msgid "Open _pages as"
-msgstr "_Беттерді келесі ретінде ашу"
+msgstr "Б_еттерді ашу тәсілі"
 
 #. Select all button & range entry
 #: libgimpwidgets/gimppageselector.c:301
 msgid "Select _range:"
-msgstr "_Ауқымды таңдау:"
+msgstr "Бет _ауқымын таңдау:"
 
 #: libgimpwidgets/gimppageselector.c:323
 msgid "Select _All"
-msgstr "Б_арлығын таңдау"
+msgstr "Барлығын _таңдау"
 
 #: libgimpwidgets/gimppageselector.c:444 libgimpwidgets/gimppageselector.c:621
 #, c-format
 msgid "Page %d"
-msgstr "Парақ %d"
+msgstr "%d-бет"
 
 #: libgimpwidgets/gimppageselector.c:1033
 msgid "One page selected"
@@ -2486,7 +2357,7 @@ msgstr "Бір бет таңдалды"
 #, c-format
 msgid "The page is selected"
 msgid_plural "All %d pages selected"
-msgstr[0] "%d бет таңдалды"
+msgstr[0] "Барлық %d бет таңдалды"
 
 #: libgimpwidgets/gimppageselector.c:1044
 #, c-format
@@ -2508,24 +2379,20 @@ msgstr "Таңдалған буманы төмен жылжыту"
 
 #: libgimpwidgets/gimppatheditor.c:253
 msgid "Remove the selected folder from the list"
-msgstr "Таңдалған буманы тізімнен өшіру"
+msgstr "Таңдалған буманы тізімнен алып тастау"
 
 #: libgimpwidgets/gimppatheditor.c:279
 msgid "Writable"
-msgstr "Жазылатын"
+msgstr "Жазуға болады"
 
-#: libgimpwidgets/gimppickbutton.c:143
-msgid ""
-"Click the eyedropper, then click a color anywhere on your screen to select "
-"that color."
-msgstr ""
-"Түс алушыны шертіп, экранның кез-келген аймағының түсін таңдау үшін жай "
-"ғана ол түске шертіңіз."
+#: libgimpwidgets/gimppickbutton.c:146
+msgid "Click the eyedropper, then click a color anywhere on your screen to select that color."
+msgstr "Түс таңдағышты шертіңіз, содан кейін экраннан таңдауға қажетті түсті шертіңіз."
 
 #. toggle button to (de)activate the instant preview
 #: libgimpwidgets/gimppreview.c:284
 msgid "_Preview"
-msgstr "А_лдын-ала қарау"
+msgstr "А_лдын ала қарау"
 
 #: libgimpwidgets/gimppreviewarea.c:152
 msgid "Check Size"
@@ -2537,49 +2404,45 @@ msgstr "Тор стилі"
 
 #: libgimpwidgets/gimppreviewarea.c:168
 msgid "Custom Checks Color 1"
-msgstr "Таңдаулы тордың 1-ші түсі"
+msgstr "Пайдаланушылық тордың 1-түсі"
 
 #: libgimpwidgets/gimppreviewarea.c:175
 msgid "Custom Checks Color 2"
-msgstr "Таңдаулы тордың 2-ші түсі"
+msgstr "Пайдаланушылық тордың 2-түсі"
 
 #: libgimpwidgets/gimppropwidgets.c:2552
 #, c-format
 msgid "This text input field is limited to %d character."
 msgid_plural "This text input field is limited to %d characters."
-msgstr[0] "Бұл мәтінді енгізу өрісі %d таңбамен шектелген."
+msgstr[0] "Бұл өріске ең көбі %d таңба енгізуге болады."
 
 #: libgimpwidgets/gimpwidgets.c:260
-msgid ""
-"Use this value for random number generator seed - this allows you to repeat "
-"a given \"random\" operation"
-msgstr ""
-"Бұл мәнді кездейсоқ сандар генераторының тұқымы ретінде қолданыңыз - бұл "
-"берілген «кездейсоқ» операцияны қайталауға мүмкіндік береді"
+msgid "Use this value for random number generator seed - this allows you to repeat a given \"random\" operation"
+msgstr "Кездейсоқ сандар генераторының тұқымы ретінде осы мәнді қолданыңыз. Бұл сол «кездейсоқ» операцияны қайталауға мүмкіндік береді"
 
 #: libgimpwidgets/gimpwidgets.c:264
 msgid "_New Seed"
-msgstr "_Жаңа тұқым"
+msgstr "_Жаңа тұқым жасау"
 
 #: libgimpwidgets/gimpwidgets.c:280
 msgid "Seed random number generator with a generated random number"
-msgstr "Кездейсоқ сандар генераторын жасалған кездейсоқ санмен толтыру"
+msgstr "Генератордың тұқымы ретінде кездейсоқ жасалған санды қолдану"
 
 #: libgimpwidgets/gimpwidgets.c:284
 msgid "_Randomize"
-msgstr "_Кездейсоқ жасау"
+msgstr "Кездей_соқ мән беру"
 
-#: libgimpwidgets/gimpwidgets-private.c:51
+#: libgimpwidgets/gimpwidgets-private.c:286
 msgctxt "input-mode"
 msgid "Disabled"
-msgstr "Сөндірулі"
+msgstr "Сөндірілген"
 
-#: libgimpwidgets/gimpwidgets-private.c:52
+#: libgimpwidgets/gimpwidgets-private.c:287
 msgctxt "input-mode"
 msgid "Screen"
 msgstr "Экран"
 
-#: libgimpwidgets/gimpwidgets-private.c:53
+#: libgimpwidgets/gimpwidgets-private.c:288
 msgctxt "input-mode"
 msgid "Window"
 msgstr "Терезе"
@@ -2606,7 +2469,7 @@ msgstr "_H"
 
 #: libgimpwidgets/gimpwidgetsenums.c:130
 msgid "HSV Hue"
-msgstr "HSV түсі"
+msgstr "HSV реңкі"
 
 #: libgimpwidgets/gimpwidgetsenums.c:131
 msgctxt "color-selector-channel"
@@ -2615,7 +2478,7 @@ msgstr "_S"
 
 #: libgimpwidgets/gimpwidgetsenums.c:131
 msgid "HSV Saturation"
-msgstr "HSV қанықтылығы"
+msgstr "HSV қанықтығы"
 
 #: libgimpwidgets/gimpwidgetsenums.c:132
 msgctxt "color-selector-channel"
@@ -2678,7 +2541,7 @@ msgstr "_C"
 
 #: libgimpwidgets/gimpwidgetsenums.c:138
 msgid "LCh Chroma"
-msgstr "LCh түс қарқындылығы"
+msgstr "LCh түстілігі"
 
 #: libgimpwidgets/gimpwidgetsenums.c:139
 msgctxt "color-selector-channel"
@@ -2687,7 +2550,7 @@ msgstr "_h"
 
 #: libgimpwidgets/gimpwidgetsenums.c:139
 msgid "LCh Hue"
-msgstr "LCh түсі"
+msgstr "LCh реңкі"
 
 #: libgimpwidgets/gimpwidgetsenums.c:169
 msgctxt "color-selector-model"
@@ -2738,7 +2601,7 @@ msgstr "Кішірейту"
 
 #: modules/color-selector-cmyk.c:89
 msgid "CMYK color selector (using color profile)"
-msgstr "CMYK түс таңдаушысы (түс профилін қолданып)"
+msgstr "Түс профилін қолданатын CMYK түс таңдағышы"
 
 #: modules/color-selector-cmyk.c:123
 msgid "CMYK"
@@ -2770,7 +2633,7 @@ msgstr "Көгілдір"
 
 #: modules/color-selector-cmyk.c:158
 msgid "Magenta"
-msgstr "Күлгін"
+msgstr "Маджента"
 
 #: modules/color-selector-cmyk.c:159
 msgid "Yellow"
@@ -2782,7 +2645,7 @@ msgstr "Қара"
 
 #: modules/color-selector-cmyk.c:270
 msgid "Total Ink Coverage"
-msgstr "Сияның жалпы қамтуы"
+msgstr "Сияның жиынтық жабу пайызы"
 
 #: modules/color-selector-cmyk.c:313 modules/color-selector-cmyk.c:392
 msgid "Profile: (none)"
@@ -2790,7 +2653,7 @@ msgstr "Профиль: (жоқ)"
 
 #: modules/color-selector-water.c:96
 msgid "Watercolor style color selector"
-msgstr "Акварель стиліндегі түс таңдаушы"
+msgstr "Акварель стиліндегі түс таңдағыш"
 
 #: modules/color-selector-water.c:130
 msgid "Watercolor"
@@ -2810,16 +2673,15 @@ msgstr "Дөңгелек"
 
 #: modules/controller-dx-dinput.c:157
 msgid "DirectX DirectInput event controller"
-msgstr "DirectX DirectInput оқиғалар контроллері"
+msgstr "DirectX DirectInput оқиғаларының контроллері"
 
-#: modules/controller-dx-dinput.c:197 modules/controller-linux-input.c:218
-#: modules/controller-midi.c:212
+#: modules/controller-dx-dinput.c:197 modules/controller-linux-input.c:218 modules/controller-midi.c:212
 msgid "Device:"
 msgstr "Құрылғы:"
 
 #: modules/controller-dx-dinput.c:198
 msgid "The device to read DirectInput events from."
-msgstr "DirectInput оқиғаларын оқитын құрылғы."
+msgstr "DirectInput оқиғалары оқылатын құрылғы."
 
 #: modules/controller-dx-dinput.c:207
 msgid "DirectX DirectInput"
@@ -2828,143 +2690,142 @@ msgstr "DirectX DirectInput"
 #: modules/controller-dx-dinput.c:420
 #, c-format
 msgid "Button %d"
-msgstr "Батырма %d"
+msgstr "%d-батырма"
 
 #: modules/controller-dx-dinput.c:423
 #, c-format
 msgid "Button %d Press"
-msgstr "%d батырмасын басу"
+msgstr "%d-батырманың басылуы"
 
 #: modules/controller-dx-dinput.c:426
 #, c-format
 msgid "Button %d Release"
-msgstr "%d батырмасын жіберу"
+msgstr "%d-батырманың босатылуы"
 
 #: modules/controller-dx-dinput.c:443 modules/controller-linux-input.c:90
 msgid "X Move Left"
-msgstr "X солға жылжыту"
+msgstr "X осі бойымен солға жылжу"
 
 #: modules/controller-dx-dinput.c:446 modules/controller-linux-input.c:91
 msgid "X Move Right"
-msgstr "X оңға жылжыту"
+msgstr "X осі бойымен оңға жылжу"
 
 #: modules/controller-dx-dinput.c:452
 msgid "Y Move Away"
-msgstr "Y ары жылжыту"
+msgstr "Y осі бойымен алыстау"
 
 #: modules/controller-dx-dinput.c:455
 msgid "Y Move Near"
-msgstr "Y бері жылжыту"
+msgstr "Y осі бойымен жақындау"
 
 #: modules/controller-dx-dinput.c:461 modules/controller-linux-input.c:94
 msgid "Z Move Up"
-msgstr "Z жоғары жылжыту"
+msgstr "Z осі бойымен жоғары жылжу"
 
 #: modules/controller-dx-dinput.c:464 modules/controller-linux-input.c:95
 msgid "Z Move Down"
-msgstr "Z төмен жылжыту"
+msgstr "Z осі бойымен төмен жылжу"
 
 #: modules/controller-dx-dinput.c:470
 msgid "X Axis Tilt Away"
-msgstr "X осі бойынша ары еңкейту"
+msgstr "X осі бойынша әрі қарай еңкею"
 
 #: modules/controller-dx-dinput.c:473
 msgid "X Axis Tilt Near"
-msgstr "X осі бойынша бері еңкейту"
+msgstr "X осі бойынша бері қарай еңкею"
 
 #: modules/controller-dx-dinput.c:479 modules/controller-linux-input.c:99
 msgid "Y Axis Tilt Right"
-msgstr "Y осі бойынша оңға еңкейту"
+msgstr "Y осі бойынша оңға еңкею"
 
 #: modules/controller-dx-dinput.c:482 modules/controller-linux-input.c:100
 msgid "Y Axis Tilt Left"
-msgstr "Y осі бойынша солға еңкейту"
+msgstr "Y осі бойынша солға еңкею"
 
 #: modules/controller-dx-dinput.c:488 modules/controller-linux-input.c:101
 msgid "Z Axis Turn Left"
-msgstr "Z осі бойынша солға бұру"
+msgstr "Z осінің айналасында солға бұрылу"
 
 #: modules/controller-dx-dinput.c:491 modules/controller-linux-input.c:102
 msgid "Z Axis Turn Right"
-msgstr "Z осі бойынша оңға бұру"
+msgstr "Z осінің айналасында оңға бұрылу"
 
 #: modules/controller-dx-dinput.c:502
 #, c-format
 msgid "Slider %d Increase"
-msgstr "%d жүгірткісін арттыру"
+msgstr "%d-жүгірткі мәнінің артуы"
 
 #: modules/controller-dx-dinput.c:505
 #, c-format
 msgid "Slider %d Decrease"
-msgstr "%d жүгірткісін азайту"
+msgstr "%d-жүгірткі мәнінің кемуі"
 
 #: modules/controller-dx-dinput.c:515
 #, c-format
 msgid "POV %d X View"
-msgstr "POV %d X көрінісі"
+msgstr "POV %d: X осі бойынша бағыттың өзгеруі"
 
 #: modules/controller-dx-dinput.c:518
 #, c-format
 msgid "POV %d Y View"
-msgstr "POV %d Y көрінісі"
+msgstr "POV %d: Y осі бойынша бағыттың өзгеруі"
 
 #: modules/controller-dx-dinput.c:521
 #, c-format
 msgid "POV %d Return"
-msgstr "POV %d қайтару"
+msgstr "POV %d: бейтарап күйге қайту"
 
-#: modules/controller-dx-dinput.c:1082
+#: modules/controller-dx-dinput.c:1085
 msgid "DirectInput Events"
 msgstr "DirectInput оқиғалары"
 
-#: modules/controller-dx-dinput.c:1093 modules/controller-linux-input.c:525
-#: modules/controller-midi.c:505
+#: modules/controller-dx-dinput.c:1096 modules/controller-linux-input.c:525 modules/controller-midi.c:505
 msgid "No device configured"
-msgstr "Құрылғылар бапталмады"
+msgstr "Құрылғы бапталмаған"
 
-#: modules/controller-dx-dinput.c:1118 modules/controller-linux-input.c:588
+#: modules/controller-dx-dinput.c:1121 modules/controller-linux-input.c:588
 msgid "Device not available"
-msgstr "Құрылғы қолжетімді емес"
+msgstr "Құрылғы қолжетімсіз"
 
 #: modules/controller-linux-input.c:58
 msgid "Button 0"
-msgstr "Батырма 0"
+msgstr "0-батырма"
 
 #: modules/controller-linux-input.c:59
 msgid "Button 1"
-msgstr "Батырма 1"
+msgstr "1-батырма"
 
 #: modules/controller-linux-input.c:60
 msgid "Button 2"
-msgstr "Батырма 2"
+msgstr "2-батырма"
 
 #: modules/controller-linux-input.c:61
 msgid "Button 3"
-msgstr "Батырма 3"
+msgstr "3-батырма"
 
 #: modules/controller-linux-input.c:62
 msgid "Button 4"
-msgstr "Батырма 4"
+msgstr "4-батырма"
 
 #: modules/controller-linux-input.c:63
 msgid "Button 5"
-msgstr "Батырма 5"
+msgstr "5-батырма"
 
 #: modules/controller-linux-input.c:64
 msgid "Button 6"
-msgstr "Батырма 6"
+msgstr "6-батырма"
 
 #: modules/controller-linux-input.c:65
 msgid "Button 7"
-msgstr "Батырма 7"
+msgstr "7-батырма"
 
 #: modules/controller-linux-input.c:66
 msgid "Button 8"
-msgstr "Батырма 8"
+msgstr "8-батырма"
 
 #: modules/controller-linux-input.c:67
 msgid "Button 9"
-msgstr "Батырма 9"
+msgstr "9-батырма"
 
 #: modules/controller-linux-input.c:68
 msgid "Button Mouse"
@@ -2992,11 +2853,11 @@ msgstr "Қосымша батырма"
 
 #: modules/controller-linux-input.c:74
 msgid "Button Forward"
-msgstr "Алға батырмасы"
+msgstr "«Алға» батырмасы"
 
 #: modules/controller-linux-input.c:75
 msgid "Button Back"
-msgstr "Артқа батырмасы"
+msgstr "«Артқа» батырмасы"
 
 #: modules/controller-linux-input.c:76
 msgid "Button Task"
@@ -3016,27 +2877,27 @@ msgstr "Берілісті жоғарылату батырмасы"
 
 #: modules/controller-linux-input.c:92
 msgid "Y Move Forward"
-msgstr "Y алға жылжыту"
+msgstr "Y осі бойымен алға жылжу"
 
 #: modules/controller-linux-input.c:93
 msgid "Y Move Back"
-msgstr "Y артқа жылжыту"
+msgstr "Y осі бойымен артқа жылжу"
 
 #: modules/controller-linux-input.c:97
 msgid "X Axis Tilt Forward"
-msgstr "X осі бойынша алға еңкейту"
+msgstr "X осі бойынша алға еңкею"
 
 #: modules/controller-linux-input.c:98
 msgid "X Axis Tilt Back"
-msgstr "X осі бойынша артқа еңкейту"
+msgstr "X осі бойынша артқа еңкею"
 
 #: modules/controller-linux-input.c:104
 msgid "Horiz. Wheel Turn Back"
-msgstr "Гориз. дөңгелекті артқа бұру"
+msgstr "Горизонталды дөңгелектің артқа бұрылуы"
 
 #: modules/controller-linux-input.c:105
 msgid "Horiz. Wheel Turn Forward"
-msgstr "Гориз. дөңгелекті алға бұру"
+msgstr "Горизонталды дөңгелектің алға бұрылуы"
 
 #: modules/controller-linux-input.c:106
 msgid "Dial Turn Left"
@@ -3060,40 +2921,37 @@ msgstr "Linux енгізу оқиғаларының контроллері"
 
 #: modules/controller-linux-input.c:219
 msgid "The name of the device to read Linux Input events from."
-msgstr "Linux енгізу оқиғаларын оқитын құрылғы атауы."
+msgstr "Linux енгізу оқиғалары оқылатын құрылғының атауы."
 
 #: modules/controller-linux-input.c:230
 msgid "Linux Input"
-msgstr "Linux енгізуі"
+msgstr "Linux енгізу жүйесі"
 
 #: modules/controller-linux-input.c:513
 msgid "Linux Input Events"
 msgstr "Linux енгізу оқиғалары"
 
-#: modules/controller-linux-input.c:551 modules/controller-midi.c:454
-#: modules/controller-midi.c:480
+#: modules/controller-linux-input.c:551 modules/controller-midi.c:454 modules/controller-midi.c:480
 #, c-format
 msgid "Reading from %s"
-msgstr "%s құрылғысынан оқу"
+msgstr "%s құрылғысынан оқылуда"
 
-#: modules/controller-linux-input.c:569 modules/controller-linux-input.c:623
-#: modules/controller-midi.c:436 modules/controller-midi.c:497
-#: modules/controller-midi.c:568
+#: modules/controller-linux-input.c:569 modules/controller-linux-input.c:623 modules/controller-midi.c:436 modules/controller-midi.c:497 modules/controller-midi.c:568
 #, c-format
 msgid "Device not available: %s"
-msgstr "Құрылғы қолжетімді емес: %s"
+msgstr "Құрылғы қолжетімсіз: %s"
 
 #: modules/controller-linux-input.c:632 modules/controller-midi.c:577
 msgid "End of file"
-msgstr "Файл соңы"
+msgstr "Файлдың соңы"
 
 #: modules/controller-midi.c:164
 msgid "MIDI event controller"
-msgstr "MIDI оқиғалар контроллері"
+msgstr "MIDI оқиғаларының контроллері"
 
 #: modules/controller-midi.c:203
 msgid "The name of the device to read MIDI events from."
-msgstr "MIDI оқиғаларын оқитын құрылғы атауы."
+msgstr "MIDI оқиғалары оқылатын құрылғының атауы."
 
 #: modules/controller-midi.c:206
 msgid "Enter 'alsa' to use the ALSA sequencer."
@@ -3104,12 +2962,8 @@ msgid "Channel:"
 msgstr "Арна:"
 
 #: modules/controller-midi.c:222
-msgid ""
-"The MIDI channel to read events from. Set to -1 for reading from all MIDI "
-"channels."
-msgstr ""
-"Оқиғаларды оқитын MIDI арнасы. Барлық MIDI арналарынан оқу үшін -1 мәнін "
-"орнатыңыз."
+msgid "The MIDI channel to read events from. Set to -1 for reading from all MIDI channels."
+msgstr "Оқиғалар оқылатын MIDI арнасы. Оқиғаларды барлық MIDI арнасынан оқу үшін -1 мәнін орнатыңыз."
 
 #: modules/controller-midi.c:226
 msgid "MIDI"
@@ -3118,17 +2972,17 @@ msgstr "MIDI"
 #: modules/controller-midi.c:355
 #, c-format
 msgid "Note %02x on"
-msgstr "%02x нотасы қосулы"
+msgstr "%02x нотасының басталуы"
 
 #: modules/controller-midi.c:358
 #, c-format
 msgid "Note %02x off"
-msgstr "%02x нотасы өшірулі"
+msgstr "%02x нотасының аяқталуы"
 
 #: modules/controller-midi.c:361
 #, c-format
 msgid "Controller %03d"
-msgstr "%03d контроллері"
+msgstr "MIDI басқару элементі %03d"
 
 #: modules/controller-midi.c:408
 msgid "MIDI Events"
@@ -3139,31 +2993,23 @@ msgid "GIMP MIDI Input Controller"
 msgstr "GIMP MIDI енгізу контроллері"
 
 #: modules/display-filter-aces-rrt.c:84
-msgid ""
-"ACES RRT (RRT = Reference Rendering Transform). An HDR to SDR proof color "
-"display filter, using a luminance-only approximation of the ACES RRT, a pre-"
-"defined filmic look to be used before ODT (display or output space ICC "
-"profile)"
-msgstr ""
-"ACES RRT (RRT = Reference Rendering Transform). Тек жарықтылыққа "
-"негізделген ACES RRT жуықтауын қолданатын HDR-ден SDR-ге сынама түс "
-"сүзгісі, ODT (дисплей немесе шығыс кеңістігінің ICC профилі) алдында "
-"қолданылатын алдын ала анықталған кинопленкалық көрініс"
+msgid "ACES RRT (RRT = Reference Rendering Transform). An HDR to SDR proof color display filter, using a luminance-only approximation of the ACES RRT, a pre-defined filmic look to be used before ODT (display or output space ICC profile)"
+msgstr "ACES RRT (RRT = Reference Rendering Transform). HDR кескінін SDR режимінде экраннан сынауға арналған түс сүзгісі. Ол ACES RRT түрлендіруінің тек жарықтылыққа негізделген жуықтауын қолданады. Бұл түрлендіру ODT (дисплейдің не шығыс түс кеңістігінің ICC профилі) алдында суретке алдын ала анықталған кинопленка көрінісін береді"
 
 #: modules/display-filter-aces-rrt.c:121
 msgid "Pre-transform change in stops"
-msgstr "Түрлендіруге дейінгі қадамдардың өзгеруі"
+msgstr "Түрлендіруге дейінгі экспозиция өзгерісі (стоппен)"
 
 #: modules/display-filter-aces-rrt.c:126
 msgid "Aces RRT"
-msgstr "Aces RRT"
+msgstr "ACES RRT"
 
 #. Translators: "Clip Warning" is the name of a (color) display filter
 #. * that highlights pixels outside of the color space range.
 #. * Shown as a label description.
 #: modules/display-filter-clip-warning.c:125
 msgid "Clip warning color display filter"
-msgstr "Қию туралы ескерту түстерін көрсету сүзгісі"
+msgstr "Түс мәндерінің шектен шығуын ескертетін дисплей сүзгісі"
 
 #: modules/display-filter-clip-warning.c:166
 msgid "Show shadows"
@@ -3171,67 +3017,67 @@ msgstr "Көлеңкелерді көрсету"
 
 #: modules/display-filter-clip-warning.c:167
 msgid "Show warning for pixels with a negative component"
-msgstr "Теріс компоненті бар пиксельдер үшін ескерту көрсету"
+msgstr "Кемінде бір компонентінің мәні нөлден кіші пиксельдерге ескерту көрсету"
 
 #: modules/display-filter-clip-warning.c:173
 msgid "Shadows color"
-msgstr "Көлеңкелер түсі"
+msgstr "Көлеңкелердің түсі"
 
 #: modules/display-filter-clip-warning.c:174
 msgid "Shadows warning color"
-msgstr "Көлеңкелер туралы ескерту түсі"
+msgstr "Көлеңкелер туралы ескертудің түсі"
 
 #: modules/display-filter-clip-warning.c:185
 msgid "Show highlights"
-msgstr "Жарық аймақтарды көрсету"
+msgstr "Жарық тұстарды көрсету"
 
 #: modules/display-filter-clip-warning.c:186
 msgid "Show warning for pixels with a component greater than one"
-msgstr "Компоненті бірден үлкен пиксельдер үшін ескерту көрсету"
+msgstr "Кемінде бір компонентінің мәні бірден үлкен пиксельдерге ескерту көрсету"
 
 #: modules/display-filter-clip-warning.c:194
 msgid "Highlights color"
-msgstr "Жарық аймақтар түсі"
+msgstr "Жарық тұстардың түсі"
 
 #: modules/display-filter-clip-warning.c:195
 msgid "Highlights warning color"
-msgstr "Жарық аймақтар туралы ескерту түсі"
+msgstr "Жарық тұстар туралы ескертудің түсі"
 
 #: modules/display-filter-clip-warning.c:206
 msgid "Show bogus"
-msgstr "Жарамсыз мәндерді көрсету"
+msgstr "Жарамсыз мәндері бар пиксельдерді белгілеу"
 
 #: modules/display-filter-clip-warning.c:207
 msgid "Show warning for pixels with an infinite or NaN component"
-msgstr "Шексіз немесе NaN компоненті бар пиксельдер үшін ескерту көрсету"
+msgstr "Кемінде бір компонентінің мәні шексіз немесе NaN болатын пиксельдерге ескерту көрсету"
 
 #: modules/display-filter-clip-warning.c:215
 msgid "Bogus color"
-msgstr "Жарамсыз мәндер түсі"
+msgstr "Жарамсыз мәндердің түсі"
 
 #: modules/display-filter-clip-warning.c:216
 msgid "Bogus warning color"
-msgstr "Жарамсыз мәндер туралы ескерту түсі"
+msgstr "Жарамсыз мәндер туралы ескертудің түсі"
 
 #: modules/display-filter-clip-warning.c:227
 msgid "Include alpha component"
-msgstr "Альфа компонентін қосу"
+msgstr "Альфа компонентін қамту"
 
 #: modules/display-filter-clip-warning.c:228
 msgid "Include alpha component in the warning"
-msgstr "Ескертуге альфа компонентін қосу"
+msgstr "Ескертуде альфа компонентін ескеру"
 
 #: modules/display-filter-clip-warning.c:234
 msgid "Include transparent pixels"
-msgstr "Мөлдір пиксельдерді қосу"
+msgstr "Мөлдір пиксельдерді қамту"
 
 #: modules/display-filter-clip-warning.c:235
 msgid "Include fully transparent pixels in the warning"
-msgstr "Ескертуге толық мөлдір пиксельдерді қосу"
+msgstr "Ескертуде толық мөлдір пиксельдерді ескеру"
 
 #: modules/display-filter-clip-warning.c:239
 msgid "Clip Warning"
-msgstr "Қию туралы ескерту"
+msgstr "Түс мәндерінің шектен шығуы туралы ескерту"
 
 #: modules/display-filter-color-blind.c:68
 msgid "Protanopia (insensitivity to red)"
@@ -3247,9 +3093,7 @@ msgstr "Тританопия (көк түске сезімталдықтың б�
 
 #: modules/display-filter-color-blind.c:194
 msgid "Color deficit simulation filter (Brettel-Vienot-Mollon algorithm)"
-msgstr ""
-"Түс қабылдау кемістігін симуляциялау сүзгісі (Бреттель-Виено-Моллон "
-"алгоритмі)"
+msgstr "Түсті қабылдау бұзылысын модельдеу сүзгісі (Бреттель-Виено-Моллон алгоритмі)"
 
 #: modules/display-filter-color-blind.c:253
 msgid "Type"
@@ -3257,15 +3101,15 @@ msgstr "Түрі"
 
 #: modules/display-filter-color-blind.c:254
 msgid "Color vision deficiency type"
-msgstr "Түсті ажырата алмау түрі"
+msgstr "Түсті ажырату бұзылысының түрі"
 
 #: modules/display-filter-color-blind.c:259
 msgid "Color Deficient Vision"
-msgstr "Түсті ажырата алмайтын көру қабілеті"
+msgstr "Түсті ажыратудың бұзылуы"
 
 #: modules/display-filter-gamma.c:86
 msgid "Gamma color display filter"
-msgstr "Гамма түсті дисплей сүзгісі"
+msgstr "Дисплей гаммасының сүзгісі"
 
 #: modules/display-filter-gamma.c:123 modules/display-filter-gamma.c:128
 msgid "Gamma"
@@ -3273,11 +3117,11 @@ msgstr "Гамма"
 
 #: modules/display-filter-high-contrast.c:86
 msgid "High Contrast color display filter"
-msgstr "Жоғары контрастты түсті дисплей сүзгісі"
+msgstr "Дисплей контрастын арттыру сүзгісі"
 
 #: modules/display-filter-high-contrast.c:123
 msgid "Contrast cycles"
-msgstr "Контраст циклдары"
+msgstr "Контраст циклдері"
 
 #: modules/display-filter-high-contrast.c:128
 msgid "Contrast"
