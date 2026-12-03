@@ -673,6 +673,7 @@ gimp_display_shell_canvas_draw_drop_zone (GimpDisplayShell *shell,
     PangoLayout     *layout;
     gchar           *msg;
     GtkAllocation    allocation;
+    gint             max_width;
     gint             width;
     gint             height;
     gdouble          scale;
@@ -699,11 +700,21 @@ gimp_display_shell_canvas_draw_drop_zone (GimpDisplayShell *shell,
     pango_layout_set_markup (layout, msg, -1);
     pango_layout_set_alignment (layout, PANGO_ALIGN_CENTER);
 
-    pango_layout_get_pixel_size (layout, &width, &height);
     gtk_widget_get_allocation (shell->canvas, &allocation);
+
+    max_width = MAX (1, (gint) (allocation.width * 0.8));
+    pango_layout_set_width (layout, max_width * PANGO_SCALE);
+    pango_layout_set_wrap (layout, PANGO_WRAP_WORD_CHAR);
+
+    pango_layout_get_pixel_size (layout, &width, &height);
 
     scale = MIN (((gdouble) allocation.width  / 2.0) / (gdouble) width,
                  ((gdouble) allocation.height / 2.0) / (gdouble) height);
+    /* keep natural/readable font size on smaller canvases */
+    if (scale < 1.0)
+      scale = MIN (1.0,
+                   MIN (((gdouble) allocation.width  * 0.8) / (gdouble) width,
+                        ((gdouble) allocation.height * 0.8) / (gdouble) height));
 
     gtk_style_context_get_color (context,
                                  gtk_widget_get_state_flags (widget),
@@ -711,8 +722,8 @@ gimp_display_shell_canvas_draw_drop_zone (GimpDisplayShell *shell,
     gdk_cairo_set_source_rgba (cr, &color);
 
     cairo_move_to (cr,
-                   (allocation.width  - (width  * scale)) / 2,
-                   (allocation.height - (height * scale)) / 2);
+                   (allocation.width  - (max_width * scale)) / 2.0,
+                   (allocation.height - (height    * scale)) / 2.0);
 
     cairo_scale (cr, scale, scale);
 
