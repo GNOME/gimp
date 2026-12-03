@@ -942,29 +942,16 @@ gimp_dock_window_realize (GimpDockWindow *dock_window,
                                   usingBlock:^(NSNotification *note) {
                     raise_above_main (note);
                   }];
+
+                  /* keep dockable window on top when restored */
+                  [center addObserverForName:NSWindowDidDeminiaturizeNotification
+                                      object:nil
+                                       queue:[NSOperationQueue mainQueue]
+                                  usingBlock:^(NSNotification *note) {
+                    dispatch_async (dispatch_get_main_queue (), ^{ raise_above_main (note); });
+                  }];
                   observers_added = YES;
                 }
-
-              /* keep dockable window on top when restored */
-              [[NSNotificationCenter defaultCenter] addObserverForName:NSWindowDidDeminiaturizeNotification
-                                                    object:nil
-                                                    queue:[NSOperationQueue mainQueue]
-                                                    usingBlock:^(NSNotification *note) {
-                g_idle_add_full (G_PRIORITY_DEFAULT_IDLE,
-                                 gimp_dock_window_update_focus_idle,
-                                 g_object_ref (dock_window), g_object_unref);
-              }];
-
-              /* keep dockable window on top when app becomes active
-                 (e.g. after opening gimp from terminal) */
-              [[NSNotificationCenter defaultCenter] addObserverForName:NSApplicationDidBecomeActiveNotification
-                                                    object:nil
-                                                    queue:[NSOperationQueue mainQueue]
-                                                    usingBlock:^(NSNotification *note) {
-                g_idle_add_full (G_PRIORITY_DEFAULT_IDLE,
-                                 gimp_dock_window_update_focus_idle,
-                                 g_object_ref (dock_window), g_object_unref);
-              }];
 
               /* remove minimize button */
               minimize_mask = [ns_window styleMask];
