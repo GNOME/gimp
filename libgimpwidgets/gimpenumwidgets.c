@@ -30,6 +30,7 @@
 #include "gimpenumwidgets.h"
 #include "gimpframe.h"
 #include "gimphelpui.h"
+#include "gimpwidgets-private.h"
 
 
 /**
@@ -148,6 +149,7 @@ gimp_enum_radio_box_new_with_range (GType            enum_type,
       desc = gimp_enum_value_get_desc (enum_class, value);
 
       button = gtk_radio_button_new_with_mnemonic (group, desc);
+      gimp_button_set_label_wrap (button);
 
       if (first_button && *first_button == NULL)
         *first_button = button;

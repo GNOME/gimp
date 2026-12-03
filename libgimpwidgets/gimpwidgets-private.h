@@ -54,6 +54,8 @@ void  gimp_widget_drop_title_bar_min  (GtkWidget             *widget);
 
 void  gimp_widget_set_auto_transient  (GtkWidget             *dialog);
 
+void  gimp_button_set_label_wrap      (GtkWidget             *button);
+
 
 G_END_DECLS
 

@@ -31,6 +31,7 @@
 
 #include "gimpintradioframe.h"
 #include "gimpintstore.h"
+#include "gimpwidgets-private.h"
 
 
 /**
@@ -686,6 +687,7 @@ gimp_int_radio_frame_fill (GimpIntRadioFrame *frame)
                               -1);
 
           button = gtk_radio_button_new_with_mnemonic (group, label);
+          gimp_button_set_label_wrap (button);
           gtk_container_add (GTK_CONTAINER (frame->box), button);
           gtk_widget_set_visible (button, TRUE);
 
