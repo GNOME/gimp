@@ -350,7 +350,7 @@ load_image (GFile        *file,
   GimpPrecision      iprecision  = GIMP_PRECISION_U16_NON_LINEAR;
   const Babl        *type        = NULL;
   const Babl        *format      = NULL;
-  gdouble           *pixels;
+  gdouble           *pixels      = NULL;
   gsize              allocate;
   gdouble            datamin     = 1.0E30f;
   gdouble            datamax     = -1.0E30f;
@@ -493,7 +493,7 @@ load_image (GFile        *file,
       if (! g_size_checked_mul (&allocate, width, sizeof (gdouble))             ||
           ! g_size_checked_mul (&allocate, allocate, channels)                  ||
           (hdu.naxis > 2 && ! g_size_checked_mul (&allocate, allocate, height)) ||
-          ! (pixels = (gdouble *) g_try_malloc (allocate)))
+          ! (pixels = (gdouble *) g_try_malloc0 (allocate)))
         {
           g_set_error (error, GIMP_PLUG_IN_ERROR, 0,
                        _("There was not enough memory to complete the "
@@ -562,7 +562,18 @@ load_image (GFile        *file,
         }
       else if (hdu.naxisn[2] && hdu.naxisn[2] == 3)
         {
-          gint total_size = width * height * channels;
+          gsize total_size;
+
+          if (! g_size_checked_mul (&total_size, width, height) ||
+              ! g_size_checked_mul (&total_size, total_size, channels))
+            {
+              g_set_error (error, GIMP_PLUG_IN_ERROR, 0,
+                           _("There was not enough memory to complete the "
+                             "operation."));
+              fits_close_file (ifp, &status);
+              g_object_unref (buffer);
+              return image;
+            }
 
           fits_read_img (ifp, TDOUBLE, 1, total_size, &replace_val,
                          pixels, NULL, &status);
@@ -572,9 +583,7 @@ load_image (GFile        *file,
               gdouble *temp;
               gsize    allocate;
 
-              if (! g_size_checked_mul (&allocate, width, sizeof (gdouble)) ||
-                  ! g_size_checked_mul (&allocate, allocate, channels)      ||
-                  ! g_size_checked_mul (&allocate, allocate, height)        ||
+              if (! g_size_checked_mul (&allocate, total_size, sizeof (gdouble)) ||
                   ! (temp = (gdouble *) g_try_malloc (allocate)))
                 {
                   g_set_error (error, GIMP_PLUG_IN_ERROR, 0,
@@ -620,9 +629,7 @@ load_image (GFile        *file,
                                            GIMP_ORIENTATION_VERTICAL,
                                            TRUE, -1.0);
         }
-
-      if (pixels)
-        g_free (pixels);
+      g_free (pixels);
 
       count++;
     }
