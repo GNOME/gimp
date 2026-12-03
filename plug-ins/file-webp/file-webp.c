@@ -331,6 +331,11 @@ webp_export (GimpProcedure        *procedure,
   drawables   = gimp_image_list_layers (image);
   n_drawables = g_list_length (drawables);
 
+  /* If we only have one layer, don't save as an animation even if
+   * this setting lingered from a prior import/export */
+  if (n_drawables == 1)
+    animation = FALSE;
+
   if (animation)
     {
       if (! save_animation (file, image, n_drawables, drawables, G_OBJECT (config),
