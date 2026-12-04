@@ -2701,6 +2701,9 @@ gimp_image_window_session_apply (GimpImageWindow *window,
                                                 0, 0, NULL,
                                                 gimp_image_window_set_right_docks_width,
                                                 NULL);
+#if GTK_MAJOR_VERSION > 3
+#warning GTK4 removed GtkWidget size-allocate signal: apply right_docks_width via size_allocate vfunc or tick callback
+#endif
           g_signal_connect_data (private->right_hpane, "size-allocate",
                                  G_CALLBACK (gimp_image_window_set_right_docks_width),
                                  GINT_TO_POINTER (private->right_docks_width +
