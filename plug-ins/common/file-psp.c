@@ -1669,7 +1669,9 @@ read_channel_data (FILE        *f,
                   q = (guint16 *) (pixels[y] + offset);
                   for (i = 0; i < width; i++)
                     {
-                      *q = GUINT16_FROM_LE (*p++);
+                      guint16 t = *p++;
+
+                      *q = GUINT16_FROM_LE (t);
                       q += bytespp / 2;
                     }
                 }
@@ -1731,7 +1733,9 @@ read_channel_data (FILE        *f,
 
                 for (i = 0; i < runcount / 2; i++)
                   {
-                    *r = GUINT16_FROM_LE (*p++);
+                    guint16 t = *p++;
+
+                    *r = GUINT16_FROM_LE (t);
                     r += bytespp / 2;
                   }
                 q = (guchar *) r;
@@ -1796,7 +1800,9 @@ read_channel_data (FILE        *f,
               q = (guint16 *) (pixels[0] + offset);
               for (i = 0; i < npixels; i++)
                 {
-                  *q = GUINT16_FROM_LE (*p++);
+                  guint16 t = *p++;
+
+                  *q = GUINT16_FROM_LE (t);
                   q += bytespp / 2;
                 }
               g_free (buf2);
