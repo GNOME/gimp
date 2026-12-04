@@ -19,6 +19,7 @@
 #include "config.h"
 
 #ifdef PLATFORM_OSX
+#include <unistd.h>
 #import <AppKit/AppKit.h>
 #endif
 
