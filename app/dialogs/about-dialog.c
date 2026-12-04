@@ -1247,7 +1247,9 @@ about_dialog_info_grid (GPtrArray *info)
 
       value = gtk_label_new (line->value);
       gtk_label_set_xalign (GTK_LABEL (value), 0.0);
-      gtk_label_set_selectable (GTK_LABEL (value), TRUE);
+      /* keep non-selectable since the displayed info is localized/useless.
+         One "Copy" button is provided for copying the information in English */
+      gtk_label_set_selectable (GTK_LABEL (value), FALSE);
       gtk_label_set_ellipsize (GTK_LABEL (value), PANGO_ELLIPSIZE_MIDDLE);
       gtk_label_set_max_width_chars (GTK_LABEL (value), 50);
 
