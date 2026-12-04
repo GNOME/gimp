@@ -842,6 +842,9 @@ gimp_button_label_notify (GtkWidget  *button,
 void
 gimp_button_set_label_wrap (GtkWidget *button)
 {
+#if GTK_MAJOR_VERSION > 3
+#warning GTK4 GtkCheckButton is not a GtkButton: handle GTK_IS_CHECK_BUTTON() with gtk_check_button_set_child()
+#endif
   g_return_if_fail (GTK_IS_BUTTON (button));
 
   gimp_button_label_notify (button, NULL, NULL);
