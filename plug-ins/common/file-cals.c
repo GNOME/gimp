@@ -221,6 +221,7 @@ load_image (GFile        *file,
                        _("Could not read header from '%s'"),
                        gimp_file_get_utf8_name (file));
           fclose (fp);
+          g_string_free (comment_str, TRUE);
           return NULL;
         }
       header_row[127] = '\0';
