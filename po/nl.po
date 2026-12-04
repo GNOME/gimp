@@ -33,7 +33,7 @@ msgid ""
 msgstr "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
 "POT-Creation-Date: 2026-11-29 21:42+0000\n"
-"PO-Revision-Date: 2026-11-30 13:27+0100\n"
+"PO-Revision-Date: 2026-12-04 14:14+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -12036,7 +12036,7 @@ msgstr "Kracht"
 #: app/core/core-enums.c:570
 msgctxt "dynamics-output-type"
 msgid "Aspect ratio"
-msgstr "Helling"
+msgstr "Verhouding"
 
 #: app/core/core-enums.c:571
 msgctxt "dynamics-output-type"
@@ -12051,7 +12051,7 @@ msgstr "Snelheid"
 #: app/core/core-enums.c:573
 msgctxt "dynamics-output-type"
 msgid "Flow"
-msgstr "Snelheid"
+msgstr "Stroomsnelheid"
 
 #: app/core/core-enums.c:574
 msgctxt "dynamics-output-type"
@@ -13309,12 +13309,12 @@ msgstr "Onbekende GIMP-penseelvorm."
 #: app/core/gimpbrushgenerated-load.c:173
 #, c-format
 msgid "Invalid brush spacing."
-msgstr "Ongeldige penseeltussenruimte."
+msgstr "Ongeldige tussenruimte penseel."
 
 #: app/core/gimpbrushgenerated-load.c:190
 #, c-format
 msgid "Invalid brush radius."
-msgstr "Ongeldige penseelradius."
+msgstr "Ongeldige straal penseel."
 
 #: app/core/gimpbrushgenerated-load.c:209
 #, c-format
@@ -13324,12 +13324,12 @@ msgstr "Ongeldig aantal penseelspaken."
 #: app/core/gimpbrushgenerated-load.c:226
 #, c-format
 msgid "Invalid brush hardness."
-msgstr "Ongeldige penseelhardheid."
+msgstr "Ongeldige hardheid penseel."
 
 #: app/core/gimpbrushgenerated-load.c:242
 #, c-format
 msgid "Invalid brush aspect ratio."
-msgstr "Ongeldige aspectratio penseel."
+msgstr "Ongeldige verhouding penseel."
 
 #: app/core/gimpbrushgenerated-load.c:258
 #, c-format
@@ -13359,7 +13359,7 @@ msgstr "Hardheid van penseel"
 
 #: app/core/gimpbrushgenerated.c:167 app/paint/gimppaintoptions.c:221
 msgid "Brush Aspect Ratio"
-msgstr "Helling van penseel"
+msgstr "Verhouding van penseel"
 
 #: app/core/gimpbrushgenerated.c:174 app/paint/gimppaintoptions.c:228
 msgid "Brush Angle"
@@ -20075,7 +20075,7 @@ msgstr "GIMP-penseel"
 
 #: app/file-data/file-data.c:192 app/file-data/file-data.c:245
 msgid "GIMP brush (animated)"
-msgstr "GIMP-penseel (bewegend)"
+msgstr "GIMP-penseel (geanimeerd)"
 
 #: app/file-data/file-data.c:328 app/file-data/file-data.c:380
 msgid "GIMP pattern"
@@ -21539,7 +21539,7 @@ msgstr "De smeersnelheid"
 #: app/paint/gimpsmudgeoptions.c:79
 msgctxt "smudge-tool"
 msgid "Flow"
-msgstr "Snelheid"
+msgstr "Stroomsnelheid"
 
 #: app/paint/gimpsmudgeoptions.c:80
 msgid "The amount of brush color to blend"
