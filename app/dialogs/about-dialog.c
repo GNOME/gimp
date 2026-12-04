@@ -1138,7 +1138,14 @@ about_dialog_debug_info (gboolean localized)
   info = g_ptr_array_new_with_free_func (about_dialog_info_free);
 
   about_dialog_info_add (info, NOT_LOCALIZE_ON_MD (N_("Version:")),
+#ifndef GIMP_RELEASE
+                         g_strdup_printf ("%s, %s (%s)",
+                                          GIMP_VERSION,
+                                          GIMP_GIT_VERSION_ABBREV,
+                                          package));
+#else
                          g_strdup_printf ("%s (%s)", GIMP_VERSION, package));
+#endif
   about_dialog_info_add (info, NOT_LOCALIZE_ON_MD (N_("OS:")),
                          g_strdup_printf ("%s (%s)",
                                           os_name ? os_name : NOT_LOCALIZE_ON_MD (N_("unknown")),
