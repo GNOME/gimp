@@ -702,7 +702,7 @@ def lzf_decompress (dataIn, lenDataOut):
 # Image Format methods
 # ====================
 def load_kra_thumbnail (procedure, file, thumb_size, args, data):
-    tempdir    = tempfile.mkdtemp('gimp-plugin-file-krita')
+    tempdir    = None
     krita_file = None
 
     try:
@@ -713,10 +713,11 @@ def load_kra_thumbnail (procedure, file, thumb_size, args, data):
     if krita_file == None:
         return Gimp.ValueArray.new_from_values([
             GObject.Value(Gimp.PDBStatusType, Gimp.PDBStatusType.EXECUTION_ERROR),
-        ]), flags
+        ])
 
     # Create temporary file for thumbnail PNG, and write the data to it
-    tmp = os.path.join(tempdir, 'tmp.png')
+    tempdir = tempfile.mkdtemp ('gimp-plugin-file-krita')
+    tmp     = os.path.join(tempdir, 'tmp.png')
     with open(tmp, 'wb') as fid:
         fid.write(krita_file.read('preview.png'))
 
@@ -748,7 +749,7 @@ def load_kra_thumbnail (procedure, file, thumb_size, args, data):
 
 
 def load_kra_merged (procedure, run_mode, file, metadata, flags, config, data):
-    tempdir    = tempfile.mkdtemp ('gimp-plugin-file-krita')
+    tempdir    = None
     krita_file = None
 
     try:
@@ -762,7 +763,8 @@ def load_kra_merged (procedure, run_mode, file, metadata, flags, config, data):
         ]), flags
 
     # create temp file
-    tmp = os.path.join (tempdir, 'tmp.png')
+    tempdir = tempfile.mkdtemp ('gimp-plugin-file-krita')
+    tmp     = os.path.join (tempdir, 'tmp.png')
     with open(tmp, 'wb') as fid:
         fid.write(krita_file.read('mergedimage.png'))
 
