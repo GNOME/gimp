@@ -1205,13 +1205,6 @@ export_image (GFile         *file,
   origin = gimp_procedure_config_get_choice_id (GIMP_PROCEDURE_CONFIG (config),
                                                 "origin");
 
-  buffer = gimp_drawable_get_buffer (drawable);
-
-  dtype = gimp_drawable_type (drawable);
-
-  width  = gegl_buffer_get_width  (buffer);
-  height = gegl_buffer_get_height (buffer);
-
   gimp_progress_init_printf (_("Exporting '%s'"),
                              gimp_file_get_utf8_name (file));
 
@@ -1224,6 +1217,13 @@ export_image (GFile         *file,
                    gimp_file_get_utf8_name (file), g_strerror (errno));
       return FALSE;
     }
+
+  buffer = gimp_drawable_get_buffer (drawable);
+
+  dtype = gimp_drawable_type (drawable);
+
+  width  = gegl_buffer_get_width  (buffer);
+  height = gegl_buffer_get_height (buffer);
 
   header[0] = 0; /* No image identifier / description */
 

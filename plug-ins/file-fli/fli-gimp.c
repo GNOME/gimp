@@ -543,14 +543,12 @@ load_image (GFile    *file,
     }
 
   if (to_frame > fli_header.frames)
-    {
-      to_frame = fli_header.frames;
-    }
+    to_frame = fli_header.frames;
 
   image = gimp_image_new (fli_header.width, fli_header.height, GIMP_INDEXED);
 
-  fb  = g_try_malloc ((gsize) fli_header.width * fli_header.height);
-  ofb = g_try_malloc ((gsize) fli_header.width * fli_header.height);
+  fb  = g_try_malloc0 ((gsize) fli_header.width * fli_header.height);
+  ofb = g_try_malloc0 ((gsize) fli_header.width * fli_header.height);
   if (! fb || ! ofb)
     {
       g_set_error (error, G_FILE_ERROR, 0,
@@ -826,8 +824,8 @@ export_image (GFile      *file,
     }
   fseek (fp, 128, SEEK_SET);
 
-  fb  = g_try_malloc ((gsize) fli_header.width * fli_header.height);
-  ofb = g_try_malloc ((gsize) fli_header.width * fli_header.height);
+  fb  = g_try_malloc0 ((gsize) fli_header.width * fli_header.height);
+  ofb = g_try_malloc0 ((gsize) fli_header.width * fli_header.height);
   if (! fb || ! ofb)
     {
       g_set_error (error, G_FILE_ERROR, 0,
@@ -859,9 +857,9 @@ export_image (GFile      *file,
       if (gimp_drawable_is_gray (drawable))
         {
           if (gimp_drawable_has_alpha (drawable))
-            format = babl_format ("Y' u8");
-          else
             format = babl_format ("Y'A u8");
+          else
+            format = babl_format ("Y' u8");
         }
       else
         {

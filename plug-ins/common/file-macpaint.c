@@ -252,7 +252,6 @@ load_image (GFile        *file,
 
   pixels = g_try_malloc0 (576 * 720);
   data   = g_try_malloc0 (file_size);
-
   if (! pixels || ! data)
     {
       g_set_error (error, GIMP_PLUG_IN_ERROR, 0,
@@ -261,6 +260,8 @@ load_image (GFile        *file,
       fclose (fp);
       g_free (pixels);
       g_free (data);
+      g_object_unref (buffer);
+      gimp_image_delete (image);
       return NULL;
     }
 
@@ -272,6 +273,8 @@ load_image (GFile        *file,
       fclose (fp);
       g_free (pixels);
       g_free (data);
+      g_object_unref (buffer);
+      gimp_image_delete (image);
       return NULL;
     }
   fclose (fp);

@@ -432,7 +432,7 @@ load_image (GFile   *file,
         case 4:
         case 8:
         case 32:
-          colors = (1 << bpp);
+          colors = ((guint64) 1 << bpp);
           break;
         default:
           g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,

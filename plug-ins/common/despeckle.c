@@ -334,8 +334,8 @@ despeckle (GimpDrawable *drawable,
   GeglBuffer *src_buffer;
   GeglBuffer *dest_buffer;
   const Babl *format;
-  guchar     *src;
-  guchar     *dst;
+  guchar     *src     = NULL;
+  guchar     *dst     = NULL;
   gint        img_bpp;
   gint        x, y;
   gint        width, height;
@@ -348,9 +348,6 @@ despeckle (GimpDrawable *drawable,
   format  = get_u8_format (drawable);
   img_bpp = babl_format_get_bytes_per_pixel (format);
 
-  src_buffer  = gimp_drawable_get_buffer (drawable);
-  dest_buffer = gimp_drawable_get_shadow_buffer (drawable);
-
   if (! g_size_checked_mul (&bufsize, width,   height) ||
       ! g_size_checked_mul (&bufsize, bufsize, img_bpp))
     {
@@ -360,17 +357,19 @@ despeckle (GimpDrawable *drawable,
       return FALSE;
     }
 
-  src = g_try_malloc (bufsize);
-  dst = g_try_malloc (bufsize);
-
-  if (src == NULL || dst == NULL)
+  if (! (src = g_try_malloc0 (bufsize)) ||
+      ! (dst = g_try_malloc (bufsize)))
     {
       g_set_error (error, GIMP_PLUG_IN_ERROR, 0,
                    _("There was not enough memory to complete the operation."));
       g_free (src);
+      g_free (dst);
 
       return FALSE;
     }
+
+  src_buffer  = gimp_drawable_get_buffer (drawable);
+  dest_buffer = gimp_drawable_get_shadow_buffer (drawable);
 
   gegl_buffer_get (src_buffer, GEGL_RECTANGLE (x, y, width, height), 1.0,
                    format, src,
@@ -476,8 +475,8 @@ preview_update (GtkWidget *widget,
   gsize         bufsize  = 0;
   GeglBuffer   *src_buffer;
   const Babl   *format;
-  guchar       *dst;
-  guchar       *src;
+  guchar       *dst      = NULL;
+  guchar       *src      = NULL;
   gint          img_bpp;
   gint          x1,y1;
   gint          width, height;
@@ -488,21 +487,17 @@ preview_update (GtkWidget *widget,
   gimp_preview_get_size (preview, &width, &height);
   gimp_preview_get_position (preview, &x1, &y1);
 
-  src_buffer = gimp_drawable_get_buffer (drawable);
-
-  if (! g_size_checked_mul (&bufsize, width,   height) ||
-      ! g_size_checked_mul (&bufsize, bufsize, img_bpp))
-      return;
-
-  src = g_try_malloc (bufsize);
-  dst = g_try_malloc (bufsize);
-
-  if (src == NULL || dst == NULL)
+  if (! g_size_checked_mul (&bufsize, width,   height)  ||
+      ! g_size_checked_mul (&bufsize, bufsize, img_bpp) ||
+      ! (src = g_try_malloc0 (bufsize))                 ||
+      ! (dst = g_try_malloc0 (bufsize)))
     {
       g_free (src);
+      g_free (dst);
       return;
     }
 
+  src_buffer = gimp_drawable_get_buffer (drawable);
   gegl_buffer_get (src_buffer, GEGL_RECTANGLE (x1, y1, width, height), 1.0,
                    format, src,
                    GEGL_AUTO_ROWSTRIDE, GEGL_ABYSS_NONE);
