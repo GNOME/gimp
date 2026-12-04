@@ -276,6 +276,7 @@ guillotine (GimpImage *image,
           for (x = 0, vg = vguides; vg && vg->next; x++, vg = vg->next)
             {
               GimpImage *new_image = gimp_image_duplicate (image);
+              gchar     *uri;
               GString   *new_uri;
               GFile     *new_file;
               gchar     *fileextension;
@@ -300,11 +301,12 @@ guillotine (GimpImage *image,
                                GPOINTER_TO_INT (vg->data),
                                GPOINTER_TO_INT (hg->data));
 
-
-              new_uri = g_string_new (g_file_get_uri (file));
+              uri     = g_file_get_uri (file);
+              new_uri = g_string_new (uri);
+              g_free (uri);
 
               /* show the rough coordinates of the image in the title */
-              fileindex    = g_strdup_printf (format, x, y);
+              fileindex = g_strdup_printf (format, x, y);
 
               /* get the position of the file extension - last . in filename */
               fileextension = strrchr (new_uri->str, '.');

@@ -52,6 +52,7 @@ decode_ycocg (GimpDrawable *drawable)
   const gfloat  offset = 0.5f * 256.0f / 255.0f;
   gfloat        Y, Co, Cg;
   gfloat        R, G, B;
+  gsize         alloc;
 
   buffer = gimp_drawable_get_buffer (drawable);
 
@@ -59,9 +60,11 @@ decode_ycocg (GimpDrawable *drawable)
 
   w = gegl_buffer_get_width  (buffer);
   h = gegl_buffer_get_height (buffer);
-  num_pixels = w * h;
 
-  data = g_malloc (num_pixels * 4);
+  if (! g_uint_checked_mul (&num_pixels, w, h)     ||
+      ! g_size_checked_mul (&alloc, num_pixels, 4) ||
+      ! (data = g_try_malloc0 (alloc)))
+    return;
 
   gegl_buffer_get (buffer, GEGL_RECTANGLE (0, 0, w, h), 1.0, format, data,
                    GEGL_AUTO_ROWSTRIDE, GEGL_ABYSS_NONE);
@@ -119,6 +122,7 @@ decode_ycocg_scaled (GimpDrawable *drawable)
   const gfloat  offset = 0.5f * 256.0f / 255.0f;
   gfloat        Y, Co, Cg;
   gfloat        R, G, B, s;
+  gsize         alloc;
 
   buffer = gimp_drawable_get_buffer (drawable);
 
@@ -126,13 +130,15 @@ decode_ycocg_scaled (GimpDrawable *drawable)
 
   w = gegl_buffer_get_width  (buffer);
   h = gegl_buffer_get_height (buffer);
-  num_pixels = w * h;
 
-  data = g_malloc (num_pixels * 4);
+  if (! g_uint_checked_mul (&num_pixels, w, h)     ||
+      ! g_size_checked_mul (&alloc, num_pixels, 4) ||
+      ! (data = g_try_malloc0 (alloc)))
+    return;
 
   gegl_buffer_get (buffer, GEGL_RECTANGLE (0, 0, w, h), 1.0, format, data,
                    GEGL_AUTO_ROWSTRIDE, GEGL_ABYSS_NONE);
-                   
+
   /* Translators: Do not translate YCoCg, it's the name of a colorspace */
   gimp_progress_init (_("Decoding YCoCg (scaled) pixels..."));
 
@@ -187,6 +193,7 @@ decode_alpha_exponent (GimpDrawable *drawable)
   guint       num_pixels;
   guint       i, w, h;
   gint        R, G, B, A;
+  gsize       alloc;
 
   buffer = gimp_drawable_get_buffer (drawable);
 
@@ -194,9 +201,11 @@ decode_alpha_exponent (GimpDrawable *drawable)
 
   w = gegl_buffer_get_width  (buffer);
   h = gegl_buffer_get_height (buffer);
-  num_pixels = w * h;
 
-  data = g_malloc (num_pixels * 4);
+  if (! g_uint_checked_mul (&num_pixels, w, h)     ||
+      ! g_size_checked_mul (&alloc, num_pixels, 4) ||
+      ! (data = g_try_malloc0 (alloc)))
+    return;
 
   gegl_buffer_get (buffer, GEGL_RECTANGLE (0, 0, w, h), 1.0, format, data,
                    GEGL_AUTO_ROWSTRIDE, GEGL_ABYSS_NONE);

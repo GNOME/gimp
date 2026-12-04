@@ -500,7 +500,7 @@ do_optimizations (GimpRunMode   run_mode,
   guchar            *srcptr;
   guchar            *destptr;
   gint               row, this_frame_num;
-  guint32            frame_sizebytes;
+  gsize              frame_sizebytes;
   GimpLayer         *new_layer;
   DisposeType        dispose;
   guchar            *this_frame = NULL;
@@ -538,25 +538,44 @@ do_optimizations (GimpRunMode   run_mode,
       break;
     }
 
-  width     = gimp_image_get_width (image);
-  height    = gimp_image_get_height (image);
-  layers    = gimp_image_get_layers (image);
+  width        = gimp_image_get_width (image);
+  height       = gimp_image_get_height (image);
+  layers       = gimp_image_get_layers (image);
   total_frames = gimp_core_object_array_get_length ((GObject **) layers);
-  imagetype = gimp_image_get_base_type (image);
-  pixelstep = (imagetype == GIMP_RGB) ? 4 : 2;
+  imagetype    = gimp_image_get_base_type (image);
+  pixelstep    = (imagetype == GIMP_RGB) ? 4 : 2;
 
   drawabletype_alpha = (imagetype == GIMP_RGB) ? GIMP_RGBA_IMAGE :
     ((imagetype == GIMP_INDEXED) ? GIMP_INDEXEDA_IMAGE : GIMP_GRAYA_IMAGE);
 
-  frame_sizebytes = width * height * pixelstep;
+  if (! g_size_checked_mul (&frame_sizebytes, width, height)              ||
+      ! g_size_checked_mul (&frame_sizebytes, frame_sizebytes, pixelstep) ||
+      ! (this_frame = g_try_malloc0 (frame_sizebytes))                    ||
+      ! (last_frame = g_try_malloc0 (frame_sizebytes))                    ||
+      ! (opti_frame = g_try_malloc0 (frame_sizebytes)))
+    {
+      g_free (last_frame);
+      g_free (this_frame);
+      g_free (opti_frame);
+      g_set_error (error, GIMP_PLUG_IN_ERROR, 0,
+                   _("There was not enough memory to complete the "
+                     "operation."));
 
-  this_frame = g_malloc (frame_sizebytes);
-  last_frame = g_malloc (frame_sizebytes);
-  opti_frame = g_malloc (frame_sizebytes);
+      return NULL;
+    }
 
-  if (opmode == OPBACKGROUND ||
-      opmode == OPFOREGROUND)
-    back_frame = g_malloc (frame_sizebytes);
+  if ((opmode == OPBACKGROUND  ||
+       opmode == OPFOREGROUND) &&
+      ! (back_frame = g_try_malloc0 (frame_sizebytes)))
+    {
+      g_free (last_frame);
+      g_free (this_frame);
+      g_free (opti_frame);
+      g_set_error (error, GIMP_PLUG_IN_ERROR, 0,
+                   _("There was not enough memory to complete the "
+                     "operation."));
+      return NULL;
+    }
 
   total_alpha (this_frame, width*height, pixelstep);
   total_alpha (last_frame, width*height, pixelstep);

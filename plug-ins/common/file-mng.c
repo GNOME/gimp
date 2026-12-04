@@ -184,10 +184,10 @@ static gint32    parse_disposal_type_from_layer_name (const gchar *str,
 static gint32    parse_ms_tag_from_layer_name        (const gchar *str,
                                                       gint         default_delay);
 static gint      find_unused_ia_color                (guchar      *pixels,
-                                                      gint         numpixels,
+                                                      guint        numpixels,
                                                       gint        *colors);
 static gboolean  ia_has_transparent_pixels           (guchar      *pixels,
-                                                      gint         numpixels);
+                                                      guint        numpixels);
 
 static gboolean  respin_cmap     (png_structp       png_ptr,
                                   png_infop         png_info_ptr,
@@ -559,8 +559,8 @@ parse_ms_tag_from_layer_name (const gchar *str,
  * index. Taken from png.c */
 static gint
 find_unused_ia_color (guchar *pixels,
-                       gint    numpixels,
-                       gint   *colors)
+                      guint   numpixels,
+                      gint   *colors)
 {
   gint     i;
   gboolean ix_used[256];
@@ -608,7 +608,7 @@ find_unused_ia_color (guchar *pixels,
 
 static gboolean
 ia_has_transparent_pixels (guchar *pixels,
-                           gint    numpixels)
+                           guint   numpixels)
 {
   while (numpixels --)
     {
@@ -649,7 +649,8 @@ respin_cmap (png_structp  pp,
   static guchar  trans[] = { 0 };
   guchar        *before;
   guchar        *pixels;
-  gint           numpixels;
+  gsize          alloc;
+  guint          numpixels;
   gint           colors;
   gint           transparent;
   gint           cols, rows;
@@ -665,11 +666,15 @@ respin_cmap (png_structp  pp,
       colors = 1;
     }
 
-  cols      = gegl_buffer_get_width  (buffer);
-  rows      = gegl_buffer_get_height (buffer);
-  numpixels = cols * rows;
+  cols = gegl_buffer_get_width  (buffer);
+  rows = gegl_buffer_get_height (buffer);
 
-  pixels = (guchar *) g_malloc (numpixels * 2);
+  if (! g_uint_checked_mul (&numpixels, cols, rows) ||
+      ! g_size_checked_mul (&alloc, numpixels, 2)   ||
+      ! (pixels = (guchar *) g_try_malloc0 (alloc)))
+    {
+      return FALSE;
+    }
 
   gegl_buffer_get (buffer, GEGL_RECTANGLE (0, 0, cols, rows), 1.0,
                    NULL, pixels,
@@ -824,11 +829,13 @@ mng_export_image (GFile         *file,
     gimp_procedure_config_get_choice_id (GIMP_PROCEDURE_CONFIG (config),
                                          "default-chunks");
 
-  layers = gimp_image_get_layers (image);
+  layers     = gimp_image_get_layers (image);
   num_layers = gimp_core_object_array_get_length ((GObject **) layers);
-
   if (num_layers < 1)
-    return FALSE;
+    {
+      g_free (layers);
+      return FALSE;
+    }
 
   if (num_layers > 1)
     mng_ticks_per_second = 1000;
@@ -1444,7 +1451,6 @@ mng_export_image (GFile         *file,
                        (chunksize_chars[3]));
 
           chunkbuffer = NULL;
-
           if (chunksize > 0)
             {
               chunkbuffer = g_new (guchar, chunksize);
@@ -1465,11 +1471,11 @@ mng_export_image (GFile         *file,
                              (chunkbuffer[6] << 8) |
                              (chunkbuffer[7]));
 
-              chunkbitdepth = chunkbuffer[8];
-              chunkcolortype = chunkbuffer[9];
+              chunkbitdepth    = chunkbuffer[8];
+              chunkcolortype   = chunkbuffer[9];
               chunkcompression = chunkbuffer[10];
-              chunkfilter = chunkbuffer[11];
-              chunkinterlaced = chunkbuffer[12];
+              chunkfilter      = chunkbuffer[11];
+              chunkinterlaced  = chunkbuffer[12];
 
               if (mng_putchunk_ihdr (handle, chunkwidth, chunkheight,
                                      chunkbitdepth, chunkcolortype,
@@ -1478,6 +1484,7 @@ mng_export_image (GFile         *file,
                 {
                   g_warning ("Unable to mng_putchunk_ihdr() "
                              "in mng_export_image()");
+                  g_free (chunkbuffer);
                   fclose (infile);
                   goto err3;
                 }
@@ -1489,6 +1496,7 @@ mng_export_image (GFile         *file,
                 {
                   g_warning ("Unable to mng_putchunk_idat() "
                              "in mng_export_image()");
+                  g_free (chunkbuffer);
                   fclose (infile);
                   goto err3;
                 }
@@ -1499,6 +1507,7 @@ mng_export_image (GFile         *file,
                 {
                   g_warning ("Unable to mng_putchunk_iend() "
                              "in mng_export_image()");
+                  g_free (chunkbuffer);
                   fclose (infile);
                   goto err3;
                 }
@@ -1515,6 +1524,7 @@ mng_export_image (GFile         *file,
                 {
                   g_warning ("Unable to mng_putchunk_plte() "
                              "in mng_export_image()");
+                  g_free (chunkbuffer);
                   fclose (infile);
                   goto err3;
                 }
@@ -1527,6 +1537,7 @@ mng_export_image (GFile         *file,
                 {
                   g_warning ("Unable to mng_putchunk_trns() "
                              "in mng_export_image()");
+                  g_free (chunkbuffer);
                   fclose (infile);
                   goto err3;
                 }
@@ -1565,6 +1576,7 @@ mng_export_image (GFile         *file,
  err:
   g_free (userdata);
 
+  g_free (layers);
   return ret;
 }
 
@@ -1601,7 +1613,7 @@ mng_save_dialog (GimpImage     *image,
                                     "options-frame", "options-label",
                                     FALSE, "options-vbox");
 
-  layers = gimp_image_get_layers (image);
+  layers     = gimp_image_get_layers (image);
   num_layers = gimp_core_object_array_get_length ((GObject **) layers);
   g_free (layers);
 
