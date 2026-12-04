@@ -121,7 +121,7 @@ static gboolean    about_dialog_anim_draw     (GtkWidget       *widget,
 static void        about_dialog_reshuffle     (GimpAboutDialog *dialog);
 static gboolean    about_dialog_timer         (gpointer         data);
 
-static GPtrArray * about_dialog_debug_info      (void);
+static GPtrArray * about_dialog_debug_info      (gboolean       localized);
 static gchar     * about_dialog_markdown_text   (GPtrArray     *info);
 static void        about_dialog_add_debug_info  (GtkBox        *vbox);
 static void        about_dialog_copy_debug_info (GtkButton     *button,
@@ -1030,12 +1030,37 @@ about_dialog_info_add (GPtrArray   *array,
   g_ptr_array_add (array, info);
 }
 
+static gchar *
+about_dialog_format_size (guint64  size,
+                          gboolean localized)
+{
+  static const gchar *units[] = { "B", "kB", "MB", "GB", "TB", "PB", "EB" };
+  gdouble             val     = size;
+  gchar               buf[G_ASCII_DTOSTR_BUF_SIZE];
+  gsize               i       = 0;
+
+  if (localized)
+    return g_format_size (size);
+
+  /* scale down in SI (base-1000) steps to match g_format_size() */
+  while (val >= 1000.0 && i < G_N_ELEMENTS (units) - 1)
+    {
+      val /= 1000.0;
+      i++;
+    }
+
+  /* format with C-locale '.' decimal separator (integer for plain bytes) */
+  g_ascii_formatd (buf, sizeof (buf), i ? "%.1f" : "%.0f", val);
+
+  return g_strdup_printf ("%s %s", buf, units[i]);
+}
+
 /* the version block shown in the about dialog and dropped on the clipboard by
  * the Copy button - a few lines a bug report actually needs, not the full
  * dump. caller frees.
  */
 static GPtrArray *
-about_dialog_debug_info (void)
+about_dialog_debug_info (gboolean localized)
 {
   GPtrArray   *info;
   GdkDisplay  *display;
@@ -1094,25 +1119,28 @@ about_dialog_debug_info (void)
   else
     display_sys = type_name;
 
+/* .md output should be always on English so developers understand it on tracker */
+#define NOT_LOCALIZE_ON_MD(s) (localized ? _(s) : (s))
+
   /* GIMP_BUILD_ID is "unknown" on a plain source build. So put
    * "Built from source" instead of "unknown" into the report.
    */
   if (g_strcmp0 (GIMP_BUILD_ID, "unknown") == 0)
-    package = g_strdup (_("built from source"));
+    package = g_strdup (NOT_LOCALIZE_ON_MD (N_("built from source")));
   else if (gimp_version_get_revision () > 0)
     /* Translators: build id, revision number */
-    package = g_strdup_printf (_("%s revision %d"),
+    package = g_strdup_printf (NOT_LOCALIZE_ON_MD (N_("%s revision %d")),
                                GIMP_BUILD_ID, gimp_version_get_revision ());
   else
     package = g_strdup (GIMP_BUILD_ID);
 
   info = g_ptr_array_new_with_free_func (about_dialog_info_free);
 
-  about_dialog_info_add (info, _("Version:"),
+  about_dialog_info_add (info, NOT_LOCALIZE_ON_MD (N_("Version:")),
                          g_strdup_printf ("%s (%s)", GIMP_VERSION, package));
-  about_dialog_info_add (info, _("OS:"),
+  about_dialog_info_add (info, NOT_LOCALIZE_ON_MD (N_("OS:")),
                          g_strdup_printf ("%s (%s)",
-                                          os_name ? os_name : _("unknown"),
+                                          os_name ? os_name : NOT_LOCALIZE_ON_MD (N_("unknown")),
                                           display_sys));
 
   /* total physical RAM - gimp_get_physical_memory_size returns 0 where the
@@ -1122,28 +1150,30 @@ about_dialog_debug_info (void)
   avail_mem = gimp_get_available_memory_size ();
   if (phys_mem > 0)
     {
-      mem_size = g_format_size (phys_mem);
+      mem_size = about_dialog_format_size (phys_mem, localized);
 
       if (avail_mem > 0)
         {
-          gchar *free_size = g_format_size (avail_mem);
+          gchar *free_size = about_dialog_format_size (avail_mem, localized);
 
           /* Translators: total RAM, then how much of it is free */
-          about_dialog_info_add (info, _("Memory:"),
-                                 g_strdup_printf (_("%s (%s free)"),
+          about_dialog_info_add (info, NOT_LOCALIZE_ON_MD (N_("Memory:")),
+                                 g_strdup_printf (NOT_LOCALIZE_ON_MD (N_("%s (%s free)")),
                                                   mem_size, free_size));
           g_free (free_size);
         }
       else
         {
-          about_dialog_info_add (info, _("Memory:"), g_strdup (mem_size));
+          about_dialog_info_add (info, NOT_LOCALIZE_ON_MD (N_("Memory:")),
+                                 g_strdup (mem_size));
         }
 
       g_free (mem_size);
     }
   else
     {
-      about_dialog_info_add (info, _("Memory:"), g_strdup (_("unknown")));
+      about_dialog_info_add (info, NOT_LOCALIZE_ON_MD (N_("Memory:")),
+                             g_strdup (NOT_LOCALIZE_ON_MD (N_("unknown"))));
     }
 
   /* how much room is left on the partition GEGL swaps to - the dir itself
@@ -1163,10 +1193,10 @@ about_dialog_debug_info (void)
           guint64 free_space =
             g_file_info_get_attribute_uint64 (fs_info,
                                               G_FILE_ATTRIBUTE_FILESYSTEM_FREE);
-          gchar *free_str = g_format_size (free_space);
+          gchar *free_str = about_dialog_format_size (free_space, localized);
 
-          about_dialog_info_add (info, _("Swap:"),
-                                 g_strdup_printf (_("%s free on partition"),
+          about_dialog_info_add (info, NOT_LOCALIZE_ON_MD (N_("Swap:")),
+                                 g_strdup_printf (NOT_LOCALIZE_ON_MD (N_("%s free on partition")),
                                                   free_str));
           g_free (free_str);
           g_object_unref (fs_info);
@@ -1176,7 +1206,7 @@ about_dialog_debug_info (void)
       g_free (swap_dir);
     }
 
-  about_dialog_info_add (info, _("Library Versions:"),
+  about_dialog_info_add (info, NOT_LOCALIZE_ON_MD (N_("Library Versions:")),
                          g_strdup_printf ("GEGL %d.%d.%d, babl %d.%d.%d, "
                                           "GTK %d.%d.%d",
                                           gegl_major, gegl_minor, gegl_micro,
@@ -1184,6 +1214,8 @@ about_dialog_debug_info (void)
                                           gtk_get_major_version (),
                                           gtk_get_minor_version (),
                                           gtk_get_micro_version ()));
+
+#undef NOT_LOCALIZE_ON_MD
 
   g_free (os_name);
   g_free (package);
@@ -1291,8 +1323,12 @@ about_dialog_add_debug_info (GtkBox *dialog_vbox)
   if (! GTK_IS_BOX (page))
     return;
 
-  info     = about_dialog_debug_info ();
+  info     = about_dialog_debug_info (FALSE);
   markdown = about_dialog_markdown_text (info);
+
+  /* after building the English .md, rebuild info localized for display */
+  g_ptr_array_unref (info);
+  info     = about_dialog_debug_info (TRUE);
 
   vbox = gtk_box_new (GTK_ORIENTATION_VERTICAL, 6);
   gtk_widget_set_halign (vbox, GTK_ALIGN_CENTER);
