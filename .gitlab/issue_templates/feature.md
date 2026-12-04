@@ -1,9 +1,17 @@
-﻿<!-- ⚠️ IMPORTANT: READ ME! ⚠️
-This is the template for TECHNICAL FEATURE REQUESTS.
+﻿<!-- ✨ This is the template for TECHNICAL FEATURE REQUESTS. ✨
 For bug reports, performance issues and security reports, please see:
 https://gimp.org/bugs/report.html#select-the-issue-template
 
-It is important that you fill all the fields of the template. -->
+✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨
+┏━╸ ╻ ╻   ╻     ╺┳╸ ╻ ╻ ┏━╸
+┣╸  ┃ ┃   ┃      ┃  ┣━┫ ┣╸
+╹   ╹ ┗━╸ ┗━╸    ╹  ╹ ╹ ┗━╸
+
+╺┳╸ ┏━╸ ┏┳┓ ┏━┓ ╻   ┏━┓ ╺┳╸ ┏━╸
+ ┃  ┣╸  ┃┃┃ ┣━┛ ┃   ┣━┫  ┃  ┣╸
+ ╹  ┗━╸ ╹ ╹ ╹   ┗━╸ ╹ ╹  ╹  ┗━╸
+
+👇 👇 👇 👇 👇 👇 👇 👇 👇 -->
 
 ### Description of the feature
 

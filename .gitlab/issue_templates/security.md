@@ -1,9 +1,18 @@
-﻿<!-- ⚠️ IMPORTANT: READ ME! ⚠️
-This is the template for SECURITY REPORTS.
+﻿<!-- 🔒 This is the template for SECURITY REPORTS. 🔒
+
 For bug reports, feature requests and performance issues, please see:
 https://gimp.org/bugs/report.html#select-the-issue-template
 
-It is important that you fill all the fields of the template. -->
+🔒 🔒 🔒 🔒 🔒 🔒 🔒 🔒 🔒
+┏━╸ ╻ ╻   ╻     ╺┳╸ ╻ ╻ ┏━╸
+┣╸  ┃ ┃   ┃      ┃  ┣━┫ ┣╸
+╹   ╹ ┗━╸ ┗━╸    ╹  ╹ ╹ ┗━╸
+
+╺┳╸ ┏━╸ ┏┳┓ ┏━┓ ╻   ┏━┓ ╺┳╸ ┏━╸
+ ┃  ┣╸  ┃┃┃ ┣━┛ ┃   ┣━┫  ┃  ┣╸
+ ╹  ┗━╸ ╹ ╹ ╹   ┗━╸ ╹ ╹  ╹  ┗━╸
+
+👇 👇 👇 👇 👇 👇 👇 👇 👇 -->
 
 ### Environment/Versions
 
