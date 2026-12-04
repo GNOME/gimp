@@ -498,7 +498,7 @@ load_image (GFile        *file,
               for (gint j = 0;
                    j < cinfo.output_width * cinfo.output_components;
                    j++)
-                rowbuf_16[i][j] = GUINT16_FROM_LE (rowbuf_16[i][j]) << shift;
+                rowbuf_16[i][j] = rowbuf_16[i][j] << shift;
             }
         }
 #endif
