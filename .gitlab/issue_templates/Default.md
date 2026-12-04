@@ -1,10 +1,17 @@
-<!-- ⚠️ IMPORTANT: READ ME! ⚠️
-This is the default template for BUG REPORTS.
+<!-- 🐛 This is the default template for BUG REPORTS. 🐛
 For feature requests, performance issues and security reports, please see:
-https://gimp.org/bugs/report.html#select-the-issue-template -->
+https://gimp.org/bugs/report.html#select-the-issue-template
 
-<!-- There are a few issues we get reports about quite frequently. Please see:
-https://gimp.org/bugs/#checking-existing-reports -->
+🐛 🐛 🐛 🐛 🐛 🐛 🐛 🐛 🐛
+┏━╸ ╻ ╻   ╻     ╺┳╸ ╻ ╻ ┏━╸
+┣╸  ┃ ┃   ┃      ┃  ┣━┫ ┣╸
+╹   ╹ ┗━╸ ┗━╸    ╹  ╹ ╹ ┗━╸
+
+╺┳╸ ┏━╸ ┏┳┓ ┏━┓ ╻   ┏━┓ ╺┳╸ ┏━╸
+ ┃  ┣╸  ┃┃┃ ┣━┛ ┃   ┣━┫  ┃  ┣╸
+ ╹  ┗━╸ ╹ ╹ ╹   ┗━╸ ╹ ╹  ╹  ┗━╸
+
+👇 👇 👇 👇 👇 👇 👇 👇 👇 -->
 
 ### Environment/Versions
 
@@ -20,16 +27,16 @@ https://gimp.org/bugs/report.html#fill-all-the-issue-template -->
 
 ### Reproduction
 
-<!-- Again, it is important that you fill all the fields of the template. Please see:
-https://gimp.org/bugs/report.html#reproduce-the-bug-on-latest-gimp -->
+<!-- There are a few issues we get reports about quite frequently. Please see:
+https://gimp.org/bugs/#checking-existing-reports, and avoid reporting if already -->
 
 Is the bug reproducible? <!--[Always / Randomly / Happened only once ] (write it after the > symbol)-->
 
 Reproduction steps:
 
-1. 
-2. 
-3. 
+1.
+2.
+3.
 
 …
 
