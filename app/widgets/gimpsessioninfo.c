@@ -26,6 +26,7 @@
 #include <gtk/gtk.h>
 
 #ifdef PLATFORM_OSX
+#include <AvailabilityMacros.h>
 #include <AppKit/AppKit.h>
 #endif
 
@@ -826,10 +827,17 @@ gimp_session_info_apply_geometry (GimpSessionInfo *info,
       NSRect content_rect;
 
       content_rect = [NSWindow contentRectForFrameRect:NSMakeRect (0, 0, work_rect.width, work_rect.height)
+#if MAC_OS_X_VERSION_MIN_REQUIRED >= 101200
         styleMask:NSWindowStyleMaskTitled |
         NSWindowStyleMaskClosable         |
         NSWindowStyleMaskMiniaturizable   |
         NSWindowStyleMaskResizable];
+#else
+        styleMask:NSTitledWindowMask |
+        NSClosableWindowMask         |
+        NSMiniaturizableWindowMask   |
+        NSResizableWindowMask];
+#endif
 
       info->p->width  = MIN (info->p->width,  (gint) content_rect.size.width);
       info->p->height = MIN (info->p->height, (gint) content_rect.size.height);
