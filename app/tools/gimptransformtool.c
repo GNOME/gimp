@@ -707,12 +707,13 @@ gimp_transform_tool_check_selected_objects (GimpTransformTool  *tr_tool,
   const gchar          *null_message   = NULL;
   const gchar          *locked_message = NULL;
   GimpItem             *locked_item    = NULL;
-  GimpGuiConfig        *config         = GIMP_GUI_CONFIG (display->gimp->config);
+  GimpGuiConfig        *config;
 
   g_return_val_if_fail (GIMP_IS_TRANSFORM_TOOL (tr_tool), NULL);
   g_return_val_if_fail (GIMP_IS_DISPLAY (display), NULL);
   g_return_val_if_fail (error == NULL || *error == NULL, NULL);
 
+  config  = GIMP_GUI_CONFIG (display->gimp->config);
   options = GIMP_TRANSFORM_TOOL_GET_OPTIONS (tr_tool);
 
   objects = gimp_transform_tool_get_selected_objects (tr_tool, display);

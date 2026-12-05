@@ -383,9 +383,9 @@ void
 gimp_int_radio_frame_prepend (GimpIntRadioFrame *radio_frame,
                             ...)
 {
-  GtkListStore             *store;
-  GtkTreeIter               iter;
-  va_list                   args;
+  GtkListStore *store;
+  GtkTreeIter   iter;
+  va_list       args;
 
   g_return_if_fail (GIMP_IS_INT_RADIO_FRAME (radio_frame));
 
@@ -486,10 +486,11 @@ gimp_int_radio_frame_set_active (GimpIntRadioFrame *frame,
                                  gint               value)
 {
   GtkWidget *button;
-  GSList    *iter = frame->group;
+  GSList    *iter;
 
   g_return_val_if_fail (GIMP_IS_INT_RADIO_FRAME (frame), FALSE);
 
+  iter = frame->group;
   for (; iter; iter = g_slist_next (iter))
     {
       button = GTK_WIDGET (iter->data);
@@ -740,13 +741,14 @@ gimp_int_radio_frame_set_store (GimpIntRadioFrame *frame,
 static void
 gimp_int_radio_frame_update_sensitivity (GimpIntRadioFrame *frame)
 {
-  GSList *iter = frame->group;
+  GSList *iter;
 
   g_return_if_fail (GIMP_IS_INT_RADIO_FRAME (frame));
 
   if (! frame->sensitivity_func)
     return;
 
+  iter = frame->group;
   for (; iter; iter = g_slist_next (iter))
     {
       GtkWidget   *button = GTK_WIDGET (iter->data);

@@ -259,11 +259,14 @@ gimp_motion_buffer_motion_event (GimpMotionBuffer *buffer,
   gdouble  delta_x     = 0.0;
   gdouble  delta_y     = 0.0;
   gdouble  distance    = 1.0;
-  gdouble  scale_x     = coords->xscale;
-  gdouble  scale_y     = coords->yscale;
+  gdouble  scale_x;
+  gdouble  scale_y;
 
   g_return_val_if_fail (GIMP_IS_MOTION_BUFFER (buffer), FALSE);
   g_return_val_if_fail (coords != NULL, FALSE);
+
+  scale_x = coords->xscale;
+  scale_y = coords->yscale;
 
   /*  the last_read_motion_time most be set unconditionally, so set
    *  it early
