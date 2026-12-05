@@ -726,7 +726,7 @@ gimp_text_tool_editor_get_cursor_rect (GimpTextTool   *text_tool,
                                        PangoRectangle *cursor_rect,
                                        GimpVector2    *corners)
 {
-  GtkTextBuffer *buffer = GTK_TEXT_BUFFER (text_tool->buffer);
+  GtkTextBuffer *buffer;
   PangoLayout   *layout;
   PangoContext  *context;
   gint           offset_x;
@@ -736,6 +736,8 @@ gimp_text_tool_editor_get_cursor_rect (GimpTextTool   *text_tool,
 
   g_return_val_if_fail (GIMP_IS_TEXT_TOOL (text_tool), FALSE);
   g_return_val_if_fail (cursor_rect != NULL, FALSE);
+
+  buffer = GTK_TEXT_BUFFER (text_tool->buffer);
 
   gtk_text_buffer_get_iter_at_mark (buffer, &cursor,
                                     gtk_text_buffer_get_insert (buffer));

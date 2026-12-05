@@ -947,8 +947,8 @@ static void
 gimp_cage_tool_start (GimpCageTool *ct,
                       GimpDisplay  *display)
 {
-  GimpTool     *tool     = GIMP_TOOL (ct);
-  GimpImage    *image    = gimp_display_get_image (display);
+  GimpTool     *tool      = GIMP_TOOL (ct);
+  GimpImage    *image     = gimp_display_get_image (display);
   GList        *drawables = gimp_image_get_selected_drawables (image);
 
   g_return_if_fail (g_list_length (drawables) == 1);
@@ -1049,14 +1049,17 @@ gimp_cage_tool_is_on_handle (GimpCageTool *ct,
                              gdouble       y,
                              gint          handle_size)
 {
-  GimpCageOptions *options = GIMP_CAGE_TOOL_GET_OPTIONS (ct);
-  GimpCageConfig  *config  = ct->config;
-  gdouble          dist    = G_MAXDOUBLE;
+  GimpCageOptions *options;
+  GimpCageConfig  *config;
+  gdouble          dist = G_MAXDOUBLE;
   gint             i;
   GimpVector2      cage_point;
   guint            n_cage_vertices;
 
   g_return_val_if_fail (GIMP_IS_CAGE_TOOL (ct), -1);
+
+  options = GIMP_CAGE_TOOL_GET_OPTIONS (ct);
+  config  = ct->config;
 
   n_cage_vertices = gimp_cage_config_get_n_points (config);
 
@@ -1090,8 +1093,8 @@ gimp_cage_tool_is_on_edge (GimpCageTool *ct,
                            gdouble       y,
                            gint          handle_size)
 {
-  GimpCageOptions *options = GIMP_CAGE_TOOL_GET_OPTIONS (ct);
-  GimpCageConfig  *config  = ct->config;
+  GimpCageOptions *options;
+  GimpCageConfig  *config;
   gint             i;
   guint            n_cage_vertices;
   GimpVector2      A, B, C, AB, BC, AC;
@@ -1099,6 +1102,8 @@ gimp_cage_tool_is_on_edge (GimpCageTool *ct,
 
   g_return_val_if_fail (GIMP_IS_CAGE_TOOL (ct), -1);
 
+  options         = GIMP_CAGE_TOOL_GET_OPTIONS (ct);
+  config          = ct->config;
   n_cage_vertices = gimp_cage_config_get_n_points (config);
 
   if (n_cage_vertices < 2)

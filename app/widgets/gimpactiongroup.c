@@ -542,10 +542,12 @@ gimp_action_group_add_actions (GimpActionGroup       *group,
                                const GimpActionEntry *entries,
                                guint                  n_entries)
 {
-  GimpContext *context = gimp_get_user_context (group->gimp);
+  GimpContext *context;
   gint         i;
 
   g_return_if_fail (GIMP_IS_ACTION_GROUP (group));
+
+  context = gimp_get_user_context (group->gimp);
 
   for (i = 0; i < n_entries; i++)
     {
@@ -601,10 +603,12 @@ gimp_action_group_add_toggle_actions (GimpActionGroup             *group,
                                       const GimpToggleActionEntry *entries,
                                       guint                        n_entries)
 {
-  GimpContext *context = gimp_get_user_context (group->gimp);
+  GimpContext *context;
   gint         i;
 
   g_return_if_fail (GIMP_IS_ACTION_GROUP (group));
+
+  context = gimp_get_user_context (group->gimp);
 
   for (i = 0; i < n_entries; i++)
     {
@@ -667,10 +671,12 @@ gimp_action_group_add_radio_actions (GimpActionGroup            *group,
                                      GimpActionCallback          callback)
 {
   GimpAction  *first_action = NULL;
-  GimpContext *context      = gimp_get_user_context (group->gimp);
+  GimpContext *context;
   gint         i;
 
   g_return_val_if_fail (GIMP_IS_ACTION_GROUP (group), NULL);
+
+  context = gimp_get_user_context (group->gimp);
 
   for (i = 0; i < n_entries; i++)
     {
@@ -738,10 +744,12 @@ gimp_action_group_add_enum_actions (GimpActionGroup           *group,
                                     guint                      n_entries,
                                     GimpActionCallback         callback)
 {
-  GimpContext *context = gimp_get_user_context (group->gimp);
+  GimpContext *context;
   gint         i;
 
   g_return_if_fail (GIMP_IS_ACTION_GROUP (group));
+
+  context = gimp_get_user_context (group->gimp);
 
   for (i = 0; i < n_entries; i++)
     {
@@ -801,10 +809,12 @@ gimp_action_group_add_string_actions (GimpActionGroup             *group,
                                       guint                        n_entries,
                                       GimpActionCallback           callback)
 {
-  GimpContext *context = gimp_get_user_context (group->gimp);
+  GimpContext *context;
   gint         i;
 
   g_return_if_fail (GIMP_IS_ACTION_GROUP (group));
+
+  context = gimp_get_user_context (group->gimp);
 
   for (i = 0; i < n_entries; i++)
     {
@@ -861,10 +871,12 @@ gimp_action_group_add_double_actions (GimpActionGroup             *group,
                                       guint                        n_entries,
                                       GimpActionCallback           callback)
 {
-  GimpContext *context = gimp_get_user_context (group->gimp);
+  GimpContext *context;
   gint         i;
 
   g_return_if_fail (GIMP_IS_ACTION_GROUP (group));
+
+  context = gimp_get_user_context (group->gimp);
 
   for (i = 0; i < n_entries; i++)
     {
@@ -921,10 +933,12 @@ gimp_action_group_add_procedure_actions (GimpActionGroup                *group,
                                          guint                           n_entries,
                                          GimpActionCallback              callback)
 {
-  GimpContext *context = gimp_get_user_context (group->gimp);
+  GimpContext *context;
   gint         i;
 
   g_return_if_fail (GIMP_IS_ACTION_GROUP (group));
+
+  context = gimp_get_user_context (group->gimp);
 
   for (i = 0; i < n_entries; i++)
     {
