@@ -416,27 +416,33 @@ y_changed_cb(GtkWidget *widget, gpointer data)
 }
 
 static void
-render_x(GtkTreeViewColumn *column, GtkCellRenderer *cell,
-         GtkTreeModel *tree_model, GtkTreeIter *iter, gpointer data)
+render_x (GtkTreeViewColumn *column,
+          GtkCellRenderer   *cell,
+          GtkTreeModel      *tree_model,
+          GtkTreeIter       *iter,
+          gpointer           data)
 {
   GdkPoint *point;
-  gchar scratch[16];
+  gchar     scratch[16];
 
   gtk_tree_model_get(tree_model, iter, 0, &point, -1);
-  sprintf(scratch, "%d", point->x);
+  g_snprintf (scratch, sizeof (scratch), "%d", point->x);
   g_object_set(cell, "text", scratch, "xalign", 1.0, NULL);
 }
 
 static void
-render_y(GtkTreeViewColumn *column, GtkCellRenderer *cell,
-         GtkTreeModel *tree_model, GtkTreeIter *iter, gpointer data)
+render_y (GtkTreeViewColumn *column,
+          GtkCellRenderer   *cell,
+          GtkTreeModel      *tree_model,
+          GtkTreeIter       *iter,
+          gpointer           data)
 {
   GdkPoint *point;
-  gchar scratch[16];
+  gchar     scratch[16];
 
   gtk_tree_model_get(tree_model, iter, 0, &point, -1);
-  sprintf(scratch, "%d", point->y);
-  g_object_set(cell, "text", scratch, "xalign", 1.0, NULL);
+  g_snprintf (scratch, sizeof (scratch), "%d", point->y);
+  g_object_set (cell, "text", scratch, "xalign", 1.0, NULL);
 }
 
 static gpointer
