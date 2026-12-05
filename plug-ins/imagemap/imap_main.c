@@ -801,7 +801,8 @@ do_data_changed_dialog (void (*continue_cb)(gpointer),
 {
   GtkWidget *dialog;
 
-  dialog = gtk_message_dialog_new (NULL, GTK_DIALOG_DESTROY_WITH_PARENT,
+  dialog = gtk_message_dialog_new ((GTK_WINDOW (get_dialog ())),
+                                   GTK_DIALOG_DESTROY_WITH_PARENT,
                                    GTK_MESSAGE_QUESTION, GTK_BUTTONS_YES_NO,
                                    _("Some data has been changed!"));
 
@@ -1090,7 +1091,8 @@ do_image_size_changed_dialog (void)
   GtkWidget *dialog;
 
   dialog =
-    gtk_message_dialog_new_with_markup (NULL, GTK_DIALOG_DESTROY_WITH_PARENT,
+    gtk_message_dialog_new_with_markup ((GTK_WINDOW (get_dialog ())),
+                                        GTK_DIALOG_DESTROY_WITH_PARENT,
                                         GTK_MESSAGE_QUESTION,
                                         GTK_BUTTONS_YES_NO,
                                         "<span weight=\"bold\" size=\"larger\">"
