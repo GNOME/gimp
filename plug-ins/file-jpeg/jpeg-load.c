@@ -407,7 +407,10 @@ load_image (GFile        *file,
 
   if (cinfo.out_color_space == JCS_CMYK)
     {
-      encoding = "cmyk u8";
+      if (cinfo.data_precision <= 8 || ! support_12_bit)
+        encoding = "cmyk u8";
+      else
+        encoding = "cmyk u16";
       if (cmyk_profile)
         {
           space = gimp_color_profile_get_space (cmyk_profile,
