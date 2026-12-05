@@ -118,44 +118,48 @@ statusbar_clear_status(StatusBar_t *statusbar)
 }
 
 void
-statusbar_set_xy(StatusBar_t *statusbar, gint x, gint y)
+statusbar_set_xy (StatusBar_t *statusbar,
+                  gint         x,
+                  gint         y)
 {
-   char scratch[16];
+  gchar scratch[16];
 
-   sprintf(scratch, "%d, %d", (int) x, (int) y);
-   gtk_entry_set_text(GTK_ENTRY(statusbar->xy), scratch);
+  g_snprintf (scratch, sizeof (scratch), "%d, %d", (gint) x, (gint) y);
+  gtk_entry_set_text (GTK_ENTRY (statusbar->xy), scratch);
 }
 
-void statusbar_clear_xy(StatusBar_t *statusbar)
+void statusbar_clear_xy (StatusBar_t *statusbar)
 {
-   gtk_entry_set_text(GTK_ENTRY(statusbar->xy), "");
+   gtk_entry_set_text (GTK_ENTRY (statusbar->xy), "");
 }
 
 void
-statusbar_set_dimension(StatusBar_t *statusbar, gint w, gint h)
+statusbar_set_dimension (StatusBar_t *statusbar,
+                         gint         w,
+                         gint         h)
 {
    gchar scratch[16];
 
    g_snprintf (scratch, sizeof (scratch), "%d × %d", (gint) w, (gint) h);
-   gtk_entry_set_text(GTK_ENTRY(statusbar->dimension), scratch);
+   gtk_entry_set_text (GTK_ENTRY (statusbar->dimension), scratch);
 }
 
 void
-statusbar_clear_dimension(StatusBar_t *statusbar)
+statusbar_clear_dimension (StatusBar_t *statusbar)
 {
-   gtk_entry_set_text(GTK_ENTRY(statusbar->dimension), "");
+   gtk_entry_set_text (GTK_ENTRY (statusbar->dimension), "");
 }
 
 void
 statusbar_set_zoom (StatusBar_t *statusbar,
                     gint         factor)
 {
-  char scratch[16];
+  gchar scratch[16];
 
   if (factor > 0)
-    sprintf (scratch, "%d:1", factor);
+    g_snprintf (scratch, sizeof (scratch), "%d:1", factor);
   else
-    sprintf (scratch, "1:%d", ((factor - 2) * -1));
+    g_snprintf (scratch, sizeof (scratch), "1:%d", ((factor - 2) * -1));
 
   gtk_statusbar_push (GTK_STATUSBAR (statusbar->zoom), statusbar->zoom_id,
                       scratch);

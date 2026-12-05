@@ -38,18 +38,22 @@ static void   save_to_view (GtkTextBuffer *buffer,
                             ...) G_GNUC_PRINTF(2,3);
 
 static void
-save_to_view (GtkTextBuffer *buffer, const char* format, ...)
+save_to_view (GtkTextBuffer *buffer,
+              const char    *format,
+              ...)
 {
-   va_list ap;
-   char scratch[1024];
-   GtkTextIter iter;
+  va_list      ap;
+  gchar       *scratch;
+  GtkTextIter  iter;
 
-   va_start(ap, format);
-   vsprintf(scratch, format, ap);
-   va_end(ap);
+  va_start (ap, format);
+  scratch = g_strdup_vprintf (format, ap);
+  va_end (ap);
 
-   gtk_text_buffer_get_end_iter(buffer, &iter);
-   gtk_text_buffer_insert(buffer, &iter, scratch, -1);
+  gtk_text_buffer_get_end_iter (buffer, &iter);
+  gtk_text_buffer_insert (buffer, &iter, scratch, -1);
+
+  g_free (scratch);
 }
 
 void
