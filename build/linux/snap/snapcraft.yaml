@@ -157,7 +157,7 @@ parts:
       - -Ddocs=false
     build-packages:
       - libmaxflow-dev
-      - libopenexr-dev #FIXME: https://github.com/ubuntu/gnome-sdk/issues/321
+      - libopenexr-dev
       - libsuitesparse-dev
     stage-packages:
       - graphviz #FIXME: https://github.com/ubuntu/gnome-sdk/issues/324
@@ -234,18 +234,17 @@ parts:
       - libaa1-dev #FIXME: https://github.com/ubuntu/gnome-sdk/issues/322
       - libarchive-dev #FIXME: https://github.com/ubuntu/gnome-sdk/issues/318
       - libasound2-dev #FIXME: https://github.com/ubuntu/gnome-sdk/issues/355
-      - libcfitsio-dev #FIXME: https://github.com/ubuntu/gnome-sdk/issues/320
+      - libcfitsio-dev
       - libexpat1-dev #it is on Gnome SDK Snap but inexplicably the linker can't find it
       - libgexiv2-dev
       - libgs-dev
-      - libjxl-dev #FIXME: https://github.com/ubuntu/gnome-sdk/issues/317
       - libmng-dev
       - libmypaint-dev
       - libqoi-dev
       - libraw-dev
       - libwmf-dev
       - libxmu-dev
-      - libxpm-dev #FIXME: https://github.com/ubuntu/gnome-sdk/issues/319
+      - libxpm-dev
       - xsltproc
     stage-packages:
       - gir1.2-gexiv2-0.10
