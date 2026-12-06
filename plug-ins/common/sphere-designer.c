@@ -3042,6 +3042,8 @@ realrender (GimpDrawable *drawable)
   ray          r;
   GimpVector4  rcol;
   gint         width, height;
+  gfloat       div_width;
+  gfloat       div_height;
   gint         x1, y1;
   guchar      *dest;
   gint         bpp;
@@ -3055,6 +3057,9 @@ realrender (GimpDrawable *drawable)
   if (! gimp_drawable_mask_intersect (drawable,
                                       &x1, &y1, &width, &height))
     return;
+
+  div_width  = MAX (1, width - 1);
+  div_height = MAX (1, height - 1);
 
   src_buffer  = gimp_drawable_get_buffer (drawable);
   dest_buffer = gimp_drawable_get_shadow_buffer (drawable);
@@ -3086,8 +3091,8 @@ realrender (GimpDrawable *drawable)
       dest = buffer;
       for (x = 0; x < width; x++)
         {
-          r.v1.x = r.v2.x = 8.1 * (x / (float) (width - 1) - 0.5);
-          r.v1.y = r.v2.y = 8.1 * (y / (float) (height - 1) - 0.5);
+          r.v1.x = r.v2.x = 8.1 * (x / div_width - 0.5);
+          r.v1.y = r.v2.y = 8.1 * (y / div_height - 0.5);
 
           traceray (&r, &rcol, 10, 1.0);
           dest[0] = pixelval (255 * rcol.x);

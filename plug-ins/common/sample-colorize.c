@@ -1872,7 +1872,7 @@ static void
 get_filevalues (void)
 {
   FILE  *fp;
-  gchar  buf[1000];
+  gchar  buf[1000] = { 0 };
 
 /*
   g_values.lvl_out_min = 0;
@@ -1886,12 +1886,14 @@ get_filevalues (void)
   fp = g_fopen ("sample_colorize.values", "r");
   if (fp != NULL)
     {
-      fgets (buf, 999, fp);
+      if (fgets (buf, 999, fp) != NULL)
+        {
 #ifndef _UCRT
-      sscanf (buf, "%f", &g_values.tol_col_err);
+          sscanf (buf, "%f", &g_values.tol_col_err);
 #else
-      sscanf_s (buf, "%f", &g_values.tol_col_err);
+          sscanf_s (buf, "%f", &g_values.tol_col_err);
 #endif
+        }
       fclose (fp);
     }
 
