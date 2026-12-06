@@ -1304,12 +1304,13 @@ read_color_block (FILE      *f,
 
   /* psp color palette entries are stored as RGBA so 4 bytes per entry
    * where the fourth bytes is always zero */
-  pal_size = color_palette_entries * 4;
+  pal_size      = color_palette_entries * 4;
   color_palette = g_malloc (pal_size);
   if (fread (color_palette, pal_size, 1, f) < 1)
     {
       g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
                    _("Error reading color palette"));
+      g_free (color_palette);
       return -1;
     }
   else
@@ -2563,6 +2564,7 @@ read_selection_block (FILE      *f,
     {
       g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
                    _("Error reading channel information chunk"));
+      g_object_unref (buffer);
       return -1;
     }
 
@@ -2578,6 +2580,7 @@ read_selection_block (FILE      *f,
         {
           g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
                        _("Error reading channel information chunk"));
+          g_object_unref (buffer);
           g_free (pixels);
           return -1;
         }

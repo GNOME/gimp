@@ -696,6 +696,8 @@ pdf_export_image (GimpProcedure        *procedure,
                      "Make sure you entered a valid filename and that the "
                      "selected location isn't read only!"),
                    cairo_status_to_string (cairo_surface_status (pdf_file)));
+      cairo_surface_destroy (pdf_file);
+      fclose (fp);
 
       return GIMP_PDB_EXECUTION_ERROR;
     }

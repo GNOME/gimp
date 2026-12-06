@@ -590,11 +590,14 @@ load_multi (GimpProcedure  *procedure,
 
       if (temp_image)
         {
+          gchar *basename = g_file_get_basename (file);
+
           layers = gimp_image_get_layers (temp_image);
           new_layer = gimp_layer_new_from_drawable (GIMP_DRAWABLE (layers[0]),
                                                     image);
-          gimp_item_set_name (GIMP_ITEM (new_layer),
-                              g_file_get_basename (file));
+          gimp_item_set_name (GIMP_ITEM (new_layer), basename);
+          g_free (basename);
+
           if (! gimp_image_insert_layer (image, new_layer, NULL, 0))
             g_message (_("Mixed-mode DCX image not loaded"));
 

@@ -1664,7 +1664,9 @@ on_date_button_clicked (GtkButton *widget,
   GtkWidget      *calendar;
   const gchar    *date_text;
   GDateTime      *current_datetime;
-  guint           year, month, day;
+  guint           year  = 0;
+  guint           month = 1;
+  guint           day   = 0;
 
   date_text = gtk_entry_get_text (GTK_ENTRY (entry_widget));
   if (date_text && date_text[0] != '\0')
@@ -1679,9 +1681,12 @@ on_date_button_clicked (GtkButton *widget,
   else
     {
       current_datetime = g_date_time_new_now_local ();
-      year = g_date_time_get_year (current_datetime);
+
+      year  = g_date_time_get_year (current_datetime);
       month = g_date_time_get_month (current_datetime) - 1;
-      day = g_date_time_get_day_of_month (current_datetime);
+      day   = g_date_time_get_day_of_month (current_datetime);
+
+      g_date_time_unref (current_datetime);
     }
 
   calendar_dialog =
@@ -1721,6 +1726,7 @@ on_date_button_clicked (GtkButton *widget,
   if (gtk_dialog_run (GTK_DIALOG (calendar_dialog)) == GTK_RESPONSE_OK)
     {
       GString *date;
+
       gtk_calendar_get_date (GTK_CALENDAR (calendar), &year, &month, &day);
       date = g_string_new ("");
       g_string_printf (date, "%u-%02u-%02uT00:00:00+00:00", year, month + 1, day);
