@@ -316,6 +316,7 @@ fli_read_frame (FILE          *f,
 
       if (framepos < 0 ||
           ! fli_read_uint32 (f, &fli_frame.size, error) ||
+          fli_frame.size < 1                            ||
           ! fli_read_short (f, &fli_frame.magic, error) ||
           ! fli_read_short (f, &fli_frame.chunks, error))
         {

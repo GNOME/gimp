@@ -475,12 +475,15 @@ load_image (GFile    *file,
   GeglBuffer   *buffer;
   GimpImage    *image;
   GimpLayer    *layer;
-  guchar       *fb, *ofb, *fb_x;
+  guchar       *fb   = NULL;
+  guchar       *ofb  = NULL;
+  guchar       *fb_x = NULL;
   guchar        cm[768], ocm[768];
   s_fli_header  fli_header;
   gint          cnt;
   gint          from_frame;
   gint          to_frame;
+  guint         alloc;
 
   g_object_get (config,
                 "from-frame", &from_frame,
@@ -545,11 +548,9 @@ load_image (GFile    *file,
   if (to_frame > fli_header.frames)
     to_frame = fli_header.frames;
 
-  image = gimp_image_new (fli_header.width, fli_header.height, GIMP_INDEXED);
-
-  fb  = g_try_malloc0 ((gsize) fli_header.width * fli_header.height);
-  ofb = g_try_malloc0 ((gsize) fli_header.width * fli_header.height);
-  if (! fb || ! ofb)
+  if (! g_uint_checked_mul (&alloc, fli_header.width, fli_header.height) ||
+      ! (fb = g_try_malloc0 (alloc))                                     ||
+      ! (ofb = g_try_malloc0 (alloc)))
     {
       g_set_error (error, G_FILE_ERROR, 0,
                    _("Memory could not be allocated."));
@@ -558,6 +559,8 @@ load_image (GFile    *file,
       g_free (ofb);
       return FALSE;
     }
+
+  image = gimp_image_new (fli_header.width, fli_header.height, GIMP_INDEXED);
 
   /*
    * Skip to the beginning of requested frames:

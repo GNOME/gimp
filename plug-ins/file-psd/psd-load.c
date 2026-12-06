@@ -4742,9 +4742,13 @@ get_linked_layer (GimpImage *image,
                   /* Check if file exists at path relative to the main psd. */
                   gchar *path      = NULL;
                   gchar *full_path = NULL;
+                  gchar *parse_name;
                   GFile *rel_file;
 
-                  path = g_path_get_dirname (g_file_get_parse_name (img_a->psd_file));
+                  parse_name = g_file_get_parse_name (img_a->psd_file);
+                  path       = g_path_get_dirname (parse_name);
+                  g_free (parse_name);
+
                   if (path)
                     {
                       full_path = g_build_filename (path, rel, NULL);

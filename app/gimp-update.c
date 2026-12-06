@@ -414,17 +414,16 @@ gimp_check_updates_callback (GObject      *source,
   char           *file_contents = NULL;
   gsize           file_length   = 0;
   GError         *error         = NULL;
+  gchar          *uri           = g_file_get_uri (G_FILE (source));
 
   if (g_file_load_contents_finish (G_FILE (source), result,
                                    &file_contents, &file_length,
                                    NULL, &error))
     {
-      gimp_check_updates_process (g_file_get_uri (G_FILE (source)), file_contents, file_length, config);
+      gimp_check_updates_process (uri, file_contents, file_length, config);
     }
   else
     {
-      gchar *uri = g_file_get_uri (G_FILE (source));
-
 #ifndef GIMP_CONSOLE_COMPILATION
       if (error->domain == G_IO_ERROR &&
           error->code == G_IO_ERROR_NOT_SUPPORTED)
@@ -450,9 +449,9 @@ gimp_check_updates_callback (GObject      *source,
                   uri, error->message);
 #endif /* GIMP_CONSOLE_COMPILATION */
 
-      g_free (uri);
       g_clear_error (&error);
     }
+  g_free (uri);
 }
 #endif /* PLATFORM_OSX */
 
