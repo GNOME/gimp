@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp 2.8\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-08 17:34+0000\n"
-"PO-Revision-Date: 2026-11-09 18:27+0100\n"
+"POT-Creation-Date: 2026-12-05 13:18+0000\n"
+"PO-Revision-Date: 2026-12-06 18:06+0100\n"
 "Last-Translator: Kolbjørn Stuestøl <kolbjoern@stuestoel.no>\n"
 "Language-Team: Norwegian nynorsk <l10n-no@lister.huftis.org>\n"
 "Language: nn\n"
@@ -323,11 +323,11 @@ msgstr "Vis ei oppsettside med eksperimentelle eigenskapar"
 msgid "Show an image submenu with debug actions"
 msgstr "Vis ein biletundermeny med feilfinningshandlingar"
 
-#: app/main.c:893
+#: app/main.c:890
 msgid "[FILE|URI...]"
 msgstr "[FIL|URI …]"
 
-#: app/main.c:923
+#: app/main.c:920
 msgid ""
 "GIMP could not initialize the graphical user interface.\n"
 "Make sure a proper setup for your display environment exists."
@@ -335,11 +335,11 @@ msgstr ""
 "GIMP greidde ikkje å setja opp det grafiske brukargrensesnittet.\n"
 "Kontroller oppsettet for skjermen og skjermdrivarane."
 
-#: app/main.c:1027
+#: app/main.c:1024
 msgid "Another GIMP instance is already running."
 msgstr "Ei anna økt av GIMP er i bruk."
 
-#: app/main.c:1111
+#: app/main.c:1108
 #, c-format
 msgid "(Type any character to close this window)\n"
 msgstr "(Trykk ein tast for å lukka vindauget)\n"
@@ -379,7 +379,7 @@ msgstr "Penselredigering"
 
 #. initialize the list of gimp brushes
 #: app/actions/actions.c:117 app/core/gimp-data-factories.c:398
-#: app/dialogs/dialogs.c:341 app/dialogs/preferences-dialog.c:3611
+#: app/dialogs/dialogs.c:341 app/dialogs/preferences-dialog.c:3613
 msgid "Brushes"
 msgstr "Penslar"
 
@@ -428,7 +428,7 @@ msgstr "Kan limast inn"
 
 #. Document History
 #: app/actions/actions.c:150 app/dialogs/dialogs.c:368
-#: app/dialogs/preferences-dialog.c:1298
+#: app/dialogs/preferences-dialog.c:1300
 msgid "Document History"
 msgstr "Dokumentlogg"
 
@@ -463,7 +463,7 @@ msgstr "Filter"
 
 #. initialize the list of gimp fonts
 #: app/actions/actions.c:174 app/core/gimp-data-factories.c:432
-#: app/dialogs/dialogs.c:359 app/dialogs/preferences-dialog.c:3641
+#: app/dialogs/dialogs.c:359 app/dialogs/preferences-dialog.c:3643
 msgid "Fonts"
 msgstr "Skrifttypar"
 
@@ -474,12 +474,12 @@ msgstr "Fargeovergangsredigering"
 
 #. initialize the list of gimp gradients
 #: app/actions/actions.c:180 app/core/gimp-data-factories.c:423
-#: app/dialogs/dialogs.c:353 app/dialogs/preferences-dialog.c:3635
+#: app/dialogs/dialogs.c:353 app/dialogs/preferences-dialog.c:3637
 msgid "Gradients"
 msgstr "Fargeovergangar"
 
 #: app/actions/actions.c:183 app/core/gimp-data-factories.c:439
-#: app/dialogs/dialogs.c:365 app/dialogs/preferences-dialog.c:3647
+#: app/dialogs/dialogs.c:365 app/dialogs/preferences-dialog.c:3649
 msgid "Tool Presets"
 msgstr "Verktøyforval"
 
@@ -512,7 +512,7 @@ msgstr "Lag"
 
 #. initialize the list of mypaint brushes
 #: app/actions/actions.c:201 app/core/gimp-data-factories.c:408
-#: app/dialogs/dialogs.c:347 app/dialogs/preferences-dialog.c:3653
+#: app/dialogs/dialogs.c:347 app/dialogs/preferences-dialog.c:3655
 msgid "MyPaint Brushes"
 msgstr "MyPaint-penslar"
 
@@ -523,23 +523,23 @@ msgstr "Palettredigering"
 
 #. initialize the list of gimp palettes
 #: app/actions/actions.c:207 app/core/gimp-data-factories.c:418
-#: app/dialogs/dialogs.c:356 app/dialogs/preferences-dialog.c:3629
+#: app/dialogs/dialogs.c:356 app/dialogs/preferences-dialog.c:3631
 msgid "Palettes"
 msgstr "Palettar"
 
 #. initialize the list of gimp patterns
 #: app/actions/actions.c:210 app/core/gimp-data-factories.c:413
-#: app/dialogs/dialogs.c:350 app/dialogs/preferences-dialog.c:3623
+#: app/dialogs/dialogs.c:350 app/dialogs/preferences-dialog.c:3625
 msgid "Patterns"
 msgstr "Mønsterelement"
 
-#: app/actions/actions.c:213 app/dialogs/preferences-dialog.c:3659
+#: app/actions/actions.c:213 app/dialogs/preferences-dialog.c:3661
 msgid "Plug-ins"
 msgstr "Programtillegg"
 
 #. Quick Mask Color
 #: app/actions/actions.c:216 app/core/gimpchannel.c:360
-#: app/dialogs/preferences-dialog.c:1895
+#: app/dialogs/preferences-dialog.c:1897
 msgid "Quick Mask"
 msgstr "Snarmaske"
 
@@ -1103,7 +1103,7 @@ msgstr[0] "Senk kanalen til botnen"
 msgstr[1] "Senk kanal til botnen"
 
 #: app/actions/channels-commands.c:401 app/core/gimpimage-new.c:534
-#: app/display/gimpdisplayshell-dnd.c:784 app/widgets/gimpchanneltreeview.c:260
+#: app/display/gimpdisplayshell-dnd.c:787 app/widgets/gimpchanneltreeview.c:260
 #: app/widgets/gimplayertreeview.c:901
 #, c-format
 msgid "%s Channel Copy"
@@ -2508,7 +2508,7 @@ msgstr "240 sekund"
 #: app/widgets/gimpdnd-xds.c:228 app/widgets/gimpfiledialog.c:338
 #: app/widgets/gimphelp.c:441 app/widgets/gimphelp.c:789
 #: app/widgets/gimpiconpicker.c:490 app/widgets/gimpmodifierseditor.c:688
-#: app/widgets/gimppdbdialog.c:148 app/widgets/gimpprogressdialog.c:91
+#: app/widgets/gimppdbdialog.c:146 app/widgets/gimpprogressdialog.c:91
 #: app/widgets/gimpsettingsbox.c:707
 msgid "_Cancel"
 msgstr "_Avbryt"
@@ -2566,12 +2566,12 @@ msgid "Enter a description for the marker"
 msgstr "Skriv inn ei beskriving av markøren"
 
 #: app/actions/data-commands.c:90 app/actions/documents-commands.c:418
-#: app/actions/edit-commands.c:790 app/actions/edit-commands.c:812
+#: app/actions/edit-commands.c:794 app/actions/edit-commands.c:820
 #: app/actions/file-commands.c:234 app/dialogs/file-open-dialog.c:254
 #: app/dialogs/file-open-dialog.c:300
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
-#: app/display/gimpdisplayshell-dnd.c:726 app/display/gimpimagewindow.c:2497
+#: app/display/gimpdisplayshell-dnd.c:726 app/display/gimpimagewindow.c:2557
 #: app/widgets/gimplayertreeview.c:859 app/widgets/gimptoolbox.c:852
 #: app/widgets/gimptoolbox-dnd.c:170 app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -2585,7 +2585,7 @@ msgstr ""
 "%s"
 
 #: app/actions/data-commands.c:115 app/actions/tool-options-commands.c:75
-#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2479
+#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2478
 #: app/core/gimppalette.c:600 app/core/gimppalette-import.c:223
 #: app/dialogs/palette-import-dialog.c:776 app/widgets/gimpdnd-xds.c:87
 msgid "Untitled"
@@ -3974,7 +3974,7 @@ msgstr "Kopierte laget til utklippstavla."
 msgid "Copied pixels to the clipboard."
 msgstr "Kopierte pikslar til utklippstavla."
 
-#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:927
+#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:935
 #: app/tools/gimpseamlessclonetool.c:304
 msgid "There is no image data in the clipboard to paste."
 msgstr "Det er ingen biletdata i utklippstavla å lime inn."
@@ -4009,30 +4009,30 @@ msgstr "Alfakanalen i det valde laget er låst."
 msgid "Drop layers"
 msgstr "Slepp lag"
 
-#: app/actions/edit-commands.c:884
+#: app/actions/edit-commands.c:892
 msgid ""
 "Pasted as new layer because the target is not a single layer or layer mask."
 msgstr ""
 "Limt inn som nytt lag fordi målet ikkje er eit enkelt lag eller ei lagmaske."
 
-#: app/actions/edit-commands.c:891
+#: app/actions/edit-commands.c:899
 msgid "Pasted as new layer because the target is a layer group."
 msgstr "Vart limt inn som nytt lag fordi målet er ei laggruppe."
 
-#: app/actions/edit-commands.c:898
+#: app/actions/edit-commands.c:906
 msgid "Pasted as new layer because the target's pixels are locked."
 msgstr "Limt inn som nytt lag fordi pikslane i mållaget er låst."
 
-#: app/actions/edit-commands.c:944
+#: app/actions/edit-commands.c:952
 msgid "There are no selected layers or channels to cut from."
 msgstr "Det er ingen merkte lag eller kanalar å klippa frå."
 
-#: app/actions/edit-commands.c:949 app/actions/edit-commands.c:982
-#: app/actions/edit-commands.c:1007
+#: app/actions/edit-commands.c:957 app/actions/edit-commands.c:990
+#: app/actions/edit-commands.c:1015
 msgid "(Unnamed Buffer)"
 msgstr "(Buffer utan namn)"
 
-#: app/actions/edit-commands.c:977
+#: app/actions/edit-commands.c:985
 msgid "There are no selected layers or channels to copy from."
 msgstr "Det er ingen merkte lag eller kanalar å kopiera frå."
 
@@ -5109,7 +5109,7 @@ msgstr "Ingen sist brukte filter"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:341 app/tools/gimppainttool.c:355
-#: app/tools/gimptransformtool.c:739
+#: app/tools/gimptransformtool.c:740
 #: app/widgets/gimpdrawabletreeview-filters.c:630
 msgid "A selected layer is not visible."
 msgstr "Eit merkt lag er ikkje synleg."
@@ -6126,7 +6126,7 @@ msgstr "Skaler biletet"
 
 #. Scaling
 #: app/actions/image-commands.c:1523 app/actions/layers-commands.c:2710
-#: app/dialogs/preferences-dialog.c:1813 app/pdb/image-transform-cmds.c:124
+#: app/dialogs/preferences-dialog.c:1815 app/pdb/image-transform-cmds.c:124
 #: app/pdb/item-transform-cmds.c:595 app/pdb/layer-cmds.c:375
 #: app/tools/gimpscaletool.c:122
 msgid "Scaling"
@@ -9756,369 +9756,369 @@ msgctxt "view-zoom-action"
 msgid "Zoom 1:1"
 msgstr "Skala 1:1"
 
-#: app/actions/view-actions.c:418
+#: app/actions/view-actions.c:419
 msgctxt "view-zoom-action"
 msgid "Zoom 1:2 (50%)"
 msgstr "Forminsk 1:2 (50 %)"
 
-#: app/actions/view-actions.c:419
+#: app/actions/view-actions.c:420
 msgctxt "view-zoom-action"
 msgid "1:_2  (50%)"
 msgstr "1:_2 (50%)"
 
-#: app/actions/view-actions.c:421
+#: app/actions/view-actions.c:422
 msgctxt "view-zoom-action"
 msgid "Zoom 1:2"
 msgstr "Forminsk 1:2"
 
-#: app/actions/view-actions.c:426
+#: app/actions/view-actions.c:428
 msgctxt "view-zoom-action"
 msgid "Zoom 1:4 (25%)"
 msgstr "Forminsk 1:4 (25 %)"
 
-#: app/actions/view-actions.c:427
+#: app/actions/view-actions.c:429
 msgctxt "view-zoom-action"
 msgid "1:_4  (25%)"
 msgstr "1:_4 (25%)"
 
-#: app/actions/view-actions.c:429
+#: app/actions/view-actions.c:431
 msgctxt "view-zoom-action"
 msgid "Zoom 1:4"
 msgstr "Forminsk 1:4"
 
-#: app/actions/view-actions.c:434
+#: app/actions/view-actions.c:437
 msgctxt "view-zoom-action"
 msgid "Zoom 1:8 (12.5%)"
 msgstr "Forminsk 1:8 (12.5 %)"
 
-#: app/actions/view-actions.c:435
+#: app/actions/view-actions.c:438
 msgctxt "view-zoom-action"
 msgid "1:_8  (12.5%)"
 msgstr "1:_8 (12.5%)"
 
-#: app/actions/view-actions.c:437
+#: app/actions/view-actions.c:440
 msgctxt "view-zoom-action"
 msgid "Zoom 1:8"
 msgstr "Forminsk 1:8"
 
-#: app/actions/view-actions.c:442
+#: app/actions/view-actions.c:446
 msgctxt "view-zoom-action"
 msgid "Zoom 1:16 (6.25%)"
 msgstr "Forminsk 1:16 (6.25 %)"
 
-#: app/actions/view-actions.c:443
+#: app/actions/view-actions.c:447
 msgctxt "view-zoom-action"
 msgid "1:1_6  (6.25%)"
 msgstr "1:1_6 (6.25%)"
 
-#: app/actions/view-actions.c:445
+#: app/actions/view-actions.c:449
 msgctxt "view-zoom-action"
 msgid "Zoom 1:16"
 msgstr "Forminsk 1:16"
 
-#: app/actions/view-actions.c:450 app/actions/view-actions.c:453
+#: app/actions/view-actions.c:454 app/actions/view-actions.c:457
 msgctxt "view-zoom-action"
 msgid "Set a custom zoom factor"
 msgstr "Definer forstørringsfaktoren"
 
-#: app/actions/view-actions.c:451
+#: app/actions/view-actions.c:455
 msgctxt "view-zoom-action"
 msgid "Othe_r zoom factor..."
 msgstr "_Annan forstørringsfaktor …"
 
-#: app/actions/view-actions.c:461
+#: app/actions/view-actions.c:465
 msgctxt "view-action"
 msgid "Flip _Horizontally"
 msgstr "Spegelvend _vassrett"
 
-#: app/actions/view-actions.c:462
+#: app/actions/view-actions.c:466
 msgctxt "view-action"
 msgid "Flip the view horizontally"
 msgstr "Spegelvend visinga vassrett"
 
-#: app/actions/view-actions.c:468
+#: app/actions/view-actions.c:472
 msgctxt "view-action"
 msgid "Flip _Vertically"
 msgstr "Spegelvend _loddrett"
 
-#: app/actions/view-actions.c:469
+#: app/actions/view-actions.c:473
 msgctxt "view-action"
 msgid "Flip the view vertically"
 msgstr "Spegelvend visinga loddrett"
 
-#: app/actions/view-actions.c:478
+#: app/actions/view-actions.c:482
 msgctxt "view-action"
 msgid "Display Rotation Absolute Angle Set"
 msgstr "Vis den absolutte roteringsvinkelen som er sett"
 
-#: app/actions/view-actions.c:484
+#: app/actions/view-actions.c:488
 msgctxt "view-action"
 msgid "_Reset Rotate"
 msgstr "_Tilbakestill roteringa"
 
-#: app/actions/view-actions.c:486
+#: app/actions/view-actions.c:490
 msgctxt "view-action"
 msgid "Reset the angle of rotation to 0°"
 msgstr "Tilbakestill rotasjonsvinkelen til 0°"
 
-#: app/actions/view-actions.c:494
+#: app/actions/view-actions.c:498
 msgctxt "view-action"
 msgid "Rotate 15° _clockwise"
 msgstr "Roter 15° _med klokka"
 
-#: app/actions/view-actions.c:495
+#: app/actions/view-actions.c:499
 msgctxt "view-action"
 msgid "Rotate the view 15 degrees to the right"
 msgstr "Roter visinga 15 grader mot høgre"
 
-#: app/actions/view-actions.c:500
+#: app/actions/view-actions.c:504
 msgctxt "view-action"
 msgid "Rotate 90° _clockwise"
 msgstr "Roter 90° _med klokka"
 
-#: app/actions/view-actions.c:501
+#: app/actions/view-actions.c:505
 msgctxt "view-action"
 msgid "Rotate the view 90 degrees to the right"
 msgstr "Roter visinga 90 grader mot høgre"
 
-#: app/actions/view-actions.c:506
+#: app/actions/view-actions.c:510
 msgctxt "view-action"
 msgid "Rotate _180°"
 msgstr "Roter _180°"
 
-#: app/actions/view-actions.c:507
+#: app/actions/view-actions.c:511
 msgctxt "view-action"
 msgid "Turn the view upside-down"
 msgstr "Snu visinga opp/ned"
 
-#: app/actions/view-actions.c:512
+#: app/actions/view-actions.c:516
 msgctxt "view-action"
 msgid "Rotate 90° counter-clock_wise"
 msgstr "Roter 90° mot klokka"
 
-#: app/actions/view-actions.c:513
+#: app/actions/view-actions.c:517
 msgctxt "view-action"
 msgid "Rotate the view 90 degrees to the left"
 msgstr "Roter visinga 90 grader mot venstre"
 
-#: app/actions/view-actions.c:518
+#: app/actions/view-actions.c:522
 msgctxt "view-action"
 msgid "Rotate 15° counter-clock_wise"
 msgstr "Roter 15° _mot klokka"
 
-#: app/actions/view-actions.c:519
+#: app/actions/view-actions.c:523
 msgctxt "view-action"
 msgid "Rotate the view 15 degrees to the left"
 msgstr "Roter visinga 15 grader mot venstre"
 
-#: app/actions/view-actions.c:527
+#: app/actions/view-actions.c:531
 msgctxt "view-action"
 msgid "_Perceptual"
 msgstr "_Perseptuell"
 
-#: app/actions/view-actions.c:528
+#: app/actions/view-actions.c:532
 msgctxt "view-action"
 msgid "Display rendering intent is perceptual"
 msgstr "Fargetilpassinga for skjermen er perseptuell"
 
-#: app/actions/view-actions.c:533
+#: app/actions/view-actions.c:537
 msgctxt "view-action"
 msgid "_Relative Colorimetric"
 msgstr "_Relativt kolometrisk"
 
-#: app/actions/view-actions.c:534
+#: app/actions/view-actions.c:538
 msgctxt "view-action"
 msgid "Display rendering intent is relative colorimetric"
 msgstr "Fargetilpassinga for skjermen er relativt kolometrisk"
 
-#: app/actions/view-actions.c:539
+#: app/actions/view-actions.c:543
 msgctxt "view-action"
 msgid "_Saturation"
 msgstr "_Metning"
 
-#: app/actions/view-actions.c:540
+#: app/actions/view-actions.c:544
 msgctxt "view-action"
 msgid "Display rendering intent is saturation"
 msgstr "Fargetilpassinga for skjermen er metning"
 
-#: app/actions/view-actions.c:545
+#: app/actions/view-actions.c:549
 msgctxt "view-action"
 msgid "_Absolute Colorimetric"
 msgstr "_Absolutt kolormetrisk"
 
-#: app/actions/view-actions.c:546
+#: app/actions/view-actions.c:550
 msgctxt "view-action"
 msgid "Display rendering intent is absolute colorimetric"
 msgstr "Fargetilpassinga for skjermen er absolutt kolormetrisk"
 
-#: app/actions/view-actions.c:554
+#: app/actions/view-actions.c:558
 msgctxt "view-padding-color"
 msgid "From _Theme"
 msgstr "Frå _tema"
 
-#: app/actions/view-actions.c:555
+#: app/actions/view-actions.c:559
 msgctxt "view-padding-color"
 msgid "Use the current theme's background color"
 msgstr "Bruk bakgrunnsfarge frå gjeldande tema"
 
-#: app/actions/view-actions.c:560
+#: app/actions/view-actions.c:564
 msgctxt "view-padding-color"
 msgid "_Light Check Color"
 msgstr "Farge for _lyse ruter"
 
-#: app/actions/view-actions.c:561
+#: app/actions/view-actions.c:565
 msgctxt "view-padding-color"
 msgid "Use the light check color"
 msgstr "Bruk farge frå dei lyse sjakkrutene"
 
-#: app/actions/view-actions.c:566
+#: app/actions/view-actions.c:570
 msgctxt "view-padding-color"
 msgid "_Dark Check Color"
 msgstr "Farge for _mørke ruter"
 
-#: app/actions/view-actions.c:567
+#: app/actions/view-actions.c:571
 msgctxt "view-padding-color"
 msgid "Use the dark check color"
 msgstr "Bruk farge frå dei mørke sjakkrutene"
 
-#: app/actions/view-actions.c:572
+#: app/actions/view-actions.c:576
 msgctxt "view-padding-color"
 msgid "_Custom Color..."
 msgstr "_Tilpass farge …"
 
-#: app/actions/view-actions.c:573
+#: app/actions/view-actions.c:577
 msgctxt "view-padding-color"
 msgid "Use an arbitrary color"
 msgstr "Bruk ein tilfeldig farge"
 
-#: app/actions/view-actions.c:578
+#: app/actions/view-actions.c:582
 msgctxt "view-padding-color"
 msgid "As in _Preferences"
 msgstr "Som i _brukarvalet"
 
-#: app/actions/view-actions.c:580
+#: app/actions/view-actions.c:584
 msgctxt "view-padding-color"
 msgid "Reset padding color to what's configured in preferences"
 msgstr "Set fyllfargen til slik han er sett opp i brukarinnstillingane"
 
-#: app/actions/view-actions.c:588
+#: app/actions/view-actions.c:592
 msgctxt "view-padding-color"
 msgid "Keep Padding in \"Show _All\" Mode"
 msgstr "Behald utfyllinga i «Vis alle»-modus"
 
-#: app/actions/view-actions.c:590
+#: app/actions/view-actions.c:594
 msgctxt "view-padding-color"
 msgid "Keep canvas padding when \"View -> Show All\" is enabled"
 msgstr "Behald lerretutfyllinga når «Vis → Vis alle» er slått på"
 
-#: app/actions/view-actions.c:599
+#: app/actions/view-actions.c:603
 msgctxt "view-action"
 msgid "Set horizontal scroll offset"
 msgstr "Set vassrett rulleforskyving"
 
-#: app/actions/view-actions.c:604
+#: app/actions/view-actions.c:608
 msgctxt "view-action"
 msgid "Scroll to left border"
 msgstr "Rull til venstre kant"
 
-#: app/actions/view-actions.c:609
+#: app/actions/view-actions.c:613
 msgctxt "view-action"
 msgid "Scroll to right border"
 msgstr "Rull til høgre kant"
 
-#: app/actions/view-actions.c:614
+#: app/actions/view-actions.c:618
 msgctxt "view-action"
 msgid "Scroll left"
 msgstr "Rull mot venstre"
 
-#: app/actions/view-actions.c:619
+#: app/actions/view-actions.c:623
 msgctxt "view-action"
 msgid "Scroll right"
 msgstr "Rull mot høgre"
 
-#: app/actions/view-actions.c:624
+#: app/actions/view-actions.c:628
 msgctxt "view-action"
 msgid "Scroll page left"
 msgstr "Rull sida mot venstre"
 
-#: app/actions/view-actions.c:629
+#: app/actions/view-actions.c:633
 msgctxt "view-action"
 msgid "Scroll page right"
 msgstr "Rull sida mot høgre"
 
-#: app/actions/view-actions.c:637
+#: app/actions/view-actions.c:641
 msgctxt "view-action"
 msgid "Set vertical scroll offset"
 msgstr "Set loddrett rulleforskyving"
 
-#: app/actions/view-actions.c:642
+#: app/actions/view-actions.c:646
 msgctxt "view-action"
 msgid "Scroll to top border"
 msgstr "Rull til øvre kant"
 
-#: app/actions/view-actions.c:647
+#: app/actions/view-actions.c:651
 msgctxt "view-action"
 msgid "Scroll to bottom border"
 msgstr "Rull til botnkanten"
 
-#: app/actions/view-actions.c:652
+#: app/actions/view-actions.c:656
 msgctxt "view-action"
 msgid "Scroll up"
 msgstr "Rull opp"
 
-#: app/actions/view-actions.c:657
+#: app/actions/view-actions.c:661
 msgctxt "view-action"
 msgid "Scroll down"
 msgstr "Rull ned"
 
-#: app/actions/view-actions.c:662
+#: app/actions/view-actions.c:666
 msgctxt "view-action"
 msgid "Scroll page up"
 msgstr "Rull sida opp"
 
-#: app/actions/view-actions.c:667
+#: app/actions/view-actions.c:671
 msgctxt "view-action"
 msgid "Scroll page down"
 msgstr "Rull sida ned"
 
-#: app/actions/view-actions.c:853
+#: app/actions/view-actions.c:857
 #, c-format
 msgid "Re_vert Zoom (%d%%)"
 msgstr "_Tilbakestill forstørringa (%d%%)"
 
-#: app/actions/view-actions.c:861
+#: app/actions/view-actions.c:865
 msgid "Re_vert Zoom"
 msgstr "Tilbakestill _forstørringa"
 
-#: app/actions/view-actions.c:1010
+#: app/actions/view-actions.c:1014
 #, c-format
 msgid "_Zoom (%.0f%%)"
 msgstr "_Forstørr (%.0f%%)"
 
-#: app/actions/view-actions.c:1012
+#: app/actions/view-actions.c:1016
 #, c-format
 msgid "_Zoom (%.2f%%)"
 msgstr "_Forstørr (%.2f%%)"
 
 #. please preserve the trailing space
 #. H: Horizontal, V: Vertical
-#: app/actions/view-actions.c:1031
+#: app/actions/view-actions.c:1035
 msgid "(H+V) "
 msgstr "(H+V) "
 
 #. please preserve the trailing space
 #. H: Horizontal
-#: app/actions/view-actions.c:1037
+#: app/actions/view-actions.c:1041
 msgid "(H) "
 msgstr "(H) "
 
 #. please preserve the trailing space
 #. V: Vertical
-#: app/actions/view-actions.c:1043
+#: app/actions/view-actions.c:1047
 msgid "(V) "
 msgstr "(V) "
 
-#: app/actions/view-actions.c:1052
+#: app/actions/view-actions.c:1056
 #, c-format
 msgid "_Flip %s& Rotate (%d°)"
 msgstr "_Spegelvend %s& og roter (%d°)"
@@ -10160,7 +10160,7 @@ msgstr "Opna visinga"
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
 #: app/widgets/gimpfiledialog.c:181 app/widgets/gimpmodifierseditor.c:689
-#: app/widgets/gimppdbdialog.c:146
+#: app/widgets/gimppdbdialog.c:148
 msgid "_OK"
 msgstr "_OK"
 
@@ -10557,7 +10557,7 @@ msgstr ""
 "Tolkinga av «%s»-fila feila. Brukar standardverdiar i staden. Det er laga "
 "ein reservekopi av innstillingane på «%s»."
 
-#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1978
+#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1980
 msgid "Pattern syntax for searching and selecting items:"
 msgstr "Mønstersyntaks for å søkja og merkja element:"
 
@@ -10823,7 +10823,7 @@ msgstr "Eksporter fargeprofilen for biletet som standard."
 msgid "Export the image's comment by default."
 msgstr "Eksporter biletmerknadane som standard."
 
-#: app/config/gimprc-blurbs.h:246 app/dialogs/preferences-dialog.c:1629
+#: app/config/gimprc-blurbs.h:246 app/dialogs/preferences-dialog.c:1631
 msgid "Export the image's thumbnail by default"
 msgstr "Eksporter biletminiatyren som standard"
 
@@ -12824,7 +12824,7 @@ msgstr "Parasitter"
 
 #. initialize the module list
 #. Modules
-#: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3671
+#: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3673
 #: app/menus/menus.c:686
 msgid "Modules"
 msgstr "Modular"
@@ -12875,7 +12875,7 @@ msgstr "Sletting av «%s» feila: %s"
 
 #. initialize the list of gimp dynamics
 #: app/core/gimp-data-factories.c:403 app/core/gimpcontext.c:706
-#: app/dialogs/preferences-dialog.c:3617 app/tools/gimppaintoptions-gui.c:329
+#: app/dialogs/preferences-dialog.c:3619 app/tools/gimppaintoptions-gui.c:329
 msgid "Dynamics"
 msgstr "Dynamisk"
 
@@ -13113,11 +13113,11 @@ msgstr "Oppretter mappa «%s» …"
 msgid "Cannot create folder '%s': %s"
 msgstr "Kan ikkje oppretta mappa «%s»: %s"
 
-#: app/core/gimp-utils.c:593 app/core/gimpfilloptions.c:450
+#: app/core/gimp-utils.c:651 app/core/gimpfilloptions.c:450
 msgid "No patterns available for this operation."
 msgstr "Ingen mønsterelement tilgjengelege for denne operasjonen."
 
-#: app/core/gimp-utils.c:1136
+#: app/core/gimp-utils.c:1194
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13125,17 +13125,17 @@ msgstr ""
 "Fatal tolkingsfeil i Photoshop si resursfil: Data for RLE-komprimeringa er "
 "øydelagde."
 
-#: app/core/gimp-utils.c:1788
+#: app/core/gimp-utils.c:1846
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr "Denne tolkaren støttar ikkje overlappa lister."
 
-#: app/core/gimp-utils.c:1811
+#: app/core/gimp-utils.c:1869
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> må vera inni<ol>- eller <ul>-taggar."
 
-#: app/core/gimp-utils.c:1816
+#: app/core/gimp-utils.c:1874
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "Ukjend tagg <%s>."
@@ -13730,7 +13730,7 @@ msgstr "Reorganiser filter"
 msgid "Rasterize filters"
 msgstr "Rasteringsfilter"
 
-#: app/core/gimpdrawable-filters.c:357
+#: app/core/gimpdrawable-filters.c:376
 msgid "Merge filter"
 msgstr "Flett samman filter"
 
@@ -13840,7 +13840,7 @@ msgstr "Slå på utglatting av fyllkantane"
 #: app/core/gimpfilloptions.c:145 app/paint/gimpmybrushoptions.c:107
 #: app/tools/gimpbucketfilloptions.c:200 app/tools/gimpcoloroptions.c:86
 #: app/tools/gimprectangleselectoptions.c:101
-#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:160
+#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:172
 msgid "Radius"
 msgstr "Radius"
 
@@ -14026,197 +14026,197 @@ msgstr "Transformer laggruppa"
 msgid "Symmetry"
 msgstr "Symmetri"
 
-#: app/core/gimpimage.c:2114 app/pdb/drawable-filter-cmds.c:661
+#: app/core/gimpimage.c:2113 app/pdb/drawable-filter-cmds.c:661
 #: app/widgets/gimpdrawabletreeview-filters.c:796
 msgid "Remove filter"
 msgstr "Fjern filteret"
 
-#: app/core/gimpimage.c:2724
+#: app/core/gimpimage.c:2723
 msgid " (exported)"
 msgstr " (eksportert)"
 
-#: app/core/gimpimage.c:2728
+#: app/core/gimpimage.c:2727
 msgid " (overwritten)"
 msgstr " (overskrive)"
 
-#: app/core/gimpimage.c:2737
+#: app/core/gimpimage.c:2736
 msgid " (imported)"
 msgstr " (importert)"
 
-#: app/core/gimpimage.c:2911 app/core/gimpimage.c:2925
-#: app/core/gimpimage.c:2968
+#: app/core/gimpimage.c:2910 app/core/gimpimage.c:2924
+#: app/core/gimpimage.c:2967
 #, c-format
 msgid "Layer mode '%s' was added in %s"
 msgstr "Lagmodus «%s» vart lagt til i %s"
 
-#: app/core/gimpimage.c:2993 app/core/gimpimage.c:3107
+#: app/core/gimpimage.c:2992 app/core/gimpimage.c:3106
 #, c-format
 msgid "Channel effects were saved in %s"
 msgstr "Lageffektar vart lagra i %s"
 
-#: app/core/gimpimage.c:3002
+#: app/core/gimpimage.c:3001
 #, c-format
 msgid "Layer groups were added in %s"
 msgstr "Laggrupper vart lagt til i %s"
 
-#: app/core/gimpimage.c:3009
+#: app/core/gimpimage.c:3008
 #, c-format
 msgid "Masks on layer groups were added in %s"
 msgstr "Det vart lagt til masker i laggrupper i %s"
 
-#: app/core/gimpimage.c:3016
+#: app/core/gimpimage.c:3015
 #, c-format
 msgid "Position locks on layer groups were added in %s"
 msgstr "Posisjonslåsar på laggrupper vart lagt til i %s"
 
-#: app/core/gimpimage.c:3023
+#: app/core/gimpimage.c:3022
 #, c-format
 msgid "Alpha channel locks on layer groups were added in %s"
 msgstr "Alfakanallåsar på laggrupper vart lagt til i %s"
 
-#: app/core/gimpimage.c:3031 app/core/gimpimage.c:3099
+#: app/core/gimpimage.c:3030 app/core/gimpimage.c:3098
 #, c-format
 msgid "Visibility locks were added in %s"
 msgstr "Synlegheitslås vart lagt til i %s"
 
-#: app/core/gimpimage.c:3042
+#: app/core/gimpimage.c:3041
 #, c-format
 msgid "Format of font information in text layer was changed in %s"
 msgstr "Formatet på skriftinformasjonen i tekstlag vart endra i %s"
 
-#: app/core/gimpimage.c:3050
+#: app/core/gimpimage.c:3049
 #, c-format
 msgid "Layer effects were added in %s"
 msgstr "Lageffektar vart lagt til i %s"
 
-#: app/core/gimpimage.c:3062
+#: app/core/gimpimage.c:3061
 #, c-format
 msgid "A new perceptual blending space was added in %s"
 msgstr "Eit nytt perseptuelt blandingsrom vart lagt til i %s"
 
-#: app/core/gimpimage.c:3076
+#: app/core/gimpimage.c:3075
 #, c-format
 msgid "Vector layers were added in %s"
 msgstr "Det vart lagt til vektorlag i %s"
 
-#: app/core/gimpimage.c:3084
+#: app/core/gimpimage.c:3083
 #, c-format
 msgid "Link layers were added in %s"
 msgstr "Det vart lagt til lenkjelag i %s"
 
-#: app/core/gimpimage.c:3116
+#: app/core/gimpimage.c:3115
 #, c-format
 msgid "Multiple path selection was added in %s"
 msgstr "Val av fleire stiar vart innført i %s"
 
-#: app/core/gimpimage.c:3128
+#: app/core/gimpimage.c:3127
 #, c-format
 msgid "Storing color tags in path was added in %s"
 msgstr "Lagring av fargetaggar i banar vart lagt til i %s"
 
-#: app/core/gimpimage.c:3135
+#: app/core/gimpimage.c:3134
 #, c-format
 msgid "Storing locks in path was added in %s"
 msgstr "Lagring av låsar banar vart lagt til i %s"
 
-#: app/core/gimpimage.c:3149
+#: app/core/gimpimage.c:3148
 #, c-format
 msgid "High bit-depth images were added in %s"
 msgstr "Bilete med høg bitdjupn vart lagt til i %s"
 
-#: app/core/gimpimage.c:3157
+#: app/core/gimpimage.c:3156
 #, c-format
 msgid "Encoding of high bit-depth images was fixed in %s"
 msgstr "Koding av bilete med høg bitdjupn vart fiksa i %s"
 
-#: app/core/gimpimage.c:3165
+#: app/core/gimpimage.c:3164
 #, c-format
 msgid "Internal zlib compression was added in %s"
 msgstr "Intern zlib-komprimering vart lagt til i %s"
 
-#: app/core/gimpimage.c:3182
+#: app/core/gimpimage.c:3181
 #, c-format
 msgid "Support for image files larger than 4GB was added in %s"
 msgstr "Det vart lagt til støtte for bilete større enn 4GB i %s"
 
-#: app/core/gimpimage.c:3189
+#: app/core/gimpimage.c:3188
 #, c-format
 msgid "Multiple layer selection was added in %s"
 msgstr "Val av fleire lag vart lagt til i %s"
 
-#: app/core/gimpimage.c:3206
+#: app/core/gimpimage.c:3205
 #, c-format
 msgid "Off-canvas guides added in %s"
 msgstr "Hjelpelinjer utføre lerretet vart lagt til i %s"
 
-#: app/core/gimpimage.c:3217
+#: app/core/gimpimage.c:3216
 #, c-format
 msgid "Item set and pattern search in item's name were added in %s"
 msgstr "Elementsetjing og mønstersøk i elementnamn vart lagt til i %s"
 
-#: app/core/gimpimage.c:3223
+#: app/core/gimpimage.c:3222
 #, c-format
 msgid "Multiple channel selection was added in %s"
 msgstr "Val av fleire kanalar vart lagt til i %s"
 
-#: app/core/gimpimage.c:3354
+#: app/core/gimpimage.c:3353
 msgctxt "undo-type"
 msgid "Change Image Resolution"
 msgstr "Endra oppløysinga for biletet"
 
-#: app/core/gimpimage.c:3406
+#: app/core/gimpimage.c:3405
 msgctxt "undo-type"
 msgid "Change Image Unit"
 msgstr "Endra bileteining"
 
-#: app/core/gimpimage.c:4439
+#: app/core/gimpimage.c:4438
 #, c-format
 msgid ""
 "'gimp-comment' parasite validation failed: comment contains invalid UTF-8"
 msgstr ""
 "'gimp-comment'-parasittvalidering feila: merknaden inneheld ugyldig UTF-8"
 
-#: app/core/gimpimage.c:4501
+#: app/core/gimpimage.c:4500
 msgctxt "undo-type"
 msgid "Attach Parasite to Image"
 msgstr "Fest parasitt til biletet"
 
-#: app/core/gimpimage.c:4546
+#: app/core/gimpimage.c:4545
 msgctxt "undo-type"
 msgid "Remove Parasite from Image"
 msgstr "Fjern parasitt frå biletet"
 
-#: app/core/gimpimage.c:5519
+#: app/core/gimpimage.c:5518
 msgctxt "undo-type"
 msgid "Add Layer"
 msgstr "Legg til lag"
 
-#: app/core/gimpimage.c:5579 app/core/gimpimage.c:5610
+#: app/core/gimpimage.c:5578 app/core/gimpimage.c:5609
 msgctxt "undo-type"
 msgid "Remove Layer"
 msgstr "Fjern lag"
 
-#: app/core/gimpimage.c:5604
+#: app/core/gimpimage.c:5603
 msgctxt "undo-type"
 msgid "Remove Floating Selection"
 msgstr "Fjern det flytande utvalet"
 
-#: app/core/gimpimage.c:5760
+#: app/core/gimpimage.c:5759
 msgctxt "undo-type"
 msgid "Add Channel"
 msgstr "Legg til kanal"
 
-#: app/core/gimpimage.c:5790 app/core/gimpimage.c:5815
+#: app/core/gimpimage.c:5789 app/core/gimpimage.c:5814
 msgctxt "undo-type"
 msgid "Remove Channel"
 msgstr "Fjern kanal"
 
-#: app/core/gimpimage.c:5875
+#: app/core/gimpimage.c:5874
 msgctxt "undo-type"
 msgid "Add Path"
 msgstr "Legg til bane"
 
-#: app/core/gimpimage.c:5910 app/core/gimpimage.c:5918
+#: app/core/gimpimage.c:5909 app/core/gimpimage.c:5917
 msgctxt "undo-type"
 msgid "Remove Path"
 msgstr "Fjern bane"
@@ -14567,7 +14567,7 @@ msgid "Could not open thumbnail '%s': %s"
 msgstr "Fekk ikkje til å opna miniatyren «%s»: %s"
 
 #: app/core/gimpitem.c:1861 app/core/gimpitem.c:1928
-#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
+#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:731
 #: app/widgets/gimpdrawabletreeview-filters.c:637
 msgid "A selected layer's pixels are locked."
 msgstr "Pikslane i det merkte laget er låst."
@@ -14833,39 +14833,39 @@ msgstr "Fila vart sletta"
 msgid "No file was set"
 msgstr "Inga fil vart sett"
 
-#: app/core/gimplinklayer.c:198
+#: app/core/gimplinklayer.c:204
 msgid "Link Layer"
 msgstr "Lenkjelag"
 
-#: app/core/gimplinklayer.c:207
+#: app/core/gimplinklayer.c:214
 msgid "Rename Link Layer"
 msgstr "Gje lenkjelaget nytt namn"
 
-#: app/core/gimplinklayer.c:208
+#: app/core/gimplinklayer.c:215
 msgid "Move Link Layer"
 msgstr "Flytt lenkjelaget"
 
-#: app/core/gimplinklayer.c:209
+#: app/core/gimplinklayer.c:216
 msgid "Scale Link Layer"
 msgstr "Skaler lenkjelaget"
 
-#: app/core/gimplinklayer.c:210
+#: app/core/gimplinklayer.c:217
 msgid "Resize Link Layer"
 msgstr "Endra storleik på lenkjelaget"
 
-#: app/core/gimplinklayer.c:211
+#: app/core/gimplinklayer.c:218
 msgid "Flip Link Layer"
 msgstr "Spegelvend lenkjelaget"
 
-#: app/core/gimplinklayer.c:212
+#: app/core/gimplinklayer.c:219
 msgid "Rotate Link Layer"
 msgstr "Roter lenkjelaget"
 
-#: app/core/gimplinklayer.c:213 app/core/gimplinklayer.c:566
+#: app/core/gimplinklayer.c:220 app/core/gimplinklayer.c:596
 msgid "Transform Link Layer"
 msgstr "Transformer lenkjelaget"
 
-#: app/core/gimplinklayer.c:812
+#: app/core/gimplinklayer.c:842
 msgid "Set layer link"
 msgstr "Set laglenkja"
 
@@ -15294,7 +15294,7 @@ msgstr "Etterlikner penseldynamikk"
 
 #. no undo (or redo) steps available
 #: app/core/gimpsymmetry.c:137 app/display/gimpstatusbar.c:509
-#: app/display/gimpstatusbar.c:2162 app/widgets/gimpimagepropview.c:407
+#: app/display/gimpstatusbar.c:2159 app/widgets/gimpimagepropview.c:407
 #: app/widgets/gimpsymmetryeditor.c:167 app/widgets/gimpsymmetryeditor.c:177
 msgid "None"
 msgstr "Ingen"
@@ -15552,22 +15552,22 @@ msgstr "Fila for verktøyinnstillingane er øydelagt."
 #. * installer/package revision.
 #. * For instance: "2.10.18 (revision 2)"
 #.
-#: app/dialogs/about-dialog.c:250
+#: app/dialogs/about-dialog.c:264
 #, c-format
 msgid "%s (revision %d)"
 msgstr "%s (revisjon %d)"
 
-#: app/dialogs/about-dialog.c:263
+#: app/dialogs/about-dialog.c:277
 msgid "About GIMP"
 msgstr "Om GIMP"
 
-#: app/dialogs/about-dialog.c:272
+#: app/dialogs/about-dialog.c:286
 msgid "Visit the GIMP website"
 msgstr "Besøk GIMP si nettside"
 
 #. Translators: insert your names here,
 #. separated by newline
-#: app/dialogs/about-dialog.c:278
+#: app/dialogs/about-dialog.c:292
 msgid "translator-credits"
 msgstr ""
 "Kolbjørn Stuestøl 2025, 2026\n"
@@ -15575,16 +15575,16 @@ msgstr ""
 "Sigurd Gartmann\n"
 "Runar Ingebrigtsen"
 
-#: app/dialogs/about-dialog.c:348 app/widgets/gimpfiledialog.c:361
+#: app/dialogs/about-dialog.c:363 app/widgets/gimpfiledialog.c:361
 msgid "_Help"
 msgstr "_Hjelp"
 
-#: app/dialogs/about-dialog.c:549
+#: app/dialogs/about-dialog.c:555
 msgid "Update available!"
 msgstr "Oppdatering tilgjengeleg!"
 
 #. This is actually a new revision of current version.
-#: app/dialogs/about-dialog.c:579
+#: app/dialogs/about-dialog.c:585
 #, c-format
 msgid "Download GIMP %s revision %d (released on %s)\n"
 msgstr ""
@@ -15593,17 +15593,17 @@ msgstr ""
 
 #. Translators: <> tags are Pango markup. Please keep these
 #. * markups in your translation.
-#: app/dialogs/about-dialog.c:589
+#: app/dialogs/about-dialog.c:595
 #, c-format
 msgid "<u>Release comment</u>: <i>%s</i>"
 msgstr "<u>Sleppmerknad</u>: <i>%s</i>"
 
-#: app/dialogs/about-dialog.c:594
+#: app/dialogs/about-dialog.c:600
 #, c-format
 msgid "Download GIMP %s (released on %s)\n"
 msgstr "Last ned GIMP %s (sloppe %s)\n"
 
-#: app/dialogs/about-dialog.c:619 app/dialogs/about-dialog.c:642
+#: app/dialogs/about-dialog.c:625 app/dialogs/about-dialog.c:648
 msgid "Check for updates"
 msgstr "Sjå etter oppdateringar"
 
@@ -15611,7 +15611,7 @@ msgstr "Sjå etter oppdateringar"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:663
+#: app/dialogs/about-dialog.c:669
 #, c-format
 msgid "Last checked on %s at %s"
 msgstr "Sist kontrollert %s kl. %s"
@@ -15620,29 +15620,29 @@ msgstr "Sist kontrollert %s kl. %s"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:669
+#: app/dialogs/about-dialog.c:675
 #, c-format
 msgid "Up to date as of %s at %s"
 msgstr "Oppdatert frå %s ved %s"
 
-#: app/dialogs/about-dialog.c:897
+#: app/dialogs/about-dialog.c:903
 msgid "GIMP is brought to you by"
 msgstr "GIMP er levert deg av"
 
-#: app/dialogs/about-dialog.c:970
+#: app/dialogs/about-dialog.c:976
 msgid "This is a test release build"
 msgstr "Dette er ein testversjon"
 
-#: app/dialogs/about-dialog.c:972
+#: app/dialogs/about-dialog.c:978
 msgid "This is a development build"
 msgstr "Dette er ein utviklingsversjon"
 
-#: app/dialogs/about-dialog.c:978 app/display/gimpdisplayshell-callbacks.c:667
+#: app/dialogs/about-dialog.c:984 app/display/gimpdisplayshell-callbacks.c:688
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "Spørsmål om samanslåing!%d – Utfør %s"
 
-#: app/dialogs/about-dialog.c:980
+#: app/dialogs/about-dialog.c:986
 #, c-format
 msgid ""
 "%s\n"
@@ -15651,12 +15651,12 @@ msgstr ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: app/dialogs/about-dialog.c:983 app/display/gimpdisplayshell-callbacks.c:670
+#: app/dialogs/about-dialog.c:989 app/display/gimpdisplayshell-callbacks.c:691
 #, c-format
 msgid "Commit %s"
 msgstr "Utfør %s"
 
-#: app/dialogs/about-dialog.c:984
+#: app/dialogs/about-dialog.c:990
 #, c-format
 msgid ""
 "%s\n"
@@ -15664,6 +15664,68 @@ msgid ""
 msgstr ""
 "%s\n"
 "%s"
+
+#: app/dialogs/about-dialog.c:1129
+msgid "built from source"
+msgstr "bygd frå kjelde"
+
+#. Translators: build id, revision number
+#: app/dialogs/about-dialog.c:1132
+#, c-format
+msgid "%s revision %d"
+msgstr "%s revisjon %d"
+
+#: app/dialogs/about-dialog.c:1139 app/dialogs/module-dialog.c:364
+msgid "Version:"
+msgstr "Versjon:"
+
+#: app/dialogs/about-dialog.c:1148
+msgid "OS:"
+msgstr "OS:"
+
+#: app/dialogs/about-dialog.c:1150 app/dialogs/about-dialog.c:1183
+msgid "unknown"
+msgstr "ukjend"
+
+#. Translators: total RAM, then how much of it is free
+#: app/dialogs/about-dialog.c:1167 app/dialogs/about-dialog.c:1174
+#: app/dialogs/about-dialog.c:1182
+msgid "Memory:"
+msgstr "Minne:"
+
+#: app/dialogs/about-dialog.c:1168
+#, c-format
+msgid "%s (%s free)"
+msgstr "%s (%s fritt)"
+
+#: app/dialogs/about-dialog.c:1205
+msgid "Swap:"
+msgstr "Byt:"
+
+#: app/dialogs/about-dialog.c:1206
+#, c-format
+msgid "%s free on partition"
+msgstr "%s fritt i partisjonen"
+
+#: app/dialogs/about-dialog.c:1216
+msgid "Library Versions:"
+msgstr "Bibliotekversjon:"
+
+#: app/dialogs/about-dialog.c:1294 app/dialogs/about-dialog.c:1356
+msgid "Copy Version Information"
+msgstr "Kopier versjonsnformasjonen"
+
+#: app/dialogs/about-dialog.c:1353
+msgid "Version Information"
+msgstr "Versjonsinformasjon"
+
+#: app/dialogs/about-dialog.c:1355
+msgid "_Copy"
+msgstr "_Kopier"
+
+#: app/dialogs/about-dialog.c:1411
+msgid "Copied Version Information"
+msgstr "Kopierte versjonsinformasjonen"
 
 #: app/dialogs/action-search-dialog.c:68
 msgid "Search Actions"
@@ -15940,7 +16002,7 @@ msgid ""
 msgstr "Er du sikker på at du vil slette «%s» frå lista og frå disken?"
 
 #: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
-#: app/gui/gui-message.c:275
+#: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "GIMP-melding"
 
@@ -16203,7 +16265,7 @@ msgstr "_Fjern usynlege lag"
 msgid "Create a New Image"
 msgstr "Laga eit nytt bilete"
 
-#: app/dialogs/image-new-dialog.c:139 app/dialogs/preferences-dialog.c:1878
+#: app/dialogs/image-new-dialog.c:139 app/dialogs/preferences-dialog.c:1880
 #: app/dialogs/resize-dialog.c:259
 msgid "_Template:"
 msgstr "_Malar:"
@@ -16555,10 +16617,6 @@ msgstr "Ikkje lenger tilgjengeleg"
 msgid "Author:"
 msgstr "Forfattar:"
 
-#: app/dialogs/module-dialog.c:364
-msgid "Version:"
-msgstr "Versjon:"
-
 #: app/dialogs/module-dialog.c:365
 msgid "Date:"
 msgstr "Dato:"
@@ -16585,7 +16643,7 @@ msgid "Select Source"
 msgstr "Vel kjelde"
 
 #: app/dialogs/palette-import-dialog.c:211
-#: app/dialogs/preferences-dialog.c:1838
+#: app/dialogs/preferences-dialog.c:1840
 msgid "_Gradient"
 msgstr "_Fargeovergang"
 
@@ -16747,11 +16805,11 @@ msgstr ""
 "Verktøyinnstillingane dine vert tilbakestilte til standardverdiane neste "
 "gang du opnar GIMP."
 
-#: app/dialogs/preferences-dialog.c:839 app/dialogs/preferences-dialog.c:2795
+#: app/dialogs/preferences-dialog.c:839 app/dialogs/preferences-dialog.c:2797
 msgid "There's a local installation of the user manual."
 msgstr "Handboka er installert lokalt."
 
-#: app/dialogs/preferences-dialog.c:844 app/dialogs/preferences-dialog.c:2801
+#: app/dialogs/preferences-dialog.c:844 app/dialogs/preferences-dialog.c:2803
 msgid "The user manual is not installed locally."
 msgstr "Handboka er ikkje installert lokalt."
 
@@ -16839,69 +16897,69 @@ msgstr "Fest til _midtlinjene"
 msgid "Preferences"
 msgstr "Innstillingar"
 
-#: app/dialogs/preferences-dialog.c:1233 app/dialogs/preferences-dialog.c:1234
+#: app/dialogs/preferences-dialog.c:1235 app/dialogs/preferences-dialog.c:1236
 msgid "System Resources"
 msgstr "Systemressursar"
 
-#: app/dialogs/preferences-dialog.c:1242
+#: app/dialogs/preferences-dialog.c:1244
 msgid "Resource Consumption"
 msgstr "Ressursbruk"
 
-#: app/dialogs/preferences-dialog.c:1248
+#: app/dialogs/preferences-dialog.c:1250
 msgid "Minimal number of _undo levels:"
 msgstr "Minimum _angrenivå:"
 
-#: app/dialogs/preferences-dialog.c:1251
+#: app/dialogs/preferences-dialog.c:1253
 msgid "Maximum undo _memory:"
 msgstr "Maksimalt angre_minne:"
 
-#: app/dialogs/preferences-dialog.c:1254
+#: app/dialogs/preferences-dialog.c:1256
 msgid "Tile cache _size:"
 msgstr "_Storleik på mellomlageret:"
 
-#: app/dialogs/preferences-dialog.c:1257
+#: app/dialogs/preferences-dialog.c:1259
 msgid "Maximum _new image size:"
 msgstr "Maksimumsformat for _nye bilete:"
 
-#: app/dialogs/preferences-dialog.c:1261
+#: app/dialogs/preferences-dialog.c:1263
 msgid "S_wap compression:"
 msgstr "­_Byt komprimering:"
 
-#: app/dialogs/preferences-dialog.c:1266
+#: app/dialogs/preferences-dialog.c:1268
 msgid "Number of _threads to use:"
 msgstr "Talet på _trådar som kan brukast:"
 
-#: app/dialogs/preferences-dialog.c:1274
+#: app/dialogs/preferences-dialog.c:1276
 msgid "Network access"
 msgstr "Nettverkstilgang"
 
-#: app/dialogs/preferences-dialog.c:1278
+#: app/dialogs/preferences-dialog.c:1280
 msgid "Check for updates (requires internet)"
 msgstr "Sjå etter oppdateringar (krev Internett)"
 
 #. Image Thumbnails
-#: app/dialogs/preferences-dialog.c:1285
+#: app/dialogs/preferences-dialog.c:1287
 msgid "Image Thumbnails"
 msgstr "Biletminiatyrar"
 
-#: app/dialogs/preferences-dialog.c:1290
+#: app/dialogs/preferences-dialog.c:1292
 msgid "Size of _thumbnails:"
 msgstr "Storleik på _miniatyrbileta:"
 
-#: app/dialogs/preferences-dialog.c:1294
+#: app/dialogs/preferences-dialog.c:1296
 msgid "Maximum _filesize for thumbnailing:"
 msgstr "Maksimal filstorleik for miniatyrar:"
 
-#: app/dialogs/preferences-dialog.c:1301
+#: app/dialogs/preferences-dialog.c:1303
 msgid "_Keep record of used files in the Recent Documents list"
 msgstr "_Behald lista over brukte filer i dokumentloggen"
 
 #. TODO: icon needed.
-#: app/dialogs/preferences-dialog.c:1319 app/dialogs/preferences-dialog.c:1320
+#: app/dialogs/preferences-dialog.c:1321 app/dialogs/preferences-dialog.c:1322
 msgid "Debugging"
 msgstr "Avlusing"
 
-#: app/dialogs/preferences-dialog.c:1327
+#: app/dialogs/preferences-dialog.c:1329
 msgid ""
 "We hope you will never need these settings, but as all software, GIMP has "
 "bugs, and crashes can occur. If it happens, you can help us by reporting "
@@ -16912,20 +16970,20 @@ msgstr ""
 "dette skjer, håpar me du vil rapportera dette slik at me kan gjera GIMP "
 "betre."
 
-#: app/dialogs/preferences-dialog.c:1336
+#: app/dialogs/preferences-dialog.c:1338
 msgid "Bug Reporting"
 msgstr "Feilrapportering"
 
-#: app/dialogs/preferences-dialog.c:1342
+#: app/dialogs/preferences-dialog.c:1344
 msgid "Debug _policy:"
 msgstr "Avlusings_policy:"
 
-#: app/dialogs/preferences-dialog.c:1354
+#: app/dialogs/preferences-dialog.c:1356
 msgid "This feature requires \"gdb\" or \"lldb\" installed on your system."
 msgstr ""
 "Denne funksjonen krev at «gdb» eller «lldb» er installert på systemet ditt."
 
-#: app/dialogs/preferences-dialog.c:1358
+#: app/dialogs/preferences-dialog.c:1360
 msgid ""
 "This feature is more efficient with \"gdb\" or \"lldb\" installed on your "
 "system."
@@ -16933,151 +16991,151 @@ msgstr ""
 "Denne funksjonen er meir effektiv viss «gdb» eller «lldb» er installert på "
 "systemet ditt."
 
-#: app/dialogs/preferences-dialog.c:1371 app/dialogs/preferences-dialog.c:1372
+#: app/dialogs/preferences-dialog.c:1373 app/dialogs/preferences-dialog.c:1374
 msgid "Color Management"
 msgstr "Fargestyring"
 
-#: app/dialogs/preferences-dialog.c:1381
+#: app/dialogs/preferences-dialog.c:1383
 msgid "R_eset Color Management"
 msgstr "_Tilbakestill fargestyringa"
 
-#: app/dialogs/preferences-dialog.c:1404
+#: app/dialogs/preferences-dialog.c:1406
 msgid "Image display _mode:"
 msgstr "_Biletvisingsmodus:"
 
 #. Color Managed Display
-#: app/dialogs/preferences-dialog.c:1408
+#: app/dialogs/preferences-dialog.c:1410
 msgid "Color Managed Display"
 msgstr "Fargestyrt vising"
 
-#: app/dialogs/preferences-dialog.c:1417
+#: app/dialogs/preferences-dialog.c:1419
 msgid "Select Monitor Color Profile"
 msgstr "Vel fargeprofil for skjermen"
 
-#: app/dialogs/preferences-dialog.c:1418
+#: app/dialogs/preferences-dialog.c:1420
 msgid "_Monitor profile:"
 msgstr "_Skjermprofil:"
 
-#: app/dialogs/preferences-dialog.c:1459 app/dialogs/preferences-dialog.c:1463
+#: app/dialogs/preferences-dialog.c:1461 app/dialogs/preferences-dialog.c:1465
 msgid "_Try to use the system monitor profile"
 msgstr "_Prøv å bruka skjermprofilen i systemet"
 
-#: app/dialogs/preferences-dialog.c:1477
+#: app/dialogs/preferences-dialog.c:1479
 msgid "_Rendering intent:"
 msgstr "_Fargetilpassing:"
 
-#: app/dialogs/preferences-dialog.c:1482
+#: app/dialogs/preferences-dialog.c:1484
 msgid "Use _black point compensation"
 msgstr "Bruk _svartpunktkompensering"
 
-#: app/dialogs/preferences-dialog.c:1488 app/dialogs/preferences-dialog.c:1503
+#: app/dialogs/preferences-dialog.c:1490 app/dialogs/preferences-dialog.c:1505
 #: app/display/gimpstatusbar.c:574 app/paint/gimpinkoptions.c:94
 msgid "Speed"
 msgstr "Fart"
 
-#: app/dialogs/preferences-dialog.c:1489 app/dialogs/preferences-dialog.c:1504
+#: app/dialogs/preferences-dialog.c:1491 app/dialogs/preferences-dialog.c:1506
 #: app/display/gimpstatusbar.c:575
 msgid "Precision / Color Fidelity"
 msgstr "Presisjon / fargegjengjeving"
 
-#: app/dialogs/preferences-dialog.c:1490
+#: app/dialogs/preferences-dialog.c:1492
 msgid "_Optimize image display for:"
 msgstr "_Optimaliser biletvisinga for:"
 
 #. Print Simulation (Soft-proofing)
-#: app/dialogs/preferences-dialog.c:1494 app/display/gimpstatusbar.c:486
+#: app/dialogs/preferences-dialog.c:1496 app/display/gimpstatusbar.c:486
 msgid "Soft-Proofing"
 msgstr "Utskriftssimulering"
 
-#: app/dialogs/preferences-dialog.c:1505
+#: app/dialogs/preferences-dialog.c:1507
 msgid "O_ptimize soft-proofing for:"
 msgstr "_Best mogleg utskriftssimulering for:"
 
-#: app/dialogs/preferences-dialog.c:1514
+#: app/dialogs/preferences-dialog.c:1516
 msgid "Mar_k out of gamut colors"
 msgstr "Merk fargane som er _utanfor gamut"
 
-#: app/dialogs/preferences-dialog.c:1518
+#: app/dialogs/preferences-dialog.c:1520
 msgid "Select Warning Color"
 msgstr "Vel åtvaringsfarge"
 
 #. Preferred profiles
-#: app/dialogs/preferences-dialog.c:1528
+#: app/dialogs/preferences-dialog.c:1530
 msgid "Preferred Profiles"
 msgstr "Føretrekte profilar"
 
-#: app/dialogs/preferences-dialog.c:1537
+#: app/dialogs/preferences-dialog.c:1539
 msgid "Select Preferred RGB Color Profile"
 msgstr "Vel den føretrekte RGB-fargeprofilen"
 
-#: app/dialogs/preferences-dialog.c:1538
+#: app/dialogs/preferences-dialog.c:1540
 msgid "_RGB profile:"
 msgstr "_RGB-profil:"
 
-#: app/dialogs/preferences-dialog.c:1545
+#: app/dialogs/preferences-dialog.c:1547
 msgid "Select Preferred Grayscale Color Profile"
 msgstr "Vel føretrekt gråtone-fargeprofil"
 
-#: app/dialogs/preferences-dialog.c:1546
+#: app/dialogs/preferences-dialog.c:1548
 msgid "_Grayscale profile:"
 msgstr "_Gråtoneprofil:"
 
-#: app/dialogs/preferences-dialog.c:1553
+#: app/dialogs/preferences-dialog.c:1555
 msgid "Select CMYK Color Profile"
 msgstr "Vel ein CMYK fargeprofil"
 
-#: app/dialogs/preferences-dialog.c:1554
+#: app/dialogs/preferences-dialog.c:1556
 msgid "_CMYK profile:"
 msgstr "_CMYK- profil:"
 
 #. Policies
-#: app/dialogs/preferences-dialog.c:1559
+#: app/dialogs/preferences-dialog.c:1561
 msgid "Policies"
 msgstr "Policy"
 
-#: app/dialogs/preferences-dialog.c:1564
+#: app/dialogs/preferences-dialog.c:1566
 msgid "_File Open behavior:"
 msgstr "_Oppførsel ved opning av fila:"
 
-#: app/dialogs/preferences-dialog.c:1578 app/dialogs/preferences-dialog.c:1579
+#: app/dialogs/preferences-dialog.c:1580 app/dialogs/preferences-dialog.c:1581
 msgid "Image Import & Export"
 msgstr "Bileteksport og -import"
 
 #. Import Policies
-#: app/dialogs/preferences-dialog.c:1589
+#: app/dialogs/preferences-dialog.c:1591
 msgid "Import Policies"
 msgstr "Importpolicy"
 
-#: app/dialogs/preferences-dialog.c:1593
+#: app/dialogs/preferences-dialog.c:1595
 msgid "Promote imported images to _floating point precision"
 msgstr "Konverter importerte biletet til _desimaltalspresisjon"
 
-#: app/dialogs/preferences-dialog.c:1602
+#: app/dialogs/preferences-dialog.c:1604
 msgid "_Dither images when promoting to floating point"
 msgstr "_Jamn ut bileta når du konverter biletet til desimaltal"
 
-#: app/dialogs/preferences-dialog.c:1607
+#: app/dialogs/preferences-dialog.c:1609
 msgid "_Add an alpha channel to imported images"
 msgstr "_Legg til ein alfakanal i importerte bilete"
 
-#: app/dialogs/preferences-dialog.c:1612
+#: app/dialogs/preferences-dialog.c:1614
 msgid "Color _profile policy:"
 msgstr "Fargeprofil-policy:"
 
-#: app/dialogs/preferences-dialog.c:1615
+#: app/dialogs/preferences-dialog.c:1617
 msgid "Metadata _rotation policy:"
 msgstr "_Roteringspolicy for metadata:"
 
 #. Export Policies
-#: app/dialogs/preferences-dialog.c:1619
+#: app/dialogs/preferences-dialog.c:1621
 msgid "Export Policies"
 msgstr "Eksport-policy"
 
-#: app/dialogs/preferences-dialog.c:1623
+#: app/dialogs/preferences-dialog.c:1625
 msgid "Export the i_mage's color profile by default"
 msgstr "Eksporter fargeprofilen for biletet som standard"
 
-#: app/dialogs/preferences-dialog.c:1626
+#: app/dialogs/preferences-dialog.c:1628
 msgid "Export the image's comment by default"
 msgstr "Eksporter merknadane i biletet som standard"
 
@@ -17086,7 +17144,7 @@ msgstr "Eksporter merknadane i biletet som standard"
 #. * It determines how file export
 #. * plug-ins handle Exif by default.
 #.
-#: app/dialogs/preferences-dialog.c:1637
+#: app/dialogs/preferences-dialog.c:1639
 msgid "Export _Exif metadata by default when available"
 msgstr "Eksporter _Exif metadata som standard når dei er tilgjengelege"
 
@@ -17095,7 +17153,7 @@ msgstr "Eksporter _Exif metadata som standard når dei er tilgjengelege"
 #. * It determines how file export
 #. * plug-ins handle XMP by default.
 #.
-#: app/dialogs/preferences-dialog.c:1645
+#: app/dialogs/preferences-dialog.c:1647
 msgid "Export _XMP metadata by default when available"
 msgstr "Eksporter _XMP metadata som standard når dei er tilgjengelege"
 
@@ -17104,41 +17162,41 @@ msgstr "Eksporter _XMP metadata som standard når dei er tilgjengelege"
 #. * It determines how file export
 #. * plug-ins handle IPTC by default.
 #.
-#: app/dialogs/preferences-dialog.c:1653
+#: app/dialogs/preferences-dialog.c:1655
 msgid "Export _IPTC metadata by default when available"
 msgstr "Eksporter _IPTC metadata som standard når dei er tilgjengelege"
 
-#: app/dialogs/preferences-dialog.c:1656
+#: app/dialogs/preferences-dialog.c:1658
 msgid "Update metadata automatically"
 msgstr "Oppdater metadataa automatisk"
 
-#: app/dialogs/preferences-dialog.c:1659
+#: app/dialogs/preferences-dialog.c:1661
 msgid "Metadata can contain sensitive information."
 msgstr "Metadata kan innehalda sensitiv informasjon."
 
 #. Export File Type
-#: app/dialogs/preferences-dialog.c:1663
+#: app/dialogs/preferences-dialog.c:1665
 msgid "Export File Type"
 msgstr "Eksportfiltype"
 
-#: app/dialogs/preferences-dialog.c:1667
+#: app/dialogs/preferences-dialog.c:1669
 msgid "Default export file t_ype:"
 msgstr "Standard filtype for _eksport:"
 
 #. Raw Image Importer
-#: app/dialogs/preferences-dialog.c:1671
+#: app/dialogs/preferences-dialog.c:1673
 msgid "Raw Image Importer"
 msgstr "Importeraren for raw-bilete"
 
-#: app/dialogs/preferences-dialog.c:1707
+#: app/dialogs/preferences-dialog.c:1709
 msgid "Experimental Playground"
 msgstr "Eksperimentell leikeplass"
 
-#: app/dialogs/preferences-dialog.c:1708
+#: app/dialogs/preferences-dialog.c:1710
 msgid "Playground"
 msgstr "Leikeplass"
 
-#: app/dialogs/preferences-dialog.c:1715
+#: app/dialogs/preferences-dialog.c:1717
 msgid ""
 "These features are unfinished, buggy and may crash GIMP. It is unadvised to "
 "use them unless you really know what you are doing or you intend to "
@@ -17149,11 +17207,11 @@ msgstr ""
 "eller har tenkt å bidra."
 
 #. Hardware Acceleration
-#: app/dialogs/preferences-dialog.c:1725
+#: app/dialogs/preferences-dialog.c:1727
 msgid "Hardware Acceleration"
 msgstr "Maskinvareakselerasjon"
 
-#: app/dialogs/preferences-dialog.c:1729
+#: app/dialogs/preferences-dialog.c:1731
 msgid ""
 "OpenCL drivers and support are experimental, expect slowdowns and possible "
 "crashes (please report)."
@@ -17161,32 +17219,32 @@ msgstr ""
 "OpenCL-drivarane og støtta er eksperimentell. Du kan rekna med at ting går "
 "saktare og moglege krasj (lever i tilfelle rapport)"
 
-#: app/dialogs/preferences-dialog.c:1735
+#: app/dialogs/preferences-dialog.c:1737
 msgid "Use O_penCL"
 msgstr "Bruk _OpenCL"
 
 #. Very unstable tools
-#: app/dialogs/preferences-dialog.c:1740
+#: app/dialogs/preferences-dialog.c:1742
 msgid "Experimental"
 msgstr "Eksperimentell"
 
-#: app/dialogs/preferences-dialog.c:1744
+#: app/dialogs/preferences-dialog.c:1746
 msgid "_N-Point Deformation tool"
 msgstr "Verktøyet _N-punktdeformasjon"
 
-#: app/dialogs/preferences-dialog.c:1747
+#: app/dialogs/preferences-dialog.c:1749
 msgid "_Seamless Clone tool"
 msgstr "Verktøyet for _saumlaus kloning"
 
-#: app/dialogs/preferences-dialog.c:1750
+#: app/dialogs/preferences-dialog.c:1752
 msgid "_Paint Select tool"
 msgstr "Verktøyet for å _teikna utval"
 
-#: app/dialogs/preferences-dialog.c:1765
+#: app/dialogs/preferences-dialog.c:1767
 msgid "Use GtkListBox in simple lists"
 msgstr "Bruk GtkListBox i enkle lister"
 
-#: app/dialogs/preferences-dialog.c:1775 app/dialogs/preferences-dialog.c:1776
+#: app/dialogs/preferences-dialog.c:1777 app/dialogs/preferences-dialog.c:1778
 msgctxt "preferences"
 msgid "Tool Options"
 msgstr "Verktøyinnstillingar"
@@ -17195,577 +17253,577 @@ msgstr "Verktøyinnstillingar"
 #. Snapping Distance
 #. General
 #. general device information
-#: app/dialogs/preferences-dialog.c:1785 app/dialogs/preferences-dialog.c:2742
-#: app/dialogs/preferences-dialog.c:3180 app/dialogs/preferences-dialog.c:3204
+#: app/dialogs/preferences-dialog.c:1787 app/dialogs/preferences-dialog.c:2744
+#: app/dialogs/preferences-dialog.c:3182 app/dialogs/preferences-dialog.c:3206
 #: app/widgets/gimpcontrollereditor.c:190
 #: app/widgets/gimpdeviceinfoeditor.c:227
 msgid "General"
 msgstr "Generelt"
 
-#: app/dialogs/preferences-dialog.c:1788
+#: app/dialogs/preferences-dialog.c:1790
 msgid "Allow _editing on non-visible layers"
 msgstr "Tillat redigering av ikkje-synlege lag"
 
-#: app/dialogs/preferences-dialog.c:1792
+#: app/dialogs/preferences-dialog.c:1794
 msgid "_Save tool options on exit"
 msgstr "_Lagra verktøyinnstillingane ved avslutning"
 
-#: app/dialogs/preferences-dialog.c:1796
+#: app/dialogs/preferences-dialog.c:1798
 msgid "Save Tool Options _Now"
 msgstr "Lagra verktøyinnstillingane _no"
 
-#: app/dialogs/preferences-dialog.c:1803
+#: app/dialogs/preferences-dialog.c:1805
 msgid "_Reset Saved Tool Options to Default Values"
 msgstr "_Tilbakestill verktøyinnstillingane til standardverdiar"
 
-#: app/dialogs/preferences-dialog.c:1817
+#: app/dialogs/preferences-dialog.c:1819
 msgid "Default _interpolation:"
 msgstr "Førehandsvald _interpolasjon:"
 
 #. Global Brush, Pattern, ...
-#: app/dialogs/preferences-dialog.c:1825
+#: app/dialogs/preferences-dialog.c:1827
 msgid "Paint Options Shared Between Tools"
 msgstr "Teikneinnstillingar felles for fleire verktøy"
 
-#: app/dialogs/preferences-dialog.c:1829
+#: app/dialogs/preferences-dialog.c:1831
 msgid "_Brush"
 msgstr "_Pensel"
 
-#: app/dialogs/preferences-dialog.c:1832
+#: app/dialogs/preferences-dialog.c:1834
 msgid "_Dynamics"
 msgstr "_Dynamikk"
 
-#: app/dialogs/preferences-dialog.c:1835
+#: app/dialogs/preferences-dialog.c:1837
 msgid "_Pattern"
 msgstr "_Mønsterelement"
 
-#: app/dialogs/preferences-dialog.c:1841
+#: app/dialogs/preferences-dialog.c:1843
 msgid "E_xpand Layers"
 msgstr "_Ekspanderte lag"
 
 #. Move Tool
-#: app/dialogs/preferences-dialog.c:1845
+#: app/dialogs/preferences-dialog.c:1847
 msgid "Move Tool"
 msgstr "Flytteverktøyet"
 
-#: app/dialogs/preferences-dialog.c:1849
+#: app/dialogs/preferences-dialog.c:1851
 msgid "Set _layer or path as active"
 msgstr "Set _lag eller bane som tilgjengelege"
 
-#: app/dialogs/preferences-dialog.c:1861
+#: app/dialogs/preferences-dialog.c:1863
 msgid "Default New Image"
 msgstr "Standardinnstillingar for nytt bilete"
 
-#: app/dialogs/preferences-dialog.c:1862
+#: app/dialogs/preferences-dialog.c:1864
 msgid "Default Image"
 msgstr "Standardinnstillingar for bilete"
 
-#: app/dialogs/preferences-dialog.c:1899
+#: app/dialogs/preferences-dialog.c:1901
 msgid "Quick Mask color:"
 msgstr "Farge på snarmaske:"
 
-#: app/dialogs/preferences-dialog.c:1900
+#: app/dialogs/preferences-dialog.c:1902
 msgid "Set the default Quick Mask color"
 msgstr "Redige farge på snarmaske"
 
-#: app/dialogs/preferences-dialog.c:1910
+#: app/dialogs/preferences-dialog.c:1912
 msgid "Default Image Grid"
 msgstr "Standard rutenett for bilete"
 
-#: app/dialogs/preferences-dialog.c:1911
+#: app/dialogs/preferences-dialog.c:1913
 msgid "Default Grid"
 msgstr "Standard rutenett"
 
-#: app/dialogs/preferences-dialog.c:1931
+#: app/dialogs/preferences-dialog.c:1933
 msgid "User Interface"
 msgstr "Brukargrensesnitt"
 
-#: app/dialogs/preferences-dialog.c:1932
+#: app/dialogs/preferences-dialog.c:1934
 msgid "Interface"
 msgstr "Grensesnitt"
 
-#: app/dialogs/preferences-dialog.c:1942 app/tools/gimptextoptions.c:195
+#: app/dialogs/preferences-dialog.c:1944 app/tools/gimptextoptions.c:195
 msgid "Language"
 msgstr "Språk"
 
 #. Previews
-#: app/dialogs/preferences-dialog.c:1948
+#: app/dialogs/preferences-dialog.c:1950
 msgid "Previews"
 msgstr "Førehandsvisingar"
 
-#: app/dialogs/preferences-dialog.c:1951
+#: app/dialogs/preferences-dialog.c:1953
 msgid "_Enable layer & channel previews"
 msgstr "_Slå på førehandsvisingar for lag og kanalar"
 
-#: app/dialogs/preferences-dialog.c:1959
+#: app/dialogs/preferences-dialog.c:1961
 msgid "Enable layer _group previews"
 msgstr "_Slå på førehandsvisingar for laggrupper"
 
-#: app/dialogs/preferences-dialog.c:1965
+#: app/dialogs/preferences-dialog.c:1967
 msgid "_Default layer & channel preview size:"
 msgstr "Standard storleik for førehandsvising av _lag og kanalar:"
 
-#: app/dialogs/preferences-dialog.c:1968
+#: app/dialogs/preferences-dialog.c:1970
 msgid "_Undo preview size:"
 msgstr "_Angra førehandsvisingsstorleiken:"
 
-#: app/dialogs/preferences-dialog.c:1971
+#: app/dialogs/preferences-dialog.c:1973
 msgid "Na_vigation preview size:"
 msgstr "Standard storleik for førehandsvising av _navigering:"
 
 #. Item
-#: app/dialogs/preferences-dialog.c:1975
+#: app/dialogs/preferences-dialog.c:1977
 msgid "Item search"
 msgstr "Elementsøk"
 
 #. Keyboard Shortcuts
-#: app/dialogs/preferences-dialog.c:1982 app/menus/menus.c:679
+#: app/dialogs/preferences-dialog.c:1984 app/menus/menus.c:679
 msgid "Keyboard Shortcuts"
 msgstr "Tastatursnarvegar"
 
-#: app/dialogs/preferences-dialog.c:1986
+#: app/dialogs/preferences-dialog.c:1988
 msgid "Configure _Keyboard Shortcuts..."
 msgstr "Set opp _tastatursnarvegar …"
 
-#: app/dialogs/preferences-dialog.c:1993
+#: app/dialogs/preferences-dialog.c:1995
 msgid "_Save keyboard shortcuts on exit"
 msgstr "_Lagra tastatursnarvegane ved avslutning"
 
-#: app/dialogs/preferences-dialog.c:1997
+#: app/dialogs/preferences-dialog.c:1999
 msgid "Save Keyboard Shortcuts _Now"
 msgstr "Lagra tastatursnarvegane _no"
 
-#: app/dialogs/preferences-dialog.c:2004
+#: app/dialogs/preferences-dialog.c:2006
 msgid "_Reset Keyboard Shortcuts to Default Values"
 msgstr "_Tilbakestill tastatursnarvegane til standardverdiar"
 
-#: app/dialogs/preferences-dialog.c:2013
+#: app/dialogs/preferences-dialog.c:2015
 msgid "Remove _All Keyboard Shortcuts"
 msgstr "Fjern _alle snarvegtastane"
 
 #. Themes
-#: app/dialogs/preferences-dialog.c:2025 app/dialogs/preferences-dialog.c:2026
+#: app/dialogs/preferences-dialog.c:2027 app/dialogs/preferences-dialog.c:2028
 #: app/dialogs/welcome-dialog.c:618
 msgid "Theme"
 msgstr "Tema"
 
-#: app/dialogs/preferences-dialog.c:2031
+#: app/dialogs/preferences-dialog.c:2033
 msgid "Select Theme"
 msgstr "Vel tema"
 
-#: app/dialogs/preferences-dialog.c:2134
+#: app/dialogs/preferences-dialog.c:2136
 msgid "Color scheme variant (if available)"
 msgstr "Bruk fargeskjemavarianten om tilgjengeleg"
 
-#: app/dialogs/preferences-dialog.c:2139 app/dialogs/welcome-dialog.c:671
+#: app/dialogs/preferences-dialog.c:2141 app/dialogs/welcome-dialog.c:671
 msgid "_Override icon sizes set by the theme"
 msgstr "_Overstyrer ikonstorleiken sett av temaet"
 
-#: app/dialogs/preferences-dialog.c:2152 app/dialogs/welcome-dialog.c:680
+#: app/dialogs/preferences-dialog.c:2154 app/dialogs/welcome-dialog.c:680
 msgid "Small"
 msgstr "Små"
 
-#: app/dialogs/preferences-dialog.c:2154 app/dialogs/welcome-dialog.c:682
+#: app/dialogs/preferences-dialog.c:2156 app/dialogs/welcome-dialog.c:682
 msgid "Medium"
 msgstr "Middels"
 
-#: app/dialogs/preferences-dialog.c:2156 app/dialogs/welcome-dialog.c:684
+#: app/dialogs/preferences-dialog.c:2158 app/dialogs/welcome-dialog.c:684
 msgid "Large"
 msgstr "Store"
 
-#: app/dialogs/preferences-dialog.c:2158 app/dialogs/welcome-dialog.c:686
+#: app/dialogs/preferences-dialog.c:2160 app/dialogs/welcome-dialog.c:686
 msgid "Huge"
 msgstr "Ekstra stor"
 
 #. Font sizes.
-#: app/dialogs/preferences-dialog.c:2174 app/dialogs/welcome-dialog.c:705
+#: app/dialogs/preferences-dialog.c:2176 app/dialogs/welcome-dialog.c:705
 msgid "Font Scaling"
 msgstr "Skalering sv skrift"
 
-#: app/dialogs/preferences-dialog.c:2176 app/dialogs/welcome-dialog.c:707
+#: app/dialogs/preferences-dialog.c:2178 app/dialogs/welcome-dialog.c:707
 msgid "Font scaling will not work with themes using absolute sizes."
 msgstr ""
 "Skaleringa av skrift verkar ikkje med tema som brukar absolutte storleikar."
 
-#: app/dialogs/preferences-dialog.c:2182 app/dialogs/welcome-dialog.c:713
+#: app/dialogs/preferences-dialog.c:2184 app/dialogs/welcome-dialog.c:713
 msgid "50%"
 msgstr "50 %"
 
-#: app/dialogs/preferences-dialog.c:2184 app/dialogs/welcome-dialog.c:715
+#: app/dialogs/preferences-dialog.c:2186 app/dialogs/welcome-dialog.c:715
 msgid "100%"
 msgstr "100 %"
 
-#: app/dialogs/preferences-dialog.c:2186 app/dialogs/welcome-dialog.c:717
+#: app/dialogs/preferences-dialog.c:2188 app/dialogs/welcome-dialog.c:717
 msgid "150%"
 msgstr "150 %"
 
-#: app/dialogs/preferences-dialog.c:2188 app/dialogs/welcome-dialog.c:719
+#: app/dialogs/preferences-dialog.c:2190 app/dialogs/welcome-dialog.c:719
 msgid "200%"
 msgstr "200 %"
 
-#: app/dialogs/preferences-dialog.c:2209
+#: app/dialogs/preferences-dialog.c:2211
 msgid "Reload C_urrent Theme"
 msgstr "Last _gjeldande tema på nytt"
 
-#: app/dialogs/preferences-dialog.c:2221 app/dialogs/preferences-dialog.c:2222
+#: app/dialogs/preferences-dialog.c:2223 app/dialogs/preferences-dialog.c:2224
 msgid "Icon Theme"
 msgstr "Ikontema"
 
-#: app/dialogs/preferences-dialog.c:2227
+#: app/dialogs/preferences-dialog.c:2229
 msgid "Select an Icon Theme"
 msgstr "Vel eit ikontema"
 
-#: app/dialogs/preferences-dialog.c:2343 app/dialogs/welcome-dialog.c:664
+#: app/dialogs/preferences-dialog.c:2345 app/dialogs/welcome-dialog.c:664
 msgid "Use symbolic icons if available"
 msgstr "Bruk ikonsymbol om tilgjengelege"
 
-#: app/dialogs/preferences-dialog.c:2353 app/dialogs/preferences-dialog.c:2354
+#: app/dialogs/preferences-dialog.c:2355 app/dialogs/preferences-dialog.c:2356
 #: app/widgets/gimptoolbox.c:547
 msgid "Toolbox"
 msgstr "Verktøykassen"
 
 #. Appearance
-#: app/dialogs/preferences-dialog.c:2362 app/dialogs/preferences-dialog.c:3263
+#: app/dialogs/preferences-dialog.c:2364 app/dialogs/preferences-dialog.c:3265
 #: app/widgets/gimpgrideditor.c:133
 msgid "Appearance"
 msgstr "Utsjånad"
 
-#: app/dialogs/preferences-dialog.c:2366
+#: app/dialogs/preferences-dialog.c:2368
 msgid "Show GIMP _logo (drag-and-drop target)"
 msgstr "Vis GIMP-_logoen (dra og slepp)"
 
-#: app/dialogs/preferences-dialog.c:2370
+#: app/dialogs/preferences-dialog.c:2372
 msgid "Show _foreground & background color"
 msgstr "Vel _forgrunns- og bakgrunnsfarge"
 
-#: app/dialogs/preferences-dialog.c:2374
+#: app/dialogs/preferences-dialog.c:2376
 msgid "Show active _brush, pattern & gradient"
 msgstr "Vis _penslar, mønsterelement og fargeovergangar som er i bruk"
 
-#: app/dialogs/preferences-dialog.c:2378
+#: app/dialogs/preferences-dialog.c:2380
 msgid "Show active _image"
 msgstr "Vis biletet som er i bruk"
 
-#: app/dialogs/preferences-dialog.c:2387 app/dialogs/welcome-dialog.c:758
+#: app/dialogs/preferences-dialog.c:2389 app/dialogs/welcome-dialog.c:758
 msgid "Use tool _groups"
 msgstr "Bruk _verktøygrupper"
 
 #. Tool Editor
-#: app/dialogs/preferences-dialog.c:2394
+#: app/dialogs/preferences-dialog.c:2396
 msgid "Tools Configuration"
 msgstr "Verktøyoppsettet"
 
-#: app/dialogs/preferences-dialog.c:2409 app/dialogs/preferences-dialog.c:2410
+#: app/dialogs/preferences-dialog.c:2411 app/dialogs/preferences-dialog.c:2412
 msgid "Dialog Defaults"
 msgstr "Standardar for dialogmenyen"
 
-#: app/dialogs/preferences-dialog.c:2419
+#: app/dialogs/preferences-dialog.c:2421
 msgid "Reset Dialog _Defaults"
 msgstr "Tilbakestill _standarden for dialogvindauga"
 
 #. Color profile import dialog
-#: app/dialogs/preferences-dialog.c:2427
+#: app/dialogs/preferences-dialog.c:2429
 msgid "Color Profile Import Dialog"
 msgstr "Dialogvindauget for import av fargeprofilar"
 
-#: app/dialogs/preferences-dialog.c:2432
+#: app/dialogs/preferences-dialog.c:2434
 msgid "Color profile policy:"
 msgstr "Fargeprofil-policy:"
 
 #. All color profile chooser dialogs
-#: app/dialogs/preferences-dialog.c:2436
+#: app/dialogs/preferences-dialog.c:2438
 msgid "Color Profile File Dialogs"
 msgstr "Dialogvindauge for fargeprofilar"
 
-#: app/dialogs/preferences-dialog.c:2441
+#: app/dialogs/preferences-dialog.c:2443
 msgid "Profile folder:"
 msgstr "Profilmappe:"
 
-#: app/dialogs/preferences-dialog.c:2442
+#: app/dialogs/preferences-dialog.c:2444
 msgid "Select Default Folder for Color Profiles"
 msgstr "Vel standardmappe for fargeprofilar"
 
 #. Convert to Color Profile Dialog
-#: app/dialogs/preferences-dialog.c:2446
+#: app/dialogs/preferences-dialog.c:2448
 msgid "Convert to Color Profile Dialog"
 msgstr "Dialogvindauge for konvertering til fargeprofil"
 
-#: app/dialogs/preferences-dialog.c:2451
+#: app/dialogs/preferences-dialog.c:2453
 msgid "Rendering intent:"
 msgstr "Fargetilpassing:"
 
-#: app/dialogs/preferences-dialog.c:2455
+#: app/dialogs/preferences-dialog.c:2457
 msgid "Black point compensation"
 msgstr "Svartpunktkompensering"
 
 #. Convert Precision Dialog
-#: app/dialogs/preferences-dialog.c:2459
+#: app/dialogs/preferences-dialog.c:2461
 msgid "Precision Conversion Dialog"
 msgstr "Dialogvindauge for presisjonskonvertering"
 
-#: app/dialogs/preferences-dialog.c:2466
+#: app/dialogs/preferences-dialog.c:2468
 msgid "Dither layers:"
 msgstr "Jamn ut laga:"
 
-#: app/dialogs/preferences-dialog.c:2471
+#: app/dialogs/preferences-dialog.c:2473
 msgid "Dither text layers:"
 msgstr "Jamn ut tekstlaga:"
 
-#: app/dialogs/preferences-dialog.c:2476
+#: app/dialogs/preferences-dialog.c:2478
 msgid "Dither channels/masks:"
 msgstr "Jamn ut kanalar/masker:"
 
 #. Convert Indexed Dialog
-#: app/dialogs/preferences-dialog.c:2480
+#: app/dialogs/preferences-dialog.c:2482
 msgid "Indexed Conversion Dialog"
 msgstr "Dialogvindauge for indeksert konvertering"
 
-#: app/dialogs/preferences-dialog.c:2485
+#: app/dialogs/preferences-dialog.c:2487
 msgid "Colormap:"
 msgstr "Fargekart:"
 
-#: app/dialogs/preferences-dialog.c:2488
+#: app/dialogs/preferences-dialog.c:2490
 msgid "Maximum number of colors:"
 msgstr "Høgaste tal på fargar:"
 
-#: app/dialogs/preferences-dialog.c:2492
+#: app/dialogs/preferences-dialog.c:2494
 msgid "Remove unused and duplicate colors from colormap"
 msgstr "Fjern ubrukte fargar og duplikatfargar frå fargekartet"
 
-#: app/dialogs/preferences-dialog.c:2498
+#: app/dialogs/preferences-dialog.c:2500
 msgid "Color dithering:"
 msgstr "Fargeutjamning:"
 
-#: app/dialogs/preferences-dialog.c:2502
+#: app/dialogs/preferences-dialog.c:2504
 msgid "Enable dithering of transparency"
 msgstr "Slå på utjamning av gjennomsikt"
 
-#: app/dialogs/preferences-dialog.c:2505
+#: app/dialogs/preferences-dialog.c:2507
 msgid "Enable dithering of text layers"
 msgstr "Slå på utjamning av tekstlag"
 
 #. Filter Dialogs
-#: app/dialogs/preferences-dialog.c:2509
+#: app/dialogs/preferences-dialog.c:2511
 msgid "Filter Dialogs"
 msgstr "Dialogvindauga for filter"
 
-#: app/dialogs/preferences-dialog.c:2514
+#: app/dialogs/preferences-dialog.c:2516
 msgid "Keep recent settings:"
 msgstr "Behald gjeldande innstillingar:"
 
-#: app/dialogs/preferences-dialog.c:2518
+#: app/dialogs/preferences-dialog.c:2520
 msgid "Default to the last used settings"
 msgstr "Standard er å gå tilbake til dei sist brukte innstillingane"
 
 #. Canvas Size Dialog
-#: app/dialogs/preferences-dialog.c:2522
+#: app/dialogs/preferences-dialog.c:2524
 msgid "Canvas Size Dialog"
 msgstr "Dialogvindauget for storleiken på lerretet"
 
-#: app/dialogs/preferences-dialog.c:2527
+#: app/dialogs/preferences-dialog.c:2529
 msgid "Resize layers:"
 msgstr "Tilbakestill lagstorleiken:"
 
-#: app/dialogs/preferences-dialog.c:2530 app/dialogs/preferences-dialog.c:2556
+#: app/dialogs/preferences-dialog.c:2532 app/dialogs/preferences-dialog.c:2558
 msgid "Fill with:"
 msgstr "Fyll med:"
 
-#: app/dialogs/preferences-dialog.c:2534
+#: app/dialogs/preferences-dialog.c:2536
 msgid "Resize text layers"
 msgstr "Endra storleiken på tekstlaga"
 
 #. New Layer Dialog
-#: app/dialogs/preferences-dialog.c:2538
+#: app/dialogs/preferences-dialog.c:2540
 msgid "New Layer Dialog"
 msgstr "Nytt dialogvindauge for lag"
 
-#: app/dialogs/preferences-dialog.c:2543
+#: app/dialogs/preferences-dialog.c:2545
 msgid "Layer name:"
 msgstr "Lagnamn:"
 
-#: app/dialogs/preferences-dialog.c:2547
+#: app/dialogs/preferences-dialog.c:2549
 msgid "Fill type:"
 msgstr "Fylltype:"
 
 #. Layer Boundary Size Dialog
-#: app/dialogs/preferences-dialog.c:2551
+#: app/dialogs/preferences-dialog.c:2553
 msgid "Layer Boundary Size Dialog"
 msgstr "Dialogvindauge for storleik på laggrense"
 
 #. Add Layer Mask Dialog
-#: app/dialogs/preferences-dialog.c:2560
+#: app/dialogs/preferences-dialog.c:2562
 msgid "Add Layer Mask Dialog"
 msgstr "Legg til dialogvindauge for lagmaske"
 
-#: app/dialogs/preferences-dialog.c:2565
+#: app/dialogs/preferences-dialog.c:2567
 msgid "Layer mask type:"
 msgstr "Lagmasketype:"
 
-#: app/dialogs/preferences-dialog.c:2569
+#: app/dialogs/preferences-dialog.c:2571
 msgid "Invert mask"
 msgstr "Inverter maska"
 
-#: app/dialogs/preferences-dialog.c:2572
+#: app/dialogs/preferences-dialog.c:2574
 msgid "Edit mask immediately"
 msgstr "Rediger maska no"
 
 #. Merge Layers Dialog
-#: app/dialogs/preferences-dialog.c:2576
+#: app/dialogs/preferences-dialog.c:2578
 msgid "Merge Layers Dialog"
 msgstr "Dialogvindauget for «Flett lag»"
 
-#: app/dialogs/preferences-dialog.c:2583
+#: app/dialogs/preferences-dialog.c:2585
 msgid "Merged layer size:"
 msgstr "Fletta lagstorleik:"
 
-#: app/dialogs/preferences-dialog.c:2587
+#: app/dialogs/preferences-dialog.c:2589
 msgid "Merge within active groups only"
 msgstr "Flett berre innføre grupper som er i bruk"
 
-#: app/dialogs/preferences-dialog.c:2590
+#: app/dialogs/preferences-dialog.c:2592
 msgid "Discard invisible layers"
 msgstr "Fjern usynlege lag"
 
 #. New Channel Dialog
-#: app/dialogs/preferences-dialog.c:2594
+#: app/dialogs/preferences-dialog.c:2596
 msgid "New Channel Dialog"
 msgstr "Dialogvindauge for ny kanal"
 
-#: app/dialogs/preferences-dialog.c:2599
+#: app/dialogs/preferences-dialog.c:2601
 msgid "Channel name:"
 msgstr "Kanalnamn:"
 
-#: app/dialogs/preferences-dialog.c:2603
+#: app/dialogs/preferences-dialog.c:2605
 msgid "Color and opacity:"
 msgstr "Farge og gjennomsikt:"
 
-#: app/dialogs/preferences-dialog.c:2604
+#: app/dialogs/preferences-dialog.c:2606
 msgid "Default New Channel Color and Opacity"
 msgstr "Standard farge og gjennomsikt for ny kanal"
 
 #. New Path Dialog
-#: app/dialogs/preferences-dialog.c:2609
+#: app/dialogs/preferences-dialog.c:2611
 msgid "New Path Dialog"
 msgstr "Nytt dialogvindauge for banar"
 
-#: app/dialogs/preferences-dialog.c:2614
+#: app/dialogs/preferences-dialog.c:2616
 msgid "Path name:"
 msgstr "Namn på bane:"
 
 #. Export Path Dialog
-#: app/dialogs/preferences-dialog.c:2618
+#: app/dialogs/preferences-dialog.c:2620
 msgid "Export Paths Dialog"
 msgstr "Dialogvindauge for eksport av banar"
 
-#: app/dialogs/preferences-dialog.c:2623
+#: app/dialogs/preferences-dialog.c:2625
 msgid "Export folder:"
 msgstr "Eksportmappe::"
 
-#: app/dialogs/preferences-dialog.c:2624
+#: app/dialogs/preferences-dialog.c:2626
 msgid "Select Default Folder for Exporting Paths"
 msgstr "Vel standardmappe for eksportering av banar"
 
-#: app/dialogs/preferences-dialog.c:2628
+#: app/dialogs/preferences-dialog.c:2630
 msgid "Export the selected paths only"
 msgstr "Eksporter berre dei merkte banane"
 
 #. Import Path Dialog
-#: app/dialogs/preferences-dialog.c:2632
+#: app/dialogs/preferences-dialog.c:2634
 msgid "Import Paths Dialog"
 msgstr "Dialogvindauge for import av banar"
 
-#: app/dialogs/preferences-dialog.c:2637
+#: app/dialogs/preferences-dialog.c:2639
 msgid "Import folder:"
 msgstr "Importmappe:"
 
-#: app/dialogs/preferences-dialog.c:2638
+#: app/dialogs/preferences-dialog.c:2640
 msgid "Select Default Folder for Importing Paths"
 msgstr "Vel standardmappe for å importera banar"
 
-#: app/dialogs/preferences-dialog.c:2642
+#: app/dialogs/preferences-dialog.c:2644
 msgid "Merge imported paths"
 msgstr "Flett saman importerte banar"
 
-#: app/dialogs/preferences-dialog.c:2645
+#: app/dialogs/preferences-dialog.c:2647
 msgid "Scale imported paths"
 msgstr "Skaler importerte banar"
 
 #. Feather Selection Dialog
-#: app/dialogs/preferences-dialog.c:2649
+#: app/dialogs/preferences-dialog.c:2651
 msgid "Feather Selection Dialog"
 msgstr "Dialogvindauget for mjuke kantar"
 
-#: app/dialogs/preferences-dialog.c:2654
+#: app/dialogs/preferences-dialog.c:2656
 msgid "Feather radius:"
 msgstr "Radius for mjuke kantar:"
 
-#: app/dialogs/preferences-dialog.c:2658 app/dialogs/preferences-dialog.c:2680
-#: app/dialogs/preferences-dialog.c:2697
+#: app/dialogs/preferences-dialog.c:2660 app/dialogs/preferences-dialog.c:2682
+#: app/dialogs/preferences-dialog.c:2699
 msgid "Selected areas continue outside the image"
 msgstr "Merkte område held fram utføre biletet"
 
 #. Grow Selection Dialog
-#: app/dialogs/preferences-dialog.c:2662
+#: app/dialogs/preferences-dialog.c:2664
 msgid "Grow Selection Dialog"
 msgstr "Auk dialogvindauget for utval"
 
-#: app/dialogs/preferences-dialog.c:2667
+#: app/dialogs/preferences-dialog.c:2669
 msgid "Grow radius:"
 msgstr "Aukingsradius:"
 
 #. Shrink Selection Dialog
-#: app/dialogs/preferences-dialog.c:2671
+#: app/dialogs/preferences-dialog.c:2673
 msgid "Shrink Selection Dialog"
 msgstr "Krymp dialogvindauget for utval"
 
-#: app/dialogs/preferences-dialog.c:2676
+#: app/dialogs/preferences-dialog.c:2678
 msgid "Shrink radius:"
 msgstr "Krymperadius:"
 
 #. Border Selection Dialog
-#: app/dialogs/preferences-dialog.c:2684
+#: app/dialogs/preferences-dialog.c:2686
 msgid "Border Selection Dialog"
 msgstr "Dialogvindauget for kantutval"
 
-#: app/dialogs/preferences-dialog.c:2689
+#: app/dialogs/preferences-dialog.c:2691
 msgid "Border radius:"
 msgstr "Kantradius:"
 
-#: app/dialogs/preferences-dialog.c:2693
+#: app/dialogs/preferences-dialog.c:2695
 msgid "Border style:"
 msgstr "Kantstil:"
 
 #. Fill Options Dialog
-#: app/dialogs/preferences-dialog.c:2701
+#: app/dialogs/preferences-dialog.c:2703
 msgid "Fill Selection Outline & Fill Path Dialogs"
 msgstr "Fyll omrisset av utvalet og dialogvindauga for fyll bane"
 
 #. Stroke Options Dialog
-#: app/dialogs/preferences-dialog.c:2710
+#: app/dialogs/preferences-dialog.c:2712
 msgid "Stroke Selection & Stroke Path Dialogs"
 msgstr "Dialogvindauge for strok av utval og bane"
 
-#: app/dialogs/preferences-dialog.c:2733 app/dialogs/preferences-dialog.c:2734
+#: app/dialogs/preferences-dialog.c:2735 app/dialogs/preferences-dialog.c:2736
 msgid "Help System"
 msgstr "Hjelpsystemet"
 
-#: app/dialogs/preferences-dialog.c:2745
+#: app/dialogs/preferences-dialog.c:2747
 msgid "Show help _buttons"
 msgstr "Vis hjelp_knappar"
 
-#: app/dialogs/preferences-dialog.c:2750
+#: app/dialogs/preferences-dialog.c:2752
 msgid "Use the online version"
 msgstr "Bruk hjelp frå nettet"
 
-#: app/dialogs/preferences-dialog.c:2751
+#: app/dialogs/preferences-dialog.c:2753
 msgid "Use a locally installed copy"
 msgstr "Bruk ein lokal installert kopi"
 
-#: app/dialogs/preferences-dialog.c:2752
+#: app/dialogs/preferences-dialog.c:2754
 msgid "U_ser manual:"
 msgstr "_Brukarhandboka:"
 
-#: app/dialogs/preferences-dialog.c:2763
+#: app/dialogs/preferences-dialog.c:2765
 msgid "User interface language"
 msgstr "Språket i brukargrensesnittet"
 
@@ -17773,15 +17831,15 @@ msgstr "Språket i brukargrensesnittet"
 #. *  that doesn't use the help browser, so don't bother showing
 #. *  the combo.
 #.
-#: app/dialogs/preferences-dialog.c:2822
+#: app/dialogs/preferences-dialog.c:2824
 msgid "Help Browser"
 msgstr "Hjelplesar"
 
-#: app/dialogs/preferences-dialog.c:2829
+#: app/dialogs/preferences-dialog.c:2831
 msgid "H_elp browser to use:"
 msgstr "_Hjelpelesaren som skal brukast:"
 
-#: app/dialogs/preferences-dialog.c:2835
+#: app/dialogs/preferences-dialog.c:2837
 msgid ""
 "The GIMP help browser doesn't seem to be installed. Using the web browser "
 "instead."
@@ -17790,187 +17848,187 @@ msgstr ""
 "i staden."
 
 #. Action Search
-#: app/dialogs/preferences-dialog.c:2852
+#: app/dialogs/preferences-dialog.c:2854
 msgid "Action Search"
 msgstr "Handlingssøk"
 
-#: app/dialogs/preferences-dialog.c:2856
+#: app/dialogs/preferences-dialog.c:2858
 msgid "_Maximum History Size:"
 msgstr "_Maksimumstorleik for loggen:"
 
-#: app/dialogs/preferences-dialog.c:2860
+#: app/dialogs/preferences-dialog.c:2862
 msgid "C_lear Action History"
 msgstr "_Tøm handlingsloggen"
 
-#: app/dialogs/preferences-dialog.c:2874 app/dialogs/preferences-dialog.c:2875
+#: app/dialogs/preferences-dialog.c:2876 app/dialogs/preferences-dialog.c:2877
 msgid "Display"
 msgstr "Skjerm"
 
 #. Transparency
-#: app/dialogs/preferences-dialog.c:2884
+#: app/dialogs/preferences-dialog.c:2886
 msgid "Transparency"
 msgstr "Gjennomsikt"
 
-#: app/dialogs/preferences-dialog.c:2888
+#: app/dialogs/preferences-dialog.c:2890
 msgid "_Check style:"
 msgstr "_Kontroller stil:"
 
-#: app/dialogs/preferences-dialog.c:2922
+#: app/dialogs/preferences-dialog.c:2924
 msgid "Check _size:"
 msgstr "Rute_storleik:"
 
 #. Zoom Quality
-#: app/dialogs/preferences-dialog.c:2926
+#: app/dialogs/preferences-dialog.c:2928
 msgid "Zoom Quality"
 msgstr "Skaleringskvalitet"
 
-#: app/dialogs/preferences-dialog.c:2930
+#: app/dialogs/preferences-dialog.c:2932
 msgid "_Zoom quality:"
 msgstr "_Skaleringskvalitet:"
 
 #. Monitor Resolution
-#: app/dialogs/preferences-dialog.c:2934
+#: app/dialogs/preferences-dialog.c:2936
 msgid "Monitor Resolution"
 msgstr "Skjermoppløysing"
 
 #. Pixels
-#: app/dialogs/preferences-dialog.c:2938 app/display/gimpcursorview.c:224
+#: app/dialogs/preferences-dialog.c:2940 app/display/gimpcursorview.c:224
 #: app/widgets/gimpgrideditor.c:207 app/widgets/gimpgrideditor.c:242
 msgid "Pixels"
 msgstr "Pikslar"
 
-#: app/dialogs/preferences-dialog.c:2956 app/widgets/gimpgrideditor.c:203
+#: app/dialogs/preferences-dialog.c:2958 app/widgets/gimpgrideditor.c:203
 #: app/widgets/gimpgrideditor.c:238
 msgid "Horizontal"
 msgstr "Vassrett"
 
-#: app/dialogs/preferences-dialog.c:2958 app/widgets/gimpgrideditor.c:205
+#: app/dialogs/preferences-dialog.c:2960 app/widgets/gimpgrideditor.c:205
 #: app/widgets/gimpgrideditor.c:240
 msgid "Vertical"
 msgstr "Loddrett"
 
-#: app/dialogs/preferences-dialog.c:2960 app/widgets/gimpimagepropview.c:466
+#: app/dialogs/preferences-dialog.c:2962 app/widgets/gimpimagepropview.c:466
 msgid "ppi"
 msgstr "ppi"
 
-#: app/dialogs/preferences-dialog.c:2978
+#: app/dialogs/preferences-dialog.c:2980
 #, c-format
 msgid "_Detect automatically (currently %d × %d ppi)"
 msgstr "_Finn automatisk. (Er no %d × %d ppi)"
 
-#: app/dialogs/preferences-dialog.c:2996
+#: app/dialogs/preferences-dialog.c:2998
 msgid "_Enter manually"
 msgstr "_Skriv inn manuelt"
 
-#: app/dialogs/preferences-dialog.c:3011
+#: app/dialogs/preferences-dialog.c:3013
 msgid "C_alibrate..."
 msgstr "_Kalibrer …"
 
-#: app/dialogs/preferences-dialog.c:3041 app/dialogs/preferences-dialog.c:3042
+#: app/dialogs/preferences-dialog.c:3043 app/dialogs/preferences-dialog.c:3044
 msgid "Window Management"
 msgstr "Vindaugehandsaming"
 
-#: app/dialogs/preferences-dialog.c:3047
+#: app/dialogs/preferences-dialog.c:3049
 msgid "Window Manager Hints"
 msgstr "Vindaugetypar"
 
-#: app/dialogs/preferences-dialog.c:3053
+#: app/dialogs/preferences-dialog.c:3055
 msgid "Hint for _docks and toolbox:"
 msgstr "_Hint for dokkpanel og verktøykassen:"
 
-#: app/dialogs/preferences-dialog.c:3056
+#: app/dialogs/preferences-dialog.c:3058
 msgid "Focus"
 msgstr "Fokus"
 
-#: app/dialogs/preferences-dialog.c:3060
+#: app/dialogs/preferences-dialog.c:3062
 msgid "Activate the _focused image"
 msgstr "Ta i bruk biletet som har _fokus"
 
 #. Window Positions
-#: app/dialogs/preferences-dialog.c:3064
+#: app/dialogs/preferences-dialog.c:3066
 msgid "Window Positions"
 msgstr "Vindaugeposisjonar"
 
-#: app/dialogs/preferences-dialog.c:3067
+#: app/dialogs/preferences-dialog.c:3069
 msgid "_Save window positions on exit"
 msgstr "_Lagra vindaugeposisjonane ved avslutning"
 
-#: app/dialogs/preferences-dialog.c:3070
+#: app/dialogs/preferences-dialog.c:3072
 msgid "Open windows on the same _monitor they were open before"
 msgstr "Opna vindauge i den skjermen dei var opna i tidlegare"
 
-#: app/dialogs/preferences-dialog.c:3074
+#: app/dialogs/preferences-dialog.c:3076
 msgid "Save Window Positions _Now"
 msgstr "Lagra vindaugeposisjonane _no"
 
-#: app/dialogs/preferences-dialog.c:3081
+#: app/dialogs/preferences-dialog.c:3083
 msgid "_Reset Saved Window Positions to Default Values"
 msgstr "Tilbakestill lagra vindaugeposisjonar til standardverdiane"
 
-#: app/dialogs/preferences-dialog.c:3096 app/dialogs/preferences-dialog.c:3097
+#: app/dialogs/preferences-dialog.c:3098 app/dialogs/preferences-dialog.c:3099
 msgid "Canvas Interaction"
 msgstr "Lerretsinteraksjon"
 
 #. Space Bar
-#: app/dialogs/preferences-dialog.c:3106
+#: app/dialogs/preferences-dialog.c:3108
 msgid "Space Bar"
 msgstr "Mellomromstast"
 
-#: app/dialogs/preferences-dialog.c:3112
+#: app/dialogs/preferences-dialog.c:3114
 msgid "_While space bar is pressed:"
 msgstr "_Medan mellomromstasten er nede:"
 
 #. Zoom by drag Behavior
-#: app/dialogs/preferences-dialog.c:3116 app/tools/gimpmagnifytool.c:93
+#: app/dialogs/preferences-dialog.c:3118 app/tools/gimpmagnifytool.c:93
 msgid "Zoom"
 msgstr "Lupe"
 
-#: app/dialogs/preferences-dialog.c:3122
+#: app/dialogs/preferences-dialog.c:3124
 msgid "Dra_g-to-zoom behavior:"
 msgstr "_Dra-til-skalerings-verkemåte:"
 
-#: app/dialogs/preferences-dialog.c:3128
+#: app/dialogs/preferences-dialog.c:3130
 msgid "Drag-to-zoom spe_ed:"
 msgstr "Dra-til-_skaleringsfart:"
 
-#: app/dialogs/preferences-dialog.c:3138 app/dialogs/preferences-dialog.c:3139
+#: app/dialogs/preferences-dialog.c:3140 app/dialogs/preferences-dialog.c:3141
 msgid "Modifiers"
 msgstr "Modifikatorar"
 
-#: app/dialogs/preferences-dialog.c:3150
+#: app/dialogs/preferences-dialog.c:3152
 msgid "_Reset Saved Modifiers Settings to Default Values"
 msgstr ""
 "_Tilbakestill lagra innstillingar for modifikatorane til standardverdiane"
 
-#: app/dialogs/preferences-dialog.c:3164
+#: app/dialogs/preferences-dialog.c:3166
 msgid "Snapping Behavior"
 msgstr "Innstillingar for festing"
 
-#: app/dialogs/preferences-dialog.c:3165
+#: app/dialogs/preferences-dialog.c:3167
 msgid "Snapping"
 msgstr "Festing"
 
-#: app/dialogs/preferences-dialog.c:3172
+#: app/dialogs/preferences-dialog.c:3174
 msgid "Default Behavior in Normal Mode"
 msgstr "Standard oppførsel i normalmodus"
 
-#: app/dialogs/preferences-dialog.c:3176
+#: app/dialogs/preferences-dialog.c:3178
 msgid "Default Behavior in Fullscreen Mode"
 msgstr "Standard oppførsel i fullskjermmodus"
 
-#: app/dialogs/preferences-dialog.c:3185
+#: app/dialogs/preferences-dialog.c:3187
 msgid "_Snapping distance:"
 msgstr "Feste_avstand:"
 
-#: app/dialogs/preferences-dialog.c:3194 app/dialogs/preferences-dialog.c:3195
+#: app/dialogs/preferences-dialog.c:3196 app/dialogs/preferences-dialog.c:3197
 msgid "Image Windows"
 msgstr "Biletvindauge"
 
-#: app/dialogs/preferences-dialog.c:3212
+#: app/dialogs/preferences-dialog.c:3214
 msgid "Merge menu and title bar"
 msgstr "Slå saman meny- og tittellinja"
 
-#: app/dialogs/preferences-dialog.c:3215
+#: app/dialogs/preferences-dialog.c:3217
 msgid ""
 "GIMP will try to convince your system not to decorate image windows. If it "
 "doesn't work properly on your system (i.e. you get 2 title bars), please "
@@ -17980,384 +18038,384 @@ msgstr ""
 "Viss det ikkje fungerer som det skal på systemet ditt (dvs. du får 2 "
 "tittellinjer), ver gild å rapporter dette."
 
-#: app/dialogs/preferences-dialog.c:3225
+#: app/dialogs/preferences-dialog.c:3227
 msgid "Use \"Show _all\" by default"
 msgstr "Bruk «Vis _alle» som standard"
 
-#: app/dialogs/preferences-dialog.c:3229
+#: app/dialogs/preferences-dialog.c:3231
 msgid "Use \"_Dot for dot\" by default"
 msgstr "Bruk «_punkt for punkt» som standard"
 
-#: app/dialogs/preferences-dialog.c:3235
+#: app/dialogs/preferences-dialog.c:3237
 msgid "Marching ants s_peed:"
 msgstr "Farten på dei «marsjerende _maura»:"
 
 #. Zoom & Resize Behavior
-#: app/dialogs/preferences-dialog.c:3239
+#: app/dialogs/preferences-dialog.c:3241
 msgid "Zoom & Resize Behavior"
 msgstr "Oppførsel ved endring av visinga"
 
-#: app/dialogs/preferences-dialog.c:3243
+#: app/dialogs/preferences-dialog.c:3245
 msgid "Resize window on _zoom"
 msgstr "_Endra vindaugestorleik ved endring av biletvisinga"
 
-#: app/dialogs/preferences-dialog.c:3246
+#: app/dialogs/preferences-dialog.c:3248
 msgid "Resize window on image _size change"
 msgstr "_Tilpass vindauget etter biletformatet"
 
-#: app/dialogs/preferences-dialog.c:3252
+#: app/dialogs/preferences-dialog.c:3254
 msgid "Show entire image"
 msgstr "Vis heile bilete"
 
-#: app/dialogs/preferences-dialog.c:3254
+#: app/dialogs/preferences-dialog.c:3256
 msgid "Initial zoom _ratio:"
 msgstr "Format ved _opning:"
 
-#: app/dialogs/preferences-dialog.c:3262
+#: app/dialogs/preferences-dialog.c:3264
 msgid "Image Window Appearance"
 msgstr "Innstillingar for biletvindauget"
 
-#: app/dialogs/preferences-dialog.c:3272
+#: app/dialogs/preferences-dialog.c:3274
 msgid "Default Appearance in Normal Mode"
 msgstr "Standard utsjånad i normalmodus"
 
-#: app/dialogs/preferences-dialog.c:3277
+#: app/dialogs/preferences-dialog.c:3279
 msgid "Default Appearance in Fullscreen Mode"
 msgstr "Standard utsjånad i fullskjermmodus"
 
-#: app/dialogs/preferences-dialog.c:3286
+#: app/dialogs/preferences-dialog.c:3288
 msgid "Image Title & Statusbar Format"
 msgstr "Format for tittel- og statuslinjene i biletet"
 
-#: app/dialogs/preferences-dialog.c:3287
+#: app/dialogs/preferences-dialog.c:3289
 msgid "Title & Status"
 msgstr "Tittel og status"
 
-#: app/dialogs/preferences-dialog.c:3305
+#: app/dialogs/preferences-dialog.c:3307
 msgid "Current format"
 msgstr "Gjeldande format"
 
-#: app/dialogs/preferences-dialog.c:3306
+#: app/dialogs/preferences-dialog.c:3308
 msgid "Default format"
 msgstr "Standardformat"
 
-#: app/dialogs/preferences-dialog.c:3307
+#: app/dialogs/preferences-dialog.c:3309
 msgid "Show zoom percentage"
 msgstr "Vis forstørringa i prosent"
 
-#: app/dialogs/preferences-dialog.c:3308
+#: app/dialogs/preferences-dialog.c:3310
 msgid "Show zoom ratio"
 msgstr "Vis forstørringsforhold"
 
-#: app/dialogs/preferences-dialog.c:3309
+#: app/dialogs/preferences-dialog.c:3311
 msgid "Show image size"
 msgstr "Vis _storleik på bilete"
 
-#: app/dialogs/preferences-dialog.c:3310
+#: app/dialogs/preferences-dialog.c:3312
 msgid "Show drawable size"
 msgstr "Vis storleik på teiknemediet"
 
-#: app/dialogs/preferences-dialog.c:3323
+#: app/dialogs/preferences-dialog.c:3325
 msgid "Image Title Format"
 msgstr "Tittelformat for biletet"
 
-#: app/dialogs/preferences-dialog.c:3325
+#: app/dialogs/preferences-dialog.c:3327
 msgid "Image Statusbar Format"
 msgstr "Statuslinjeformat for biletet"
 
 #. Input Devices
-#: app/dialogs/preferences-dialog.c:3419 app/dialogs/preferences-dialog.c:3420
+#: app/dialogs/preferences-dialog.c:3421 app/dialogs/preferences-dialog.c:3422
 #: app/menus/menus.c:672
 msgid "Input Devices"
 msgstr "Inndataeiningar"
 
-#: app/dialogs/preferences-dialog.c:3431
+#: app/dialogs/preferences-dialog.c:3433
 msgid "Pointers"
 msgstr "Peikarar"
 
-#: app/dialogs/preferences-dialog.c:3438
+#: app/dialogs/preferences-dialog.c:3440
 msgid "Pointer _mode:"
 msgstr "Peikar_modus:"
 
-#: app/dialogs/preferences-dialog.c:3441
+#: app/dialogs/preferences-dialog.c:3443
 msgid "Pointer _handedness:"
 msgstr "_Lateralitet for peikar:"
 
-#: app/dialogs/preferences-dialog.c:3445
+#: app/dialogs/preferences-dialog.c:3447
 msgid "Paint Tools"
 msgstr "Teikneverktøya"
 
-#: app/dialogs/preferences-dialog.c:3449
+#: app/dialogs/preferences-dialog.c:3451
 msgid "Show _brush outline"
 msgstr "Vis _penselomriss"
 
-#: app/dialogs/preferences-dialog.c:3457
+#: app/dialogs/preferences-dialog.c:3459
 msgid "S_nap brush outline to stroke"
 msgstr "_Fest penselomriss til strok"
 
-#: app/dialogs/preferences-dialog.c:3461
+#: app/dialogs/preferences-dialog.c:3463
 msgid "Show pointer for paint _tools"
 msgstr "Vis peikar for teikneverktøya"
 
 #. Extended Input Devices
-#: app/dialogs/preferences-dialog.c:3465
+#: app/dialogs/preferences-dialog.c:3467
 msgid "Extended Input Devices"
 msgstr "Utvida inndataeiningar"
 
-#: app/dialogs/preferences-dialog.c:3484
+#: app/dialogs/preferences-dialog.c:3486
 msgid "Pointer Input API:"
 msgstr "Peikarinndata AP:"
 
-#: app/dialogs/preferences-dialog.c:3495
+#: app/dialogs/preferences-dialog.c:3497
 msgid "S_hare tool and tool options between input devices"
 msgstr "Del verktøy og verktøyinnstillingane mellom inndataeiningane"
 
-#: app/dialogs/preferences-dialog.c:3499
+#: app/dialogs/preferences-dialog.c:3501
 msgid "Configure E_xtended Input Devices..."
 msgstr "Set opp _utvida inndataeiningar …"
 
-#: app/dialogs/preferences-dialog.c:3506
+#: app/dialogs/preferences-dialog.c:3508
 msgid "_Save input device settings on exit"
 msgstr "_Lagra innstillingar for inndataeiningar ved avslutning"
 
-#: app/dialogs/preferences-dialog.c:3510
+#: app/dialogs/preferences-dialog.c:3512
 msgid "Save Input Device Settings _Now"
 msgstr "Lagra innstillingar for inndataeiningar _no"
 
-#: app/dialogs/preferences-dialog.c:3517
+#: app/dialogs/preferences-dialog.c:3519
 msgid "_Reset Saved Input Device Settings to Default Values"
 msgstr ""
 "_Tilbakestill lagra innstillingar for inndataeiningar til standardverdiane"
 
-#: app/dialogs/preferences-dialog.c:3532
+#: app/dialogs/preferences-dialog.c:3534
 msgid "Additional Input Controllers"
 msgstr "Ekstra inndatakontrollelement"
 
-#: app/dialogs/preferences-dialog.c:3533
+#: app/dialogs/preferences-dialog.c:3535
 msgid "Input Controllers"
 msgstr "Inndatakontrollelement"
 
-#: app/dialogs/preferences-dialog.c:3548 app/dialogs/preferences-dialog.c:3549
+#: app/dialogs/preferences-dialog.c:3550 app/dialogs/preferences-dialog.c:3551
 msgid "Folders"
 msgstr "Mapper"
 
-#: app/dialogs/preferences-dialog.c:3556
+#: app/dialogs/preferences-dialog.c:3558
 msgid "Reset _Folders"
 msgstr "Tilbakestill _mappene"
 
-#: app/dialogs/preferences-dialog.c:3572
+#: app/dialogs/preferences-dialog.c:3574
 msgid "_Temporary folder:"
 msgstr "_Mellombels mappe:"
 
-#: app/dialogs/preferences-dialog.c:3573
+#: app/dialogs/preferences-dialog.c:3575
 msgid "Select Folder for Temporary Files"
 msgstr "Vel mappe for mellombels filer"
 
-#: app/dialogs/preferences-dialog.c:3577
+#: app/dialogs/preferences-dialog.c:3579
 msgid "_Swap folder:"
 msgstr "_Vekselmappe:"
 
-#: app/dialogs/preferences-dialog.c:3578
+#: app/dialogs/preferences-dialog.c:3580
 msgid "Select Swap Folder"
 msgstr "Vel mellomlagringsmappe"
 
-#: app/dialogs/preferences-dialog.c:3611
+#: app/dialogs/preferences-dialog.c:3613
 msgid "Brush Folders"
 msgstr "Penselmapper"
 
-#: app/dialogs/preferences-dialog.c:3614
+#: app/dialogs/preferences-dialog.c:3616
 msgid "Reset Brush _Folders"
 msgstr "Tilbakestill _penselmappene"
 
-#: app/dialogs/preferences-dialog.c:3615
+#: app/dialogs/preferences-dialog.c:3617
 msgid "Select Brush Folders"
 msgstr "Vel penselmapper"
 
-#: app/dialogs/preferences-dialog.c:3617
+#: app/dialogs/preferences-dialog.c:3619
 msgid "Dynamics Folders"
 msgstr "Mapper for dynamikk"
 
-#: app/dialogs/preferences-dialog.c:3620
+#: app/dialogs/preferences-dialog.c:3622
 msgid "Reset Dynamics _Folders"
 msgstr "Tilbakestill _dynamikkmapperne"
 
-#: app/dialogs/preferences-dialog.c:3621
+#: app/dialogs/preferences-dialog.c:3623
 msgid "Select Dynamics Folders"
 msgstr "Vel dynamikkmapper"
 
-#: app/dialogs/preferences-dialog.c:3623
+#: app/dialogs/preferences-dialog.c:3625
 msgid "Pattern Folders"
 msgstr "Mønstermapper"
 
-#: app/dialogs/preferences-dialog.c:3626
+#: app/dialogs/preferences-dialog.c:3628
 msgid "Reset Pattern _Folders"
 msgstr "Tilbakestill _mapper for mønsterelement"
 
-#: app/dialogs/preferences-dialog.c:3627
+#: app/dialogs/preferences-dialog.c:3629
 msgid "Select Pattern Folders"
 msgstr "Vel mapper for mønsterelement"
 
-#: app/dialogs/preferences-dialog.c:3629
+#: app/dialogs/preferences-dialog.c:3631
 msgid "Palette Folders"
 msgstr "Palettmapper"
 
-#: app/dialogs/preferences-dialog.c:3632
+#: app/dialogs/preferences-dialog.c:3634
 msgid "Reset Palette _Folders"
 msgstr "Tilbakestill _palettmappene"
 
-#: app/dialogs/preferences-dialog.c:3633
+#: app/dialogs/preferences-dialog.c:3635
 msgid "Select Palette Folders"
 msgstr "Vel palettmapper"
 
-#: app/dialogs/preferences-dialog.c:3635
+#: app/dialogs/preferences-dialog.c:3637
 msgid "Gradient Folders"
 msgstr "Mapper for fargeovergangar"
 
-#: app/dialogs/preferences-dialog.c:3638
+#: app/dialogs/preferences-dialog.c:3640
 msgid "Reset Gradient _Folders"
 msgstr "Tilbakestill _fargeovergangsmappene"
 
-#: app/dialogs/preferences-dialog.c:3639
+#: app/dialogs/preferences-dialog.c:3641
 msgid "Select Gradient Folders"
 msgstr "Vel fargeovergangsmapper"
 
-#: app/dialogs/preferences-dialog.c:3641
+#: app/dialogs/preferences-dialog.c:3643
 msgid "Font Folders"
 msgstr "Skrifttypemapper"
 
-#: app/dialogs/preferences-dialog.c:3644
+#: app/dialogs/preferences-dialog.c:3646
 msgid "Reset Font _Folders"
 msgstr "Tilbakestill _skrifttypemappene"
 
-#: app/dialogs/preferences-dialog.c:3645
+#: app/dialogs/preferences-dialog.c:3647
 msgid "Select Font Folders"
 msgstr "Vel skrifttypemapper"
 
-#: app/dialogs/preferences-dialog.c:3647
+#: app/dialogs/preferences-dialog.c:3649
 msgid "Tool Preset Folders"
 msgstr "Mapper for verktøyforvala"
 
-#: app/dialogs/preferences-dialog.c:3650
+#: app/dialogs/preferences-dialog.c:3652
 msgid "Reset Tool Preset _Folders"
 msgstr "Tilbakestill mappene for _verktøyforvala"
 
-#: app/dialogs/preferences-dialog.c:3651
+#: app/dialogs/preferences-dialog.c:3653
 msgid "Select Tool Preset Folders"
 msgstr "Rediger mappene for verktøyforvala"
 
-#: app/dialogs/preferences-dialog.c:3653
+#: app/dialogs/preferences-dialog.c:3655
 msgid "MyPaint Brush Folders"
 msgstr "MyPaint-penselmappene"
 
-#: app/dialogs/preferences-dialog.c:3656
+#: app/dialogs/preferences-dialog.c:3658
 msgid "Reset MyPaint Brush _Folders"
 msgstr "Tilbakestill _MyPaint-penselmappene"
 
-#: app/dialogs/preferences-dialog.c:3657
+#: app/dialogs/preferences-dialog.c:3659
 msgid "Select MyPaint Brush Folders"
 msgstr "Vel MyPaint-penselmappene"
 
-#: app/dialogs/preferences-dialog.c:3659
+#: app/dialogs/preferences-dialog.c:3661
 msgid "Plug-in Folders"
 msgstr "Mapper for programtillegg"
 
-#: app/dialogs/preferences-dialog.c:3662
+#: app/dialogs/preferences-dialog.c:3664
 msgid "Reset plug-in _Folders"
 msgstr "Tilbakestill mapper for _programtillegg"
 
-#: app/dialogs/preferences-dialog.c:3663
+#: app/dialogs/preferences-dialog.c:3665
 msgid "Select plug-in Folders"
 msgstr "Vel mapper for programtillegg"
 
-#: app/dialogs/preferences-dialog.c:3665
+#: app/dialogs/preferences-dialog.c:3667
 msgid "Scripts"
 msgstr "Skript"
 
-#: app/dialogs/preferences-dialog.c:3665
+#: app/dialogs/preferences-dialog.c:3667
 msgid "Script-Fu Folders"
 msgstr "Script-Fu-mapper"
 
-#: app/dialogs/preferences-dialog.c:3668
+#: app/dialogs/preferences-dialog.c:3670
 msgid "Reset Script-Fu _Folders"
 msgstr "Tilbakestill _Script-Fu-mappene"
 
-#: app/dialogs/preferences-dialog.c:3669
+#: app/dialogs/preferences-dialog.c:3671
 msgid "Select Script-Fu Folders"
 msgstr "Vel Script-Fu-mapper"
 
-#: app/dialogs/preferences-dialog.c:3671
+#: app/dialogs/preferences-dialog.c:3673
 msgid "Module Folders"
 msgstr "Modulmapper"
 
-#: app/dialogs/preferences-dialog.c:3674
+#: app/dialogs/preferences-dialog.c:3676
 msgid "Reset Module _Folders"
 msgstr "Tilbakestill _mapper for modular"
 
-#: app/dialogs/preferences-dialog.c:3675
+#: app/dialogs/preferences-dialog.c:3677
 msgid "Select Module Folders"
 msgstr "Vel mapper for modular"
 
-#: app/dialogs/preferences-dialog.c:3677
+#: app/dialogs/preferences-dialog.c:3679
 msgid "Interpreters"
 msgstr "Tolkar"
 
-#: app/dialogs/preferences-dialog.c:3677
+#: app/dialogs/preferences-dialog.c:3679
 msgid "Interpreter Folders"
 msgstr "Mapper for interpreter"
 
-#: app/dialogs/preferences-dialog.c:3680
+#: app/dialogs/preferences-dialog.c:3682
 msgid "Reset Interpreter _Folders"
 msgstr "Tilbakestill mappene for _tolkar"
 
-#: app/dialogs/preferences-dialog.c:3681
+#: app/dialogs/preferences-dialog.c:3683
 msgid "Select Interpreter Folders"
 msgstr "Vel mappe for interpreter"
 
-#: app/dialogs/preferences-dialog.c:3683
+#: app/dialogs/preferences-dialog.c:3685
 msgid "Environment"
 msgstr "Omgivnadar"
 
-#: app/dialogs/preferences-dialog.c:3683
+#: app/dialogs/preferences-dialog.c:3685
 msgid "Environment Folders"
 msgstr "Mapper for omgivnadar"
 
-#: app/dialogs/preferences-dialog.c:3686
+#: app/dialogs/preferences-dialog.c:3688
 msgid "Reset Environment _Folders"
 msgstr "Tilbakestill mapper for _omgivnadar"
 
-#: app/dialogs/preferences-dialog.c:3687
+#: app/dialogs/preferences-dialog.c:3689
 msgid "Select Environment Folders"
 msgstr "Vel mapper for omgivnadar"
 
-#: app/dialogs/preferences-dialog.c:3689
+#: app/dialogs/preferences-dialog.c:3691
 msgid "Themes"
 msgstr "Tema"
 
-#: app/dialogs/preferences-dialog.c:3689
+#: app/dialogs/preferences-dialog.c:3691
 msgid "Theme Folders"
 msgstr "Temamapper"
 
-#: app/dialogs/preferences-dialog.c:3692
+#: app/dialogs/preferences-dialog.c:3694
 msgid "Reset Theme _Folders"
 msgstr "Tilbakestill _temamappene"
 
-#: app/dialogs/preferences-dialog.c:3693
+#: app/dialogs/preferences-dialog.c:3695
 msgid "Select Theme Folders"
 msgstr "Vel temamapper"
 
-#: app/dialogs/preferences-dialog.c:3695
+#: app/dialogs/preferences-dialog.c:3697
 msgid "Icon Themes"
 msgstr "Ikontema"
 
-#: app/dialogs/preferences-dialog.c:3695
+#: app/dialogs/preferences-dialog.c:3697
 msgid "Icon Theme Folders"
 msgstr "Mappe for ikontema"
 
-#: app/dialogs/preferences-dialog.c:3698
+#: app/dialogs/preferences-dialog.c:3700
 msgid "Reset Icon Theme _Folders"
 msgstr "Tilbakestill mappene for _ikontema"
 
-#: app/dialogs/preferences-dialog.c:3699
+#: app/dialogs/preferences-dialog.c:3701
 msgid "Select Icon Theme Folders"
 msgstr "Vel mappe for ikontema"
 
@@ -19092,32 +19150,32 @@ msgstr "H"
 msgid "_Sample Merged"
 msgstr "_Flett synlege"
 
-#: app/display/gimpdisplayshell.c:557
+#: app/display/gimpdisplayshell.c:565
 msgid "Access the image menu"
 msgstr "Opna biletmenyen"
 
-#: app/display/gimpdisplayshell.c:720
+#: app/display/gimpdisplayshell.c:728
 msgid "Zoom image when window size changes"
 msgstr "Forstørr eller forminsk biletet når vindaugeformatet vert endra"
 
-#: app/display/gimpdisplayshell.c:749
+#: app/display/gimpdisplayshell.c:757
 msgid "Toggle Quick Mask"
 msgstr "Slå av/på snarmaske"
 
-#: app/display/gimpdisplayshell.c:764
+#: app/display/gimpdisplayshell.c:772
 msgid "Navigate the image display"
 msgstr "Naviger i biletvisinga"
 
-#: app/display/gimpdisplayshell.c:818 app/display/gimpdisplayshell.c:1608
+#: app/display/gimpdisplayshell.c:826 app/display/gimpdisplayshell.c:1616
 #: app/widgets/gimptoolbox.c:273
 msgid "Drop image files here to open them"
 msgstr "Slepp biletfilene her for å opna dei"
 
-#: app/display/gimpdisplayshell-callbacks.c:660
+#: app/display/gimpdisplayshell-callbacks.c:681
 msgid "Unstable Development Version"
 msgstr "Ustabil utviklingsversjon"
 
-#: app/display/gimpdisplayshell-callbacks.c:661
+#: app/display/gimpdisplayshell-callbacks.c:682
 msgid ""
 "Please test bugs against latest git master branch before reporting them."
 msgstr "Sjekk feil mot den siste git master branch før du sender inn."
@@ -19186,8 +19244,8 @@ msgid "The image has been exported to '%s'."
 msgstr "Biletet er eksportert til «%s»."
 
 #: app/display/gimpdisplayshell-dnd.c:257
-#: app/display/gimpdisplayshell-dnd.c:787
-#: app/display/gimpdisplayshell-dnd.c:846
+#: app/display/gimpdisplayshell-dnd.c:790
+#: app/display/gimpdisplayshell-dnd.c:849
 msgid "Drop New Layer"
 msgstr "Slepp nytt lag"
 
@@ -19237,9 +19295,9 @@ msgctxt "undo-type"
 msgid "Drop color to layer"
 msgstr "Slepp farge i laget"
 
-#: app/display/gimpdisplayshell-dnd.c:820
-#: app/display/gimpdisplayshell-dnd.c:837 app/widgets/gimplayertreeview.c:927
-#: app/widgets/gimptoolbox-dnd.c:296
+#: app/display/gimpdisplayshell-dnd.c:823
+#: app/display/gimpdisplayshell-dnd.c:840 app/widgets/gimplayertreeview.c:927
+#: app/widgets/gimptoolbox-dnd.c:298
 msgid "Dropped Buffer"
 msgstr "Sluppe buffer"
 
@@ -19325,13 +19383,13 @@ msgid "(clean)"
 msgstr "(tomt)"
 
 #: app/display/gimpdisplayshell-title.c:410
-#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1205
+#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1219
 #: app/widgets/gimpbuffersourcebox.c:166 app/widgets/gimpbuffersourcebox.c:296
-#: app/widgets/gimpdeviceinfo.c:1154 app/widgets/gimpdeviceinfo.c:1179
+#: app/widgets/gimpdeviceinfo.c:1150 app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
 msgstr "(ingen)"
 
-#: app/display/gimpdisplayshell-tool-events.c:1860
+#: app/display/gimpdisplayshell-tool-events.c:1866
 #, c-format
 msgid "Layer picked: '%s'"
 msgstr "Lag henta: «%s»"
@@ -19363,7 +19421,7 @@ msgstr ""
 msgid "_Proof Colors"
 msgstr "_Fargar for utskriftssimulering"
 
-#: app/display/gimpstatusbar.c:508 app/display/gimpstatusbar.c:2169
+#: app/display/gimpstatusbar.c:508 app/display/gimpstatusbar.c:2166
 msgid "Current Soft-Proofing Profile"
 msgstr "Gjeldande profil for utskriftssimulering"
 
@@ -19786,43 +19844,43 @@ msgstr "Klikk og dra for å flytta omdreiingspunktet"
 msgid "Click-Drag to shear"
 msgstr "Klikk og dra for å dela"
 
-#: app/file/file-open.c:216
+#: app/file/file-open.c:226
 #, c-format
 msgid "%s plug-in returned SUCCESS but did not return an image"
 msgstr ""
 "%s programtillegget rapporterte vellukka køyring, men returnerte ikkje noko "
 "bilete"
 
-#: app/file/file-open.c:227
+#: app/file/file-open.c:237
 #, c-format
 msgid "%s plug-in could not open image"
 msgstr "programtillegget %s greidde ikkje å opna biletet"
 
-#: app/file/file-open.c:643
+#: app/file/file-open.c:655
 msgid "Image doesn't contain any layers"
 msgstr "Biletet inneheld ingen lag"
 
-#: app/file/file-open.c:702
+#: app/file/file-open.c:714
 #, c-format
 msgid "Opening '%s' failed: %s"
 msgstr "Feil ved opninga av «%s»: %s"
 
-#: app/file/file-open.c:899 app/file/file-save.c:122
+#: app/file/file-open.c:911 app/file/file-save.c:129
 msgid "Not a regular file"
 msgstr "Ikkje ei vanleg fil"
 
-#: app/file/file-open.c:908 app/file/file-save.c:131
+#: app/file/file-open.c:920 app/file/file-save.c:138
 msgid "Permission denied"
 msgstr "Tilgang nekta"
 
-#: app/file/file-open.c:972
+#: app/file/file-open.c:984
 #, c-format
 msgid ""
 "Only platform-native file paths are supported: '%s' cannot be opened as link."
 msgstr ""
 "Har støtte berre for filbanar på plattforma. Kan ikkje opna «%s» som lenkje."
 
-#: app/file/file-open.c:1012
+#: app/file/file-open.c:1024
 #, c-format
 msgid "Circular reference detected with '%s'."
 msgstr "Sirkulær referanse oppdaga med «%s»."
@@ -19855,11 +19913,11 @@ msgstr "%s av biletdata er lasta ned"
 msgid "Uploaded %s of image data"
 msgstr "%s av biletdata er lasta opp"
 
-#: app/file/file-save.c:115
+#: app/file/file-save.c:122
 msgid "Failed to get file information"
 msgstr "Fekk ikkje tak i filinformasjonen"
 
-#: app/file/file-save.c:287
+#: app/file/file-save.c:294
 #, c-format
 msgid "%s plug-in could not save image"
 msgstr "Programtillegget %s klarte ikkje lagra biletet"
@@ -20723,17 +20781,17 @@ msgstr "Klem utdata"
 msgid "Clamp final output values."
 msgstr "Klem dei ferdige utdataverdiane."
 
-#: app/operations/gimplevelsconfig.c:884
+#: app/operations/gimplevelsconfig.c:888
 msgid "not a GIMP Levels file"
 msgstr "ikkje ei GIMP nivåfil"
 
-#: app/operations/gimplevelsconfig.c:968 app/operations/gimplevelsconfig.c:1101
-#: app/operations/gimplevelsconfig.c:1104
+#: app/operations/gimplevelsconfig.c:972 app/operations/gimplevelsconfig.c:1105
+#: app/operations/gimplevelsconfig.c:1108
 #, c-format
 msgid "parse error"
 msgstr "tolkingsfeil"
 
-#: app/operations/gimplevelsconfig.c:1003
+#: app/operations/gimplevelsconfig.c:1007
 msgid "Writing levels file failed: "
 msgstr "Skrivinga til nivåfila mislukkast: "
 
@@ -21076,11 +21134,11 @@ msgstr "Storleik på blekkdråpen"
 #. angle frame
 #: app/paint/gimpinkoptions.c:81 app/paint/gimpinkoptions.c:120
 #: app/paint/gimppaintoptions.c:227 app/tools/gimptransform3dtool.c:321
-#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:200
+#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:212
 msgid "Angle"
 msgstr "Vinkel"
 
-#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:164
+#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:172
 #: app/widgets/gimpdynamicsoutputeditor.c:73
 msgid "Tilt"
 msgstr "Helling"
@@ -21091,7 +21149,7 @@ msgstr "Helling"
 msgid "Shape"
 msgstr "Form"
 
-#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:190
+#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:202
 msgid "Aspect ratio"
 msgstr "Sideforhold"
 
@@ -21124,7 +21182,7 @@ msgid "Base Opacity"
 msgstr "Basisgjennomsikt"
 
 #: app/paint/gimpmybrushoptions.c:121 app/paint/gimppaintoptions.c:241
-#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:180
+#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:192
 msgid "Hardness"
 msgstr "Hardleik"
 
@@ -21165,7 +21223,7 @@ msgid "Aspect Ratio"
 msgstr "Sideforhold"
 
 #: app/paint/gimppaintoptions.c:234 app/tools/gimpwarpoptions.c:113
-#: app/widgets/gimpbrusheditor.c:210 app/widgets/gimpbrushfactoryview.c:102
+#: app/widgets/gimpbrusheditor.c:222 app/widgets/gimpbrushfactoryview.c:102
 #: app/widgets/gimpgrideditor.c:181
 msgid "Spacing"
 msgstr "Mellomrom"
@@ -22274,7 +22332,7 @@ msgstr "Feil fortolkarreferanse i fortolkarfila %s: %s"
 msgid "Bad binary format string in interpreter file %s"
 msgstr "Feil binærformatstreng i fortolkarfila %s"
 
-#: app/plug-in/gimpplugin.c:252
+#: app/plug-in/gimpplugin.c:259
 #, c-format
 msgid ""
 "Plug-in crashed: \"%s\"\n"
@@ -22826,11 +22884,11 @@ msgstr "Klarte ikkje lasta inn alle skrifttypane: %s"
 msgid "Add Text Layer"
 msgstr "Legg til tekstlag"
 
-#: app/text/gimptext-parasite.c:184
+#: app/text/gimptext-parasite.c:185
 msgid "Invalid markup format in text parasite"
 msgstr "Ugyldig markeringsformat i tekstparasitt"
 
-#: app/text/gimptext-parasite.c:218
+#: app/text/gimptext-parasite.c:219
 msgid "Empty text parasite"
 msgstr "Tom tekstparasitt"
 
@@ -23349,7 +23407,7 @@ msgstr ""
 "Fyll den opphavlege plasseringa\n"
 "buret med ein farge"
 
-#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1258
+#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "Bur-transformering"
 
@@ -23380,11 +23438,11 @@ msgstr "Det gjeldande elementet er ikkje synleg."
 msgid "Press ENTER to commit the transform"
 msgstr "Trykk <Enter> for å utføre transformeringa"
 
-#: app/tools/gimpcagetool.c:1172
+#: app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "Reknar ut koeffisientane for formendringa"
 
-#: app/tools/gimpcagetool.c:1301
+#: app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "Bur-transformering"
 
@@ -24617,7 +24675,7 @@ msgid "Resize image window to accommodate new zoom level"
 msgstr "Endra storleiken på biletvindauget slik at det passar til forstørringa"
 
 #: app/tools/gimpmagnifyoptions.c:92 app/tools/gimptransformoptions.c:97
-#: app/widgets/gimpdynamicseditor.c:163
+#: app/widgets/gimpdynamicseditor.c:171
 #: app/widgets/gimpdynamicsoutputeditor.c:72
 msgid "Direction"
 msgstr "Retning"
@@ -25657,7 +25715,7 @@ msgstr "Inge lag."
 msgid "Exactly one path must be selected."
 msgstr "Nøyaktig éin bane må merkjast."
 
-#: app/tools/gimptexttool-editor.c:1463
+#: app/tools/gimptexttool-editor.c:1509
 msgid "GIMP Text Editor"
 msgstr "GIMP teksthandsamar"
 
@@ -26007,39 +26065,39 @@ msgstr "Transformeringa lagar eit svært stort bilete."
 msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr "Denne transformeringa vil forstørra biletet %g gongar."
 
-#: app/tools/gimptransformtool.c:723
+#: app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "Det er ingen lag å transformera."
 
-#: app/tools/gimptransformtool.c:732
+#: app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "Plasseringa og storleiken på det merkte laget er låst."
 
-#: app/tools/gimptransformtool.c:746
+#: app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "Utvalet har ingen snitt saman med laget."
 
-#: app/tools/gimptransformtool.c:753
+#: app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "Det er ingen utval å omforma."
 
-#: app/tools/gimptransformtool.c:768
+#: app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "Det er ingen bane å transformera."
 
-#: app/tools/gimptransformtool.c:775
+#: app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "Stroka i det gjeldande laget er låste."
 
-#: app/tools/gimptransformtool.c:777
+#: app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "Plasseringa av dei merkte banane er låst."
 
-#: app/tools/gimptransformtool.c:779
+#: app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "Den merkte banen har ingen strok."
 
-#: app/tools/gimptransformtool.c:859
+#: app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "Den gjeldande transformeringa er ugyldig"
 
@@ -26381,7 +26439,7 @@ msgstr "Mjuk opp forvrenginga"
 msgid "_Search:"
 msgstr "_Søk:"
 
-#: app/widgets/gimpactiongroup.c:1200
+#: app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
@@ -26430,15 +26488,15 @@ msgstr "Alt+%d er brukt for å byta til vising %d og kan ikkje brukast på nytt.
 msgid "Changing shortcut failed."
 msgstr "Endring av snarveg mislukka."
 
-#: app/widgets/gimpbrusheditor.c:142
+#: app/widgets/gimpbrusheditor.c:154
 msgid "Shape:"
 msgstr "Form:"
 
-#: app/widgets/gimpbrusheditor.c:170
+#: app/widgets/gimpbrusheditor.c:182
 msgid "Spikes"
 msgstr "Spissar"
 
-#: app/widgets/gimpbrusheditor.c:215 app/widgets/gimpbrushfactoryview.c:106
+#: app/widgets/gimpbrusheditor.c:227 app/widgets/gimpbrushfactoryview.c:106
 msgid "Percentage of width of brush"
 msgstr "Prosent av penselbreidda"
 
@@ -27524,7 +27582,7 @@ msgstr ""
 "Du er i ferd med å slette innstillingane for dette utstyret.\n"
 "Neste gong det vert brukt, vil normalinnstillingane verta brukte."
 
-#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:161
+#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:169
 #: app/widgets/gimpdynamicsoutputeditor.c:70
 msgid "Pressure"
 msgstr "Trykk"
@@ -27544,7 +27602,7 @@ msgstr "Y-helling"
 #. * TODO: this should be actually tested with a device having such
 #. * feature.
 #.
-#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:165
+#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:173
 #: app/widgets/gimpdynamicsoutputeditor.c:74
 msgid "Wheel"
 msgstr "Hjul"
@@ -27553,7 +27611,7 @@ msgstr "Hjul"
 msgid "Distance"
 msgstr "Avstand"
 
-#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:166
+#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:174
 #: app/widgets/gimpdynamicsoutputeditor.c:75
 msgid "Rotation"
 msgstr "Roterering"
@@ -27570,11 +27628,11 @@ msgstr "Trykk-kurve"
 msgid "Pad actions"
 msgstr "Felthandlingar"
 
-#: app/widgets/gimpdeviceinfo.c:1139 app/widgets/gimpdeviceinfo.c:1164
+#: app/widgets/gimpdeviceinfo.c:1135 app/widgets/gimpdeviceinfo.c:1160
 msgid "(Device not present)"
 msgstr "(Eininga er ikkje til stades)"
 
-#: app/widgets/gimpdeviceinfo.c:1147 app/widgets/gimpdeviceinfo.c:1172
+#: app/widgets/gimpdeviceinfo.c:1143 app/widgets/gimpdeviceinfo.c:1168
 msgid "(Virtual device)"
 msgstr "(Virtuell eining)"
 
@@ -27642,26 +27700,26 @@ msgstr "Stripp %d"
 msgid "Select Pad Event Action"
 msgstr "Vel hendingshandling for feltet"
 
-#: app/widgets/gimpdevicestatus.c:164
+#: app/widgets/gimpdevicestatus.c:173
 msgid "Save device status"
 msgstr "Lagra status for eininga"
 
-#: app/widgets/gimpdevicestatus.c:632
+#: app/widgets/gimpdevicestatus.c:641
 #, c-format
 msgid "Foreground: %d, %d, %d (in color space of \"%s\")"
 msgstr "Forgrunn: %d, %d, %d (i fargerommet til «%s»)"
 
-#: app/widgets/gimpdevicestatus.c:636
+#: app/widgets/gimpdevicestatus.c:645
 #, c-format
 msgid "Foreground: %d, %d, %d (in sRGB)"
 msgstr "Forgrunn: %d, %d, %d (i sRGB)"
 
-#: app/widgets/gimpdevicestatus.c:643
+#: app/widgets/gimpdevicestatus.c:652
 #, c-format
 msgid "Background: %d, %d, %d (in color space of \"%s\")"
 msgstr "Bakgrunn: %d, %d, %d (i fargerommet til «%s»)"
 
-#: app/widgets/gimpdevicestatus.c:647
+#: app/widgets/gimpdevicestatus.c:656
 #, c-format
 msgid "Background: %d, %d, %d (in sRGB)"
 msgstr "Bakgrunn: %d, %d, %d (i sRGB)"
@@ -27714,11 +27772,11 @@ msgid "Configure this tab"
 msgstr "Innstillingar for fanen"
 
 #. Auto button
-#: app/widgets/gimpdockwindow.c:410
+#: app/widgets/gimpdockwindow.c:411
 msgid "Auto"
 msgstr "Auto"
 
-#: app/widgets/gimpdockwindow.c:421
+#: app/widgets/gimpdockwindow.c:422
 msgid ""
 "When enabled, the dialog automatically follows the image you are working on."
 msgstr ""
@@ -27777,26 +27835,26 @@ msgstr "Fjern det merkte filteret."
 msgid "Cannot reorder a filter that is being edited."
 msgstr "Kan ikkje endra rekkjefølgja på eit filter som er redigert."
 
-#: app/widgets/gimpdynamicseditor.c:162
+#: app/widgets/gimpdynamicseditor.c:170
 #: app/widgets/gimpdynamicsoutputeditor.c:71
 msgid "Velocity"
 msgstr "Fart"
 
-#: app/widgets/gimpdynamicseditor.c:167
+#: app/widgets/gimpdynamicseditor.c:175
 #: app/widgets/gimpdynamicsoutputeditor.c:76
 msgid "Random"
 msgstr "Tilfeldig"
 
-#: app/widgets/gimpdynamicseditor.c:168
+#: app/widgets/gimpdynamicseditor.c:176
 #: app/widgets/gimpdynamicsoutputeditor.c:77
 msgid "Fade"
 msgstr "Ton ut/inn"
 
-#: app/widgets/gimpdynamicseditor.c:181
+#: app/widgets/gimpdynamicseditor.c:189
 msgid "Mapping matrix"
 msgstr "Mappeoversikt"
 
-#: app/widgets/gimpdynamicseditor.c:314 app/widgets/gimptoolpreseteditor.c:152
+#: app/widgets/gimpdynamicseditor.c:322 app/widgets/gimptoolpreseteditor.c:165
 msgid "Icon:"
 msgstr "Ikon:"
 
@@ -28374,11 +28432,11 @@ msgstr "Rediger palettfarge"
 msgid "Edit Color Palette Entry"
 msgstr "Rediger palettoppføringa"
 
-#: app/widgets/gimppdbdialog.c:319
+#: app/widgets/gimppdbdialog.c:324
 msgid "The corresponding plug-in may have crashed."
 msgstr "Det tilhøyrande programtillegget kan ha krasja."
 
-#: app/widgets/gimppdbdialog.c:323
+#: app/widgets/gimppdbdialog.c:328
 #, c-format
 msgid ""
 "Unable to run %s callback.\n"
@@ -28893,7 +28951,7 @@ msgstr "Tilbakestill verktøyforvala …"
 msgid "Delete Tool Preset..."
 msgstr "Slett verktøyforvala …"
 
-#: app/widgets/gimptoolpreseteditor.c:322
+#: app/widgets/gimptoolpreseteditor.c:335
 #, c-format
 msgid "%s Preset"
 msgstr "Forval for %s"
