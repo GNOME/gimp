@@ -1324,12 +1324,12 @@ gimp_gradient_tool_set_existing_filter (GimpGradientTool   *gradient_tool,
   gint                     off_y;
 
   g_return_if_fail (GIMP_IS_GRADIENT_TOOL (gradient_tool));
-  g_return_if_fail (display != NULL || GIMP_IS_DISPLAY (display));
+  g_return_if_fail (GIMP_IS_DISPLAY (display));
 
   drawable = GIMP_DRAWABLE (gimp_item_get_by_id (gimp_display_get_gimp (display),
                                                  drawable_id));
 
-  g_return_if_fail (drawable != NULL || GIMP_IS_DRAWABLE (drawable));
+  g_return_if_fail (GIMP_IS_DRAWABLE (drawable));
 
   gimp_item_get_offset (GIMP_ITEM (drawable), &off_x, &off_y);
 
@@ -1338,8 +1338,7 @@ gimp_gradient_tool_set_existing_filter (GimpGradientTool   *gradient_tool,
     GIMP_DRAWABLE_FILTER (gimp_container_get_child_by_index (filters,
                                                              filter_index));
 
-  g_return_if_fail (gradient_tool->existing_filter != NULL ||
-                    GIMP_IS_DRAWABLE_FILTER (gradient_tool->existing_filter));
+  g_return_if_fail (GIMP_IS_DRAWABLE_FILTER (gradient_tool->existing_filter));
 
   gimp_filter_set_active (GIMP_FILTER (gradient_tool->existing_filter), FALSE);
 

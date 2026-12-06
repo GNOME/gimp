@@ -1551,17 +1551,20 @@ gimp_savable_load_store_one (GimpLoadState  *state,
                              va_list         args,
                              GError        **error)
 {
-  GimpLoadContext *context = g_queue_peek_head (state->contexts);
-  GHashTable      *values  = context->values;
-  const gchar     *strval  = va_arg (args, gchar *);
+  GimpLoadContext *context;
+  GHashTable      *values;
+  const gchar     *strval;
   GValue          *gvalue;
   GimpLoadValue   *value;
 
   g_return_val_if_fail (gtype != G_TYPE_NONE, FALSE);
   g_return_val_if_fail (context != NULL && values != NULL, FALSE);
 
-  value  = g_new0 (GimpLoadValue, 1);
-  gvalue = g_new0 (GValue, 1);
+  strval  = va_arg (args, gchar *);
+  context = g_queue_peek_head (state->contexts);
+  values  = context->values;
+  value   = g_new0 (GimpLoadValue, 1);
+  gvalue  = g_new0 (GValue, 1);
   g_value_init (gvalue, gtype);
 
   if (gtype == G_TYPE_STRING)

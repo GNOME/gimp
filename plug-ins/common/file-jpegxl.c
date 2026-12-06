@@ -747,7 +747,7 @@ load_image (GFile                 *file,
                     {
                       loadlinear = gimp_color_profile_is_linear (profile);
                     }
-                  else
+                  else if (error && *error)
                     {
                       g_printerr ("%s: Failed to read ICC profile: %s\n", G_STRFUNC, (*error)->message);
                       g_clear_error (error);

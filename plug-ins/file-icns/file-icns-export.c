@@ -478,9 +478,10 @@ icns_export_image (GFile        *file,
             {
               GeglBuffer *buffer;
               guchar     *pixels;
-              guchar     *alpha     = NULL;
-              guchar     *output    = NULL;
-              gint        compat_id = -1;
+              guchar     *alpha       = NULL;
+              guchar     *output      = NULL;
+              gint        compat_id   = -1;
+              gboolean    found_match = FALSE;
 
               macos_size = 0;
 
@@ -489,7 +490,20 @@ icns_export_image (GFile        *file,
                   if (iconTypes[compat_id].width == width   &&
                       iconTypes[compat_id].height == height &&
                       iconTypes[compat_id].bits == 32)
-                    break;
+                    {
+                      found_match = TRUE;
+                      break;
+                    }
+                }
+
+              if (! found_match)
+                {
+                  icns_save_info_free (info);
+                  g_set_error (error, G_FILE_ERROR,
+                               g_file_error_from_errno (errno),
+                               _("Error writing icns: %s"),
+                               g_strerror (errno));
+                  return GIMP_PDB_EXECUTION_ERROR;
                 }
 
               fwrite (iconTypes[compat_id].type, sizeof (gchar), 4, fp);
@@ -520,6 +534,9 @@ icns_export_image (GFile        *file,
                                g_file_error_from_errno (errno),
                                _("Error writing icns: %s"),
                                g_strerror (errno));
+                  g_free (pixels);
+                  g_free (alpha);
+                  g_object_unref (buffer);
                   return GIMP_PDB_EXECUTION_ERROR;
                 }
 
@@ -538,6 +555,9 @@ icns_export_image (GFile        *file,
                                g_file_error_from_errno (errno),
                                _("Error writing icns: %s"),
                                g_strerror (errno));
+                  g_free (pixels);
+                  g_free (alpha);
+                  g_object_unref (buffer);
                   return GIMP_PDB_EXECUTION_ERROR;
                 }
 
@@ -607,12 +627,21 @@ icns_export_image (GFile        *file,
                 }
 
               temp_fp = g_fopen (g_file_peek_path (temp_file), "rb");
+              if (! temp_fp)
+                {
+                  icns_save_info_free (info);
+                  g_set_error (error, 0, 0,
+                               "Running procedure 'file-png-export' "
+                               "for icns export failed: %s",
+                               gimp_pdb_get_last_error (gimp_get_pdb ()));
+                  g_file_delete (temp_file, NULL, NULL);
+                  g_object_unref (temp_file);
+                  return GIMP_PDB_EXECUTION_ERROR;
+                }
+
               fseek (temp_fp, 0L, SEEK_END);
               temp_size = ftell (temp_fp);
               fseek (temp_fp, 0L, SEEK_SET);
-
-              g_file_delete (temp_file, NULL, NULL);
-              g_object_unref (temp_file);
 
               fwrite (iconTypes[match].type, sizeof (gchar), 4, fp);
               macos_size = GUINT32_TO_BE (temp_size + 8);
@@ -620,10 +649,21 @@ icns_export_image (GFile        *file,
 
               if (temp_size > 0)
                 {
-                  guchar buf[temp_size];
+                  guchar *buf = g_try_malloc0 (temp_size);
+
+                  if (! buf)
+                    {
+                      icns_save_info_free (info);
+                      g_set_error (error, G_FILE_ERROR,
+                                   g_file_error_from_errno (errno),
+                                   _("Error writing icns: %s"),
+                                   g_strerror (errno));
+                      g_file_delete (temp_file, NULL, NULL);
+                      g_object_unref (temp_file);
+                      return GIMP_PDB_EXECUTION_ERROR;
+                    }
 
                   fread (buf, 1, sizeof (buf), temp_fp);
-
                   if (fwrite (buf, 1, temp_size, fp) < temp_size)
                     {
                       icns_save_info_free (info);
@@ -631,10 +671,16 @@ icns_export_image (GFile        *file,
                                    g_file_error_from_errno (errno),
                                    _("Error writing icns: %s"),
                                    g_strerror (errno));
+                      g_file_delete (temp_file, NULL, NULL);
+                      g_object_unref (temp_file);
+                      g_free (buf);
                       return GIMP_PDB_EXECUTION_ERROR;
                     }
+                  g_free (buf);
                 }
               fclose (temp_fp);
+              g_file_delete (temp_file, NULL, NULL);
+              g_object_unref (temp_file);
 
               file_size += temp_size + 8;
           }

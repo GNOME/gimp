@@ -239,17 +239,21 @@ msb2lsb (unsigned int *i)
 }
 
 static FILE *
-fopen_from_search_path (const gchar * fn, const char * mode)
+fopen_from_search_path (const gchar *fn,
+                        const char  *mode)
 {
-  FILE  * f;
-  gchar * full_filename;
+  FILE  *f = NULL;
+  gchar *full_filename;
 
   f = g_fopen (fn, mode);
-  if (!f)
+  if (! f)
     {
       full_filename = findfile (fn);
-      f = g_fopen (full_filename, mode);
-      g_free (full_filename);
+      if (full_filename)
+        {
+          f = g_fopen (full_filename, mode);
+          g_free (full_filename);
+        }
     }
   return f;
 }
@@ -265,7 +269,7 @@ load_gimp_brush (const gchar *fn, ppm_t *p)
   f = fopen_from_search_path (fn, "rb");
   ppm_kill (p);
 
-  if (!f)
+  if (! f)
     {
       g_printerr ("load_gimp_brush: Unable to open file \"%s\"!\n",
                   gimp_filename_to_utf8 (fn));
@@ -301,6 +305,7 @@ ppm_load (const char *fn, ppm_t *p)
   char  line[200];
   int   y, pgm = 0;
   FILE *f;
+  gsize alloc;
 
   if (!strcmp (&fn[strlen (fn)-4], ".gbr"))
     {
@@ -328,7 +333,7 @@ ppm_load (const char *fn, ppm_t *p)
           fclose (f);
           g_printerr ("ppm_load: File \"%s\" not PPM/PGM? (line=\"%s\")%c\n",
                       gimp_filename_to_utf8 (fn), line, 7);
-          ppm_new (p, 10,10);
+          ppm_new (p, 10, 10);
           return;
     }
     pgm = 1;
@@ -338,14 +343,23 @@ ppm_load (const char *fn, ppm_t *p)
   p->height = atoi (strchr (line, ' ')+1);
   readline (f, line, 200);
   if (strcmp (line, "255"))
-  {
-    fclose (f);
-    g_printerr ("ppm_load: File \"%s\" not valid PPM/PGM? (line=\"%s\")%c\n",
-                gimp_filename_to_utf8 (fn), line, 7);
-    ppm_new (p, 10,10);
-    return;
-  }
-  p->col = g_malloc (p->height * p->width * 3);
+    {
+      fclose (f);
+      g_printerr ("ppm_load: File \"%s\" not valid PPM/PGM? (line=\"%s\")%c\n",
+                  gimp_filename_to_utf8 (fn), line, 7);
+      ppm_new (p, 10, 10);
+      return;
+    }
+
+  if (! g_size_checked_mul (&alloc, p->height, p->width) ||
+      ! g_size_checked_mul (&alloc, alloc, 3)            ||
+      ! (p->col = g_try_malloc0 (alloc)))
+    {
+      fclose (f);
+      g_printerr ("Memory could not be allocated.");
+      ppm_new (p, 10, 10);
+      return;
+    }
 
   if (!pgm)
     {
@@ -353,7 +367,7 @@ ppm_load (const char *fn, ppm_t *p)
     }
   else
   {
-    guchar *tmpcol = g_malloc (p->width * p->height);
+    guchar *tmpcol = g_malloc0 (alloc / 3);
 
     fread (tmpcol, p->height * p->width, 1, f);
     for (y = 0; y < p->width * p->height * 3; y++) {

@@ -380,17 +380,21 @@ gimp_main (GType  plug_in_type,
     if (plugin_dir && (!g_getenv ("_NT_SYMBOL_PATH") || !strstr(g_getenv ("_NT_SYMBOL_PATH"), plugin_dir)))
       {
         codeview_path_len = strlen (g_getenv ("_NT_SYMBOL_PATH") ? g_getenv ("_NT_SYMBOL_PATH") : "") + strlen (plugin_dir) + 2;
-        codeview_path = g_try_malloc (codeview_path_len);
+        codeview_path     = g_try_malloc0 (codeview_path_len);
         if (codeview_path == NULL)
           {
             g_warning ("Failed to allocate memory");
           }
-        if (g_getenv ("_NT_SYMBOL_PATH"))
-          g_snprintf (codeview_path, codeview_path_len, "%s;%s", plugin_dir, g_getenv ("_NT_SYMBOL_PATH"));
         else
-          g_snprintf (codeview_path, codeview_path_len, "%s", plugin_dir);
-        g_setenv ("_NT_SYMBOL_PATH", codeview_path, TRUE);
-        g_free (codeview_path);
+          {
+            if (g_getenv ("_NT_SYMBOL_PATH"))
+              g_snprintf (codeview_path, codeview_path_len, "%s;%s",
+                          plugin_dir, g_getenv ("_NT_SYMBOL_PATH"));
+            else
+              g_snprintf (codeview_path, codeview_path_len, "%s", plugin_dir);
+            g_setenv ("_NT_SYMBOL_PATH", codeview_path, TRUE);
+            g_free (codeview_path);
+          }
       }
     g_free (plugin_dir);
 #endif
@@ -1224,19 +1228,22 @@ gimp_plugin_sigfatal_handler (PEXCEPTION_POINTERS pExceptionInfo)
       g_file_test (plug_in_backtrace_path, G_FILE_TEST_IS_REGULAR))
     {
       FILE   *stream;
-      guchar  buffer[256];
+      guchar  buffer[256] = { 0 };
       size_t  read_len;
 
       stream = g_fopen (plug_in_backtrace_path, "r");
-      do
+      if (stream)
         {
-          /* Just read and output directly the file content. */
-          read_len = fread (buffer, 1, sizeof (buffer) - 1, stream);
-          buffer[read_len] = '\0';
-          g_printerr ("%s", buffer);
+          do
+            {
+              /* Just read and output directly the file content. */
+              read_len = fread (buffer, 1, sizeof (buffer) - 1, stream);
+              buffer[read_len] = '\0';
+              g_printerr ("%s", buffer);
+            }
+          while (read_len);
+          fclose (stream);
         }
-      while (read_len);
-      fclose (stream);
     }
 
   if (_prevExceptionFilter && _prevExceptionFilter != gimp_plugin_sigfatal_handler)

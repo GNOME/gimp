@@ -729,10 +729,16 @@ doCaptureMagnificationAPI_callback (HWND            hwnd,
                                     RECT            clipped,
                                     HRGN            dirty)
 {
-  if (!srcdata) return;
-  capBytes = (guchar*) malloc (sizeof (guchar)*srcheader.cbSize);
-  rgbaToRgbBytes (capBytes, srcdata, srcheader.cbSize);
-  returnedSrcheader = srcheader;
+  if (! srcdata)
+    return;
+
+  capBytes = (guchar *) g_try_malloc0 (sizeof (guchar) * srcheader.cbSize);
+  if (capBytes)
+    {
+      rgbaToRgbBytes (capBytes, srcdata, srcheader.cbSize);
+      returnedSrcheader = srcheader;
+      g_free (capBytes);
+    }
 }
 
 static gboolean

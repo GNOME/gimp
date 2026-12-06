@@ -1482,12 +1482,23 @@ svg_get_def_string (GimpVectorLayer      *layer,
                                      "SVG: Unable to export pattern image data.");
             }
 
+          g_file_delete (temp_file, NULL, NULL);
           g_object_unref (temp_file);
 
           return NULL;
         }
 
       temp_fp = g_fopen (g_file_peek_path (temp_file), "rb");
+      if (! temp_fp)
+        {
+          g_set_error (error, G_FILE_ERROR, g_file_error_from_errno (errno),
+                       _("Could not open '%s' for reading: %s"),
+                       gimp_file_get_utf8_name (temp_file), g_strerror (errno));
+          g_file_delete (temp_file, NULL, NULL);
+          g_object_unref (temp_file);
+          return NULL;
+        }
+
       fseek (temp_fp, 0L, SEEK_END);
       temp_size = ftell (temp_fp);
       fseek (temp_fp, 0L, SEEK_SET);
@@ -1500,7 +1511,7 @@ svg_get_def_string (GimpVectorLayer      *layer,
           buf = g_malloc0 (temp_size);
           fread (buf, 1, temp_size, temp_fp);
 
-          encoded = g_base64_encode ((const guchar *) buf, temp_size + 1);
+          encoded = g_base64_encode ((const guchar *) buf, temp_size);
 
           def_string = g_strdup_printf ("    <pattern id=\"Pattern%d\"\n"
                                         "             patternUnits=\"userSpaceOnUse\"\n"
@@ -2280,7 +2291,7 @@ svg_export_raster (GimpDrawable         *layer,
       buf = g_malloc0 (temp_size);
       fread (buf, 1, temp_size, temp_fp);
 
-      encoded = g_base64_encode ((const guchar *) buf, temp_size + 1);
+      encoded = g_base64_encode ((const guchar *) buf, temp_size);
 
       name = g_strdup_printf ("raster%d", raster_id);
       gimp_drawable_get_offsets (GIMP_DRAWABLE (layer), &x, &y);

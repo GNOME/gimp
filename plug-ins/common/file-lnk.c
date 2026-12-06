@@ -248,14 +248,25 @@ load_image (GFile        *file,
       fclose (fp);
       return NULL;
     }
+  length   = GUINT32_TO_LE (length);
+  link_pos = GUINT32_TO_LE (link_pos);
+
+  if (length <= link_pos)
+    {
+      g_set_error (error, G_FILE_ERROR, g_file_error_from_errno (errno),
+                   _("Invalid file."));
+      fclose (fp);
+      return NULL;
+    }
 
   /* Length of the filename */
   link_size = length - link_pos - 1;
 
   if (link_size > 0)
     {
+      GFile *new_file;
       gchar *file_name;
-      
+
       if (! (file_name = g_try_malloc0 (link_size)))
         {
           g_set_error (error, G_FILE_ERROR, g_file_error_from_errno (errno),
@@ -276,9 +287,11 @@ load_image (GFile        *file,
         }
 
       file_name[link_size - 1] = '\0';
-      image = gimp_file_load (GIMP_RUN_NONINTERACTIVE,
-                              g_file_new_for_path (file_name));
+
+      new_file = g_file_new_for_path (file_name);
+      image    = gimp_file_load (GIMP_RUN_NONINTERACTIVE, new_file);
       g_free (file_name);
+      g_object_unref (new_file);
 
       if (! image)
         g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,

@@ -1532,8 +1532,12 @@ load_image (GFile                 *file,
                 {
                   if (! gexiv2_metadata_open_buf (exif_metadata, tiffheader, new_exif_size, error))
                     {
-                      g_printerr ("%s: Failed to set EXIF metadata: %s\n", G_STRFUNC, (*error)->message);
-                      g_clear_error (error);
+                      if (error && *error)
+                        {
+                          g_printerr ("%s: Failed to set EXIF metadata: %s\n",
+                                      G_STRFUNC, (*error)->message);
+                          g_clear_error (error);
+                        }
                     }
                 }
               else
@@ -1546,8 +1550,12 @@ load_image (GFile                 *file,
             {
               if (! gimp_metadata_set_from_xmp (metadata, xmp_data, xmp_data_size, error))
                 {
-                  g_printerr ("%s: Failed to set XMP metadata: %s\n", G_STRFUNC, (*error)->message);
-                  g_clear_error (error);
+                  if (error && *error)
+                    {
+                      g_printerr ("%s: Failed to set XMP metadata: %s\n",
+                                  G_STRFUNC, (*error)->message);
+                      g_clear_error (error);
+                    }
                 }
             }
         }
