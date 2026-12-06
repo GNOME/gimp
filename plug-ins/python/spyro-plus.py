@@ -39,10 +39,6 @@ import math
 import time
 
 
-def result_success():
-    return procedure.new_return_values(Gimp.PDBStatusType.SUCCESS, GLib.Error())
-
-
 PROC_NAME = "plug-in-spyrogimp"
 
 two_pi, half_pi = 2 * pi, pi / 2

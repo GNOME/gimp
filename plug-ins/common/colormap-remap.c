@@ -262,7 +262,8 @@ remap_run (GimpProcedure        *procedure,
 
   if (gimp_image_get_base_type (image) != GIMP_INDEXED)
     {
-      GError *error;
+      GError *error = NULL;
+
       g_set_error (&error, GIMP_PLUG_IN_ERROR, 0,
                    _("Procedure '%s' only works with indexed images."),
                    gimp_procedure_get_name (procedure));

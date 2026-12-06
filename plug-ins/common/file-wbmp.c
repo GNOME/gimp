@@ -379,8 +379,12 @@ load_otb_image (GFile   *file,
                        gimp_file_get_utf8_name (file));
           goto out;
         }
-      width  = GUINT16_FROM_BE (width);
-      height = GUINT16_FROM_BE (height);
+
+      if (bytes_to_read > 1)
+        {
+          width  = GUINT16_FROM_BE (width);
+          height = GUINT16_FROM_BE (height);
+        }
     }
 
   if (width == 0 || height == 0)

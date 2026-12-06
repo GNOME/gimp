@@ -472,6 +472,7 @@ file_gex_decompress (GFile   *file,
                                              TRUE, &plugin_id, error))
                 {
                   gchar       *path;
+                  gchar       *dir;
                   size_t       size;
                   la_int64_t   offset;
 
@@ -479,7 +480,10 @@ file_gex_decompress (GFile   *file,
                     /* Do not uncompress the mimetype file. */
                     continue;
 
-                  path = g_build_filename (g_file_get_path (ext_dir), archive_entry_pathname (entry), NULL);
+                  dir  = g_file_get_path (ext_dir);
+                  path = g_build_filename (dir, archive_entry_pathname (entry),
+                                           NULL);
+                  g_free (dir);
 
                   archive_entry_set_pathname (entry, path);
                   g_free (path);
@@ -575,7 +579,12 @@ file_gex_decompress (GFile   *file,
     }
 
   if (success)
-    plugin_dir = g_build_filename (g_file_get_path (ext_dir), plugin_id, NULL);
+    {
+      gchar *dir = g_file_get_path (ext_dir);
+
+      plugin_dir = g_build_filename (dir, plugin_id, NULL);
+      g_free (dir);
+    }
 
   g_object_unref (ext_dir);
 

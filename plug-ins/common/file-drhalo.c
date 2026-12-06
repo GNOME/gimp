@@ -188,7 +188,7 @@ load_image (GFile        *file,
   FILE       *fp;
   HaloHeader  header;
   gint        pixel;
-  gint        max_pixels;
+  guint       max_pixels;
   gint        y;
   gint        highest_index = 0;
 
@@ -240,8 +240,6 @@ load_image (GFile        *file,
 
   gimp_image_insert_layer (image, layer, NULL, 0);
 
-  buffer = gimp_drawable_get_buffer (GIMP_DRAWABLE (layer));
-
   max_pixels = (gint) header.Width * header.Height;
   pixels     = g_try_malloc0 (max_pixels);
   /* We don't know the size of a compressed line in advance. Assume 3 times width */
@@ -255,6 +253,7 @@ load_image (GFile        *file,
       fclose (fp);
       g_free (pixels);
       g_free (line_data);
+      gimp_image_delete (image);
       return NULL;
     }
 
@@ -278,6 +277,7 @@ load_image (GFile        *file,
               fclose (fp);
               g_free (pixels);
               g_free (line_data);
+              gimp_image_delete (image);
               return NULL;
             }
           gimp_message (_("Error reading data. Image may be corrupt."));
@@ -299,6 +299,7 @@ load_image (GFile        *file,
               fclose (fp);
               g_free (pixels);
               g_free (line_data);
+              gimp_image_delete (image);
               return NULL;
             }
           gimp_message (_("Error reading data. Image may be corrupt."));
@@ -398,6 +399,7 @@ load_image (GFile        *file,
         pixels[pix] = (guchar) ((((guint16) pixels[pix] + 1) << shift) - 1);
     }
 
+  buffer = gimp_drawable_get_buffer (GIMP_DRAWABLE (layer));
   gegl_buffer_set (buffer, GEGL_RECTANGLE (0, 0, header.Width, header.Height), 0,
                    NULL, pixels, GEGL_AUTO_ROWSTRIDE);
 
