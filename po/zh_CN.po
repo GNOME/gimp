@@ -23,8 +23,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-08 17:34+0000\n"
-"PO-Revision-Date: 2026-11-09 08:53+0800\n"
+"POT-Creation-Date: 2026-12-05 13:18+0000\n"
+"PO-Revision-Date: 2026-12-06 08:41+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -333,11 +333,11 @@ msgstr "显示带有实验性特性的首选项页面"
 msgid "Show an image submenu with debug actions"
 msgstr "显示带有调试动作的图像子菜单"
 
-#: app/main.c:893
+#: app/main.c:890
 msgid "[FILE|URI...]"
 msgstr "[文件|URI…]"
 
-#: app/main.c:923
+#: app/main.c:920
 msgid ""
 "GIMP could not initialize the graphical user interface.\n"
 "Make sure a proper setup for your display environment exists."
@@ -345,11 +345,11 @@ msgstr ""
 "GIMP 无法初始化图形用户界面。\n"
 "请确定您已正确安装和配置显示环境。"
 
-#: app/main.c:1027
+#: app/main.c:1024
 msgid "Another GIMP instance is already running."
 msgstr "另一个 GIMP 实例已在运行。"
 
-#: app/main.c:1111
+#: app/main.c:1108
 #, c-format
 msgid "(Type any character to close this window)\n"
 msgstr "（键入任意字符关闭本窗口）\n"
@@ -387,7 +387,7 @@ msgstr "笔刷编辑器"
 
 #. initialize the list of gimp brushes
 #: app/actions/actions.c:117 app/core/gimp-data-factories.c:398
-#: app/dialogs/dialogs.c:341 app/dialogs/preferences-dialog.c:3611
+#: app/dialogs/dialogs.c:341 app/dialogs/preferences-dialog.c:3613
 msgid "Brushes"
 msgstr "笔刷"
 
@@ -436,7 +436,7 @@ msgstr "可停靠"
 
 #. Document History
 #: app/actions/actions.c:150 app/dialogs/dialogs.c:368
-#: app/dialogs/preferences-dialog.c:1298
+#: app/dialogs/preferences-dialog.c:1300
 msgid "Document History"
 msgstr "文档历史"
 
@@ -471,7 +471,7 @@ msgstr "滤镜"
 
 #. initialize the list of gimp fonts
 #: app/actions/actions.c:174 app/core/gimp-data-factories.c:432
-#: app/dialogs/dialogs.c:359 app/dialogs/preferences-dialog.c:3641
+#: app/dialogs/dialogs.c:359 app/dialogs/preferences-dialog.c:3643
 msgid "Fonts"
 msgstr "字体"
 
@@ -482,12 +482,12 @@ msgstr "渐变编辑器"
 
 #. initialize the list of gimp gradients
 #: app/actions/actions.c:180 app/core/gimp-data-factories.c:423
-#: app/dialogs/dialogs.c:353 app/dialogs/preferences-dialog.c:3635
+#: app/dialogs/dialogs.c:353 app/dialogs/preferences-dialog.c:3637
 msgid "Gradients"
 msgstr "渐变"
 
 #: app/actions/actions.c:183 app/core/gimp-data-factories.c:439
-#: app/dialogs/dialogs.c:365 app/dialogs/preferences-dialog.c:3647
+#: app/dialogs/dialogs.c:365 app/dialogs/preferences-dialog.c:3649
 msgid "Tool Presets"
 msgstr "工具预设"
 
@@ -520,7 +520,7 @@ msgstr "图层"
 
 #. initialize the list of mypaint brushes
 #: app/actions/actions.c:201 app/core/gimp-data-factories.c:408
-#: app/dialogs/dialogs.c:347 app/dialogs/preferences-dialog.c:3653
+#: app/dialogs/dialogs.c:347 app/dialogs/preferences-dialog.c:3655
 msgid "MyPaint Brushes"
 msgstr "MyPaint 笔刷"
 
@@ -531,23 +531,23 @@ msgstr "色板编辑器"
 
 #. initialize the list of gimp palettes
 #: app/actions/actions.c:207 app/core/gimp-data-factories.c:418
-#: app/dialogs/dialogs.c:356 app/dialogs/preferences-dialog.c:3629
+#: app/dialogs/dialogs.c:356 app/dialogs/preferences-dialog.c:3631
 msgid "Palettes"
 msgstr "色板"
 
 #. initialize the list of gimp patterns
 #: app/actions/actions.c:210 app/core/gimp-data-factories.c:413
-#: app/dialogs/dialogs.c:350 app/dialogs/preferences-dialog.c:3623
+#: app/dialogs/dialogs.c:350 app/dialogs/preferences-dialog.c:3625
 msgid "Patterns"
 msgstr "图案"
 
-#: app/actions/actions.c:213 app/dialogs/preferences-dialog.c:3659
+#: app/actions/actions.c:213 app/dialogs/preferences-dialog.c:3661
 msgid "Plug-ins"
 msgstr "插件"
 
 #. Quick Mask Color
 #: app/actions/actions.c:216 app/core/gimpchannel.c:360
-#: app/dialogs/preferences-dialog.c:1895
+#: app/dialogs/preferences-dialog.c:1897
 msgid "Quick Mask"
 msgstr "快速蒙板"
 
@@ -1107,7 +1107,7 @@ msgid_plural "Lower Channels to Bottom"
 msgstr[0] "通道移至底端"
 
 #: app/actions/channels-commands.c:401 app/core/gimpimage-new.c:534
-#: app/display/gimpdisplayshell-dnd.c:784 app/widgets/gimpchanneltreeview.c:260
+#: app/display/gimpdisplayshell-dnd.c:787 app/widgets/gimpchanneltreeview.c:260
 #: app/widgets/gimplayertreeview.c:901
 #, c-format
 msgid "%s Channel Copy"
@@ -2512,7 +2512,7 @@ msgstr "240 秒"
 #: app/widgets/gimpdnd-xds.c:228 app/widgets/gimpfiledialog.c:338
 #: app/widgets/gimphelp.c:441 app/widgets/gimphelp.c:789
 #: app/widgets/gimpiconpicker.c:490 app/widgets/gimpmodifierseditor.c:688
-#: app/widgets/gimppdbdialog.c:148 app/widgets/gimpprogressdialog.c:91
+#: app/widgets/gimppdbdialog.c:146 app/widgets/gimpprogressdialog.c:91
 #: app/widgets/gimpsettingsbox.c:707
 msgid "_Cancel"
 msgstr "取消(_C)"
@@ -2570,12 +2570,12 @@ msgid "Enter a description for the marker"
 msgstr "为该标记添加描述"
 
 #: app/actions/data-commands.c:90 app/actions/documents-commands.c:418
-#: app/actions/edit-commands.c:790 app/actions/edit-commands.c:812
+#: app/actions/edit-commands.c:794 app/actions/edit-commands.c:820
 #: app/actions/file-commands.c:234 app/dialogs/file-open-dialog.c:254
 #: app/dialogs/file-open-dialog.c:300
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
-#: app/display/gimpdisplayshell-dnd.c:726 app/display/gimpimagewindow.c:2497
+#: app/display/gimpdisplayshell-dnd.c:726 app/display/gimpimagewindow.c:2557
 #: app/widgets/gimplayertreeview.c:859 app/widgets/gimptoolbox.c:852
 #: app/widgets/gimptoolbox-dnd.c:170 app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -2589,7 +2589,7 @@ msgstr ""
 "%s"
 
 #: app/actions/data-commands.c:115 app/actions/tool-options-commands.c:75
-#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2479
+#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2478
 #: app/core/gimppalette.c:600 app/core/gimppalette-import.c:223
 #: app/dialogs/palette-import-dialog.c:776 app/widgets/gimpdnd-xds.c:87
 msgid "Untitled"
@@ -3968,7 +3968,7 @@ msgstr "将图层复制到剪贴板。"
 msgid "Copied pixels to the clipboard."
 msgstr "将像素复制到剪贴板。"
 
-#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:927
+#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:935
 #: app/tools/gimpseamlessclonetool.c:304
 msgid "There is no image data in the clipboard to paste."
 msgstr "剪贴板中没有可粘贴的图像数据。"
@@ -4003,29 +4003,29 @@ msgstr "一个选中图层的透明通道已被锁定。"
 msgid "Drop layers"
 msgstr "拖放图层"
 
-#: app/actions/edit-commands.c:884
+#: app/actions/edit-commands.c:892
 msgid ""
 "Pasted as new layer because the target is not a single layer or layer mask."
 msgstr "粘贴为新图层，因为目标不是单个图层或图层蒙板。"
 
-#: app/actions/edit-commands.c:891
+#: app/actions/edit-commands.c:899
 msgid "Pasted as new layer because the target is a layer group."
 msgstr "粘贴为新图层，因为目标为图层组。"
 
-#: app/actions/edit-commands.c:898
+#: app/actions/edit-commands.c:906
 msgid "Pasted as new layer because the target's pixels are locked."
 msgstr "粘贴为新图层，因为目标像素已被锁定。"
 
-#: app/actions/edit-commands.c:944
+#: app/actions/edit-commands.c:952
 msgid "There are no selected layers or channels to cut from."
 msgstr "没有选中的图层或通道可以剪切。"
 
-#: app/actions/edit-commands.c:949 app/actions/edit-commands.c:982
-#: app/actions/edit-commands.c:1007
+#: app/actions/edit-commands.c:957 app/actions/edit-commands.c:990
+#: app/actions/edit-commands.c:1015
 msgid "(Unnamed Buffer)"
 msgstr "（未命名缓冲区）"
 
-#: app/actions/edit-commands.c:977
+#: app/actions/edit-commands.c:985
 msgid "There are no selected layers or channels to copy from."
 msgstr "没有选中的图层或通道可以复制。"
 
@@ -5099,7 +5099,7 @@ msgstr "无上次使用滤镜"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:341 app/tools/gimppainttool.c:355
-#: app/tools/gimptransformtool.c:739
+#: app/tools/gimptransformtool.c:740
 #: app/widgets/gimpdrawabletreeview-filters.c:630
 msgid "A selected layer is not visible."
 msgstr "一个选中图层不可见。"
@@ -6103,7 +6103,7 @@ msgstr "缩放图像"
 
 #. Scaling
 #: app/actions/image-commands.c:1523 app/actions/layers-commands.c:2710
-#: app/dialogs/preferences-dialog.c:1813 app/pdb/image-transform-cmds.c:124
+#: app/dialogs/preferences-dialog.c:1815 app/pdb/image-transform-cmds.c:124
 #: app/pdb/item-transform-cmds.c:595 app/pdb/layer-cmds.c:375
 #: app/tools/gimpscaletool.c:122
 msgid "Scaling"
@@ -9698,369 +9698,369 @@ msgctxt "view-zoom-action"
 msgid "Zoom 1:1"
 msgstr "缩放 1:1"
 
-#: app/actions/view-actions.c:418
+#: app/actions/view-actions.c:419
 msgctxt "view-zoom-action"
 msgid "Zoom 1:2 (50%)"
 msgstr "缩放 1:2 (50%)"
 
-#: app/actions/view-actions.c:419
+#: app/actions/view-actions.c:420
 msgctxt "view-zoom-action"
 msgid "1:_2  (50%)"
 msgstr "1:_2  (50%)"
 
-#: app/actions/view-actions.c:421
+#: app/actions/view-actions.c:422
 msgctxt "view-zoom-action"
 msgid "Zoom 1:2"
 msgstr "缩放 1:2"
 
-#: app/actions/view-actions.c:426
+#: app/actions/view-actions.c:428
 msgctxt "view-zoom-action"
 msgid "Zoom 1:4 (25%)"
 msgstr "缩放 1:4 (25%)"
 
-#: app/actions/view-actions.c:427
+#: app/actions/view-actions.c:429
 msgctxt "view-zoom-action"
 msgid "1:_4  (25%)"
 msgstr "1:_4  (25%)"
 
-#: app/actions/view-actions.c:429
+#: app/actions/view-actions.c:431
 msgctxt "view-zoom-action"
 msgid "Zoom 1:4"
 msgstr "缩放 1:4"
 
-#: app/actions/view-actions.c:434
+#: app/actions/view-actions.c:437
 msgctxt "view-zoom-action"
 msgid "Zoom 1:8 (12.5%)"
 msgstr "缩放 1:8 (12.5%)"
 
-#: app/actions/view-actions.c:435
+#: app/actions/view-actions.c:438
 msgctxt "view-zoom-action"
 msgid "1:_8  (12.5%)"
 msgstr "1:_8  (12.5%)"
 
-#: app/actions/view-actions.c:437
+#: app/actions/view-actions.c:440
 msgctxt "view-zoom-action"
 msgid "Zoom 1:8"
 msgstr "缩放 1:8"
 
-#: app/actions/view-actions.c:442
+#: app/actions/view-actions.c:446
 msgctxt "view-zoom-action"
 msgid "Zoom 1:16 (6.25%)"
 msgstr "缩放 1:16 (6.25%)"
 
-#: app/actions/view-actions.c:443
+#: app/actions/view-actions.c:447
 msgctxt "view-zoom-action"
 msgid "1:1_6  (6.25%)"
 msgstr "1:1_6  (6.25%)"
 
-#: app/actions/view-actions.c:445
+#: app/actions/view-actions.c:449
 msgctxt "view-zoom-action"
 msgid "Zoom 1:16"
 msgstr "缩放 1:16"
 
-#: app/actions/view-actions.c:450 app/actions/view-actions.c:453
+#: app/actions/view-actions.c:454 app/actions/view-actions.c:457
 msgctxt "view-zoom-action"
 msgid "Set a custom zoom factor"
 msgstr "设置自定义缩放比例"
 
-#: app/actions/view-actions.c:451
+#: app/actions/view-actions.c:455
 msgctxt "view-zoom-action"
 msgid "Othe_r zoom factor..."
 msgstr "其他缩放比例(_R)…"
 
-#: app/actions/view-actions.c:461
+#: app/actions/view-actions.c:465
 msgctxt "view-action"
 msgid "Flip _Horizontally"
 msgstr "水平翻转(_H)"
 
-#: app/actions/view-actions.c:462
+#: app/actions/view-actions.c:466
 msgctxt "view-action"
 msgid "Flip the view horizontally"
 msgstr "水平翻转视图"
 
-#: app/actions/view-actions.c:468
+#: app/actions/view-actions.c:472
 msgctxt "view-action"
 msgid "Flip _Vertically"
 msgstr "竖直翻转(_V)"
 
-#: app/actions/view-actions.c:469
+#: app/actions/view-actions.c:473
 msgctxt "view-action"
 msgid "Flip the view vertically"
 msgstr "竖直翻转视图"
 
-#: app/actions/view-actions.c:478
+#: app/actions/view-actions.c:482
 msgctxt "view-action"
 msgid "Display Rotation Absolute Angle Set"
 msgstr "显示旋转绝对角度设定"
 
-#: app/actions/view-actions.c:484
+#: app/actions/view-actions.c:488
 msgctxt "view-action"
 msgid "_Reset Rotate"
 msgstr "重置旋转(_R)"
 
-#: app/actions/view-actions.c:486
+#: app/actions/view-actions.c:490
 msgctxt "view-action"
 msgid "Reset the angle of rotation to 0°"
 msgstr "重置旋转角度至 0°"
 
-#: app/actions/view-actions.c:494
+#: app/actions/view-actions.c:498
 msgctxt "view-action"
 msgid "Rotate 15° _clockwise"
 msgstr "顺时钟旋转 15° (_C)"
 
-#: app/actions/view-actions.c:495
+#: app/actions/view-actions.c:499
 msgctxt "view-action"
 msgid "Rotate the view 15 degrees to the right"
 msgstr "将视图向右旋转 15 度"
 
-#: app/actions/view-actions.c:500
+#: app/actions/view-actions.c:504
 msgctxt "view-action"
 msgid "Rotate 90° _clockwise"
 msgstr "顺时针旋转 90° (_C)"
 
-#: app/actions/view-actions.c:501
+#: app/actions/view-actions.c:505
 msgctxt "view-action"
 msgid "Rotate the view 90 degrees to the right"
 msgstr "将视图向右旋转 90 度"
 
-#: app/actions/view-actions.c:506
+#: app/actions/view-actions.c:510
 msgctxt "view-action"
 msgid "Rotate _180°"
 msgstr "旋转 _180°"
 
-#: app/actions/view-actions.c:507
+#: app/actions/view-actions.c:511
 msgctxt "view-action"
 msgid "Turn the view upside-down"
 msgstr "使视图上下颠倒"
 
-#: app/actions/view-actions.c:512
+#: app/actions/view-actions.c:516
 msgctxt "view-action"
 msgid "Rotate 90° counter-clock_wise"
 msgstr "逆时针旋转 90° (_W)"
 
-#: app/actions/view-actions.c:513
+#: app/actions/view-actions.c:517
 msgctxt "view-action"
 msgid "Rotate the view 90 degrees to the left"
 msgstr "将视图向左旋转 90 度"
 
-#: app/actions/view-actions.c:518
+#: app/actions/view-actions.c:522
 msgctxt "view-action"
 msgid "Rotate 15° counter-clock_wise"
 msgstr "逆时针旋转 15° (_W)"
 
-#: app/actions/view-actions.c:519
+#: app/actions/view-actions.c:523
 msgctxt "view-action"
 msgid "Rotate the view 15 degrees to the left"
 msgstr "将视图向左旋转 15 度"
 
-#: app/actions/view-actions.c:527
+#: app/actions/view-actions.c:531
 msgctxt "view-action"
 msgid "_Perceptual"
 msgstr "感知(_P)"
 
-#: app/actions/view-actions.c:528
+#: app/actions/view-actions.c:532
 msgctxt "view-action"
 msgid "Display rendering intent is perceptual"
 msgstr "显示再现意图切换为感知"
 
-#: app/actions/view-actions.c:533
+#: app/actions/view-actions.c:537
 msgctxt "view-action"
 msgid "_Relative Colorimetric"
 msgstr "相对色度(_R)"
 
-#: app/actions/view-actions.c:534
+#: app/actions/view-actions.c:538
 msgctxt "view-action"
 msgid "Display rendering intent is relative colorimetric"
 msgstr "显示再现意图切换为相对色度"
 
-#: app/actions/view-actions.c:539
+#: app/actions/view-actions.c:543
 msgctxt "view-action"
 msgid "_Saturation"
 msgstr "饱和度(_S)"
 
-#: app/actions/view-actions.c:540
+#: app/actions/view-actions.c:544
 msgctxt "view-action"
 msgid "Display rendering intent is saturation"
 msgstr "显示再现意图切换为饱和度"
 
-#: app/actions/view-actions.c:545
+#: app/actions/view-actions.c:549
 msgctxt "view-action"
 msgid "_Absolute Colorimetric"
 msgstr "绝对色度(_A)"
 
-#: app/actions/view-actions.c:546
+#: app/actions/view-actions.c:550
 msgctxt "view-action"
 msgid "Display rendering intent is absolute colorimetric"
 msgstr "显示再现意图切换为绝对色度"
 
-#: app/actions/view-actions.c:554
+#: app/actions/view-actions.c:558
 msgctxt "view-padding-color"
 msgid "From _Theme"
 msgstr "来自主题(_T)"
 
-#: app/actions/view-actions.c:555
+#: app/actions/view-actions.c:559
 msgctxt "view-padding-color"
 msgid "Use the current theme's background color"
 msgstr "使用当前主题的背景色"
 
-#: app/actions/view-actions.c:560
+#: app/actions/view-actions.c:564
 msgctxt "view-padding-color"
 msgid "_Light Check Color"
 msgstr "浅色方格的颜色(_L)"
 
-#: app/actions/view-actions.c:561
+#: app/actions/view-actions.c:565
 msgctxt "view-padding-color"
 msgid "Use the light check color"
 msgstr "使用浅色方格的颜色"
 
-#: app/actions/view-actions.c:566
+#: app/actions/view-actions.c:570
 msgctxt "view-padding-color"
 msgid "_Dark Check Color"
 msgstr "深色方格的颜色(_D)"
 
-#: app/actions/view-actions.c:567
+#: app/actions/view-actions.c:571
 msgctxt "view-padding-color"
 msgid "Use the dark check color"
 msgstr "使用深色方格的颜色"
 
-#: app/actions/view-actions.c:572
+#: app/actions/view-actions.c:576
 msgctxt "view-padding-color"
 msgid "_Custom Color..."
 msgstr "自定义颜色(_C)…"
 
-#: app/actions/view-actions.c:573
+#: app/actions/view-actions.c:577
 msgctxt "view-padding-color"
 msgid "Use an arbitrary color"
 msgstr "使用任意颜色"
 
-#: app/actions/view-actions.c:578
+#: app/actions/view-actions.c:582
 msgctxt "view-padding-color"
 msgid "As in _Preferences"
 msgstr "按首选项设定(_P)"
 
-#: app/actions/view-actions.c:580
+#: app/actions/view-actions.c:584
 msgctxt "view-padding-color"
 msgid "Reset padding color to what's configured in preferences"
 msgstr "将填充颜色重置为在首选项中的配置"
 
-#: app/actions/view-actions.c:588
+#: app/actions/view-actions.c:592
 msgctxt "view-padding-color"
 msgid "Keep Padding in \"Show _All\" Mode"
 msgstr "在“显示全部”模式保持衬垫(_A)"
 
-#: app/actions/view-actions.c:590
+#: app/actions/view-actions.c:594
 msgctxt "view-padding-color"
 msgid "Keep canvas padding when \"View -> Show All\" is enabled"
 msgstr "“视图->显示全部”启用时保持画布衬垫"
 
-#: app/actions/view-actions.c:599
+#: app/actions/view-actions.c:603
 msgctxt "view-action"
 msgid "Set horizontal scroll offset"
 msgstr "设置水平滚动偏移"
 
-#: app/actions/view-actions.c:604
+#: app/actions/view-actions.c:608
 msgctxt "view-action"
 msgid "Scroll to left border"
 msgstr "滚动到左边界"
 
-#: app/actions/view-actions.c:609
+#: app/actions/view-actions.c:613
 msgctxt "view-action"
 msgid "Scroll to right border"
 msgstr "滚动到右边界"
 
-#: app/actions/view-actions.c:614
+#: app/actions/view-actions.c:618
 msgctxt "view-action"
 msgid "Scroll left"
 msgstr "左滚"
 
-#: app/actions/view-actions.c:619
+#: app/actions/view-actions.c:623
 msgctxt "view-action"
 msgid "Scroll right"
 msgstr "右滚"
 
-#: app/actions/view-actions.c:624
+#: app/actions/view-actions.c:628
 msgctxt "view-action"
 msgid "Scroll page left"
 msgstr "页面向左滚动"
 
-#: app/actions/view-actions.c:629
+#: app/actions/view-actions.c:633
 msgctxt "view-action"
 msgid "Scroll page right"
 msgstr "页面向右滚动"
 
-#: app/actions/view-actions.c:637
+#: app/actions/view-actions.c:641
 msgctxt "view-action"
 msgid "Set vertical scroll offset"
 msgstr "设置竖直滚动偏移"
 
-#: app/actions/view-actions.c:642
+#: app/actions/view-actions.c:646
 msgctxt "view-action"
 msgid "Scroll to top border"
 msgstr "滚动到上边界"
 
-#: app/actions/view-actions.c:647
+#: app/actions/view-actions.c:651
 msgctxt "view-action"
 msgid "Scroll to bottom border"
 msgstr "滚动到下边界"
 
-#: app/actions/view-actions.c:652
+#: app/actions/view-actions.c:656
 msgctxt "view-action"
 msgid "Scroll up"
 msgstr "上滚"
 
-#: app/actions/view-actions.c:657
+#: app/actions/view-actions.c:661
 msgctxt "view-action"
 msgid "Scroll down"
 msgstr "下滚"
 
-#: app/actions/view-actions.c:662
+#: app/actions/view-actions.c:666
 msgctxt "view-action"
 msgid "Scroll page up"
 msgstr "页面向上滚动"
 
-#: app/actions/view-actions.c:667
+#: app/actions/view-actions.c:671
 msgctxt "view-action"
 msgid "Scroll page down"
 msgstr "页面向下滚动"
 
-#: app/actions/view-actions.c:853
+#: app/actions/view-actions.c:857
 #, c-format
 msgid "Re_vert Zoom (%d%%)"
 msgstr "恢复缩放 (%d%%)(_V)"
 
-#: app/actions/view-actions.c:861
+#: app/actions/view-actions.c:865
 msgid "Re_vert Zoom"
 msgstr "恢复缩放(_V)"
 
-#: app/actions/view-actions.c:1010
+#: app/actions/view-actions.c:1014
 #, c-format
 msgid "_Zoom (%.0f%%)"
 msgstr "缩放 (%.0f%%)(_Z)"
 
-#: app/actions/view-actions.c:1012
+#: app/actions/view-actions.c:1016
 #, c-format
 msgid "_Zoom (%.2f%%)"
 msgstr "缩放 (%.2f%%)(_Z)"
 
 #. please preserve the trailing space
 #. H: Horizontal, V: Vertical
-#: app/actions/view-actions.c:1031
+#: app/actions/view-actions.c:1035
 msgid "(H+V) "
 msgstr "(H+V) "
 
 #. please preserve the trailing space
 #. H: Horizontal
-#: app/actions/view-actions.c:1037
+#: app/actions/view-actions.c:1041
 msgid "(H) "
 msgstr "(H+V) "
 
 #. please preserve the trailing space
 #. V: Vertical
-#: app/actions/view-actions.c:1043
+#: app/actions/view-actions.c:1047
 msgid "(V) "
 msgstr "(V) "
 
-#: app/actions/view-actions.c:1052
+#: app/actions/view-actions.c:1056
 #, c-format
 msgid "_Flip %s& Rotate (%d°)"
 msgstr "翻转%s和旋转(%d°)(_F)"
@@ -10102,7 +10102,7 @@ msgstr "打开显示器"
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
 #: app/widgets/gimpfiledialog.c:181 app/widgets/gimpmodifierseditor.c:689
-#: app/widgets/gimppdbdialog.c:146
+#: app/widgets/gimppdbdialog.c:148
 msgid "_OK"
 msgstr "确定(_O)"
 
@@ -10492,7 +10492,7 @@ msgid ""
 "backup of your configuration has been created at '%s'."
 msgstr "解析您的“%s”文件时出错。默认值将被使用。您的配置文件已被备份在“%s”。"
 
-#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1978
+#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1980
 msgid "Pattern syntax for searching and selecting items:"
 msgstr "用于搜索和选择项目的模式语法："
 
@@ -10738,7 +10738,7 @@ msgstr "默认导出图像的特性文件。"
 msgid "Export the image's comment by default."
 msgstr "默认导出图像的注释。"
 
-#: app/config/gimprc-blurbs.h:246 app/dialogs/preferences-dialog.c:1629
+#: app/config/gimprc-blurbs.h:246 app/dialogs/preferences-dialog.c:1631
 msgid "Export the image's thumbnail by default"
 msgstr "默认导出图像的缩略图"
 
@@ -12620,7 +12620,7 @@ msgstr "内嵌信息"
 
 #. initialize the module list
 #. Modules
-#: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3671
+#: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3673
 #: app/menus/menus.c:686
 msgid "Modules"
 msgstr "模块"
@@ -12671,7 +12671,7 @@ msgstr "删除“%s”失败：%s"
 
 #. initialize the list of gimp dynamics
 #: app/core/gimp-data-factories.c:403 app/core/gimpcontext.c:706
-#: app/dialogs/preferences-dialog.c:3617 app/tools/gimppaintoptions-gui.c:329
+#: app/dialogs/preferences-dialog.c:3619 app/tools/gimppaintoptions-gui.c:329
 msgid "Dynamics"
 msgstr "动态"
 
@@ -12902,27 +12902,27 @@ msgstr "正在创建文件夹“%s”…"
 msgid "Cannot create folder '%s': %s"
 msgstr "无法创建“%s”文件夹：%s"
 
-#: app/core/gimp-utils.c:593 app/core/gimpfilloptions.c:450
+#: app/core/gimp-utils.c:651 app/core/gimpfilloptions.c:450
 msgid "No patterns available for this operation."
 msgstr "没有可供此操作使用的图案。"
 
-#: app/core/gimp-utils.c:1136
+#: app/core/gimp-utils.c:1194
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
 msgstr "Photoshop 资源文件中出现致命解析错误：RLE 压缩数据损坏。"
 
-#: app/core/gimp-utils.c:1788
+#: app/core/gimp-utils.c:1846
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr "该解析器不支持瓦状层叠式列表。"
 
-#: app/core/gimp-utils.c:1811
+#: app/core/gimp-utils.c:1869
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> 必须内置 <ol> 或 <ul> 标签。"
 
-#: app/core/gimp-utils.c:1816
+#: app/core/gimp-utils.c:1874
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "未知标签 <%s>。"
@@ -13512,7 +13512,7 @@ msgstr "重新排列滤镜"
 msgid "Rasterize filters"
 msgstr "栅格化滤镜"
 
-#: app/core/gimpdrawable-filters.c:357
+#: app/core/gimpdrawable-filters.c:376
 msgid "Merge filter"
 msgstr "合并滤镜"
 
@@ -13617,7 +13617,7 @@ msgstr "启用填充边缘羽化"
 #: app/core/gimpfilloptions.c:145 app/paint/gimpmybrushoptions.c:107
 #: app/tools/gimpbucketfilloptions.c:200 app/tools/gimpcoloroptions.c:86
 #: app/tools/gimprectangleselectoptions.c:101
-#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:160
+#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:172
 msgid "Radius"
 msgstr "半径"
 
@@ -13799,196 +13799,196 @@ msgstr "变换图层组"
 msgid "Symmetry"
 msgstr "对称"
 
-#: app/core/gimpimage.c:2114 app/pdb/drawable-filter-cmds.c:661
+#: app/core/gimpimage.c:2113 app/pdb/drawable-filter-cmds.c:661
 #: app/widgets/gimpdrawabletreeview-filters.c:796
 msgid "Remove filter"
 msgstr "移除滤镜"
 
-#: app/core/gimpimage.c:2724
+#: app/core/gimpimage.c:2723
 msgid " (exported)"
 msgstr "（已导出）"
 
-#: app/core/gimpimage.c:2728
+#: app/core/gimpimage.c:2727
 msgid " (overwritten)"
 msgstr "（已覆盖）"
 
-#: app/core/gimpimage.c:2737
+#: app/core/gimpimage.c:2736
 msgid " (imported)"
 msgstr "（已导入）"
 
-#: app/core/gimpimage.c:2911 app/core/gimpimage.c:2925
-#: app/core/gimpimage.c:2968
+#: app/core/gimpimage.c:2910 app/core/gimpimage.c:2924
+#: app/core/gimpimage.c:2967
 #, c-format
 msgid "Layer mode '%s' was added in %s"
 msgstr "图层模式“%s”已添加到 %s"
 
-#: app/core/gimpimage.c:2993 app/core/gimpimage.c:3107
+#: app/core/gimpimage.c:2992 app/core/gimpimage.c:3106
 #, c-format
 msgid "Channel effects were saved in %s"
 msgstr "通道特效已保存到 %s"
 
-#: app/core/gimpimage.c:3002
+#: app/core/gimpimage.c:3001
 #, c-format
 msgid "Layer groups were added in %s"
 msgstr "图层组已添加到 %s"
 
-#: app/core/gimpimage.c:3009
+#: app/core/gimpimage.c:3008
 #, c-format
 msgid "Masks on layer groups were added in %s"
 msgstr "图层组蒙板已添加到 %s"
 
-#: app/core/gimpimage.c:3016
+#: app/core/gimpimage.c:3015
 #, c-format
 msgid "Position locks on layer groups were added in %s"
 msgstr "图层组位置锁定已添加到 %s"
 
-#: app/core/gimpimage.c:3023
+#: app/core/gimpimage.c:3022
 #, c-format
 msgid "Alpha channel locks on layer groups were added in %s"
 msgstr "图层组透明通道锁定已添加到 %s"
 
-#: app/core/gimpimage.c:3031 app/core/gimpimage.c:3099
+#: app/core/gimpimage.c:3030 app/core/gimpimage.c:3098
 #, c-format
 msgid "Visibility locks were added in %s"
 msgstr "可见性锁定已添加到 %s"
 
-#: app/core/gimpimage.c:3042
+#: app/core/gimpimage.c:3041
 #, c-format
 msgid "Format of font information in text layer was changed in %s"
 msgstr "文字图层中字体信息的格式已在 %s 中更改"
 
-#: app/core/gimpimage.c:3050
+#: app/core/gimpimage.c:3049
 #, c-format
 msgid "Layer effects were added in %s"
 msgstr "图层特效已添加到 %s"
 
-#: app/core/gimpimage.c:3062
+#: app/core/gimpimage.c:3061
 #, c-format
 msgid "A new perceptual blending space was added in %s"
 msgstr "在 %s 中添加了新的感知混合空间"
 
-#: app/core/gimpimage.c:3076
+#: app/core/gimpimage.c:3075
 #, c-format
 msgid "Vector layers were added in %s"
 msgstr "矢量图层已添加到 %s"
 
-#: app/core/gimpimage.c:3084
+#: app/core/gimpimage.c:3083
 #, c-format
 msgid "Link layers were added in %s"
 msgstr "链接图层已添加到 %s"
 
-#: app/core/gimpimage.c:3116
+#: app/core/gimpimage.c:3115
 #, c-format
 msgid "Multiple path selection was added in %s"
 msgstr "多个路径选区已添加到 %s"
 
-#: app/core/gimpimage.c:3128
+#: app/core/gimpimage.c:3127
 #, c-format
 msgid "Storing color tags in path was added in %s"
 msgstr "路径中存储的颜色标签已添加到 %s"
 
-#: app/core/gimpimage.c:3135
+#: app/core/gimpimage.c:3134
 #, c-format
 msgid "Storing locks in path was added in %s"
 msgstr "路径中存储的锁定已添加到 %s"
 
-#: app/core/gimpimage.c:3149
+#: app/core/gimpimage.c:3148
 #, c-format
 msgid "High bit-depth images were added in %s"
 msgstr "高位深图像已添加到 %s"
 
-#: app/core/gimpimage.c:3157
+#: app/core/gimpimage.c:3156
 #, c-format
 msgid "Encoding of high bit-depth images was fixed in %s"
 msgstr "高位深图像编码已固定到 %s"
 
-#: app/core/gimpimage.c:3165
+#: app/core/gimpimage.c:3164
 #, c-format
 msgid "Internal zlib compression was added in %s"
 msgstr "内置 zlib 压缩已添加到 %s"
 
-#: app/core/gimpimage.c:3182
+#: app/core/gimpimage.c:3181
 #, c-format
 msgid "Support for image files larger than 4GB was added in %s"
 msgstr "对大于 4GB 图像文件的支持已添加到 %s"
 
-#: app/core/gimpimage.c:3189
+#: app/core/gimpimage.c:3188
 #, c-format
 msgid "Multiple layer selection was added in %s"
 msgstr "多个图层选区被添加进 %s"
 
-#: app/core/gimpimage.c:3206
+#: app/core/gimpimage.c:3205
 #, c-format
 msgid "Off-canvas guides added in %s"
 msgstr "画布外参考线添加至 %s"
 
-#: app/core/gimpimage.c:3217
+#: app/core/gimpimage.c:3216
 #, c-format
 msgid "Item set and pattern search in item's name were added in %s"
 msgstr "项目设置和项目名称中的模式搜索已添加进 %s"
 
-#: app/core/gimpimage.c:3223
+#: app/core/gimpimage.c:3222
 #, c-format
 msgid "Multiple channel selection was added in %s"
 msgstr "多个通道选择已添加进 %s"
 
-#: app/core/gimpimage.c:3354
+#: app/core/gimpimage.c:3353
 msgctxt "undo-type"
 msgid "Change Image Resolution"
 msgstr "改变图像分辨率"
 
-#: app/core/gimpimage.c:3406
+#: app/core/gimpimage.c:3405
 msgctxt "undo-type"
 msgid "Change Image Unit"
 msgstr "改变图像单位"
 
-#: app/core/gimpimage.c:4439
+#: app/core/gimpimage.c:4438
 #, c-format
 msgid ""
 "'gimp-comment' parasite validation failed: comment contains invalid UTF-8"
 msgstr "“GIMP 注释”内嵌信息校验失败：注释包含无效的 UTF-8"
 
-#: app/core/gimpimage.c:4501
+#: app/core/gimpimage.c:4500
 msgctxt "undo-type"
 msgid "Attach Parasite to Image"
 msgstr "添加内嵌信息到图像"
 
-#: app/core/gimpimage.c:4546
+#: app/core/gimpimage.c:4545
 msgctxt "undo-type"
 msgid "Remove Parasite from Image"
 msgstr "从图像删除内嵌信息"
 
-#: app/core/gimpimage.c:5519
+#: app/core/gimpimage.c:5518
 msgctxt "undo-type"
 msgid "Add Layer"
 msgstr "添加图层"
 
-#: app/core/gimpimage.c:5579 app/core/gimpimage.c:5610
+#: app/core/gimpimage.c:5578 app/core/gimpimage.c:5609
 msgctxt "undo-type"
 msgid "Remove Layer"
 msgstr "删除图层"
 
-#: app/core/gimpimage.c:5604
+#: app/core/gimpimage.c:5603
 msgctxt "undo-type"
 msgid "Remove Floating Selection"
 msgstr "删除浮动选区"
 
-#: app/core/gimpimage.c:5760
+#: app/core/gimpimage.c:5759
 msgctxt "undo-type"
 msgid "Add Channel"
 msgstr "添加通道"
 
-#: app/core/gimpimage.c:5790 app/core/gimpimage.c:5815
+#: app/core/gimpimage.c:5789 app/core/gimpimage.c:5814
 msgctxt "undo-type"
 msgid "Remove Channel"
 msgstr "删除通道"
 
-#: app/core/gimpimage.c:5875
+#: app/core/gimpimage.c:5874
 msgctxt "undo-type"
 msgid "Add Path"
 msgstr "添加路径"
 
-#: app/core/gimpimage.c:5910 app/core/gimpimage.c:5918
+#: app/core/gimpimage.c:5909 app/core/gimpimage.c:5917
 msgctxt "undo-type"
 msgid "Remove Path"
 msgstr "删除路径"
@@ -14331,7 +14331,7 @@ msgid "Could not open thumbnail '%s': %s"
 msgstr "无法打开缩略图“%s”：%s"
 
 #: app/core/gimpitem.c:1861 app/core/gimpitem.c:1928
-#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
+#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:731
 #: app/widgets/gimpdrawabletreeview-filters.c:637
 msgid "A selected layer's pixels are locked."
 msgstr "一个选中图层的像素已被锁定。"
@@ -14592,39 +14592,39 @@ msgstr "该文件已被删除"
 msgid "No file was set"
 msgstr "未设定文件"
 
-#: app/core/gimplinklayer.c:198
+#: app/core/gimplinklayer.c:204
 msgid "Link Layer"
 msgstr "链接图层"
 
-#: app/core/gimplinklayer.c:207
+#: app/core/gimplinklayer.c:214
 msgid "Rename Link Layer"
 msgstr "重命名链接图层"
 
-#: app/core/gimplinklayer.c:208
+#: app/core/gimplinklayer.c:215
 msgid "Move Link Layer"
 msgstr "移动链接图层"
 
-#: app/core/gimplinklayer.c:209
+#: app/core/gimplinklayer.c:216
 msgid "Scale Link Layer"
 msgstr "缩放链接图层"
 
-#: app/core/gimplinklayer.c:210
+#: app/core/gimplinklayer.c:217
 msgid "Resize Link Layer"
 msgstr "改变链接图层大小"
 
-#: app/core/gimplinklayer.c:211
+#: app/core/gimplinklayer.c:218
 msgid "Flip Link Layer"
 msgstr "翻转链接图层"
 
-#: app/core/gimplinklayer.c:212
+#: app/core/gimplinklayer.c:219
 msgid "Rotate Link Layer"
 msgstr "旋转链接图层"
 
-#: app/core/gimplinklayer.c:213 app/core/gimplinklayer.c:566
+#: app/core/gimplinklayer.c:220 app/core/gimplinklayer.c:596
 msgid "Transform Link Layer"
 msgstr "变换链接图层"
 
-#: app/core/gimplinklayer.c:812
+#: app/core/gimplinklayer.c:842
 msgid "Set layer link"
 msgstr "设置图层链接"
 
@@ -15050,7 +15050,7 @@ msgstr "模拟动态笔刷"
 
 #. no undo (or redo) steps available
 #: app/core/gimpsymmetry.c:137 app/display/gimpstatusbar.c:509
-#: app/display/gimpstatusbar.c:2162 app/widgets/gimpimagepropview.c:407
+#: app/display/gimpstatusbar.c:2159 app/widgets/gimpimagepropview.c:407
 #: app/widgets/gimpsymmetryeditor.c:167 app/widgets/gimpsymmetryeditor.c:177
 msgid "None"
 msgstr "无"
@@ -15308,22 +15308,22 @@ msgstr "工具预设文件已损坏。"
 #. * installer/package revision.
 #. * For instance: "2.10.18 (revision 2)"
 #.
-#: app/dialogs/about-dialog.c:250
+#: app/dialogs/about-dialog.c:264
 #, c-format
 msgid "%s (revision %d)"
 msgstr "%s（修订版本 %d）"
 
-#: app/dialogs/about-dialog.c:263
+#: app/dialogs/about-dialog.c:277
 msgid "About GIMP"
 msgstr "关于 GIMP"
 
-#: app/dialogs/about-dialog.c:272
+#: app/dialogs/about-dialog.c:286
 msgid "Visit the GIMP website"
 msgstr "访问 GIMP 网站"
 
 #. Translators: insert your names here,
 #. separated by newline
-#: app/dialogs/about-dialog.c:278
+#: app/dialogs/about-dialog.c:292
 msgid "translator-credits"
 msgstr ""
 "Yuheng Xie <elephant@linux.net.cn>, 2001-2004.\n"
@@ -15341,33 +15341,33 @@ msgstr ""
 "lumingzh <lumingzh@qq.com>, 2016-2026.\n"
 "驿窗 <classenu@163.com>, 2024."
 
-#: app/dialogs/about-dialog.c:348 app/widgets/gimpfiledialog.c:361
+#: app/dialogs/about-dialog.c:363 app/widgets/gimpfiledialog.c:361
 msgid "_Help"
 msgstr "帮助(_H)"
 
-#: app/dialogs/about-dialog.c:549
+#: app/dialogs/about-dialog.c:555
 msgid "Update available!"
 msgstr "有更新可用！"
 
 #. This is actually a new revision of current version.
-#: app/dialogs/about-dialog.c:579
+#: app/dialogs/about-dialog.c:585
 #, c-format
 msgid "Download GIMP %s revision %d (released on %s)\n"
 msgstr "下载 GIMP %s 修订版本 %d（发布于 %s）\n"
 
 #. Translators: <> tags are Pango markup. Please keep these
 #. * markups in your translation.
-#: app/dialogs/about-dialog.c:589
+#: app/dialogs/about-dialog.c:595
 #, c-format
 msgid "<u>Release comment</u>: <i>%s</i>"
 msgstr "<u>发布注释</u>: <i>%s</i>"
 
-#: app/dialogs/about-dialog.c:594
+#: app/dialogs/about-dialog.c:600
 #, c-format
 msgid "Download GIMP %s (released on %s)\n"
 msgstr "下载 GIMP %s（发布于 %s）\n"
 
-#: app/dialogs/about-dialog.c:619 app/dialogs/about-dialog.c:642
+#: app/dialogs/about-dialog.c:625 app/dialogs/about-dialog.c:648
 msgid "Check for updates"
 msgstr "检查更新"
 
@@ -15375,7 +15375,7 @@ msgstr "检查更新"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:663
+#: app/dialogs/about-dialog.c:669
 #, c-format
 msgid "Last checked on %s at %s"
 msgstr "上次检查于 %s 的 %s"
@@ -15384,29 +15384,29 @@ msgstr "上次检查于 %s 的 %s"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:669
+#: app/dialogs/about-dialog.c:675
 #, c-format
 msgid "Up to date as of %s at %s"
 msgstr "已是最新 %s %s"
 
-#: app/dialogs/about-dialog.c:897
+#: app/dialogs/about-dialog.c:903
 msgid "GIMP is brought to you by"
 msgstr "GIMP 的提供者为"
 
-#: app/dialogs/about-dialog.c:970
+#: app/dialogs/about-dialog.c:976
 msgid "This is a test release build"
 msgstr "这是一个测试发布构建"
 
-#: app/dialogs/about-dialog.c:972
+#: app/dialogs/about-dialog.c:978
 msgid "This is a development build"
 msgstr "这是一个开发版本构建"
 
-#: app/dialogs/about-dialog.c:978 app/display/gimpdisplayshell-callbacks.c:667
+#: app/dialogs/about-dialog.c:984 app/display/gimpdisplayshell-callbacks.c:688
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "合并请求 !%d - 提交 %s"
 
-#: app/dialogs/about-dialog.c:980
+#: app/dialogs/about-dialog.c:986
 #, c-format
 msgid ""
 "%s\n"
@@ -15415,12 +15415,12 @@ msgstr ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: app/dialogs/about-dialog.c:983 app/display/gimpdisplayshell-callbacks.c:670
+#: app/dialogs/about-dialog.c:989 app/display/gimpdisplayshell-callbacks.c:691
 #, c-format
 msgid "Commit %s"
 msgstr "提交 %s"
 
-#: app/dialogs/about-dialog.c:984
+#: app/dialogs/about-dialog.c:990
 #, c-format
 msgid ""
 "%s\n"
@@ -15428,6 +15428,68 @@ msgid ""
 msgstr ""
 "%s\n"
 "%s"
+
+#: app/dialogs/about-dialog.c:1129
+msgid "built from source"
+msgstr "从源代码构建"
+
+#. Translators: build id, revision number
+#: app/dialogs/about-dialog.c:1132
+#, c-format
+msgid "%s revision %d"
+msgstr "%s 修订版本 %d"
+
+#: app/dialogs/about-dialog.c:1139 app/dialogs/module-dialog.c:364
+msgid "Version:"
+msgstr "版本："
+
+#: app/dialogs/about-dialog.c:1148
+msgid "OS:"
+msgstr "OS："
+
+#: app/dialogs/about-dialog.c:1150 app/dialogs/about-dialog.c:1183
+msgid "unknown"
+msgstr "未知"
+
+#. Translators: total RAM, then how much of it is free
+#: app/dialogs/about-dialog.c:1167 app/dialogs/about-dialog.c:1174
+#: app/dialogs/about-dialog.c:1182
+msgid "Memory:"
+msgstr "内存："
+
+#: app/dialogs/about-dialog.c:1168
+#, c-format
+msgid "%s (%s free)"
+msgstr "%s（%s 空闲）"
+
+#: app/dialogs/about-dialog.c:1205
+msgid "Swap:"
+msgstr "交换空间："
+
+#: app/dialogs/about-dialog.c:1206
+#, c-format
+msgid "%s free on partition"
+msgstr "分区上 %s 空闲"
+
+#: app/dialogs/about-dialog.c:1216
+msgid "Library Versions:"
+msgstr "共享库版本："
+
+#: app/dialogs/about-dialog.c:1294 app/dialogs/about-dialog.c:1356
+msgid "Copy Version Information"
+msgstr "复制版本信息"
+
+#: app/dialogs/about-dialog.c:1353
+msgid "Version Information"
+msgstr "版本信息"
+
+#: app/dialogs/about-dialog.c:1355
+msgid "_Copy"
+msgstr "复制(_C)"
+
+#: app/dialogs/about-dialog.c:1411
+msgid "Copied Version Information"
+msgstr "已复制版本信息"
 
 #: app/dialogs/action-search-dialog.c:68
 msgid "Search Actions"
@@ -15704,7 +15766,7 @@ msgid ""
 msgstr "您确定要从列表删除“%s”并在硬盘上删除它吗？"
 
 #: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
-#: app/gui/gui-message.c:275
+#: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "GIMP 消息"
 
@@ -15965,7 +16027,7 @@ msgstr "丢弃不可见图层(_D)"
 msgid "Create a New Image"
 msgstr "新建图像"
 
-#: app/dialogs/image-new-dialog.c:139 app/dialogs/preferences-dialog.c:1878
+#: app/dialogs/image-new-dialog.c:139 app/dialogs/preferences-dialog.c:1880
 #: app/dialogs/resize-dialog.c:259
 msgid "_Template:"
 msgstr "模板(_T)："
@@ -16305,10 +16367,6 @@ msgstr "不再可用"
 msgid "Author:"
 msgstr "作者："
 
-#: app/dialogs/module-dialog.c:364
-msgid "Version:"
-msgstr "版本："
-
 #: app/dialogs/module-dialog.c:365
 msgid "Date:"
 msgstr "日期："
@@ -16335,7 +16393,7 @@ msgid "Select Source"
 msgstr "选择来源"
 
 #: app/dialogs/palette-import-dialog.c:211
-#: app/dialogs/preferences-dialog.c:1838
+#: app/dialogs/preferences-dialog.c:1840
 msgid "_Gradient"
 msgstr "渐变(_G)"
 
@@ -16487,11 +16545,11 @@ msgid ""
 "GIMP."
 msgstr "您的工具选项将在您下次启动 GIMP 时重置到默认值。"
 
-#: app/dialogs/preferences-dialog.c:839 app/dialogs/preferences-dialog.c:2795
+#: app/dialogs/preferences-dialog.c:839 app/dialogs/preferences-dialog.c:2797
 msgid "There's a local installation of the user manual."
 msgstr "已安装用户指南的本地版本。"
 
-#: app/dialogs/preferences-dialog.c:844 app/dialogs/preferences-dialog.c:2801
+#: app/dialogs/preferences-dialog.c:844 app/dialogs/preferences-dialog.c:2803
 msgid "The user manual is not installed locally."
 msgstr "用户指南未在本地安装。"
 
@@ -16579,69 +16637,69 @@ msgstr "吸附到等距点(_E)"
 msgid "Preferences"
 msgstr "首选项"
 
-#: app/dialogs/preferences-dialog.c:1233 app/dialogs/preferences-dialog.c:1234
+#: app/dialogs/preferences-dialog.c:1235 app/dialogs/preferences-dialog.c:1236
 msgid "System Resources"
 msgstr "系统资源"
 
-#: app/dialogs/preferences-dialog.c:1242
+#: app/dialogs/preferences-dialog.c:1244
 msgid "Resource Consumption"
 msgstr "资源消耗"
 
-#: app/dialogs/preferences-dialog.c:1248
+#: app/dialogs/preferences-dialog.c:1250
 msgid "Minimal number of _undo levels:"
 msgstr "最小撤消级别(_U)："
 
-#: app/dialogs/preferences-dialog.c:1251
+#: app/dialogs/preferences-dialog.c:1253
 msgid "Maximum undo _memory:"
 msgstr "最大撤消内存(_M)："
 
-#: app/dialogs/preferences-dialog.c:1254
+#: app/dialogs/preferences-dialog.c:1256
 msgid "Tile cache _size:"
 msgstr "平铺缓存大小(_S)："
 
-#: app/dialogs/preferences-dialog.c:1257
+#: app/dialogs/preferences-dialog.c:1259
 msgid "Maximum _new image size:"
 msgstr "最大新建图像大小(_N)："
 
-#: app/dialogs/preferences-dialog.c:1261
+#: app/dialogs/preferences-dialog.c:1263
 msgid "S_wap compression:"
 msgstr "交换区压缩(_W)："
 
-#: app/dialogs/preferences-dialog.c:1266
+#: app/dialogs/preferences-dialog.c:1268
 msgid "Number of _threads to use:"
 msgstr "线程使用数量(_T)："
 
-#: app/dialogs/preferences-dialog.c:1274
+#: app/dialogs/preferences-dialog.c:1276
 msgid "Network access"
 msgstr "网络访问"
 
-#: app/dialogs/preferences-dialog.c:1278
+#: app/dialogs/preferences-dialog.c:1280
 msgid "Check for updates (requires internet)"
 msgstr "检查更新（需要网络）"
 
 #. Image Thumbnails
-#: app/dialogs/preferences-dialog.c:1285
+#: app/dialogs/preferences-dialog.c:1287
 msgid "Image Thumbnails"
 msgstr "图像缩略图"
 
-#: app/dialogs/preferences-dialog.c:1290
+#: app/dialogs/preferences-dialog.c:1292
 msgid "Size of _thumbnails:"
 msgstr "缩略图大小(_T)："
 
-#: app/dialogs/preferences-dialog.c:1294
+#: app/dialogs/preferences-dialog.c:1296
 msgid "Maximum _filesize for thumbnailing:"
 msgstr "缩略图最大文件大小(_F)："
 
-#: app/dialogs/preferences-dialog.c:1301
+#: app/dialogs/preferences-dialog.c:1303
 msgid "_Keep record of used files in the Recent Documents list"
 msgstr "保持最近文档列表中使用过文件的记录(_K)"
 
 #. TODO: icon needed.
-#: app/dialogs/preferences-dialog.c:1319 app/dialogs/preferences-dialog.c:1320
+#: app/dialogs/preferences-dialog.c:1321 app/dialogs/preferences-dialog.c:1322
 msgid "Debugging"
 msgstr "调试"
 
-#: app/dialogs/preferences-dialog.c:1327
+#: app/dialogs/preferences-dialog.c:1329
 msgid ""
 "We hope you will never need these settings, but as all software, GIMP has "
 "bugs, and crashes can occur. If it happens, you can help us by reporting "
@@ -16650,169 +16708,169 @@ msgstr ""
 "我们希望您永远不需要这些设置，但和所有软件一样，GIMP 有缺陷，且可能发生崩溃。"
 "如果发生了，您可以通过报告缺陷帮助我们。"
 
-#: app/dialogs/preferences-dialog.c:1336
+#: app/dialogs/preferences-dialog.c:1338
 msgid "Bug Reporting"
 msgstr "缺陷报告"
 
-#: app/dialogs/preferences-dialog.c:1342
+#: app/dialogs/preferences-dialog.c:1344
 msgid "Debug _policy:"
 msgstr "调试策略(_P)："
 
-#: app/dialogs/preferences-dialog.c:1354
+#: app/dialogs/preferences-dialog.c:1356
 msgid "This feature requires \"gdb\" or \"lldb\" installed on your system."
 msgstr "该特性需要您的系统上安装有“gdb”或“lldb”。"
 
-#: app/dialogs/preferences-dialog.c:1358
+#: app/dialogs/preferences-dialog.c:1360
 msgid ""
 "This feature is more efficient with \"gdb\" or \"lldb\" installed on your "
 "system."
 msgstr "您的系统上安装有“gdb”或“lldb”时该特性更有效率。"
 
-#: app/dialogs/preferences-dialog.c:1371 app/dialogs/preferences-dialog.c:1372
+#: app/dialogs/preferences-dialog.c:1373 app/dialogs/preferences-dialog.c:1374
 msgid "Color Management"
 msgstr "色彩管理"
 
-#: app/dialogs/preferences-dialog.c:1381
+#: app/dialogs/preferences-dialog.c:1383
 msgid "R_eset Color Management"
 msgstr "重置色彩管理(_E)"
 
-#: app/dialogs/preferences-dialog.c:1404
+#: app/dialogs/preferences-dialog.c:1406
 msgid "Image display _mode:"
 msgstr "图像显示模式(_M)："
 
 #. Color Managed Display
-#: app/dialogs/preferences-dialog.c:1408
+#: app/dialogs/preferences-dialog.c:1410
 msgid "Color Managed Display"
 msgstr "启用色彩管理"
 
-#: app/dialogs/preferences-dialog.c:1417
+#: app/dialogs/preferences-dialog.c:1419
 msgid "Select Monitor Color Profile"
 msgstr "选择显示器特性文件"
 
-#: app/dialogs/preferences-dialog.c:1418
+#: app/dialogs/preferences-dialog.c:1420
 msgid "_Monitor profile:"
 msgstr "显示器特性文件(_M)："
 
-#: app/dialogs/preferences-dialog.c:1459 app/dialogs/preferences-dialog.c:1463
+#: app/dialogs/preferences-dialog.c:1461 app/dialogs/preferences-dialog.c:1465
 msgid "_Try to use the system monitor profile"
 msgstr "尝试使用系统显示器特性文件(_T)"
 
-#: app/dialogs/preferences-dialog.c:1477
+#: app/dialogs/preferences-dialog.c:1479
 msgid "_Rendering intent:"
 msgstr "再现意图(_R)："
 
-#: app/dialogs/preferences-dialog.c:1482
+#: app/dialogs/preferences-dialog.c:1484
 msgid "Use _black point compensation"
 msgstr "使用黑点补偿(_B)"
 
-#: app/dialogs/preferences-dialog.c:1488 app/dialogs/preferences-dialog.c:1503
+#: app/dialogs/preferences-dialog.c:1490 app/dialogs/preferences-dialog.c:1505
 #: app/display/gimpstatusbar.c:574 app/paint/gimpinkoptions.c:94
 msgid "Speed"
 msgstr "速度"
 
-#: app/dialogs/preferences-dialog.c:1489 app/dialogs/preferences-dialog.c:1504
+#: app/dialogs/preferences-dialog.c:1491 app/dialogs/preferences-dialog.c:1506
 #: app/display/gimpstatusbar.c:575
 msgid "Precision / Color Fidelity"
 msgstr "精度/颜色保真度"
 
-#: app/dialogs/preferences-dialog.c:1490
+#: app/dialogs/preferences-dialog.c:1492
 msgid "_Optimize image display for:"
 msgstr "优化图像显示(_O)："
 
 #. Print Simulation (Soft-proofing)
-#: app/dialogs/preferences-dialog.c:1494 app/display/gimpstatusbar.c:486
+#: app/dialogs/preferences-dialog.c:1496 app/display/gimpstatusbar.c:486
 msgid "Soft-Proofing"
 msgstr "启用软打样"
 
-#: app/dialogs/preferences-dialog.c:1505
+#: app/dialogs/preferences-dialog.c:1507
 msgid "O_ptimize soft-proofing for:"
 msgstr "优化软打样(_P)："
 
-#: app/dialogs/preferences-dialog.c:1514
+#: app/dialogs/preferences-dialog.c:1516
 msgid "Mar_k out of gamut colors"
 msgstr "显示超色域警告(_K)"
 
-#: app/dialogs/preferences-dialog.c:1518
+#: app/dialogs/preferences-dialog.c:1520
 msgid "Select Warning Color"
 msgstr "选择警告颜色"
 
 #. Preferred profiles
-#: app/dialogs/preferences-dialog.c:1528
+#: app/dialogs/preferences-dialog.c:1530
 msgid "Preferred Profiles"
 msgstr "首选特性文件"
 
-#: app/dialogs/preferences-dialog.c:1537
+#: app/dialogs/preferences-dialog.c:1539
 msgid "Select Preferred RGB Color Profile"
 msgstr "选择首选的 RGB 特性文件"
 
-#: app/dialogs/preferences-dialog.c:1538
+#: app/dialogs/preferences-dialog.c:1540
 msgid "_RGB profile:"
 msgstr "_RGB 特性文件："
 
-#: app/dialogs/preferences-dialog.c:1545
+#: app/dialogs/preferences-dialog.c:1547
 msgid "Select Preferred Grayscale Color Profile"
 msgstr "选择首选的灰度特性文件"
 
-#: app/dialogs/preferences-dialog.c:1546
+#: app/dialogs/preferences-dialog.c:1548
 msgid "_Grayscale profile:"
 msgstr "灰度特性文件(_G)："
 
-#: app/dialogs/preferences-dialog.c:1553
+#: app/dialogs/preferences-dialog.c:1555
 msgid "Select CMYK Color Profile"
 msgstr "选择 CMYK 特性文件"
 
-#: app/dialogs/preferences-dialog.c:1554
+#: app/dialogs/preferences-dialog.c:1556
 msgid "_CMYK profile:"
 msgstr "_CMYK 特性文件："
 
 #. Policies
-#: app/dialogs/preferences-dialog.c:1559
+#: app/dialogs/preferences-dialog.c:1561
 msgid "Policies"
 msgstr "方案"
 
-#: app/dialogs/preferences-dialog.c:1564
+#: app/dialogs/preferences-dialog.c:1566
 msgid "_File Open behavior:"
 msgstr "文件打开行为(_F)："
 
-#: app/dialogs/preferences-dialog.c:1578 app/dialogs/preferences-dialog.c:1579
+#: app/dialogs/preferences-dialog.c:1580 app/dialogs/preferences-dialog.c:1581
 msgid "Image Import & Export"
 msgstr "图像导入和导出"
 
 #. Import Policies
-#: app/dialogs/preferences-dialog.c:1589
+#: app/dialogs/preferences-dialog.c:1591
 msgid "Import Policies"
 msgstr "导入方案"
 
-#: app/dialogs/preferences-dialog.c:1593
+#: app/dialogs/preferences-dialog.c:1595
 msgid "Promote imported images to _floating point precision"
 msgstr "将导入的图像提升为浮点精度(_F)"
 
-#: app/dialogs/preferences-dialog.c:1602
+#: app/dialogs/preferences-dialog.c:1604
 msgid "_Dither images when promoting to floating point"
 msgstr "提升为浮点时对图像抖动(_D)"
 
-#: app/dialogs/preferences-dialog.c:1607
+#: app/dialogs/preferences-dialog.c:1609
 msgid "_Add an alpha channel to imported images"
 msgstr "为导入的图像添加一个透明通道(_A)"
 
-#: app/dialogs/preferences-dialog.c:1612
+#: app/dialogs/preferences-dialog.c:1614
 msgid "Color _profile policy:"
 msgstr "特性文件方案(_P)："
 
-#: app/dialogs/preferences-dialog.c:1615
+#: app/dialogs/preferences-dialog.c:1617
 msgid "Metadata _rotation policy:"
 msgstr "元数据旋转方案(_R)："
 
 #. Export Policies
-#: app/dialogs/preferences-dialog.c:1619
+#: app/dialogs/preferences-dialog.c:1621
 msgid "Export Policies"
 msgstr "导出方案"
 
-#: app/dialogs/preferences-dialog.c:1623
+#: app/dialogs/preferences-dialog.c:1625
 msgid "Export the i_mage's color profile by default"
 msgstr "默认导出图像的特性文件(_M)"
 
-#: app/dialogs/preferences-dialog.c:1626
+#: app/dialogs/preferences-dialog.c:1628
 msgid "Export the image's comment by default"
 msgstr "默认导出图像的注释"
 
@@ -16821,7 +16879,7 @@ msgstr "默认导出图像的注释"
 #. * It determines how file export
 #. * plug-ins handle Exif by default.
 #.
-#: app/dialogs/preferences-dialog.c:1637
+#: app/dialogs/preferences-dialog.c:1639
 msgid "Export _Exif metadata by default when available"
 msgstr "当可用时默认导出 Exif 元数据(_E)"
 
@@ -16830,7 +16888,7 @@ msgstr "当可用时默认导出 Exif 元数据(_E)"
 #. * It determines how file export
 #. * plug-ins handle XMP by default.
 #.
-#: app/dialogs/preferences-dialog.c:1645
+#: app/dialogs/preferences-dialog.c:1647
 msgid "Export _XMP metadata by default when available"
 msgstr "当可用时默认导出 XMP 元数据(_X)"
 
@@ -16839,41 +16897,41 @@ msgstr "当可用时默认导出 XMP 元数据(_X)"
 #. * It determines how file export
 #. * plug-ins handle IPTC by default.
 #.
-#: app/dialogs/preferences-dialog.c:1653
+#: app/dialogs/preferences-dialog.c:1655
 msgid "Export _IPTC metadata by default when available"
 msgstr "当可用时默认导出 IPTC 元数据(_I)"
 
-#: app/dialogs/preferences-dialog.c:1656
+#: app/dialogs/preferences-dialog.c:1658
 msgid "Update metadata automatically"
 msgstr "自动更新元数据"
 
-#: app/dialogs/preferences-dialog.c:1659
+#: app/dialogs/preferences-dialog.c:1661
 msgid "Metadata can contain sensitive information."
 msgstr "元数据可能包含敏感信息。"
 
 #. Export File Type
-#: app/dialogs/preferences-dialog.c:1663
+#: app/dialogs/preferences-dialog.c:1665
 msgid "Export File Type"
 msgstr "导出文件类型"
 
-#: app/dialogs/preferences-dialog.c:1667
+#: app/dialogs/preferences-dialog.c:1669
 msgid "Default export file t_ype:"
 msgstr "默认导出文件类型(_Y)："
 
 #. Raw Image Importer
-#: app/dialogs/preferences-dialog.c:1671
+#: app/dialogs/preferences-dialog.c:1673
 msgid "Raw Image Importer"
 msgstr "Raw 图像导入"
 
-#: app/dialogs/preferences-dialog.c:1707
+#: app/dialogs/preferences-dialog.c:1709
 msgid "Experimental Playground"
 msgstr "实验性特性试验场"
 
-#: app/dialogs/preferences-dialog.c:1708
+#: app/dialogs/preferences-dialog.c:1710
 msgid "Playground"
 msgstr "试验场"
 
-#: app/dialogs/preferences-dialog.c:1715
+#: app/dialogs/preferences-dialog.c:1717
 msgid ""
 "These features are unfinished, buggy and may crash GIMP. It is unadvised to "
 "use them unless you really know what you are doing or you intend to "
@@ -16883,42 +16941,42 @@ msgstr ""
 "否则不建议使用。"
 
 #. Hardware Acceleration
-#: app/dialogs/preferences-dialog.c:1725
+#: app/dialogs/preferences-dialog.c:1727
 msgid "Hardware Acceleration"
 msgstr "硬件加速"
 
-#: app/dialogs/preferences-dialog.c:1729
+#: app/dialogs/preferences-dialog.c:1731
 msgid ""
 "OpenCL drivers and support are experimental, expect slowdowns and possible "
 "crashes (please report)."
 msgstr "OpenCL 驱动和支持是体验性的，可能出现运行速度减慢和崩溃（请报告）。"
 
-#: app/dialogs/preferences-dialog.c:1735
+#: app/dialogs/preferences-dialog.c:1737
 msgid "Use O_penCL"
 msgstr "使用 OpenCL(_P)"
 
 #. Very unstable tools
-#: app/dialogs/preferences-dialog.c:1740
+#: app/dialogs/preferences-dialog.c:1742
 msgid "Experimental"
 msgstr "试验"
 
-#: app/dialogs/preferences-dialog.c:1744
+#: app/dialogs/preferences-dialog.c:1746
 msgid "_N-Point Deformation tool"
 msgstr "N 点变换工具(_N)"
 
-#: app/dialogs/preferences-dialog.c:1747
+#: app/dialogs/preferences-dialog.c:1749
 msgid "_Seamless Clone tool"
 msgstr "无缝克隆工具(_S)"
 
-#: app/dialogs/preferences-dialog.c:1750
+#: app/dialogs/preferences-dialog.c:1752
 msgid "_Paint Select tool"
 msgstr "绘制选择工具(_P)"
 
-#: app/dialogs/preferences-dialog.c:1765
+#: app/dialogs/preferences-dialog.c:1767
 msgid "Use GtkListBox in simple lists"
 msgstr "在简单列表中使用 GtkListBox"
 
-#: app/dialogs/preferences-dialog.c:1775 app/dialogs/preferences-dialog.c:1776
+#: app/dialogs/preferences-dialog.c:1777 app/dialogs/preferences-dialog.c:1778
 msgctxt "preferences"
 msgid "Tool Options"
 msgstr "工具选项"
@@ -16927,576 +16985,576 @@ msgstr "工具选项"
 #. Snapping Distance
 #. General
 #. general device information
-#: app/dialogs/preferences-dialog.c:1785 app/dialogs/preferences-dialog.c:2742
-#: app/dialogs/preferences-dialog.c:3180 app/dialogs/preferences-dialog.c:3204
+#: app/dialogs/preferences-dialog.c:1787 app/dialogs/preferences-dialog.c:2744
+#: app/dialogs/preferences-dialog.c:3182 app/dialogs/preferences-dialog.c:3206
 #: app/widgets/gimpcontrollereditor.c:190
 #: app/widgets/gimpdeviceinfoeditor.c:227
 msgid "General"
 msgstr "常规"
 
-#: app/dialogs/preferences-dialog.c:1788
+#: app/dialogs/preferences-dialog.c:1790
 msgid "Allow _editing on non-visible layers"
 msgstr "允许在不可见图层上编辑(_E)"
 
-#: app/dialogs/preferences-dialog.c:1792
+#: app/dialogs/preferences-dialog.c:1794
 msgid "_Save tool options on exit"
 msgstr "退出时保存工具选项(_S)"
 
-#: app/dialogs/preferences-dialog.c:1796
+#: app/dialogs/preferences-dialog.c:1798
 msgid "Save Tool Options _Now"
 msgstr "立即保存工具选项(_N)"
 
-#: app/dialogs/preferences-dialog.c:1803
+#: app/dialogs/preferences-dialog.c:1805
 msgid "_Reset Saved Tool Options to Default Values"
 msgstr "将工具选项重置为默认值(_R)"
 
-#: app/dialogs/preferences-dialog.c:1817
+#: app/dialogs/preferences-dialog.c:1819
 msgid "Default _interpolation:"
 msgstr "默认插值(_I)："
 
 #. Global Brush, Pattern, ...
-#: app/dialogs/preferences-dialog.c:1825
+#: app/dialogs/preferences-dialog.c:1827
 msgid "Paint Options Shared Between Tools"
 msgstr "工具之间共享的绘画选项"
 
-#: app/dialogs/preferences-dialog.c:1829
+#: app/dialogs/preferences-dialog.c:1831
 msgid "_Brush"
 msgstr "笔刷(_B)"
 
-#: app/dialogs/preferences-dialog.c:1832
+#: app/dialogs/preferences-dialog.c:1834
 msgid "_Dynamics"
 msgstr "动态(_D)"
 
-#: app/dialogs/preferences-dialog.c:1835
+#: app/dialogs/preferences-dialog.c:1837
 msgid "_Pattern"
 msgstr "图案(_P)"
 
-#: app/dialogs/preferences-dialog.c:1841
+#: app/dialogs/preferences-dialog.c:1843
 msgid "E_xpand Layers"
 msgstr "扩展图层(_X)"
 
 #. Move Tool
-#: app/dialogs/preferences-dialog.c:1845
+#: app/dialogs/preferences-dialog.c:1847
 msgid "Move Tool"
 msgstr "移动工具"
 
-#: app/dialogs/preferences-dialog.c:1849
+#: app/dialogs/preferences-dialog.c:1851
 msgid "Set _layer or path as active"
 msgstr "将图层或路径设为活动的(_L)"
 
-#: app/dialogs/preferences-dialog.c:1861
+#: app/dialogs/preferences-dialog.c:1863
 msgid "Default New Image"
 msgstr "默认新图像"
 
-#: app/dialogs/preferences-dialog.c:1862
+#: app/dialogs/preferences-dialog.c:1864
 msgid "Default Image"
 msgstr "默认图像"
 
-#: app/dialogs/preferences-dialog.c:1899
+#: app/dialogs/preferences-dialog.c:1901
 msgid "Quick Mask color:"
 msgstr "快速蒙板颜色："
 
-#: app/dialogs/preferences-dialog.c:1900
+#: app/dialogs/preferences-dialog.c:1902
 msgid "Set the default Quick Mask color"
 msgstr "设置默认的快速蒙板颜色"
 
-#: app/dialogs/preferences-dialog.c:1910
+#: app/dialogs/preferences-dialog.c:1912
 msgid "Default Image Grid"
 msgstr "默认图像网格"
 
-#: app/dialogs/preferences-dialog.c:1911
+#: app/dialogs/preferences-dialog.c:1913
 msgid "Default Grid"
 msgstr "默认网格"
 
-#: app/dialogs/preferences-dialog.c:1931
+#: app/dialogs/preferences-dialog.c:1933
 msgid "User Interface"
 msgstr "用户界面"
 
-#: app/dialogs/preferences-dialog.c:1932
+#: app/dialogs/preferences-dialog.c:1934
 msgid "Interface"
 msgstr "界面"
 
-#: app/dialogs/preferences-dialog.c:1942 app/tools/gimptextoptions.c:195
+#: app/dialogs/preferences-dialog.c:1944 app/tools/gimptextoptions.c:195
 msgid "Language"
 msgstr "语言"
 
 #. Previews
-#: app/dialogs/preferences-dialog.c:1948
+#: app/dialogs/preferences-dialog.c:1950
 msgid "Previews"
 msgstr "预览"
 
-#: app/dialogs/preferences-dialog.c:1951
+#: app/dialogs/preferences-dialog.c:1953
 msgid "_Enable layer & channel previews"
 msgstr "启用图层和通道预览(_E)"
 
-#: app/dialogs/preferences-dialog.c:1959
+#: app/dialogs/preferences-dialog.c:1961
 msgid "Enable layer _group previews"
 msgstr "启用图层组预览(_G)"
 
-#: app/dialogs/preferences-dialog.c:1965
+#: app/dialogs/preferences-dialog.c:1967
 msgid "_Default layer & channel preview size:"
 msgstr "默认图层和通道预览大小(_D)："
 
-#: app/dialogs/preferences-dialog.c:1968
+#: app/dialogs/preferences-dialog.c:1970
 msgid "_Undo preview size:"
 msgstr "撤销预览大小(_U)："
 
-#: app/dialogs/preferences-dialog.c:1971
+#: app/dialogs/preferences-dialog.c:1973
 msgid "Na_vigation preview size:"
 msgstr "导航预览大小(_V)："
 
 #. Item
-#: app/dialogs/preferences-dialog.c:1975
+#: app/dialogs/preferences-dialog.c:1977
 msgid "Item search"
 msgstr "项目搜索"
 
 #. Keyboard Shortcuts
-#: app/dialogs/preferences-dialog.c:1982 app/menus/menus.c:679
+#: app/dialogs/preferences-dialog.c:1984 app/menus/menus.c:679
 msgid "Keyboard Shortcuts"
 msgstr "快捷键"
 
-#: app/dialogs/preferences-dialog.c:1986
+#: app/dialogs/preferences-dialog.c:1988
 msgid "Configure _Keyboard Shortcuts..."
 msgstr "配置快捷键(_K)…"
 
-#: app/dialogs/preferences-dialog.c:1993
+#: app/dialogs/preferences-dialog.c:1995
 msgid "_Save keyboard shortcuts on exit"
 msgstr "退出时保存快捷键(_S)"
 
-#: app/dialogs/preferences-dialog.c:1997
+#: app/dialogs/preferences-dialog.c:1999
 msgid "Save Keyboard Shortcuts _Now"
 msgstr "立即保存快捷键(_N)"
 
-#: app/dialogs/preferences-dialog.c:2004
+#: app/dialogs/preferences-dialog.c:2006
 msgid "_Reset Keyboard Shortcuts to Default Values"
 msgstr "重置快捷键为默认值(_R)"
 
-#: app/dialogs/preferences-dialog.c:2013
+#: app/dialogs/preferences-dialog.c:2015
 msgid "Remove _All Keyboard Shortcuts"
 msgstr "删除所有快捷键(_A)"
 
 #. Themes
-#: app/dialogs/preferences-dialog.c:2025 app/dialogs/preferences-dialog.c:2026
+#: app/dialogs/preferences-dialog.c:2027 app/dialogs/preferences-dialog.c:2028
 #: app/dialogs/welcome-dialog.c:618
 msgid "Theme"
 msgstr "主题"
 
-#: app/dialogs/preferences-dialog.c:2031
+#: app/dialogs/preferences-dialog.c:2033
 msgid "Select Theme"
 msgstr "选择主题"
 
-#: app/dialogs/preferences-dialog.c:2134
+#: app/dialogs/preferences-dialog.c:2136
 msgid "Color scheme variant (if available)"
 msgstr "颜色方案变种（如果可用）"
 
-#: app/dialogs/preferences-dialog.c:2139 app/dialogs/welcome-dialog.c:671
+#: app/dialogs/preferences-dialog.c:2141 app/dialogs/welcome-dialog.c:671
 msgid "_Override icon sizes set by the theme"
 msgstr "覆盖由主题设置的图标大小(_O)"
 
-#: app/dialogs/preferences-dialog.c:2152 app/dialogs/welcome-dialog.c:680
+#: app/dialogs/preferences-dialog.c:2154 app/dialogs/welcome-dialog.c:680
 msgid "Small"
 msgstr "小"
 
-#: app/dialogs/preferences-dialog.c:2154 app/dialogs/welcome-dialog.c:682
+#: app/dialogs/preferences-dialog.c:2156 app/dialogs/welcome-dialog.c:682
 msgid "Medium"
 msgstr "中"
 
-#: app/dialogs/preferences-dialog.c:2156 app/dialogs/welcome-dialog.c:684
+#: app/dialogs/preferences-dialog.c:2158 app/dialogs/welcome-dialog.c:684
 msgid "Large"
 msgstr "大"
 
-#: app/dialogs/preferences-dialog.c:2158 app/dialogs/welcome-dialog.c:686
+#: app/dialogs/preferences-dialog.c:2160 app/dialogs/welcome-dialog.c:686
 msgid "Huge"
 msgstr "庞大"
 
 #. Font sizes.
-#: app/dialogs/preferences-dialog.c:2174 app/dialogs/welcome-dialog.c:705
+#: app/dialogs/preferences-dialog.c:2176 app/dialogs/welcome-dialog.c:705
 msgid "Font Scaling"
 msgstr "字体缩放"
 
-#: app/dialogs/preferences-dialog.c:2176 app/dialogs/welcome-dialog.c:707
+#: app/dialogs/preferences-dialog.c:2178 app/dialogs/welcome-dialog.c:707
 msgid "Font scaling will not work with themes using absolute sizes."
 msgstr "字体缩放无法与使用绝对大小的主题同时生效。"
 
-#: app/dialogs/preferences-dialog.c:2182 app/dialogs/welcome-dialog.c:713
+#: app/dialogs/preferences-dialog.c:2184 app/dialogs/welcome-dialog.c:713
 msgid "50%"
 msgstr "50%"
 
-#: app/dialogs/preferences-dialog.c:2184 app/dialogs/welcome-dialog.c:715
+#: app/dialogs/preferences-dialog.c:2186 app/dialogs/welcome-dialog.c:715
 msgid "100%"
 msgstr "100%"
 
-#: app/dialogs/preferences-dialog.c:2186 app/dialogs/welcome-dialog.c:717
+#: app/dialogs/preferences-dialog.c:2188 app/dialogs/welcome-dialog.c:717
 msgid "150%"
 msgstr "150%"
 
-#: app/dialogs/preferences-dialog.c:2188 app/dialogs/welcome-dialog.c:719
+#: app/dialogs/preferences-dialog.c:2190 app/dialogs/welcome-dialog.c:719
 msgid "200%"
 msgstr "200%"
 
-#: app/dialogs/preferences-dialog.c:2209
+#: app/dialogs/preferences-dialog.c:2211
 msgid "Reload C_urrent Theme"
 msgstr "重新加载当前主题(_U)"
 
-#: app/dialogs/preferences-dialog.c:2221 app/dialogs/preferences-dialog.c:2222
+#: app/dialogs/preferences-dialog.c:2223 app/dialogs/preferences-dialog.c:2224
 msgid "Icon Theme"
 msgstr "图标主题"
 
-#: app/dialogs/preferences-dialog.c:2227
+#: app/dialogs/preferences-dialog.c:2229
 msgid "Select an Icon Theme"
 msgstr "选择图标主题"
 
-#: app/dialogs/preferences-dialog.c:2343 app/dialogs/welcome-dialog.c:664
+#: app/dialogs/preferences-dialog.c:2345 app/dialogs/welcome-dialog.c:664
 msgid "Use symbolic icons if available"
 msgstr "如果可用则使用符号图标"
 
-#: app/dialogs/preferences-dialog.c:2353 app/dialogs/preferences-dialog.c:2354
+#: app/dialogs/preferences-dialog.c:2355 app/dialogs/preferences-dialog.c:2356
 #: app/widgets/gimptoolbox.c:547
 msgid "Toolbox"
 msgstr "工具箱"
 
 #. Appearance
-#: app/dialogs/preferences-dialog.c:2362 app/dialogs/preferences-dialog.c:3263
+#: app/dialogs/preferences-dialog.c:2364 app/dialogs/preferences-dialog.c:3265
 #: app/widgets/gimpgrideditor.c:133
 msgid "Appearance"
 msgstr "外观"
 
-#: app/dialogs/preferences-dialog.c:2366
+#: app/dialogs/preferences-dialog.c:2368
 msgid "Show GIMP _logo (drag-and-drop target)"
 msgstr "显示 GIMP 标志（拖放目标）"
 
-#: app/dialogs/preferences-dialog.c:2370
+#: app/dialogs/preferences-dialog.c:2372
 msgid "Show _foreground & background color"
 msgstr "显示前景色和背景色(_F)"
 
-#: app/dialogs/preferences-dialog.c:2374
+#: app/dialogs/preferences-dialog.c:2376
 msgid "Show active _brush, pattern & gradient"
 msgstr "显示活动笔刷、图案和渐变(_B)"
 
-#: app/dialogs/preferences-dialog.c:2378
+#: app/dialogs/preferences-dialog.c:2380
 msgid "Show active _image"
 msgstr "显示活动图像(_I)"
 
-#: app/dialogs/preferences-dialog.c:2387 app/dialogs/welcome-dialog.c:758
+#: app/dialogs/preferences-dialog.c:2389 app/dialogs/welcome-dialog.c:758
 msgid "Use tool _groups"
 msgstr "使用工具组(_G)"
 
 #. Tool Editor
-#: app/dialogs/preferences-dialog.c:2394
+#: app/dialogs/preferences-dialog.c:2396
 msgid "Tools Configuration"
 msgstr "工具配置"
 
-#: app/dialogs/preferences-dialog.c:2409 app/dialogs/preferences-dialog.c:2410
+#: app/dialogs/preferences-dialog.c:2411 app/dialogs/preferences-dialog.c:2412
 msgid "Dialog Defaults"
 msgstr "对话框默认值"
 
-#: app/dialogs/preferences-dialog.c:2419
+#: app/dialogs/preferences-dialog.c:2421
 msgid "Reset Dialog _Defaults"
 msgstr "重置对话框默认值(_D)"
 
 #. Color profile import dialog
-#: app/dialogs/preferences-dialog.c:2427
+#: app/dialogs/preferences-dialog.c:2429
 msgid "Color Profile Import Dialog"
 msgstr "特性文件导入对话框"
 
-#: app/dialogs/preferences-dialog.c:2432
+#: app/dialogs/preferences-dialog.c:2434
 msgid "Color profile policy:"
 msgstr "特性文件方案："
 
 #. All color profile chooser dialogs
-#: app/dialogs/preferences-dialog.c:2436
+#: app/dialogs/preferences-dialog.c:2438
 msgid "Color Profile File Dialogs"
 msgstr "特性文件对话框"
 
-#: app/dialogs/preferences-dialog.c:2441
+#: app/dialogs/preferences-dialog.c:2443
 msgid "Profile folder:"
 msgstr "特性文件文件夹："
 
-#: app/dialogs/preferences-dialog.c:2442
+#: app/dialogs/preferences-dialog.c:2444
 msgid "Select Default Folder for Color Profiles"
 msgstr "为特性文件选择默认文件夹"
 
 #. Convert to Color Profile Dialog
-#: app/dialogs/preferences-dialog.c:2446
+#: app/dialogs/preferences-dialog.c:2448
 msgid "Convert to Color Profile Dialog"
 msgstr "转换到特性文件对话框"
 
-#: app/dialogs/preferences-dialog.c:2451
+#: app/dialogs/preferences-dialog.c:2453
 msgid "Rendering intent:"
 msgstr "再现意图："
 
-#: app/dialogs/preferences-dialog.c:2455
+#: app/dialogs/preferences-dialog.c:2457
 msgid "Black point compensation"
 msgstr "黑点补偿"
 
 #. Convert Precision Dialog
-#: app/dialogs/preferences-dialog.c:2459
+#: app/dialogs/preferences-dialog.c:2461
 msgid "Precision Conversion Dialog"
 msgstr "精度转换对话框"
 
-#: app/dialogs/preferences-dialog.c:2466
+#: app/dialogs/preferences-dialog.c:2468
 msgid "Dither layers:"
 msgstr "抖动图层："
 
-#: app/dialogs/preferences-dialog.c:2471
+#: app/dialogs/preferences-dialog.c:2473
 msgid "Dither text layers:"
 msgstr "抖动文字图层："
 
-#: app/dialogs/preferences-dialog.c:2476
+#: app/dialogs/preferences-dialog.c:2478
 msgid "Dither channels/masks:"
 msgstr "抖动通道/蒙板："
 
 #. Convert Indexed Dialog
-#: app/dialogs/preferences-dialog.c:2480
+#: app/dialogs/preferences-dialog.c:2482
 msgid "Indexed Conversion Dialog"
 msgstr "索引转换对话框"
 
-#: app/dialogs/preferences-dialog.c:2485
+#: app/dialogs/preferences-dialog.c:2487
 msgid "Colormap:"
 msgstr "颜色表："
 
-#: app/dialogs/preferences-dialog.c:2488
+#: app/dialogs/preferences-dialog.c:2490
 msgid "Maximum number of colors:"
 msgstr "最大颜色数量："
 
-#: app/dialogs/preferences-dialog.c:2492
+#: app/dialogs/preferences-dialog.c:2494
 msgid "Remove unused and duplicate colors from colormap"
 msgstr "从颜色表中移除无用和重复的颜色"
 
-#: app/dialogs/preferences-dialog.c:2498
+#: app/dialogs/preferences-dialog.c:2500
 msgid "Color dithering:"
 msgstr "颜色抖动："
 
-#: app/dialogs/preferences-dialog.c:2502
+#: app/dialogs/preferences-dialog.c:2504
 msgid "Enable dithering of transparency"
 msgstr "启用透明抖动"
 
-#: app/dialogs/preferences-dialog.c:2505
+#: app/dialogs/preferences-dialog.c:2507
 msgid "Enable dithering of text layers"
 msgstr "启用对文字图层的抖动"
 
 #. Filter Dialogs
-#: app/dialogs/preferences-dialog.c:2509
+#: app/dialogs/preferences-dialog.c:2511
 msgid "Filter Dialogs"
 msgstr "滤镜对话框"
 
-#: app/dialogs/preferences-dialog.c:2514
+#: app/dialogs/preferences-dialog.c:2516
 msgid "Keep recent settings:"
 msgstr "保留最近设置："
 
-#: app/dialogs/preferences-dialog.c:2518
+#: app/dialogs/preferences-dialog.c:2520
 msgid "Default to the last used settings"
 msgstr "默认为上次使用的设置"
 
 #. Canvas Size Dialog
-#: app/dialogs/preferences-dialog.c:2522
+#: app/dialogs/preferences-dialog.c:2524
 msgid "Canvas Size Dialog"
 msgstr "画布大小对话框"
 
-#: app/dialogs/preferences-dialog.c:2527
+#: app/dialogs/preferences-dialog.c:2529
 msgid "Resize layers:"
 msgstr "改变图层大小："
 
-#: app/dialogs/preferences-dialog.c:2530 app/dialogs/preferences-dialog.c:2556
+#: app/dialogs/preferences-dialog.c:2532 app/dialogs/preferences-dialog.c:2558
 msgid "Fill with:"
 msgstr "填充："
 
-#: app/dialogs/preferences-dialog.c:2534
+#: app/dialogs/preferences-dialog.c:2536
 msgid "Resize text layers"
 msgstr "改变文字图层大小"
 
 #. New Layer Dialog
-#: app/dialogs/preferences-dialog.c:2538
+#: app/dialogs/preferences-dialog.c:2540
 msgid "New Layer Dialog"
 msgstr "新建图层对话框"
 
-#: app/dialogs/preferences-dialog.c:2543
+#: app/dialogs/preferences-dialog.c:2545
 msgid "Layer name:"
 msgstr "图层名字："
 
-#: app/dialogs/preferences-dialog.c:2547
+#: app/dialogs/preferences-dialog.c:2549
 msgid "Fill type:"
 msgstr "填充类型："
 
 #. Layer Boundary Size Dialog
-#: app/dialogs/preferences-dialog.c:2551
+#: app/dialogs/preferences-dialog.c:2553
 msgid "Layer Boundary Size Dialog"
 msgstr "图层边界大小对话框"
 
 #. Add Layer Mask Dialog
-#: app/dialogs/preferences-dialog.c:2560
+#: app/dialogs/preferences-dialog.c:2562
 msgid "Add Layer Mask Dialog"
 msgstr "添加图层蒙板对话框"
 
-#: app/dialogs/preferences-dialog.c:2565
+#: app/dialogs/preferences-dialog.c:2567
 msgid "Layer mask type:"
 msgstr "图层蒙板类型："
 
-#: app/dialogs/preferences-dialog.c:2569
+#: app/dialogs/preferences-dialog.c:2571
 msgid "Invert mask"
 msgstr "反转蒙板"
 
-#: app/dialogs/preferences-dialog.c:2572
+#: app/dialogs/preferences-dialog.c:2574
 msgid "Edit mask immediately"
 msgstr "立即编辑蒙板"
 
 #. Merge Layers Dialog
-#: app/dialogs/preferences-dialog.c:2576
+#: app/dialogs/preferences-dialog.c:2578
 msgid "Merge Layers Dialog"
 msgstr "合并图层对话框"
 
-#: app/dialogs/preferences-dialog.c:2583
+#: app/dialogs/preferences-dialog.c:2585
 msgid "Merged layer size:"
 msgstr "合并图层大小："
 
-#: app/dialogs/preferences-dialog.c:2587
+#: app/dialogs/preferences-dialog.c:2589
 msgid "Merge within active groups only"
 msgstr "仅合并活动组内"
 
-#: app/dialogs/preferences-dialog.c:2590
+#: app/dialogs/preferences-dialog.c:2592
 msgid "Discard invisible layers"
 msgstr "丢弃不可见图层"
 
 #. New Channel Dialog
-#: app/dialogs/preferences-dialog.c:2594
+#: app/dialogs/preferences-dialog.c:2596
 msgid "New Channel Dialog"
 msgstr "新建通道对话框"
 
-#: app/dialogs/preferences-dialog.c:2599
+#: app/dialogs/preferences-dialog.c:2601
 msgid "Channel name:"
 msgstr "通道名字："
 
-#: app/dialogs/preferences-dialog.c:2603
+#: app/dialogs/preferences-dialog.c:2605
 msgid "Color and opacity:"
 msgstr "颜色和不透明度："
 
-#: app/dialogs/preferences-dialog.c:2604
+#: app/dialogs/preferences-dialog.c:2606
 msgid "Default New Channel Color and Opacity"
 msgstr "默认的新建通道颜色和不透明度"
 
 #. New Path Dialog
-#: app/dialogs/preferences-dialog.c:2609
+#: app/dialogs/preferences-dialog.c:2611
 msgid "New Path Dialog"
 msgstr "新建路径对话框"
 
-#: app/dialogs/preferences-dialog.c:2614
+#: app/dialogs/preferences-dialog.c:2616
 msgid "Path name:"
 msgstr "路径名字："
 
 #. Export Path Dialog
-#: app/dialogs/preferences-dialog.c:2618
+#: app/dialogs/preferences-dialog.c:2620
 msgid "Export Paths Dialog"
 msgstr "导出路径对话框"
 
-#: app/dialogs/preferences-dialog.c:2623
+#: app/dialogs/preferences-dialog.c:2625
 msgid "Export folder:"
 msgstr "导出文件夹："
 
-#: app/dialogs/preferences-dialog.c:2624
+#: app/dialogs/preferences-dialog.c:2626
 msgid "Select Default Folder for Exporting Paths"
 msgstr "为导出路径选择默认文件夹"
 
-#: app/dialogs/preferences-dialog.c:2628
+#: app/dialogs/preferences-dialog.c:2630
 msgid "Export the selected paths only"
 msgstr "仅导出选中路径"
 
 #. Import Path Dialog
-#: app/dialogs/preferences-dialog.c:2632
+#: app/dialogs/preferences-dialog.c:2634
 msgid "Import Paths Dialog"
 msgstr "导入路径对话框"
 
-#: app/dialogs/preferences-dialog.c:2637
+#: app/dialogs/preferences-dialog.c:2639
 msgid "Import folder:"
 msgstr "导入文件夹："
 
-#: app/dialogs/preferences-dialog.c:2638
+#: app/dialogs/preferences-dialog.c:2640
 msgid "Select Default Folder for Importing Paths"
 msgstr "为导入路径选择默认文件夹"
 
-#: app/dialogs/preferences-dialog.c:2642
+#: app/dialogs/preferences-dialog.c:2644
 msgid "Merge imported paths"
 msgstr "合并导入的路径"
 
-#: app/dialogs/preferences-dialog.c:2645
+#: app/dialogs/preferences-dialog.c:2647
 msgid "Scale imported paths"
 msgstr "缩放导入的路径"
 
 #. Feather Selection Dialog
-#: app/dialogs/preferences-dialog.c:2649
+#: app/dialogs/preferences-dialog.c:2651
 msgid "Feather Selection Dialog"
 msgstr "羽化选区对话框"
 
-#: app/dialogs/preferences-dialog.c:2654
+#: app/dialogs/preferences-dialog.c:2656
 msgid "Feather radius:"
 msgstr "羽化半径："
 
-#: app/dialogs/preferences-dialog.c:2658 app/dialogs/preferences-dialog.c:2680
-#: app/dialogs/preferences-dialog.c:2697
+#: app/dialogs/preferences-dialog.c:2660 app/dialogs/preferences-dialog.c:2682
+#: app/dialogs/preferences-dialog.c:2699
 msgid "Selected areas continue outside the image"
 msgstr "选中区域超出图像"
 
 #. Grow Selection Dialog
-#: app/dialogs/preferences-dialog.c:2662
+#: app/dialogs/preferences-dialog.c:2664
 msgid "Grow Selection Dialog"
 msgstr "增大选区对话框"
 
-#: app/dialogs/preferences-dialog.c:2667
+#: app/dialogs/preferences-dialog.c:2669
 msgid "Grow radius:"
 msgstr "增大半径："
 
 #. Shrink Selection Dialog
-#: app/dialogs/preferences-dialog.c:2671
+#: app/dialogs/preferences-dialog.c:2673
 msgid "Shrink Selection Dialog"
 msgstr "收缩选区对话框"
 
-#: app/dialogs/preferences-dialog.c:2676
+#: app/dialogs/preferences-dialog.c:2678
 msgid "Shrink radius:"
 msgstr "收缩半径："
 
 #. Border Selection Dialog
-#: app/dialogs/preferences-dialog.c:2684
+#: app/dialogs/preferences-dialog.c:2686
 msgid "Border Selection Dialog"
 msgstr "加边选区对话框"
 
-#: app/dialogs/preferences-dialog.c:2689
+#: app/dialogs/preferences-dialog.c:2691
 msgid "Border radius:"
 msgstr "加边半径："
 
-#: app/dialogs/preferences-dialog.c:2693
+#: app/dialogs/preferences-dialog.c:2695
 msgid "Border style:"
 msgstr "加边样式："
 
 #. Fill Options Dialog
-#: app/dialogs/preferences-dialog.c:2701
+#: app/dialogs/preferences-dialog.c:2703
 msgid "Fill Selection Outline & Fill Path Dialogs"
 msgstr "填充选区轮廓和填充路径对话框"
 
 #. Stroke Options Dialog
-#: app/dialogs/preferences-dialog.c:2710
+#: app/dialogs/preferences-dialog.c:2712
 msgid "Stroke Selection & Stroke Path Dialogs"
 msgstr "描边选区和描边路径对话框"
 
-#: app/dialogs/preferences-dialog.c:2733 app/dialogs/preferences-dialog.c:2734
+#: app/dialogs/preferences-dialog.c:2735 app/dialogs/preferences-dialog.c:2736
 msgid "Help System"
 msgstr "帮助系统"
 
-#: app/dialogs/preferences-dialog.c:2745
+#: app/dialogs/preferences-dialog.c:2747
 msgid "Show help _buttons"
 msgstr "显示帮助按钮(_B)"
 
-#: app/dialogs/preferences-dialog.c:2750
+#: app/dialogs/preferences-dialog.c:2752
 msgid "Use the online version"
 msgstr "使用在线版本"
 
-#: app/dialogs/preferences-dialog.c:2751
+#: app/dialogs/preferences-dialog.c:2753
 msgid "Use a locally installed copy"
 msgstr "使用本地已安装版本"
 
-#: app/dialogs/preferences-dialog.c:2752
+#: app/dialogs/preferences-dialog.c:2754
 msgid "U_ser manual:"
 msgstr "用户手册(_S)："
 
-#: app/dialogs/preferences-dialog.c:2763
+#: app/dialogs/preferences-dialog.c:2765
 msgid "User interface language"
 msgstr "用户界面语言"
 
@@ -17504,201 +17562,201 @@ msgstr "用户界面语言"
 #. *  that doesn't use the help browser, so don't bother showing
 #. *  the combo.
 #.
-#: app/dialogs/preferences-dialog.c:2822
+#: app/dialogs/preferences-dialog.c:2824
 msgid "Help Browser"
 msgstr "帮助浏览器"
 
-#: app/dialogs/preferences-dialog.c:2829
+#: app/dialogs/preferences-dialog.c:2831
 msgid "H_elp browser to use:"
 msgstr "要使用的帮助浏览器(_E)："
 
-#: app/dialogs/preferences-dialog.c:2835
+#: app/dialogs/preferences-dialog.c:2837
 msgid ""
 "The GIMP help browser doesn't seem to be installed. Using the web browser "
 "instead."
 msgstr "未安装 GIMP 帮助浏览器。使用网络浏览器作为替代。"
 
 #. Action Search
-#: app/dialogs/preferences-dialog.c:2852
+#: app/dialogs/preferences-dialog.c:2854
 msgid "Action Search"
 msgstr "动作搜索"
 
-#: app/dialogs/preferences-dialog.c:2856
+#: app/dialogs/preferences-dialog.c:2858
 msgid "_Maximum History Size:"
 msgstr "最大历史记录(_M)："
 
-#: app/dialogs/preferences-dialog.c:2860
+#: app/dialogs/preferences-dialog.c:2862
 msgid "C_lear Action History"
 msgstr "清空动作历史(_L)"
 
-#: app/dialogs/preferences-dialog.c:2874 app/dialogs/preferences-dialog.c:2875
+#: app/dialogs/preferences-dialog.c:2876 app/dialogs/preferences-dialog.c:2877
 msgid "Display"
 msgstr "显示"
 
 #. Transparency
-#: app/dialogs/preferences-dialog.c:2884
+#: app/dialogs/preferences-dialog.c:2886
 msgid "Transparency"
 msgstr "透明"
 
-#: app/dialogs/preferences-dialog.c:2888
+#: app/dialogs/preferences-dialog.c:2890
 msgid "_Check style:"
 msgstr "十字线样式(_C)："
 
-#: app/dialogs/preferences-dialog.c:2922
+#: app/dialogs/preferences-dialog.c:2924
 msgid "Check _size:"
 msgstr "十字线大小(_S)："
 
 #. Zoom Quality
-#: app/dialogs/preferences-dialog.c:2926
+#: app/dialogs/preferences-dialog.c:2928
 msgid "Zoom Quality"
 msgstr "缩放质量"
 
-#: app/dialogs/preferences-dialog.c:2930
+#: app/dialogs/preferences-dialog.c:2932
 msgid "_Zoom quality:"
 msgstr "缩放质量(_Z)："
 
 #. Monitor Resolution
-#: app/dialogs/preferences-dialog.c:2934
+#: app/dialogs/preferences-dialog.c:2936
 msgid "Monitor Resolution"
 msgstr "监视器分辨率"
 
 #. Pixels
-#: app/dialogs/preferences-dialog.c:2938 app/display/gimpcursorview.c:224
+#: app/dialogs/preferences-dialog.c:2940 app/display/gimpcursorview.c:224
 #: app/widgets/gimpgrideditor.c:207 app/widgets/gimpgrideditor.c:242
 msgid "Pixels"
 msgstr "像素"
 
-#: app/dialogs/preferences-dialog.c:2956 app/widgets/gimpgrideditor.c:203
+#: app/dialogs/preferences-dialog.c:2958 app/widgets/gimpgrideditor.c:203
 #: app/widgets/gimpgrideditor.c:238
 msgid "Horizontal"
 msgstr "水平"
 
-#: app/dialogs/preferences-dialog.c:2958 app/widgets/gimpgrideditor.c:205
+#: app/dialogs/preferences-dialog.c:2960 app/widgets/gimpgrideditor.c:205
 #: app/widgets/gimpgrideditor.c:240
 msgid "Vertical"
 msgstr "竖直"
 
-#: app/dialogs/preferences-dialog.c:2960 app/widgets/gimpimagepropview.c:466
+#: app/dialogs/preferences-dialog.c:2962 app/widgets/gimpimagepropview.c:466
 msgid "ppi"
 msgstr "ppi"
 
-#: app/dialogs/preferences-dialog.c:2978
+#: app/dialogs/preferences-dialog.c:2980
 #, c-format
 msgid "_Detect automatically (currently %d × %d ppi)"
 msgstr "自动检测（当前为 %d x %d ppi）(_D)"
 
-#: app/dialogs/preferences-dialog.c:2996
+#: app/dialogs/preferences-dialog.c:2998
 msgid "_Enter manually"
 msgstr "手动输入(_E)"
 
-#: app/dialogs/preferences-dialog.c:3011
+#: app/dialogs/preferences-dialog.c:3013
 msgid "C_alibrate..."
 msgstr "校准(_A)…"
 
-#: app/dialogs/preferences-dialog.c:3041 app/dialogs/preferences-dialog.c:3042
+#: app/dialogs/preferences-dialog.c:3043 app/dialogs/preferences-dialog.c:3044
 msgid "Window Management"
 msgstr "窗口管理"
 
-#: app/dialogs/preferences-dialog.c:3047
+#: app/dialogs/preferences-dialog.c:3049
 msgid "Window Manager Hints"
 msgstr "窗口管理器提示"
 
-#: app/dialogs/preferences-dialog.c:3053
+#: app/dialogs/preferences-dialog.c:3055
 msgid "Hint for _docks and toolbox:"
 msgstr "停靠和工具箱的窗口提示(_D)："
 
-#: app/dialogs/preferences-dialog.c:3056
+#: app/dialogs/preferences-dialog.c:3058
 msgid "Focus"
 msgstr "焦点"
 
-#: app/dialogs/preferences-dialog.c:3060
+#: app/dialogs/preferences-dialog.c:3062
 msgid "Activate the _focused image"
 msgstr "激活获得焦点的图像(_F)"
 
 #. Window Positions
-#: app/dialogs/preferences-dialog.c:3064
+#: app/dialogs/preferences-dialog.c:3066
 msgid "Window Positions"
 msgstr "窗口位置"
 
-#: app/dialogs/preferences-dialog.c:3067
+#: app/dialogs/preferences-dialog.c:3069
 msgid "_Save window positions on exit"
 msgstr "退出时保存窗口位置(_S)"
 
-#: app/dialogs/preferences-dialog.c:3070
+#: app/dialogs/preferences-dialog.c:3072
 msgid "Open windows on the same _monitor they were open before"
 msgstr "在之前打开过窗口的显示器上打开窗口(_M)"
 
-#: app/dialogs/preferences-dialog.c:3074
+#: app/dialogs/preferences-dialog.c:3076
 msgid "Save Window Positions _Now"
 msgstr "立即保存窗口位置(_N)"
 
-#: app/dialogs/preferences-dialog.c:3081
+#: app/dialogs/preferences-dialog.c:3083
 msgid "_Reset Saved Window Positions to Default Values"
 msgstr "将已保存的窗口位置重置为默认值(_R)"
 
-#: app/dialogs/preferences-dialog.c:3096 app/dialogs/preferences-dialog.c:3097
+#: app/dialogs/preferences-dialog.c:3098 app/dialogs/preferences-dialog.c:3099
 msgid "Canvas Interaction"
 msgstr "画布交互"
 
 #. Space Bar
-#: app/dialogs/preferences-dialog.c:3106
+#: app/dialogs/preferences-dialog.c:3108
 msgid "Space Bar"
 msgstr "空格键"
 
-#: app/dialogs/preferences-dialog.c:3112
+#: app/dialogs/preferences-dialog.c:3114
 msgid "_While space bar is pressed:"
 msgstr "当空格键被按下时(_W)："
 
 #. Zoom by drag Behavior
-#: app/dialogs/preferences-dialog.c:3116 app/tools/gimpmagnifytool.c:93
+#: app/dialogs/preferences-dialog.c:3118 app/tools/gimpmagnifytool.c:93
 msgid "Zoom"
 msgstr "缩放"
 
-#: app/dialogs/preferences-dialog.c:3122
+#: app/dialogs/preferences-dialog.c:3124
 msgid "Dra_g-to-zoom behavior:"
 msgstr "拖拽缩放行为(_G)："
 
-#: app/dialogs/preferences-dialog.c:3128
+#: app/dialogs/preferences-dialog.c:3130
 msgid "Drag-to-zoom spe_ed:"
 msgstr "拖拽缩放速度(_E)："
 
-#: app/dialogs/preferences-dialog.c:3138 app/dialogs/preferences-dialog.c:3139
+#: app/dialogs/preferences-dialog.c:3140 app/dialogs/preferences-dialog.c:3141
 msgid "Modifiers"
 msgstr "修饰键"
 
-#: app/dialogs/preferences-dialog.c:3150
+#: app/dialogs/preferences-dialog.c:3152
 msgid "_Reset Saved Modifiers Settings to Default Values"
 msgstr "将保存的修饰键设置重置为默认值(_R)"
 
-#: app/dialogs/preferences-dialog.c:3164
+#: app/dialogs/preferences-dialog.c:3166
 msgid "Snapping Behavior"
 msgstr "吸附行为"
 
-#: app/dialogs/preferences-dialog.c:3165
+#: app/dialogs/preferences-dialog.c:3167
 msgid "Snapping"
 msgstr "吸附"
 
-#: app/dialogs/preferences-dialog.c:3172
+#: app/dialogs/preferences-dialog.c:3174
 msgid "Default Behavior in Normal Mode"
 msgstr "普通模式下的默认行为"
 
-#: app/dialogs/preferences-dialog.c:3176
+#: app/dialogs/preferences-dialog.c:3178
 msgid "Default Behavior in Fullscreen Mode"
 msgstr "全屏模式下的默认行为"
 
-#: app/dialogs/preferences-dialog.c:3185
+#: app/dialogs/preferences-dialog.c:3187
 msgid "_Snapping distance:"
 msgstr "吸附距离(_S)："
 
-#: app/dialogs/preferences-dialog.c:3194 app/dialogs/preferences-dialog.c:3195
+#: app/dialogs/preferences-dialog.c:3196 app/dialogs/preferences-dialog.c:3197
 msgid "Image Windows"
 msgstr "图像窗口"
 
-#: app/dialogs/preferences-dialog.c:3212
+#: app/dialogs/preferences-dialog.c:3214
 msgid "Merge menu and title bar"
 msgstr "合并菜单和标题栏"
 
-#: app/dialogs/preferences-dialog.c:3215
+#: app/dialogs/preferences-dialog.c:3217
 msgid ""
 "GIMP will try to convince your system not to decorate image windows. If it "
 "doesn't work properly on your system (i.e. you get 2 title bars), please "
@@ -17707,383 +17765,383 @@ msgstr ""
 "GIMP 将尝试说服您的系统不要装饰图像窗口。如果在您的系统上不能正确工作（比如得"
 "到两个标题栏），请报告缺陷。"
 
-#: app/dialogs/preferences-dialog.c:3225
+#: app/dialogs/preferences-dialog.c:3227
 msgid "Use \"Show _all\" by default"
 msgstr "默认使用“显示全部”(_A)"
 
-#: app/dialogs/preferences-dialog.c:3229
+#: app/dialogs/preferences-dialog.c:3231
 msgid "Use \"_Dot for dot\" by default"
 msgstr "默认使用“点对点”(_D)"
 
-#: app/dialogs/preferences-dialog.c:3235
+#: app/dialogs/preferences-dialog.c:3237
 msgid "Marching ants s_peed:"
 msgstr "蚂蚁线速度(_P)："
 
 #. Zoom & Resize Behavior
-#: app/dialogs/preferences-dialog.c:3239
+#: app/dialogs/preferences-dialog.c:3241
 msgid "Zoom & Resize Behavior"
 msgstr "缩放和改变大小行为"
 
-#: app/dialogs/preferences-dialog.c:3243
+#: app/dialogs/preferences-dialog.c:3245
 msgid "Resize window on _zoom"
 msgstr "缩放时调整窗口大小(_Z)"
 
-#: app/dialogs/preferences-dialog.c:3246
+#: app/dialogs/preferences-dialog.c:3248
 msgid "Resize window on image _size change"
 msgstr "图像大小改变时调整窗口大小(_S)"
 
-#: app/dialogs/preferences-dialog.c:3252
+#: app/dialogs/preferences-dialog.c:3254
 msgid "Show entire image"
 msgstr "显示整张图像"
 
-#: app/dialogs/preferences-dialog.c:3254
+#: app/dialogs/preferences-dialog.c:3256
 msgid "Initial zoom _ratio:"
 msgstr "初始缩放比率(_R)："
 
-#: app/dialogs/preferences-dialog.c:3262
+#: app/dialogs/preferences-dialog.c:3264
 msgid "Image Window Appearance"
 msgstr "图像窗口外观"
 
-#: app/dialogs/preferences-dialog.c:3272
+#: app/dialogs/preferences-dialog.c:3274
 msgid "Default Appearance in Normal Mode"
 msgstr "普通模式下的默认外观"
 
-#: app/dialogs/preferences-dialog.c:3277
+#: app/dialogs/preferences-dialog.c:3279
 msgid "Default Appearance in Fullscreen Mode"
 msgstr "全屏模式下的默认外观"
 
-#: app/dialogs/preferences-dialog.c:3286
+#: app/dialogs/preferences-dialog.c:3288
 msgid "Image Title & Statusbar Format"
 msgstr "图像标题和状态栏格式"
 
-#: app/dialogs/preferences-dialog.c:3287
+#: app/dialogs/preferences-dialog.c:3289
 msgid "Title & Status"
 msgstr "标题和状态"
 
-#: app/dialogs/preferences-dialog.c:3305
+#: app/dialogs/preferences-dialog.c:3307
 msgid "Current format"
 msgstr "当前格式"
 
-#: app/dialogs/preferences-dialog.c:3306
+#: app/dialogs/preferences-dialog.c:3308
 msgid "Default format"
 msgstr "默认格式"
 
-#: app/dialogs/preferences-dialog.c:3307
+#: app/dialogs/preferences-dialog.c:3309
 msgid "Show zoom percentage"
 msgstr "显示缩放百分比"
 
-#: app/dialogs/preferences-dialog.c:3308
+#: app/dialogs/preferences-dialog.c:3310
 msgid "Show zoom ratio"
 msgstr "显示缩放比率"
 
-#: app/dialogs/preferences-dialog.c:3309
+#: app/dialogs/preferences-dialog.c:3311
 msgid "Show image size"
 msgstr "显示图像大小"
 
-#: app/dialogs/preferences-dialog.c:3310
+#: app/dialogs/preferences-dialog.c:3312
 msgid "Show drawable size"
 msgstr "显示可绘区大小"
 
-#: app/dialogs/preferences-dialog.c:3323
+#: app/dialogs/preferences-dialog.c:3325
 msgid "Image Title Format"
 msgstr "图像标题格式"
 
-#: app/dialogs/preferences-dialog.c:3325
+#: app/dialogs/preferences-dialog.c:3327
 msgid "Image Statusbar Format"
 msgstr "图像状态栏格式"
 
 #. Input Devices
-#: app/dialogs/preferences-dialog.c:3419 app/dialogs/preferences-dialog.c:3420
+#: app/dialogs/preferences-dialog.c:3421 app/dialogs/preferences-dialog.c:3422
 #: app/menus/menus.c:672
 msgid "Input Devices"
 msgstr "输入设备"
 
-#: app/dialogs/preferences-dialog.c:3431
+#: app/dialogs/preferences-dialog.c:3433
 msgid "Pointers"
 msgstr "鼠标指针"
 
-#: app/dialogs/preferences-dialog.c:3438
+#: app/dialogs/preferences-dialog.c:3440
 msgid "Pointer _mode:"
 msgstr "指针模式(_M)："
 
-#: app/dialogs/preferences-dialog.c:3441
+#: app/dialogs/preferences-dialog.c:3443
 msgid "Pointer _handedness:"
 msgstr "指针利手(_N)："
 
-#: app/dialogs/preferences-dialog.c:3445
+#: app/dialogs/preferences-dialog.c:3447
 msgid "Paint Tools"
 msgstr "绘画工具"
 
-#: app/dialogs/preferences-dialog.c:3449
+#: app/dialogs/preferences-dialog.c:3451
 msgid "Show _brush outline"
 msgstr "显示笔刷轮廓(_B)"
 
-#: app/dialogs/preferences-dialog.c:3457
+#: app/dialogs/preferences-dialog.c:3459
 msgid "S_nap brush outline to stroke"
 msgstr "吸附笔刷轮廓于笔触(_N)"
 
-#: app/dialogs/preferences-dialog.c:3461
+#: app/dialogs/preferences-dialog.c:3463
 msgid "Show pointer for paint _tools"
 msgstr "为绘画工具显示鼠标指针(_T)"
 
 #. Extended Input Devices
-#: app/dialogs/preferences-dialog.c:3465
+#: app/dialogs/preferences-dialog.c:3467
 msgid "Extended Input Devices"
 msgstr "扩展输入设备"
 
-#: app/dialogs/preferences-dialog.c:3484
+#: app/dialogs/preferences-dialog.c:3486
 msgid "Pointer Input API:"
 msgstr "指针输入 API："
 
-#: app/dialogs/preferences-dialog.c:3495
+#: app/dialogs/preferences-dialog.c:3497
 msgid "S_hare tool and tool options between input devices"
 msgstr "在输入设备间共享工具和工具选项(_H)"
 
-#: app/dialogs/preferences-dialog.c:3499
+#: app/dialogs/preferences-dialog.c:3501
 msgid "Configure E_xtended Input Devices..."
 msgstr "配置扩展输入设备(_X)…"
 
-#: app/dialogs/preferences-dialog.c:3506
+#: app/dialogs/preferences-dialog.c:3508
 msgid "_Save input device settings on exit"
 msgstr "退出时保存输入设备设置(_S)"
 
-#: app/dialogs/preferences-dialog.c:3510
+#: app/dialogs/preferences-dialog.c:3512
 msgid "Save Input Device Settings _Now"
 msgstr "立即保存输入设备设置(_N)"
 
-#: app/dialogs/preferences-dialog.c:3517
+#: app/dialogs/preferences-dialog.c:3519
 msgid "_Reset Saved Input Device Settings to Default Values"
 msgstr "将已保存的输入设备设置重置为默认值(_R)"
 
-#: app/dialogs/preferences-dialog.c:3532
+#: app/dialogs/preferences-dialog.c:3534
 msgid "Additional Input Controllers"
 msgstr "附加输入控制器"
 
-#: app/dialogs/preferences-dialog.c:3533
+#: app/dialogs/preferences-dialog.c:3535
 msgid "Input Controllers"
 msgstr "输入控制器"
 
-#: app/dialogs/preferences-dialog.c:3548 app/dialogs/preferences-dialog.c:3549
+#: app/dialogs/preferences-dialog.c:3550 app/dialogs/preferences-dialog.c:3551
 msgid "Folders"
 msgstr "文件夹"
 
-#: app/dialogs/preferences-dialog.c:3556
+#: app/dialogs/preferences-dialog.c:3558
 msgid "Reset _Folders"
 msgstr "重置文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3572
+#: app/dialogs/preferences-dialog.c:3574
 msgid "_Temporary folder:"
 msgstr "临时文件夹(_T)："
 
-#: app/dialogs/preferences-dialog.c:3573
+#: app/dialogs/preferences-dialog.c:3575
 msgid "Select Folder for Temporary Files"
 msgstr "为临时文件选择文件夹"
 
-#: app/dialogs/preferences-dialog.c:3577
+#: app/dialogs/preferences-dialog.c:3579
 msgid "_Swap folder:"
 msgstr "交换文件夹(_S)："
 
-#: app/dialogs/preferences-dialog.c:3578
+#: app/dialogs/preferences-dialog.c:3580
 msgid "Select Swap Folder"
 msgstr "选择交换文件夹"
 
-#: app/dialogs/preferences-dialog.c:3611
+#: app/dialogs/preferences-dialog.c:3613
 msgid "Brush Folders"
 msgstr "笔刷文件夹"
 
-#: app/dialogs/preferences-dialog.c:3614
+#: app/dialogs/preferences-dialog.c:3616
 msgid "Reset Brush _Folders"
 msgstr "重置笔刷文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3615
+#: app/dialogs/preferences-dialog.c:3617
 msgid "Select Brush Folders"
 msgstr "选择笔刷文件夹"
 
-#: app/dialogs/preferences-dialog.c:3617
+#: app/dialogs/preferences-dialog.c:3619
 msgid "Dynamics Folders"
 msgstr "动态文件夹"
 
-#: app/dialogs/preferences-dialog.c:3620
+#: app/dialogs/preferences-dialog.c:3622
 msgid "Reset Dynamics _Folders"
 msgstr "重置动态文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3621
+#: app/dialogs/preferences-dialog.c:3623
 msgid "Select Dynamics Folders"
 msgstr "选择动态文件夹"
 
-#: app/dialogs/preferences-dialog.c:3623
+#: app/dialogs/preferences-dialog.c:3625
 msgid "Pattern Folders"
 msgstr "图案文件夹"
 
-#: app/dialogs/preferences-dialog.c:3626
+#: app/dialogs/preferences-dialog.c:3628
 msgid "Reset Pattern _Folders"
 msgstr "重置图案文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3627
+#: app/dialogs/preferences-dialog.c:3629
 msgid "Select Pattern Folders"
 msgstr "选择图案文件夹"
 
-#: app/dialogs/preferences-dialog.c:3629
+#: app/dialogs/preferences-dialog.c:3631
 msgid "Palette Folders"
 msgstr "色板文件夹"
 
-#: app/dialogs/preferences-dialog.c:3632
+#: app/dialogs/preferences-dialog.c:3634
 msgid "Reset Palette _Folders"
 msgstr "重置色板文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3633
+#: app/dialogs/preferences-dialog.c:3635
 msgid "Select Palette Folders"
 msgstr "选择色板文件夹"
 
-#: app/dialogs/preferences-dialog.c:3635
+#: app/dialogs/preferences-dialog.c:3637
 msgid "Gradient Folders"
 msgstr "渐变文件夹"
 
-#: app/dialogs/preferences-dialog.c:3638
+#: app/dialogs/preferences-dialog.c:3640
 msgid "Reset Gradient _Folders"
 msgstr "重置渐变文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3639
+#: app/dialogs/preferences-dialog.c:3641
 msgid "Select Gradient Folders"
 msgstr "选择渐变文件夹"
 
-#: app/dialogs/preferences-dialog.c:3641
+#: app/dialogs/preferences-dialog.c:3643
 msgid "Font Folders"
 msgstr "字体文件夹"
 
-#: app/dialogs/preferences-dialog.c:3644
+#: app/dialogs/preferences-dialog.c:3646
 msgid "Reset Font _Folders"
 msgstr "重置字体文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3645
+#: app/dialogs/preferences-dialog.c:3647
 msgid "Select Font Folders"
 msgstr "选择字体文件夹"
 
-#: app/dialogs/preferences-dialog.c:3647
+#: app/dialogs/preferences-dialog.c:3649
 msgid "Tool Preset Folders"
 msgstr "工具预设文件夹"
 
-#: app/dialogs/preferences-dialog.c:3650
+#: app/dialogs/preferences-dialog.c:3652
 msgid "Reset Tool Preset _Folders"
 msgstr "重置工具预设文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3651
+#: app/dialogs/preferences-dialog.c:3653
 msgid "Select Tool Preset Folders"
 msgstr "选择工具预设文件夹"
 
-#: app/dialogs/preferences-dialog.c:3653
+#: app/dialogs/preferences-dialog.c:3655
 msgid "MyPaint Brush Folders"
 msgstr "MyPaint 笔刷文件夹"
 
-#: app/dialogs/preferences-dialog.c:3656
+#: app/dialogs/preferences-dialog.c:3658
 msgid "Reset MyPaint Brush _Folders"
 msgstr "重置 MyPaint 笔刷文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3657
+#: app/dialogs/preferences-dialog.c:3659
 msgid "Select MyPaint Brush Folders"
 msgstr "选择 MyPaint 笔刷文件夹"
 
-#: app/dialogs/preferences-dialog.c:3659
+#: app/dialogs/preferences-dialog.c:3661
 msgid "Plug-in Folders"
 msgstr "插件文件夹"
 
-#: app/dialogs/preferences-dialog.c:3662
+#: app/dialogs/preferences-dialog.c:3664
 msgid "Reset plug-in _Folders"
 msgstr "重置插件文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3663
+#: app/dialogs/preferences-dialog.c:3665
 msgid "Select plug-in Folders"
 msgstr "选择插件文件夹"
 
-#: app/dialogs/preferences-dialog.c:3665
+#: app/dialogs/preferences-dialog.c:3667
 msgid "Scripts"
 msgstr "脚本"
 
-#: app/dialogs/preferences-dialog.c:3665
+#: app/dialogs/preferences-dialog.c:3667
 msgid "Script-Fu Folders"
 msgstr "脚本文件夹"
 
-#: app/dialogs/preferences-dialog.c:3668
+#: app/dialogs/preferences-dialog.c:3670
 msgid "Reset Script-Fu _Folders"
 msgstr "重置脚本文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3669
+#: app/dialogs/preferences-dialog.c:3671
 msgid "Select Script-Fu Folders"
 msgstr "选择脚本文件夹"
 
-#: app/dialogs/preferences-dialog.c:3671
+#: app/dialogs/preferences-dialog.c:3673
 msgid "Module Folders"
 msgstr "模块文件夹"
 
-#: app/dialogs/preferences-dialog.c:3674
+#: app/dialogs/preferences-dialog.c:3676
 msgid "Reset Module _Folders"
 msgstr "重置模块文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3675
+#: app/dialogs/preferences-dialog.c:3677
 msgid "Select Module Folders"
 msgstr "选择模块文件夹"
 
-#: app/dialogs/preferences-dialog.c:3677
+#: app/dialogs/preferences-dialog.c:3679
 msgid "Interpreters"
 msgstr "解释器"
 
-#: app/dialogs/preferences-dialog.c:3677
+#: app/dialogs/preferences-dialog.c:3679
 msgid "Interpreter Folders"
 msgstr "解释器文件夹"
 
-#: app/dialogs/preferences-dialog.c:3680
+#: app/dialogs/preferences-dialog.c:3682
 msgid "Reset Interpreter _Folders"
 msgstr "重置解释器文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3681
+#: app/dialogs/preferences-dialog.c:3683
 msgid "Select Interpreter Folders"
 msgstr "选择解释器文件夹"
 
-#: app/dialogs/preferences-dialog.c:3683
+#: app/dialogs/preferences-dialog.c:3685
 msgid "Environment"
 msgstr "环境"
 
-#: app/dialogs/preferences-dialog.c:3683
+#: app/dialogs/preferences-dialog.c:3685
 msgid "Environment Folders"
 msgstr "环境文件夹"
 
-#: app/dialogs/preferences-dialog.c:3686
+#: app/dialogs/preferences-dialog.c:3688
 msgid "Reset Environment _Folders"
 msgstr "重置环境文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3687
+#: app/dialogs/preferences-dialog.c:3689
 msgid "Select Environment Folders"
 msgstr "选择环境文件夹"
 
-#: app/dialogs/preferences-dialog.c:3689
+#: app/dialogs/preferences-dialog.c:3691
 msgid "Themes"
 msgstr "主题"
 
-#: app/dialogs/preferences-dialog.c:3689
+#: app/dialogs/preferences-dialog.c:3691
 msgid "Theme Folders"
 msgstr "主题文件夹"
 
-#: app/dialogs/preferences-dialog.c:3692
+#: app/dialogs/preferences-dialog.c:3694
 msgid "Reset Theme _Folders"
 msgstr "重置主题文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3693
+#: app/dialogs/preferences-dialog.c:3695
 msgid "Select Theme Folders"
 msgstr "选择主题文件夹"
 
-#: app/dialogs/preferences-dialog.c:3695
+#: app/dialogs/preferences-dialog.c:3697
 msgid "Icon Themes"
 msgstr "图标主题"
 
-#: app/dialogs/preferences-dialog.c:3695
+#: app/dialogs/preferences-dialog.c:3697
 msgid "Icon Theme Folders"
 msgstr "图标主题文件夹"
 
-#: app/dialogs/preferences-dialog.c:3698
+#: app/dialogs/preferences-dialog.c:3700
 msgid "Reset Icon Theme _Folders"
 msgstr "重置图标主题文件夹(_F)"
 
-#: app/dialogs/preferences-dialog.c:3699
+#: app/dialogs/preferences-dialog.c:3701
 msgid "Select Icon Theme Folders"
 msgstr "选择图标主题文件夹"
 
@@ -18812,32 +18870,32 @@ msgstr "高"
 msgid "_Sample Merged"
 msgstr "位样合并(_S)"
 
-#: app/display/gimpdisplayshell.c:557
+#: app/display/gimpdisplayshell.c:565
 msgid "Access the image menu"
 msgstr "获取图像菜单"
 
-#: app/display/gimpdisplayshell.c:720
+#: app/display/gimpdisplayshell.c:728
 msgid "Zoom image when window size changes"
 msgstr "当窗口大小改变时缩放图像"
 
-#: app/display/gimpdisplayshell.c:749
+#: app/display/gimpdisplayshell.c:757
 msgid "Toggle Quick Mask"
 msgstr "切换快速蒙板"
 
-#: app/display/gimpdisplayshell.c:764
+#: app/display/gimpdisplayshell.c:772
 msgid "Navigate the image display"
 msgstr "导航图像显示"
 
-#: app/display/gimpdisplayshell.c:818 app/display/gimpdisplayshell.c:1608
+#: app/display/gimpdisplayshell.c:826 app/display/gimpdisplayshell.c:1616
 #: app/widgets/gimptoolbox.c:273
 msgid "Drop image files here to open them"
 msgstr "拖动图像到此处以打开"
 
-#: app/display/gimpdisplayshell-callbacks.c:660
+#: app/display/gimpdisplayshell-callbacks.c:681
 msgid "Unstable Development Version"
 msgstr "不稳定的开发版本"
 
-#: app/display/gimpdisplayshell-callbacks.c:661
+#: app/display/gimpdisplayshell-callbacks.c:682
 msgid ""
 "Please test bugs against latest git master branch before reporting them."
 msgstr "请在报告问题前使用最新的 git master 分支进行测试。"
@@ -18892,8 +18950,8 @@ msgid "The image has been exported to '%s'."
 msgstr "图像已导出到“%s”。"
 
 #: app/display/gimpdisplayshell-dnd.c:257
-#: app/display/gimpdisplayshell-dnd.c:787
-#: app/display/gimpdisplayshell-dnd.c:846
+#: app/display/gimpdisplayshell-dnd.c:790
+#: app/display/gimpdisplayshell-dnd.c:849
 msgid "Drop New Layer"
 msgstr "拖放新图层"
 
@@ -18943,9 +19001,9 @@ msgctxt "undo-type"
 msgid "Drop color to layer"
 msgstr "将颜色拖放到图层"
 
-#: app/display/gimpdisplayshell-dnd.c:820
-#: app/display/gimpdisplayshell-dnd.c:837 app/widgets/gimplayertreeview.c:927
-#: app/widgets/gimptoolbox-dnd.c:296
+#: app/display/gimpdisplayshell-dnd.c:823
+#: app/display/gimpdisplayshell-dnd.c:840 app/widgets/gimplayertreeview.c:927
+#: app/widgets/gimptoolbox-dnd.c:298
 msgid "Dropped Buffer"
 msgstr "拖放的缓冲区"
 
@@ -19031,13 +19089,13 @@ msgid "(clean)"
 msgstr "（干净）"
 
 #: app/display/gimpdisplayshell-title.c:410
-#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1205
+#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1219
 #: app/widgets/gimpbuffersourcebox.c:166 app/widgets/gimpbuffersourcebox.c:296
-#: app/widgets/gimpdeviceinfo.c:1154 app/widgets/gimpdeviceinfo.c:1179
+#: app/widgets/gimpdeviceinfo.c:1150 app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
 msgstr "（无）"
 
-#: app/display/gimpdisplayshell-tool-events.c:1860
+#: app/display/gimpdisplayshell-tool-events.c:1866
 #, c-format
 msgid "Layer picked: '%s'"
 msgstr "拾取的图层：“%s”"
@@ -19069,7 +19127,7 @@ msgstr ""
 msgid "_Proof Colors"
 msgstr "启用软打样(_P)"
 
-#: app/display/gimpstatusbar.c:508 app/display/gimpstatusbar.c:2169
+#: app/display/gimpstatusbar.c:508 app/display/gimpstatusbar.c:2166
 msgid "Current Soft-Proofing Profile"
 msgstr "当前软打样特性文件"
 
@@ -19488,40 +19546,40 @@ msgstr "单击并拖动以移动此中心点"
 msgid "Click-Drag to shear"
 msgstr "单击并拖动以切变"
 
-#: app/file/file-open.c:216
+#: app/file/file-open.c:226
 #, c-format
 msgid "%s plug-in returned SUCCESS but did not return an image"
 msgstr "%s 插件返回的状态为成功，但没有返回图像"
 
-#: app/file/file-open.c:227
+#: app/file/file-open.c:237
 #, c-format
 msgid "%s plug-in could not open image"
 msgstr "%s 插件无法打开图像"
 
-#: app/file/file-open.c:643
+#: app/file/file-open.c:655
 msgid "Image doesn't contain any layers"
 msgstr "图像没有包含任何图层"
 
-#: app/file/file-open.c:702
+#: app/file/file-open.c:714
 #, c-format
 msgid "Opening '%s' failed: %s"
 msgstr "打开“%s”失败：%s"
 
-#: app/file/file-open.c:899 app/file/file-save.c:122
+#: app/file/file-open.c:911 app/file/file-save.c:129
 msgid "Not a regular file"
 msgstr "不是普通文件"
 
-#: app/file/file-open.c:908 app/file/file-save.c:131
+#: app/file/file-open.c:920 app/file/file-save.c:138
 msgid "Permission denied"
 msgstr "访问被拒绝"
 
-#: app/file/file-open.c:972
+#: app/file/file-open.c:984
 #, c-format
 msgid ""
 "Only platform-native file paths are supported: '%s' cannot be opened as link."
 msgstr "仅支持平台原生的文件路径：“%s”无法作为链接打开。"
 
-#: app/file/file-open.c:1012
+#: app/file/file-open.c:1024
 #, c-format
 msgid "Circular reference detected with '%s'."
 msgstr "检测到“%s”存在循环引用。"
@@ -19554,11 +19612,11 @@ msgstr "下载了大小为 %s 的图像数据"
 msgid "Uploaded %s of image data"
 msgstr "上传了大小为 %s 的图像数据"
 
-#: app/file/file-save.c:115
+#: app/file/file-save.c:122
 msgid "Failed to get file information"
 msgstr "无法获取文件信息"
 
-#: app/file/file-save.c:287
+#: app/file/file-save.c:294
 #, c-format
 msgid "%s plug-in could not save image"
 msgstr "%s 插件无法保存图像"
@@ -20420,17 +20478,17 @@ msgstr "固定输出"
 msgid "Clamp final output values."
 msgstr "固定最终输出数值。"
 
-#: app/operations/gimplevelsconfig.c:884
+#: app/operations/gimplevelsconfig.c:888
 msgid "not a GIMP Levels file"
 msgstr "不是 GIMP 色阶文件"
 
-#: app/operations/gimplevelsconfig.c:968 app/operations/gimplevelsconfig.c:1101
-#: app/operations/gimplevelsconfig.c:1104
+#: app/operations/gimplevelsconfig.c:972 app/operations/gimplevelsconfig.c:1105
+#: app/operations/gimplevelsconfig.c:1108
 #, c-format
 msgid "parse error"
 msgstr "解析错误"
 
-#: app/operations/gimplevelsconfig.c:1003
+#: app/operations/gimplevelsconfig.c:1007
 msgid "Writing levels file failed: "
 msgstr "写入色阶文件失败："
 
@@ -20765,11 +20823,11 @@ msgstr "墨斑大小"
 #. angle frame
 #: app/paint/gimpinkoptions.c:81 app/paint/gimpinkoptions.c:120
 #: app/paint/gimppaintoptions.c:227 app/tools/gimptransform3dtool.c:321
-#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:200
+#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:212
 msgid "Angle"
 msgstr "角度"
 
-#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:164
+#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:172
 #: app/widgets/gimpdynamicsoutputeditor.c:73
 msgid "Tilt"
 msgstr "倾斜"
@@ -20780,7 +20838,7 @@ msgstr "倾斜"
 msgid "Shape"
 msgstr "形状"
 
-#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:190
+#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:202
 msgid "Aspect ratio"
 msgstr "宽高比"
 
@@ -20813,7 +20871,7 @@ msgid "Base Opacity"
 msgstr "基础不透明度"
 
 #: app/paint/gimpmybrushoptions.c:121 app/paint/gimppaintoptions.c:241
-#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:180
+#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:192
 msgid "Hardness"
 msgstr "硬度"
 
@@ -20854,7 +20912,7 @@ msgid "Aspect Ratio"
 msgstr "宽高比"
 
 #: app/paint/gimppaintoptions.c:234 app/tools/gimpwarpoptions.c:113
-#: app/widgets/gimpbrusheditor.c:210 app/widgets/gimpbrushfactoryview.c:102
+#: app/widgets/gimpbrusheditor.c:222 app/widgets/gimpbrushfactoryview.c:102
 #: app/widgets/gimpgrideditor.c:181
 msgid "Spacing"
 msgstr "间距"
@@ -21934,7 +21992,7 @@ msgstr "解释器文件 %s 中引用的错误的解释器：%s"
 msgid "Bad binary format string in interpreter file %s"
 msgstr "解释器文件 %s 中的错误的二进制格式串"
 
-#: app/plug-in/gimpplugin.c:252
+#: app/plug-in/gimpplugin.c:259
 #, c-format
 msgid ""
 "Plug-in crashed: \"%s\"\n"
@@ -22484,11 +22542,11 @@ msgstr "有些字体加载失败：%s"
 msgid "Add Text Layer"
 msgstr "添加文字图层"
 
-#: app/text/gimptext-parasite.c:184
+#: app/text/gimptext-parasite.c:185
 msgid "Invalid markup format in text parasite"
 msgstr "文字内嵌中无效的标记格式"
 
-#: app/text/gimptext-parasite.c:218
+#: app/text/gimptext-parasite.c:219
 msgid "Empty text parasite"
 msgstr "空白文字内嵌"
 
@@ -22988,7 +23046,7 @@ msgstr ""
 "用一种颜色填充\n"
 "框架的原始位置"
 
-#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1258
+#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "框架变换"
 
@@ -23017,11 +23075,11 @@ msgstr "激活项目不可见。"
 msgid "Press ENTER to commit the transform"
 msgstr "按回车键确认变换"
 
-#: app/tools/gimpcagetool.c:1172
+#: app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "计算框架系数"
 
-#: app/tools/gimpcagetool.c:1301
+#: app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "框架变换"
 
@@ -24231,7 +24289,7 @@ msgid "Resize image window to accommodate new zoom level"
 msgstr "改变图像窗口大小以适应新的缩放级别"
 
 #: app/tools/gimpmagnifyoptions.c:92 app/tools/gimptransformoptions.c:97
-#: app/widgets/gimpdynamicseditor.c:163
+#: app/widgets/gimpdynamicseditor.c:171
 #: app/widgets/gimpdynamicsoutputeditor.c:72
 msgid "Direction"
 msgstr "方向"
@@ -25255,7 +25313,7 @@ msgstr "无图层。"
 msgid "Exactly one path must be selected."
 msgstr "必须选择一个路径。"
 
-#: app/tools/gimptexttool-editor.c:1463
+#: app/tools/gimptexttool-editor.c:1509
 msgid "GIMP Text Editor"
 msgstr "GIMP 文字编辑器"
 
@@ -25599,39 +25657,39 @@ msgstr "变换创建了一个非常巨大的图像。"
 msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr "应用该变换将按系数 %g 扩大图像。"
 
-#: app/tools/gimptransformtool.c:723
+#: app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "没有图层可以变换。"
 
-#: app/tools/gimptransformtool.c:732
+#: app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "一个选中图层的位置和大小已被锁定。"
 
-#: app/tools/gimptransformtool.c:746
+#: app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "选区没有与选中图层相交。"
 
-#: app/tools/gimptransformtool.c:753
+#: app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "没有选区可以变换。"
 
-#: app/tools/gimptransformtool.c:768
+#: app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "没有路径可以变换。"
 
-#: app/tools/gimptransformtool.c:775
+#: app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "选中路径的笔触已被锁定。"
 
-#: app/tools/gimptransformtool.c:777
+#: app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "选中路径的位置已被锁定。"
 
-#: app/tools/gimptransformtool.c:779
+#: app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "选中路径没有笔触。"
 
-#: app/tools/gimptransformtool.c:859
+#: app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "当前变换是无效的"
 
@@ -25971,7 +26029,7 @@ msgstr "平滑扭曲"
 msgid "_Search:"
 msgstr "搜索(_S)"
 
-#: app/widgets/gimpactiongroup.c:1200
+#: app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
@@ -26020,15 +26078,15 @@ msgstr "Alt+%d 被用于切换到显示 %d 且不能被重新映射。"
 msgid "Changing shortcut failed."
 msgstr "改变快捷键失败。"
 
-#: app/widgets/gimpbrusheditor.c:142
+#: app/widgets/gimpbrusheditor.c:154
 msgid "Shape:"
 msgstr "形状："
 
-#: app/widgets/gimpbrusheditor.c:170
+#: app/widgets/gimpbrusheditor.c:182
 msgid "Spikes"
 msgstr "尖"
 
-#: app/widgets/gimpbrusheditor.c:215 app/widgets/gimpbrushfactoryview.c:106
+#: app/widgets/gimpbrusheditor.c:227 app/widgets/gimpbrushfactoryview.c:106
 msgid "Percentage of width of brush"
 msgstr "笔刷宽度的百分比"
 
@@ -27105,7 +27163,7 @@ msgstr ""
 "您正试图删除此设备已存储的设置。\n"
 "下次此设备被插入时，将应用默认设置。"
 
-#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:161
+#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:169
 #: app/widgets/gimpdynamicsoutputeditor.c:70
 msgid "Pressure"
 msgstr "压力"
@@ -27125,7 +27183,7 @@ msgstr "Y 倾斜"
 #. * TODO: this should be actually tested with a device having such
 #. * feature.
 #.
-#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:165
+#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:173
 #: app/widgets/gimpdynamicsoutputeditor.c:74
 msgid "Wheel"
 msgstr "滚轮"
@@ -27134,7 +27192,7 @@ msgstr "滚轮"
 msgid "Distance"
 msgstr "距离"
 
-#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:166
+#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:174
 #: app/widgets/gimpdynamicsoutputeditor.c:75
 msgid "Rotation"
 msgstr "旋转"
@@ -27151,11 +27209,11 @@ msgstr "压力曲线"
 msgid "Pad actions"
 msgstr "绘图板动作"
 
-#: app/widgets/gimpdeviceinfo.c:1139 app/widgets/gimpdeviceinfo.c:1164
+#: app/widgets/gimpdeviceinfo.c:1135 app/widgets/gimpdeviceinfo.c:1160
 msgid "(Device not present)"
 msgstr "（设备不存在）"
 
-#: app/widgets/gimpdeviceinfo.c:1147 app/widgets/gimpdeviceinfo.c:1172
+#: app/widgets/gimpdeviceinfo.c:1143 app/widgets/gimpdeviceinfo.c:1168
 msgid "(Virtual device)"
 msgstr "（虚拟设备）"
 
@@ -27223,26 +27281,26 @@ msgstr "条带 %d"
 msgid "Select Pad Event Action"
 msgstr "选择绘图板事件动作"
 
-#: app/widgets/gimpdevicestatus.c:164
+#: app/widgets/gimpdevicestatus.c:173
 msgid "Save device status"
 msgstr "保存设备状态"
 
-#: app/widgets/gimpdevicestatus.c:632
+#: app/widgets/gimpdevicestatus.c:641
 #, c-format
 msgid "Foreground: %d, %d, %d (in color space of \"%s\")"
 msgstr "前景：%d, %d, %d（在“%s”的色彩空间中）"
 
-#: app/widgets/gimpdevicestatus.c:636
+#: app/widgets/gimpdevicestatus.c:645
 #, c-format
 msgid "Foreground: %d, %d, %d (in sRGB)"
 msgstr "前景：%d, %d, %d（在 sRGB 中）"
 
-#: app/widgets/gimpdevicestatus.c:643
+#: app/widgets/gimpdevicestatus.c:652
 #, c-format
 msgid "Background: %d, %d, %d (in color space of \"%s\")"
 msgstr "背景：%d, %d, %d（在“%s”的色彩空间中）"
 
-#: app/widgets/gimpdevicestatus.c:647
+#: app/widgets/gimpdevicestatus.c:656
 #, c-format
 msgid "Background: %d, %d, %d (in sRGB)"
 msgstr "背景：%d, %d, %d（在 sRGB 中）"
@@ -27295,11 +27353,11 @@ msgid "Configure this tab"
 msgstr "配置此标签页"
 
 #. Auto button
-#: app/widgets/gimpdockwindow.c:410
+#: app/widgets/gimpdockwindow.c:411
 msgid "Auto"
 msgstr "自动"
 
-#: app/widgets/gimpdockwindow.c:421
+#: app/widgets/gimpdockwindow.c:422
 msgid ""
 "When enabled, the dialog automatically follows the image you are working on."
 msgstr "当启用时，对话框将自动跟随你正在编辑的图片。"
@@ -27356,26 +27414,26 @@ msgstr "移除选中滤镜。"
 msgid "Cannot reorder a filter that is being edited."
 msgstr "无法重新排列正在编辑的滤镜。"
 
-#: app/widgets/gimpdynamicseditor.c:162
+#: app/widgets/gimpdynamicseditor.c:170
 #: app/widgets/gimpdynamicsoutputeditor.c:71
 msgid "Velocity"
 msgstr "速率"
 
-#: app/widgets/gimpdynamicseditor.c:167
+#: app/widgets/gimpdynamicseditor.c:175
 #: app/widgets/gimpdynamicsoutputeditor.c:76
 msgid "Random"
 msgstr "随机"
 
-#: app/widgets/gimpdynamicseditor.c:168
+#: app/widgets/gimpdynamicseditor.c:176
 #: app/widgets/gimpdynamicsoutputeditor.c:77
 msgid "Fade"
 msgstr "淡出"
 
-#: app/widgets/gimpdynamicseditor.c:181
+#: app/widgets/gimpdynamicseditor.c:189
 msgid "Mapping matrix"
 msgstr "映射矩阵"
 
-#: app/widgets/gimpdynamicseditor.c:314 app/widgets/gimptoolpreseteditor.c:152
+#: app/widgets/gimpdynamicseditor.c:322 app/widgets/gimptoolpreseteditor.c:165
 msgid "Icon:"
 msgstr "图标："
 
@@ -27945,11 +28003,11 @@ msgstr "编辑色板颜色"
 msgid "Edit Color Palette Entry"
 msgstr "编辑色板颜色项"
 
-#: app/widgets/gimppdbdialog.c:319
+#: app/widgets/gimppdbdialog.c:324
 msgid "The corresponding plug-in may have crashed."
 msgstr "相应的插件可能已崩溃。"
 
-#: app/widgets/gimppdbdialog.c:323
+#: app/widgets/gimppdbdialog.c:328
 #, c-format
 msgid ""
 "Unable to run %s callback.\n"
@@ -28459,7 +28517,7 @@ msgstr "恢复工具预设…"
 msgid "Delete Tool Preset..."
 msgstr "删除工具预设…"
 
-#: app/widgets/gimptoolpreseteditor.c:322
+#: app/widgets/gimptoolpreseteditor.c:335
 #, c-format
 msgid "%s Preset"
 msgstr "%s 预设"
