@@ -1166,6 +1166,7 @@ ReadImage (FILE        *fd,
   GimpLayer    *layer;
   GeglBuffer   *buffer;
   guchar       *dest, *temp;
+  gsize         alloc;
   guchar        c;
   gint          xpos = 0, ypos = 0, pass = 0;
   gint          cur_progress, max_progress;
@@ -1384,10 +1385,17 @@ ReadImage (FILE        *fd,
       return FALSE;
     }
 
-  if (alpha_frame)
-    dest = (guchar *) g_malloc ((gsize)len * (gsize)height * (promote_to_rgb ? 4 : 2));
-  else
-    dest = (guchar *) g_malloc ((gsize)len * (gsize)height);
+  if (! g_size_checked_mul (&alloc, len, height)                       ||
+      (alpha_frame                                                     &&
+       ! g_size_checked_mul (&alloc, alloc, (promote_to_rgb ? 4 : 2))) ||
+      ! (dest = g_try_malloc0 (alloc)))
+    {
+      g_message ("'%s' has a larger image size than GIMP can handle.",
+                 gimp_file_get_utf8_name (file));
+      gimp_image_delete (*image);
+      *image = NULL;
+      return FALSE;
+    }
 
   if (! is_jeff_image)
     {
