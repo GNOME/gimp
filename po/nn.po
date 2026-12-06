@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp 2.8\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-21 20:01+0000\n"
-"PO-Revision-Date: 2026-11-22 17:22+0100\n"
+"POT-Creation-Date: 2026-12-06 05:54+0000\n"
+"PO-Revision-Date: 2026-12-06 17:59+0100\n"
 "Last-Translator: Kolbjørn Stuestøl <kolbjoern@stuestoel.no>\n"
 "Language-Team: Norwegian nynorsk <l10n-no@lister.huftis.org>\n"
 "Language: nn\n"
@@ -178,15 +178,15 @@ msgstr ""
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "Viss du i staden ønskjer å avslutta straks, opna GIMP med --quit."
 
-#: app/gimp-update.c:435
+#: app/gimp-update.c:434
 msgid "Perhaps you are missing GIO backends and need to install GVFS?"
 msgstr "Kanskje du manglar gio backends og treng å installera GVFS?"
 
-#: app/gimp-update.c:440
+#: app/gimp-update.c:439
 msgid "Perhaps you are missing GIO backends."
 msgstr "Kanskje du manglar GIO backends."
 
-#: app/gimp-update.c:477
+#: app/gimp-update.c:476
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -323,11 +323,11 @@ msgstr "Vis ei oppsettside med eksperimentelle eigenskapar"
 msgid "Show an image submenu with debug actions"
 msgstr "Vis ein biletundermeny med feilfinningshandlingar"
 
-#: app/main.c:896
+#: app/main.c:890
 msgid "[FILE|URI...]"
 msgstr "[FIL|URI …]"
 
-#: app/main.c:926
+#: app/main.c:920
 msgid ""
 "GIMP could not initialize the graphical user interface.\n"
 "Make sure a proper setup for your display environment exists."
@@ -335,11 +335,11 @@ msgstr ""
 "GIMP greidde ikkje å setja opp det grafiske brukargrensesnittet.\n"
 "Kontroller oppsettet for skjermen og skjermdrivarane."
 
-#: app/main.c:1030
+#: app/main.c:1024
 msgid "Another GIMP instance is already running."
 msgstr "Ei anna økt av GIMP er i bruk."
 
-#: app/main.c:1114
+#: app/main.c:1108
 #, c-format
 msgid "(Type any character to close this window)\n"
 msgstr "(Trykk ein tast for å lukka vindauget)\n"
@@ -1103,7 +1103,7 @@ msgstr[0] "Senk kanalen til botnen"
 msgstr[1] "Senk kanal til botnen"
 
 #: app/actions/channels-commands.c:401 app/core/gimpimage-new.c:535
-#: app/display/gimpdisplayshell-dnd.c:784 app/widgets/gimpchanneltreeview.c:260
+#: app/display/gimpdisplayshell-dnd.c:787 app/widgets/gimpchanneltreeview.c:260
 #: app/widgets/gimplayertreeview.c:906
 #, c-format
 msgid "%s Channel Copy"
@@ -2515,7 +2515,7 @@ msgstr "_Spel inn"
 #: app/widgets/gimpdeviceeditor.c:463 app/widgets/gimpdeviceinfoeditor.c:837
 #: app/widgets/gimpdnd-xds.c:228 app/widgets/gimpfiledialog.c:338
 #: app/widgets/gimphelp.c:594 app/widgets/gimpiconpicker.c:484
-#: app/widgets/gimpmodifierseditor.c:690 app/widgets/gimppdbdialog.c:148
+#: app/widgets/gimpmodifierseditor.c:690 app/widgets/gimppdbdialog.c:146
 #: app/widgets/gimpprogressdialog.c:91 app/widgets/gimpsettingsbox.c:705
 msgid "_Cancel"
 msgstr "_Avbryt"
@@ -2538,13 +2538,13 @@ msgid "Enter a description for the marker"
 msgstr "Skriv inn ei beskriving av markøren"
 
 #: app/actions/data-commands.c:90 app/actions/documents-commands.c:418
-#: app/actions/edit-commands.c:790 app/actions/edit-commands.c:812
+#: app/actions/edit-commands.c:794 app/actions/edit-commands.c:820
 #: app/actions/file-commands.c:234 app/dialogs/file-open-dialog.c:254
 #: app/dialogs/file-open-dialog.c:300
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2497 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2557 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -2558,7 +2558,7 @@ msgstr ""
 "%s"
 
 #: app/actions/data-commands.c:115 app/actions/tool-options-commands.c:75
-#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2571
+#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2570
 #: app/core/gimppalette.c:647 app/core/gimppalette-import.c:223
 #: app/dialogs/palette-import-dialog.c:776 app/widgets/gimpdnd-xds.c:87
 msgid "Untitled"
@@ -3984,7 +3984,7 @@ msgstr "Kopierte laget til utklippstavla."
 msgid "Copied pixels to the clipboard."
 msgstr "Kopierte pikslar til utklippstavla."
 
-#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:927
+#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:935
 #: app/tools/gimpseamlessclonetool.c:304
 msgid "There is no image data in the clipboard to paste."
 msgstr "Det er ingen biletdata i utklippstavla å lime inn."
@@ -4019,30 +4019,30 @@ msgstr "Alfakanalen i det valde laget er låst."
 msgid "Drop layers"
 msgstr "Slepp lag"
 
-#: app/actions/edit-commands.c:884
+#: app/actions/edit-commands.c:892
 msgid ""
 "Pasted as new layer because the target is not a single layer or layer mask."
 msgstr ""
 "Limt inn som nytt lag fordi målet ikkje er eit enkelt lag eller ei lagmaske."
 
-#: app/actions/edit-commands.c:891
+#: app/actions/edit-commands.c:899
 msgid "Pasted as new layer because the target is a layer group."
 msgstr "Vart limt inn som nytt lag fordi målet er ei laggruppe."
 
-#: app/actions/edit-commands.c:898
+#: app/actions/edit-commands.c:906
 msgid "Pasted as new layer because the target's pixels are locked."
 msgstr "Limt inn som nytt lag fordi pikslane i mållaget er låst."
 
-#: app/actions/edit-commands.c:944
+#: app/actions/edit-commands.c:952
 msgid "There are no selected layers or channels to cut from."
 msgstr "Det er ingen merkte lag eller kanalar å klippa frå."
 
-#: app/actions/edit-commands.c:949 app/actions/edit-commands.c:982
-#: app/actions/edit-commands.c:1007
+#: app/actions/edit-commands.c:957 app/actions/edit-commands.c:990
+#: app/actions/edit-commands.c:1015
 msgid "(Unnamed Buffer)"
 msgstr "(Buffer utan namn)"
 
-#: app/actions/edit-commands.c:977
+#: app/actions/edit-commands.c:985
 msgid "There are no selected layers or channels to copy from."
 msgstr "Det er ingen merkte lag eller kanalar å kopiera frå."
 
@@ -4416,695 +4416,695 @@ msgstr ""
 "\n"
 "%s"
 
-#: app/actions/filters-actions.c:78
+#: app/actions/filters-actions.c:81
 msgctxt "filters-action"
 msgid "_Antialias"
 msgstr "_Kantutjamning"
 
-#: app/actions/filters-actions.c:83
+#: app/actions/filters-actions.c:86
 msgctxt "filters-action"
 msgid "_Color Enhance"
 msgstr "_Fargeforbetring"
 
-#: app/actions/filters-actions.c:88
+#: app/actions/filters-actions.c:91
 msgctxt "filters-action"
 msgid "L_inear Invert"
 msgstr "_Inverter lineært"
 
-#: app/actions/filters-actions.c:93
+#: app/actions/filters-actions.c:96
 msgctxt "filters-action"
 msgid "In_vert"
 msgstr "_Inverter"
 
-#: app/actions/filters-actions.c:98
+#: app/actions/filters-actions.c:101
 msgctxt "filters-action"
 msgid "_Value Invert"
 msgstr "_Inverter verdiar"
 
-#: app/actions/filters-actions.c:103
+#: app/actions/filters-actions.c:106
 msgctxt "filters-action"
 msgid "_Stretch Contrast HSV"
 msgstr "Strekk kontrast _HSV"
 
-#: app/actions/filters-actions.c:111
+#: app/actions/filters-actions.c:114
 msgctxt "filters-action"
 msgid "_Dilate"
 msgstr "_Utvid"
 
-#: app/actions/filters-actions.c:112
+#: app/actions/filters-actions.c:115
 msgctxt "filters-action"
 msgid "Grow lighter areas of the image"
 msgstr "Auk lyse område i biletet"
 
-#: app/actions/filters-actions.c:127
+#: app/actions/filters-actions.c:130
 msgctxt "filters-action"
 msgid "_Erode"
 msgstr "_Eroder"
 
-#: app/actions/filters-actions.c:128
+#: app/actions/filters-actions.c:131
 msgctxt "filters-action"
 msgid "Grow darker areas of the image"
 msgstr "Auk mørke område i biletet"
 
-#: app/actions/filters-actions.c:146
+#: app/actions/filters-actions.c:149
 msgctxt "filters-action"
 msgid "_Alien Map..."
 msgstr "_Alien Map …"
 
-#: app/actions/filters-actions.c:151
+#: app/actions/filters-actions.c:154
 msgctxt "filters-action"
 msgid "_Apply Canvas..."
 msgstr "Bruk _lerret …"
 
-#: app/actions/filters-actions.c:156
+#: app/actions/filters-actions.c:159
 msgctxt "filters-action"
 msgid "Apply _Lens..."
 msgstr "L_upeeffekt …"
 
-#: app/actions/filters-actions.c:161
+#: app/actions/filters-actions.c:164
 msgctxt "filters-action"
 msgid "_Bayer Matrix..."
 msgstr "_Bayermatrise..."
 
-#: app/actions/filters-actions.c:166
+#: app/actions/filters-actions.c:169
 msgctxt "filters-action"
 msgid "_Bloom..."
 msgstr "_Lysglød ..."
 
-#: app/actions/filters-actions.c:171
+#: app/actions/filters-actions.c:174
 msgctxt "filters-action"
 msgid "B_rightness-Contrast..."
 msgstr "_Lysstyrke-Kontrast …"
 
-#: app/actions/filters-actions.c:176
+#: app/actions/filters-actions.c:179
 msgctxt "filters-action"
 msgid "_Bump Map..."
 msgstr "_Avbilding frå kart …"
 
-#: app/actions/filters-actions.c:181
+#: app/actions/filters-actions.c:184
 msgctxt "filters-action"
 msgid "_Color to Gray..."
 msgstr "Farge til _grå …"
 
-#: app/actions/filters-actions.c:186
+#: app/actions/filters-actions.c:189
 msgctxt "filters-action"
 msgid "Ca_rtoon..."
 msgstr "Teikne_serie …"
 
-#: app/actions/filters-actions.c:191
+#: app/actions/filters-actions.c:194
 msgctxt "filters-action"
 msgid "_Channel Mixer..."
 msgstr "_Kanalmiksar …"
 
-#: app/actions/filters-actions.c:196
+#: app/actions/filters-actions.c:199
 msgctxt "filters-action"
 msgid "_Checkerboard..."
 msgstr "Sjakk_brett …"
 
-#: app/actions/filters-actions.c:201
+#: app/actions/filters-actions.c:204
 msgctxt "filters-action"
 msgid "Color _Balance..."
 msgstr "Farge_balanse …"
 
-#: app/actions/filters-actions.c:206
+#: app/actions/filters-actions.c:209
 msgctxt "filters-action"
 msgid "_Color Exchange..."
 msgstr "Byt _farge …"
 
-#: app/actions/filters-actions.c:211
+#: app/actions/filters-actions.c:214
 msgctxt "filters-action"
 msgid "Colori_ze..."
 msgstr "_Innfarging …"
 
-#: app/actions/filters-actions.c:216
+#: app/actions/filters-actions.c:219
 msgctxt "filters-action"
 msgid "Dithe_r..."
 msgstr "_Utjamning …"
 
-#: app/actions/filters-actions.c:221
+#: app/actions/filters-actions.c:224
 msgctxt "filters-action"
 msgid "_Rotate Colors..."
 msgstr "_Roter fargane …"
 
-#: app/actions/filters-actions.c:226
+#: app/actions/filters-actions.c:229
 msgctxt "filters-action"
 msgid "Color T_emperature..."
 msgstr "Farge_temperatur …"
 
-#: app/actions/filters-actions.c:231
+#: app/actions/filters-actions.c:234
 msgctxt "filters-action"
 msgid "Color to _Alpha..."
 msgstr "Farge til _alfa …"
 
-#: app/actions/filters-actions.c:236
+#: app/actions/filters-actions.c:239
 msgctxt "filters-action"
 msgid "_Extract Component..."
 msgstr "_Trekk ut komponent …"
 
-#: app/actions/filters-actions.c:241
+#: app/actions/filters-actions.c:244
 msgctxt "filters-action"
 msgid "_Convolution Matrix..."
 msgstr "_Konturutjamningsmatrise …"
 
-#: app/actions/filters-actions.c:246
+#: app/actions/filters-actions.c:249
 msgctxt "filters-action"
 msgid "_Cubism..."
 msgstr "_Kubisme …"
 
-#: app/actions/filters-actions.c:251
+#: app/actions/filters-actions.c:254
 msgctxt "filters-action"
 msgid "_Curves..."
 msgstr "_Kurver …"
 
-#: app/actions/filters-actions.c:256
+#: app/actions/filters-actions.c:259
 msgctxt "filters-action"
 msgid "_Deinterlace..."
 msgstr "_Teikna annakvar linje …"
 
-#: app/actions/filters-actions.c:261
+#: app/actions/filters-actions.c:264
 msgctxt "filters-action"
 msgid "_Desaturate..."
 msgstr "_Mindre metting …"
 
-#: app/actions/filters-actions.c:266
+#: app/actions/filters-actions.c:269
 msgctxt "filters-action"
 msgid "Difference of _Gaussians..."
 msgstr "_DoG kantfinning …"
 
-#: app/actions/filters-actions.c:271
+#: app/actions/filters-actions.c:274
 msgctxt "filters-action"
 msgid "D_iffraction Patterns..."
 msgstr "_Diffraksjonsmønster …"
 
-#: app/actions/filters-actions.c:276
+#: app/actions/filters-actions.c:279
 msgctxt "filters-action"
 msgid "_Displace..."
 msgstr "_Forskyv …"
 
-#: app/actions/filters-actions.c:281
+#: app/actions/filters-actions.c:284
 msgctxt "filters-action"
 msgid "Distance _Map..."
 msgstr "_Avstandskart …"
 
-#: app/actions/filters-actions.c:286
+#: app/actions/filters-actions.c:289
 msgctxt "filters-action"
 msgid "_Drop Shadow..."
 msgstr "_Slagskugge …"
 
-#: app/actions/filters-actions.c:291
+#: app/actions/filters-actions.c:294
 msgctxt "filters-action"
 msgid "_Edge..."
 msgstr "_Kant …"
 
-#: app/actions/filters-actions.c:296
+#: app/actions/filters-actions.c:299
 msgctxt "filters-action"
 msgid "_Laplace..."
 msgstr "_Laplace …"
 
-#: app/actions/filters-actions.c:301
+#: app/actions/filters-actions.c:304
 msgctxt "filters-action"
 msgid "_Neon..."
 msgstr "_Neon …"
 
-#: app/actions/filters-actions.c:306
+#: app/actions/filters-actions.c:309
 msgctxt "filters-action"
 msgid "_Sobel..."
 msgstr "_Sobelrelieff …"
 
-#: app/actions/filters-actions.c:311
+#: app/actions/filters-actions.c:314
 msgctxt "filters-action"
 msgid "_Emboss..."
 msgstr "_Relieff …"
 
-#: app/actions/filters-actions.c:316
+#: app/actions/filters-actions.c:319
 msgctxt "filters-action"
 msgid "En_grave..."
 msgstr "_Gravyr …"
 
-#: app/actions/filters-actions.c:321
+#: app/actions/filters-actions.c:324
 msgctxt "filters-action"
 msgid "E_xposure..."
 msgstr "_Eksponering …"
 
-#: app/actions/filters-actions.c:326
+#: app/actions/filters-actions.c:329
 msgctxt "filters-action"
 msgid "_Fattal et al. 2002..."
 msgstr "_Fattal et al. 2002..."
 
-#: app/actions/filters-actions.c:331
+#: app/actions/filters-actions.c:334
 msgctxt "filters-action"
 msgid "_Focus Blur..."
 msgstr "_Fokussløring …"
 
-#: app/actions/filters-actions.c:336
+#: app/actions/filters-actions.c:339
 msgctxt "filters-action"
 msgid "_Fractal Trace..."
 msgstr "Fraktal_spor …"
 
-#: app/actions/filters-actions.c:341
+#: app/actions/filters-actions.c:344
 msgctxt "filters-action"
 msgid "_Gaussian Blur..."
 msgstr "_Gaussisk sløring …"
 
-#: app/actions/filters-actions.c:346
+#: app/actions/filters-actions.c:349
 msgctxt "filters-action"
 msgid "_Selective Gaussian Blur..."
 msgstr "_Selektiv gaussisk sløring …"
 
-#: app/actions/filters-actions.c:351
+#: app/actions/filters-actions.c:354
 msgctxt "filters-action"
 msgid "_GEGL Graph..."
 msgstr "_GEGL-graf …"
 
-#: app/actions/filters-actions.c:356
+#: app/actions/filters-actions.c:359
 msgctxt "filters-action"
 msgid "_Grid..."
 msgstr "_Rutenett …"
 
-#: app/actions/filters-actions.c:361
+#: app/actions/filters-actions.c:364
 msgctxt "filters-action"
 msgid "_High Pass..."
 msgstr "_Høgpass ..."
 
-#: app/actions/filters-actions.c:366
+#: app/actions/filters-actions.c:369
 msgctxt "filters-action"
 msgid "Hue-_Chroma..."
 msgstr "Kulør-_kroma …"
 
-#: app/actions/filters-actions.c:371
+#: app/actions/filters-actions.c:374
 msgctxt "filters-action"
 msgid "Hue-_Saturation..."
 msgstr "Kulør-_metting …"
 
-#: app/actions/filters-actions.c:376
+#: app/actions/filters-actions.c:379
 msgctxt "filters-action"
 msgid "_Illusion..."
 msgstr "_Illusjon …"
 
-#: app/actions/filters-actions.c:381
+#: app/actions/filters-actions.c:384
 msgctxt "filters-action"
 msgid "_Image Gradient..."
 msgstr "_Fargeovergang for bilete …"
 
-#: app/actions/filters-actions.c:386
+#: app/actions/filters-actions.c:389
 msgctxt "filters-action"
 msgid "_Kaleidoscope..."
 msgstr "_Kaleidoskop …"
 
-#: app/actions/filters-actions.c:391
+#: app/actions/filters-actions.c:394
 msgctxt "filters-action"
 msgid "Le_ns Blur..."
 msgstr "_Linsesløring …"
 
-#: app/actions/filters-actions.c:396
+#: app/actions/filters-actions.c:399
 msgctxt "filters-action"
 msgid "Le_ns Distortion..."
 msgstr "Linse_feil …"
 
-#: app/actions/filters-actions.c:401
+#: app/actions/filters-actions.c:404
 msgctxt "filters-action"
 msgid "Lens _Flare..."
 msgstr "_Linserefleks …"
 
-#: app/actions/filters-actions.c:406
+#: app/actions/filters-actions.c:409
 msgctxt "filters-action"
 msgid "_Levels..."
 msgstr "_Nivå …"
 
-#: app/actions/filters-actions.c:411
+#: app/actions/filters-actions.c:414
 msgctxt "filters-action"
 msgid "_Linear Sinusoid..."
 msgstr "_Lineær sinusforma …"
 
-#: app/actions/filters-actions.c:416
+#: app/actions/filters-actions.c:419
 msgctxt "filters-action"
 msgid "_Little Planet..."
 msgstr "_Vesle planet …"
 
-#: app/actions/filters-actions.c:421
+#: app/actions/filters-actions.c:424
 msgctxt "filters-action"
 msgid "_Long Shadow..."
 msgstr "_Lang skugge …"
 
-#: app/actions/filters-actions.c:426
+#: app/actions/filters-actions.c:429
 msgctxt "filters-action"
 msgid "_Mantiuk 2006..."
 msgstr "_Mantiuk 2006..."
 
-#: app/actions/filters-actions.c:431
+#: app/actions/filters-actions.c:434
 msgctxt "filters-action"
 msgid "_Maze..."
 msgstr "_Labyrint …"
 
-#: app/actions/filters-actions.c:436
+#: app/actions/filters-actions.c:439
 msgctxt "filters-action"
 msgid "Mean C_urvature Blur..."
 msgstr "Gjennomsnittleg kurvatursløring …"
 
-#: app/actions/filters-actions.c:441
+#: app/actions/filters-actions.c:444
 msgctxt "filters-action"
 msgid "_Median Blur..."
 msgstr "_Mediansløring …"
 
-#: app/actions/filters-actions.c:446
+#: app/actions/filters-actions.c:449
 msgctxt "filters-action"
 msgid "_Mono Mixer..."
 msgstr "_Monomiksar..."
 
-#: app/actions/filters-actions.c:451
+#: app/actions/filters-actions.c:454
 msgctxt "filters-action"
 msgid "_Mosaic..."
 msgstr "_Mosaikk …"
 
-#: app/actions/filters-actions.c:456
+#: app/actions/filters-actions.c:459
 msgctxt "filters-action"
 msgid "_Circular Motion Blur..."
 msgstr "_Fartssløring, sirkulær …"
 
-#: app/actions/filters-actions.c:461
+#: app/actions/filters-actions.c:464
 msgctxt "filters-action"
 msgid "_Linear Motion Blur..."
 msgstr "Fartssløring, _lineær …"
 
-#: app/actions/filters-actions.c:466
+#: app/actions/filters-actions.c:469
 msgctxt "filters-action"
 msgid "_Zoom Motion Blur..."
 msgstr "Fartssløring, _zoom …"
 
-#: app/actions/filters-actions.c:471
+#: app/actions/filters-actions.c:474
 msgctxt "filters-action"
 msgid "_Cell Noise..."
 msgstr "_Cellestøy …"
 
-#: app/actions/filters-actions.c:476
+#: app/actions/filters-actions.c:479
 msgctxt "filters-action"
 msgid "_Newsprint..."
 msgstr "_Avistrykk …"
 
-#: app/actions/filters-actions.c:481
+#: app/actions/filters-actions.c:484
 msgctxt "filters-action"
 msgid "_CIE lch Noise..."
 msgstr "_CIE-liknande støy..."
 
-#: app/actions/filters-actions.c:486
+#: app/actions/filters-actions.c:489
 msgctxt "filters-action"
 msgid "HS_V Noise..."
 msgstr "_HSV-støy …"
 
-#: app/actions/filters-actions.c:491
+#: app/actions/filters-actions.c:494
 msgctxt "filters-action"
 msgid "_Hurl..."
 msgstr "_Fargekast …"
 
-#: app/actions/filters-actions.c:496
+#: app/actions/filters-actions.c:499
 msgctxt "filters-action"
 msgid "Perlin _Noise..."
 msgstr "_Perlin-støy …"
 
-#: app/actions/filters-actions.c:501
+#: app/actions/filters-actions.c:504
 msgctxt "filters-action"
 msgid "_Pick..."
 msgstr "Fargeplu_kk …"
 
-#: app/actions/filters-actions.c:506
+#: app/actions/filters-actions.c:509
 msgctxt "filters-action"
 msgid "_RGB Noise..."
 msgstr "_RGB-støy …"
 
-#: app/actions/filters-actions.c:511
+#: app/actions/filters-actions.c:514
 msgctxt "filters-action"
 msgid "Noise R_eduction..."
 msgstr "Støy_reduksjon …"
 
-#: app/actions/filters-actions.c:516
+#: app/actions/filters-actions.c:519
 msgctxt "filters-action"
 msgid "_Simplex Noise..."
 msgstr "_Simplex-støy …"
 
-#: app/actions/filters-actions.c:521
+#: app/actions/filters-actions.c:524
 msgctxt "filters-action"
 msgid "_Slur..."
 msgstr "_Nedsmelting …"
 
-#: app/actions/filters-actions.c:526
+#: app/actions/filters-actions.c:529
 msgctxt "filters-action"
 msgid "_Solid Noise..."
 msgstr "_Massiv støy …"
 
-#: app/actions/filters-actions.c:531
+#: app/actions/filters-actions.c:534
 msgctxt "filters-action"
 msgid "Sp_read..."
 msgstr "_Sprei …"
 
-#: app/actions/filters-actions.c:536
+#: app/actions/filters-actions.c:539
 msgctxt "filters-action"
 msgid "_Normal Map..."
 msgstr "_Normalt kart …"
 
-#: app/actions/filters-actions.c:541
+#: app/actions/filters-actions.c:544
 msgctxt "filters-action"
 msgid "_Offset..."
 msgstr "_Forskyving …"
 
-#: app/actions/filters-actions.c:546
+#: app/actions/filters-actions.c:549
 msgctxt "filters-action"
 msgid "Oili_fy..."
 msgstr "_Oljemaling …"
 
-#: app/actions/filters-actions.c:551
+#: app/actions/filters-actions.c:554
 msgctxt "filters-action"
 msgid "_Panorama Projection..."
 msgstr "_Panoramaprojeksjon …"
 
-#: app/actions/filters-actions.c:556
+#: app/actions/filters-actions.c:559
 msgctxt "filters-action"
 msgid "_Photocopy..."
 msgstr "_Fotokopi …"
 
-#: app/actions/filters-actions.c:561
+#: app/actions/filters-actions.c:564
 msgctxt "filters-action"
 msgid "_Pixelize..."
 msgstr "Gjer om til _pikslar …"
 
-#: app/actions/filters-actions.c:566
+#: app/actions/filters-actions.c:569
 msgctxt "filters-action"
 msgid "_Plasma..."
 msgstr "_Plasma …"
 
-#: app/actions/filters-actions.c:571
+#: app/actions/filters-actions.c:574
 msgctxt "filters-action"
 msgid "P_olar Coordinates..."
 msgstr "P_olarkoordinat …"
 
-#: app/actions/filters-actions.c:576
+#: app/actions/filters-actions.c:579
 msgctxt "filters-action"
 msgid "_Posterize..."
 msgstr "_Posterisering (plakat) …"
 
-#: app/actions/filters-actions.c:581
+#: app/actions/filters-actions.c:584
 msgctxt "filters-action"
 msgid "_Recursive Transform..."
 msgstr "_Rekursiv transformering …"
 
-#: app/actions/filters-actions.c:586
+#: app/actions/filters-actions.c:589
 msgctxt "filters-action"
 msgid "_Red Eye Removal..."
 msgstr "Fjern _raude auge …"
 
-#: app/actions/filters-actions.c:591
+#: app/actions/filters-actions.c:594
 msgctxt "filters-action"
 msgid "_Reinhard 2005..."
 msgstr "_Reinhard 2005..."
 
-#: app/actions/filters-actions.c:596
+#: app/actions/filters-actions.c:599
 msgctxt "filters-action"
 msgid "RGB _Clip..."
 msgstr "_RGB-klipp …"
 
-#: app/actions/filters-actions.c:601
+#: app/actions/filters-actions.c:604
 msgctxt "filters-action"
 msgid "_Ripple..."
 msgstr "_Krusning …"
 
-#: app/actions/filters-actions.c:606
+#: app/actions/filters-actions.c:609
 msgctxt "filters-action"
 msgid "Sat_uration..."
 msgstr "_Metning …"
 
-#: app/actions/filters-actions.c:611
+#: app/actions/filters-actions.c:614
 msgctxt "filters-action"
 msgid "_Semi-Flatten..."
 msgstr "Halvutflating …"
 
-#: app/actions/filters-actions.c:616
+#: app/actions/filters-actions.c:619
 msgctxt "filters-action"
 msgid "_Sepia..."
 msgstr "_Sepia..."
 
-#: app/actions/filters-actions.c:621
+#: app/actions/filters-actions.c:624
 msgctxt "filters-action"
 msgid "S_hadows-Highlights..."
 msgstr "_Uthev skuggane …"
 
-#: app/actions/filters-actions.c:626
+#: app/actions/filters-actions.c:629
 msgctxt "filters-action"
 msgid "_Shift..."
 msgstr "_Forskyv …"
 
-#: app/actions/filters-actions.c:631
+#: app/actions/filters-actions.c:634
 msgctxt "filters-action"
 msgid "_Sinus..."
 msgstr "_Sinus …"
 
-#: app/actions/filters-actions.c:636
+#: app/actions/filters-actions.c:639
 msgctxt "filters-action"
 msgid "_Simple Linear Iterative Clustering..."
 msgstr "_Enkel lineær gjentakande gruppering …"
 
-#: app/actions/filters-actions.c:641
+#: app/actions/filters-actions.c:644
 msgctxt "filters-action"
 msgid "_Symmetric Nearest Neighbor..."
 msgstr "_Symmetrisk næraste nabo …"
 
-#: app/actions/filters-actions.c:646
+#: app/actions/filters-actions.c:649
 msgctxt "filters-action"
 msgid "_Softglow..."
 msgstr "_Mjukglød …"
 
-#: app/actions/filters-actions.c:651
+#: app/actions/filters-actions.c:654
 msgctxt "filters-action"
 msgid "Spheri_ze..."
 msgstr "_Sfæriser …"
 
-#: app/actions/filters-actions.c:656
+#: app/actions/filters-actions.c:659
 msgctxt "filters-action"
 msgid "S_piral..."
 msgstr "_Spiral …"
 
-#: app/actions/filters-actions.c:661
+#: app/actions/filters-actions.c:664
 msgctxt "filters-action"
 msgid "_Stretch Contrast..."
 msgstr "_Strekk kontrast …"
 
-#: app/actions/filters-actions.c:666
+#: app/actions/filters-actions.c:669
 msgctxt "filters-action"
 msgid "_Stress..."
 msgstr "_Stress …"
 
-#: app/actions/filters-actions.c:671
+#: app/actions/filters-actions.c:674
 msgctxt "filters-action"
 msgid "Super_nova..."
 msgstr "Super_nova …"
 
-#: app/actions/filters-actions.c:676
+#: app/actions/filters-actions.c:679
 msgctxt "filters-action"
 msgid "_Threshold..."
 msgstr "_Terskel …"
 
-#: app/actions/filters-actions.c:681
+#: app/actions/filters-actions.c:684
 msgctxt "filters-action"
 msgid "_Threshold Alpha..."
 msgstr "Grenseverdi for _alfa …"
 
-#: app/actions/filters-actions.c:686
+#: app/actions/filters-actions.c:689
 msgctxt "filters-action"
 msgid "_Glass Tile..."
 msgstr "Glas_fliser …"
 
-#: app/actions/filters-actions.c:691
+#: app/actions/filters-actions.c:694
 msgctxt "filters-action"
 msgid "_Paper Tile..."
 msgstr "_Papirfliser …"
 
-#: app/actions/filters-actions.c:696
+#: app/actions/filters-actions.c:699
 msgctxt "filters-action"
 msgid "_Tile Seamless..."
 msgstr "_Flislegg utan fuger …"
 
-#: app/actions/filters-actions.c:701
+#: app/actions/filters-actions.c:704
 msgctxt "filters-action"
 msgid "Sharpen (_Unsharp Mask)..."
 msgstr "_Gjer skarpare (uskarpmaske) …"
 
-#: app/actions/filters-actions.c:706
+#: app/actions/filters-actions.c:709
 msgctxt "filters-action"
 msgid "_Value Propagate..."
 msgstr "_Verdiutbreiing …"
 
-#: app/actions/filters-actions.c:711
+#: app/actions/filters-actions.c:714
 msgctxt "filters-action"
 msgid "_Variable Blur..."
 msgstr "_Variabel sløring …"
 
-#: app/actions/filters-actions.c:716
+#: app/actions/filters-actions.c:719
 msgctxt "filters-action"
 msgid "Vi_deo Degradation..."
 msgstr "Video_degradering …"
 
-#: app/actions/filters-actions.c:721
+#: app/actions/filters-actions.c:724
 msgctxt "filters-action"
 msgid "_Vignette..."
 msgstr "_Vignettering …"
 
-#: app/actions/filters-actions.c:726
+#: app/actions/filters-actions.c:729
 msgctxt "filters-action"
 msgid "_Waterpixels..."
 msgstr "_Vasspikslar …"
 
-#: app/actions/filters-actions.c:731
+#: app/actions/filters-actions.c:734
 msgctxt "filters-action"
 msgid "_Waves..."
 msgstr "Bøl_gjer …"
 
-#: app/actions/filters-actions.c:736
+#: app/actions/filters-actions.c:739
 msgctxt "filters-action"
 msgid "W_hirl and Pinch..."
 msgstr "_Drei og knip …"
 
-#: app/actions/filters-actions.c:741
+#: app/actions/filters-actions.c:744
 msgctxt "filters-action"
 msgid "W_ind..."
 msgstr "_Vind …"
 
-#: app/actions/filters-actions.c:749
+#: app/actions/filters-actions.c:752
 msgctxt "filters-action"
 msgid "Re_peat Last"
 msgstr "_Gjenta siste"
 
-#: app/actions/filters-actions.c:751
+#: app/actions/filters-actions.c:754
 msgctxt "filters-action"
 msgid "Rerun the last used filter using the same settings"
 msgstr "Køyr det sist brukte filteret med dei same innstillingane"
 
-#: app/actions/filters-actions.c:756
+#: app/actions/filters-actions.c:759
 msgctxt "filters-action"
 msgid "R_e-Show Last"
 msgstr "Vis siste _igjen"
 
-#: app/actions/filters-actions.c:757
+#: app/actions/filters-actions.c:760
 msgctxt "filters-action"
 msgid "Show the last used filter dialog again"
 msgstr "Vis dialogvindauget for det sist brukte filteret"
 
-#: app/actions/filters-actions.c:1117
+#: app/actions/filters-actions.c:1122
 #, c-format
 msgid "Re_peat \"%s\""
 msgstr "_Gjenta «%s»"
 
-#: app/actions/filters-actions.c:1118
+#: app/actions/filters-actions.c:1123
 #, c-format
 msgid "R_e-Show \"%s\""
 msgstr "Vis «%s» igjen"
 
-#: app/actions/filters-actions.c:1156
+#: app/actions/filters-actions.c:1161
 msgid "Repeat Last"
 msgstr "Gjenta siste"
 
-#: app/actions/filters-actions.c:1158
+#: app/actions/filters-actions.c:1163
 msgid "Re-Show Last"
 msgstr "Vis siste igjen"
 
-#: app/actions/filters-actions.c:1161 app/actions/filters-actions.c:1163
+#: app/actions/filters-actions.c:1166 app/actions/filters-actions.c:1168
 msgid "No last used filters"
 msgstr "Ingen sist brukte filter"
 
@@ -5112,14 +5112,34 @@ msgstr "Ingen sist brukte filter"
 #. * which we append "..." as the standardized labelling to indicate
 #. * that this action raises a dialog.
 #.
-#: app/actions/filters-actions.c:1352
+#: app/actions/filters-actions.c:1357
 #, c-format
 msgid "%s..."
 msgstr "%s..."
 
+#: app/actions/filters-actions.c:1422
+msgid "This filter only works on color layers, not grayscale items"
+msgstr "Dette filteret verkar berre på fargelag, ikkje på element i gråtoner"
+
+#: app/actions/filters-actions.c:1424
+msgid "This filter only works on color layers, not channels"
+msgstr "Dette filteret verkar berre på fargelag, ikkje på kanalar"
+
+#: app/actions/filters-actions.c:1437
+msgid ""
+"This filter only works on items with transparency.\n"
+"Add an alpha channel first"
+msgstr ""
+"Dette filteret verkar berre på element med gjennomsikt.\n"
+"Legg til ein alfakanal"
+
+#: app/actions/filters-actions.c:1440
+msgid "This filter only works on layers with transparency"
+msgstr "Dette filteret verkar berre på lag med gjennomsikt."
+
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:335 app/tools/gimppainttool.c:355
-#: app/tools/gimptransformtool.c:739
+#: app/tools/gimptransformtool.c:740
 #: app/widgets/gimpdrawabletreeview-filters.c:824
 msgid "A selected layer is not visible."
 msgstr "Eit merkt lag er ikkje synleg."
@@ -10291,7 +10311,7 @@ msgstr "Opna visinga"
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
 #: app/widgets/gimpfiledialog.c:181 app/widgets/gimpmodifierseditor.c:691
-#: app/widgets/gimppdbdialog.c:146
+#: app/widgets/gimppdbdialog.c:148
 msgid "_OK"
 msgstr "_OK"
 
@@ -13789,7 +13809,7 @@ msgid "Error loading '%s'"
 msgstr "Feil ved lasting av «%s»:"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:573
+#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -13852,7 +13872,7 @@ msgstr "Reorganiser filter"
 msgid "Rasterize filters"
 msgstr "Rasteringsfilter"
 
-#: app/core/gimpdrawable-filters.c:357
+#: app/core/gimpdrawable-filters.c:376
 msgid "Merge filter"
 msgstr "Flett samman filter"
 
@@ -13962,7 +13982,7 @@ msgstr "Slå på utglatting av fyllkantane"
 #: app/core/gimpfilloptions.c:168 app/paint/gimpmybrushoptions.c:108
 #: app/tools/gimpbucketfilloptions.c:200 app/tools/gimpcoloroptions.c:86
 #: app/tools/gimprectangleselectoptions.c:101
-#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:160
+#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:172
 msgid "Radius"
 msgstr "Radius"
 
@@ -14148,202 +14168,202 @@ msgstr "Transformer laggruppa"
 msgid "Symmetry"
 msgstr "Symmetri"
 
-#: app/core/gimpimage.c:2207 app/pdb/drawable-filter-cmds.c:667
+#: app/core/gimpimage.c:2206 app/pdb/drawable-filter-cmds.c:667
 #: app/widgets/gimpdrawabletreeview-filters.c:1033
 msgid "Remove filter"
 msgstr "Fjern filteret"
 
-#: app/core/gimpimage.c:2816
+#: app/core/gimpimage.c:2815
 msgid " (exported)"
 msgstr " (eksportert)"
 
-#: app/core/gimpimage.c:2820
+#: app/core/gimpimage.c:2819
 msgid " (overwritten)"
 msgstr " (overskrive)"
 
-#: app/core/gimpimage.c:2829
+#: app/core/gimpimage.c:2828
 msgid " (imported)"
 msgstr " (importert)"
 
-#: app/core/gimpimage.c:3077 app/core/gimpimage.c:3091
-#: app/core/gimpimage.c:3134
+#: app/core/gimpimage.c:3076 app/core/gimpimage.c:3090
+#: app/core/gimpimage.c:3133
 #, c-format
 msgid "Layer mode '%s' was added in %s"
 msgstr "Lagmodus «%s» vart lagt til i %s"
 
-#: app/core/gimpimage.c:3159 app/core/gimpimage.c:3299
+#: app/core/gimpimage.c:3158 app/core/gimpimage.c:3298
 #, c-format
 msgid "Channel effects were saved in %s"
 msgstr "Kanaleffektane vart lagt til i %s"
 
-#: app/core/gimpimage.c:3168
+#: app/core/gimpimage.c:3167
 #, c-format
 msgid "Layer groups were added in %s"
 msgstr "Laggrupper vart lagt til i %s"
 
-#: app/core/gimpimage.c:3175
+#: app/core/gimpimage.c:3174
 #, c-format
 msgid "Masks on layer groups were added in %s"
 msgstr "Det vart lagt til masker i laggrupper i %s"
 
-#: app/core/gimpimage.c:3182
+#: app/core/gimpimage.c:3181
 #, c-format
 msgid "Position locks on layer groups were added in %s"
 msgstr "Posisjonslåsar på laggrupper vart lagt til i %s"
 
-#: app/core/gimpimage.c:3189
+#: app/core/gimpimage.c:3188
 #, c-format
 msgid "Alpha channel locks on layer groups were added in %s"
 msgstr "Alfakanallåsar på laggrupper vart lagt til i %s"
 
-#: app/core/gimpimage.c:3197 app/core/gimpimage.c:3291
+#: app/core/gimpimage.c:3196 app/core/gimpimage.c:3290
 #, c-format
 msgid "Visibility locks were added in %s"
 msgstr "Synlegheitslås vart lagt til i %s"
 
-#: app/core/gimpimage.c:3208
+#: app/core/gimpimage.c:3207
 #, c-format
 msgid "Format of font information in text layer was changed in %s"
 msgstr "Formatet på skriftinformasjonen i tekstlag vart endra i %s"
 
-#: app/core/gimpimage.c:3216
+#: app/core/gimpimage.c:3215
 #, c-format
 msgid "Layer effects were added in %s"
 msgstr "Lageffektar vart lagt til i %s"
 
-#: app/core/gimpimage.c:3228
+#: app/core/gimpimage.c:3227
 #, c-format
 msgid "A new perceptual blending space was added in %s"
 msgstr "Eit nytt perseptuelt blandingsrom vart lagt til i %s"
 
-#: app/core/gimpimage.c:3242
+#: app/core/gimpimage.c:3241
 #, c-format
 msgid "Vector layers were added in %s"
 msgstr "Det vart lagt til vektorlag i %s"
 
-#: app/core/gimpimage.c:3250
+#: app/core/gimpimage.c:3249
 #, c-format
 msgid "Link layers were added in %s"
 msgstr "Det vart lagt til lenkjelag i %s"
 
-#: app/core/gimpimage.c:3274
+#: app/core/gimpimage.c:3273
 #, c-format
 msgid "Transformed text layers were added in %s"
 msgstr "Det vart lagt til transformerte tekstlag i %s"
 
-#: app/core/gimpimage.c:3308
+#: app/core/gimpimage.c:3307
 #, c-format
 msgid "Multiple path selection was added in %s"
 msgstr "Val av fleire stiar vart innført i %s"
 
-#: app/core/gimpimage.c:3320
+#: app/core/gimpimage.c:3319
 #, c-format
 msgid "Storing color tags in path was added in %s"
 msgstr "Lagring av fargetaggar i banar vart lagt til i %s"
 
-#: app/core/gimpimage.c:3327
+#: app/core/gimpimage.c:3326
 #, c-format
 msgid "Storing locks in path was added in %s"
 msgstr "Lagring av låsar banar vart lagt til i %s"
 
-#: app/core/gimpimage.c:3341
+#: app/core/gimpimage.c:3340
 #, c-format
 msgid "High bit-depth images were added in %s"
 msgstr "Bilete med høg bitdjupn vart lagt til i %s"
 
-#: app/core/gimpimage.c:3349
+#: app/core/gimpimage.c:3348
 #, c-format
 msgid "Encoding of high bit-depth images was fixed in %s"
 msgstr "Koding av bilete med høg bitdjupn vart fiksa i %s"
 
-#: app/core/gimpimage.c:3357
+#: app/core/gimpimage.c:3356
 #, c-format
 msgid "Internal zlib compression was added in %s"
 msgstr "Intern zlib-komprimering vart lagt til i %s"
 
-#: app/core/gimpimage.c:3374
+#: app/core/gimpimage.c:3373
 #, c-format
 msgid "Support for image files larger than 4GB was added in %s"
 msgstr "Det vart lagt til støtte for bilete større enn 4GB i %s"
 
-#: app/core/gimpimage.c:3381
+#: app/core/gimpimage.c:3380
 #, c-format
 msgid "Multiple layer selection was added in %s"
 msgstr "Val av fleire lag vart lagt til i %s"
 
-#: app/core/gimpimage.c:3398
+#: app/core/gimpimage.c:3397
 #, c-format
 msgid "Off-canvas guides added in %s"
 msgstr "Hjelpelinjer utføre lerretet vart lagt til i %s"
 
-#: app/core/gimpimage.c:3409
+#: app/core/gimpimage.c:3408
 #, c-format
 msgid "Item set and pattern search in item's name were added in %s"
 msgstr "Elementsetjing og mønstersøk i elementnamn vart lagt til i %s"
 
-#: app/core/gimpimage.c:3415
+#: app/core/gimpimage.c:3414
 #, c-format
 msgid "Multiple channel selection was added in %s"
 msgstr "Val av fleire kanalar vart lagt til i %s"
 
-#: app/core/gimpimage.c:3550
+#: app/core/gimpimage.c:3549
 msgctxt "undo-type"
 msgid "Change Image Resolution"
 msgstr "Endra oppløysinga for biletet"
 
-#: app/core/gimpimage.c:3602
+#: app/core/gimpimage.c:3601
 msgctxt "undo-type"
 msgid "Change Image Unit"
 msgstr "Endra bileteining"
 
-#: app/core/gimpimage.c:4649
+#: app/core/gimpimage.c:4648
 #, c-format
 msgid ""
 "'gimp-comment' parasite validation failed: comment contains invalid UTF-8"
 msgstr ""
 "'gimp-comment'-parasittvalidering feila: merknaden inneheld ugyldig UTF-8"
 
-#: app/core/gimpimage.c:4711
+#: app/core/gimpimage.c:4710
 msgctxt "undo-type"
 msgid "Attach Parasite to Image"
 msgstr "Fest parasitt til biletet"
 
-#: app/core/gimpimage.c:4756
+#: app/core/gimpimage.c:4755
 msgctxt "undo-type"
 msgid "Remove Parasite from Image"
 msgstr "Fjern parasitt frå biletet"
 
-#: app/core/gimpimage.c:5729
+#: app/core/gimpimage.c:5728
 msgctxt "undo-type"
 msgid "Add Layer"
 msgstr "Legg til lag"
 
-#: app/core/gimpimage.c:5789 app/core/gimpimage.c:5820
+#: app/core/gimpimage.c:5788 app/core/gimpimage.c:5819
 msgctxt "undo-type"
 msgid "Remove Layer"
 msgstr "Fjern lag"
 
-#: app/core/gimpimage.c:5814
+#: app/core/gimpimage.c:5813
 msgctxt "undo-type"
 msgid "Remove Floating Selection"
 msgstr "Fjern det flytande utvalet"
 
-#: app/core/gimpimage.c:5977
+#: app/core/gimpimage.c:5976
 msgctxt "undo-type"
 msgid "Add Channel"
 msgstr "Legg til kanal"
 
-#: app/core/gimpimage.c:6007 app/core/gimpimage.c:6035
+#: app/core/gimpimage.c:6006 app/core/gimpimage.c:6034
 msgctxt "undo-type"
 msgid "Remove Channel"
 msgstr "Fjern kanal"
 
-#: app/core/gimpimage.c:6097
+#: app/core/gimpimage.c:6096
 msgctxt "undo-type"
 msgid "Add Path"
 msgstr "Legg til bane"
 
-#: app/core/gimpimage.c:6132 app/core/gimpimage.c:6140
+#: app/core/gimpimage.c:6131 app/core/gimpimage.c:6139
 msgctxt "undo-type"
 msgid "Remove Path"
 msgstr "Fjern bane"
@@ -14704,7 +14724,7 @@ msgid "Could not open thumbnail '%s': %s"
 msgstr "Fekk ikkje til å opna miniatyren «%s»: %s"
 
 #: app/core/gimpitem.c:2015 app/core/gimpitem.c:2082
-#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
+#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:731
 #: app/widgets/gimpdrawabletreeview-filters.c:831
 msgid "A selected layer's pixels are locked."
 msgstr "Pikslane i det merkte laget er låst."
@@ -15617,7 +15637,7 @@ msgstr "Bilettype"
 msgid "Precision"
 msgstr "Presisjon"
 
-#: app/core/gimptemplate.c:212 app/widgets/gimphistogrameditor.c:128
+#: app/core/gimptemplate.c:212 app/widgets/gimphistogrameditor.c:134
 msgid "Linear/Perceptual"
 msgstr "Lineær / Perseptuell"
 
@@ -15726,12 +15746,12 @@ msgstr ""
 msgid "_Help"
 msgstr "_Hjelp"
 
-#: app/dialogs/about-dialog.c:565
+#: app/dialogs/about-dialog.c:556
 msgid "Update available!"
 msgstr "Oppdatering tilgjengeleg!"
 
 #. This is actually a new revision of current version.
-#: app/dialogs/about-dialog.c:595
+#: app/dialogs/about-dialog.c:586
 #, c-format
 msgid "Download GIMP %s revision %d (released on %s)\n"
 msgstr ""
@@ -15740,17 +15760,17 @@ msgstr ""
 
 #. Translators: <> tags are Pango markup. Please keep these
 #. * markups in your translation.
-#: app/dialogs/about-dialog.c:605
+#: app/dialogs/about-dialog.c:596
 #, c-format
 msgid "<u>Release comment</u>: <i>%s</i>"
 msgstr "<u>Sleppmerknad</u>: <i>%s</i>"
 
-#: app/dialogs/about-dialog.c:610
+#: app/dialogs/about-dialog.c:601
 #, c-format
 msgid "Download GIMP %s (released on %s)\n"
 msgstr "Last ned GIMP %s (sloppe %s)\n"
 
-#: app/dialogs/about-dialog.c:635 app/dialogs/about-dialog.c:658
+#: app/dialogs/about-dialog.c:626 app/dialogs/about-dialog.c:649
 msgid "Check for updates"
 msgstr "Sjå etter oppdateringar"
 
@@ -15758,7 +15778,7 @@ msgstr "Sjå etter oppdateringar"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:679
+#: app/dialogs/about-dialog.c:670
 #, c-format
 msgid "Last checked on %s at %s"
 msgstr "Sist kontrollert %s kl. %s"
@@ -15767,29 +15787,29 @@ msgstr "Sist kontrollert %s kl. %s"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:685
+#: app/dialogs/about-dialog.c:676
 #, c-format
 msgid "Up to date as of %s at %s"
 msgstr "Oppdatert frå %s ved %s"
 
-#: app/dialogs/about-dialog.c:913
+#: app/dialogs/about-dialog.c:904
 msgid "GIMP is brought to you by"
 msgstr "GIMP er levert deg av"
 
-#: app/dialogs/about-dialog.c:986
+#: app/dialogs/about-dialog.c:977
 msgid "This is a test release build"
 msgstr "Dette er ein testversjon"
 
-#: app/dialogs/about-dialog.c:988
+#: app/dialogs/about-dialog.c:979
 msgid "This is a development build"
 msgstr "Dette er ein utviklingsversjon"
 
-#: app/dialogs/about-dialog.c:994 app/display/gimpdisplayshell-callbacks.c:667
+#: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:688
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "Spørsmål om samanslåing!%d – Utfør %s"
 
-#: app/dialogs/about-dialog.c:996
+#: app/dialogs/about-dialog.c:987
 #, c-format
 msgid ""
 "%s\n"
@@ -15798,12 +15818,12 @@ msgstr ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: app/dialogs/about-dialog.c:999 app/display/gimpdisplayshell-callbacks.c:670
+#: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:691
 #, c-format
 msgid "Commit %s"
 msgstr "Utfør %s"
 
-#: app/dialogs/about-dialog.c:1000
+#: app/dialogs/about-dialog.c:991
 #, c-format
 msgid ""
 "%s\n"
@@ -15812,65 +15832,65 @@ msgstr ""
 "%s\n"
 "%s"
 
-#: app/dialogs/about-dialog.c:1111
+#: app/dialogs/about-dialog.c:1130
 msgid "built from source"
 msgstr "bygd frå kjelde"
 
 #. Translators: build id, revision number
-#: app/dialogs/about-dialog.c:1114
+#: app/dialogs/about-dialog.c:1133
 #, c-format
 msgid "%s revision %d"
 msgstr "%s revisjon %d"
 
-#: app/dialogs/about-dialog.c:1121 app/dialogs/module-dialog.c:366
+#: app/dialogs/about-dialog.c:1140 app/dialogs/module-dialog.c:366
 msgid "Version:"
 msgstr "Versjon:"
 
-#: app/dialogs/about-dialog.c:1123
+#: app/dialogs/about-dialog.c:1149
 msgid "OS:"
 msgstr "OS:"
 
-#: app/dialogs/about-dialog.c:1125 app/dialogs/about-dialog.c:1156
+#: app/dialogs/about-dialog.c:1151 app/dialogs/about-dialog.c:1184
 msgid "unknown"
 msgstr "ukjend"
 
 #. Translators: total RAM, then how much of it is free
-#: app/dialogs/about-dialog.c:1142 app/dialogs/about-dialog.c:1149
-#: app/dialogs/about-dialog.c:1156
+#: app/dialogs/about-dialog.c:1168 app/dialogs/about-dialog.c:1175
+#: app/dialogs/about-dialog.c:1183
 msgid "Memory:"
 msgstr "Minne:"
 
-#: app/dialogs/about-dialog.c:1143
+#: app/dialogs/about-dialog.c:1169
 #, c-format
 msgid "%s (%s free)"
 msgstr "%s (%s fritt)"
 
-#: app/dialogs/about-dialog.c:1178
+#: app/dialogs/about-dialog.c:1206
 msgid "Swap:"
 msgstr "Byt:"
 
-#: app/dialogs/about-dialog.c:1179
+#: app/dialogs/about-dialog.c:1207
 #, c-format
 msgid "%s free on partition"
 msgstr "%s fritt i partisjonen"
 
-#: app/dialogs/about-dialog.c:1189
+#: app/dialogs/about-dialog.c:1217
 msgid "Library Versions:"
 msgstr "Bibliotekversjon:"
 
-#: app/dialogs/about-dialog.c:1263 app/dialogs/about-dialog.c:1321
+#: app/dialogs/about-dialog.c:1295 app/dialogs/about-dialog.c:1357
 msgid "Copy Version Information"
 msgstr "Kopier versjonsinformasjonen"
 
-#: app/dialogs/about-dialog.c:1318
+#: app/dialogs/about-dialog.c:1354
 msgid "Version Information"
 msgstr "Versjonsinformasjon"
 
-#: app/dialogs/about-dialog.c:1320
+#: app/dialogs/about-dialog.c:1356
 msgid "_Copy"
 msgstr "_Kopier"
 
-#: app/dialogs/about-dialog.c:1376
+#: app/dialogs/about-dialog.c:1412
 msgid "Copied Version Information"
 msgstr "Versjonsinformasjonen kopiert"
 
@@ -15996,8 +16016,8 @@ msgid "Select Destination Profile"
 msgstr "Vel målprofilen"
 
 #: app/dialogs/color-profile-dialog.c:485
-#: app/widgets/gimpwidgets-constructors.c:86
-#: app/widgets/gimpwidgets-constructors.c:97
+#: app/widgets/gimpwidgets-constructors.c:87
+#: app/widgets/gimpwidgets-constructors.c:98
 msgctxt "profile"
 msgid "None"
 msgstr "Ingen"
@@ -16105,7 +16125,7 @@ msgstr "Kodekonvertering"
 #. gamma
 #: app/dialogs/convert-precision-dialog.c:176
 #: app/operations/gimplevelsconfig.c:160 app/operations/gimplevelsconfig.c:161
-#: app/tools/gimplevelstool.c:520
+#: app/tools/gimplevelstool.c:527
 msgid "Gamma"
 msgstr "Gamma"
 
@@ -16149,7 +16169,7 @@ msgid ""
 msgstr "Er du sikker på at du vil slette «%s» frå lista og frå disken?"
 
 #: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
-#: app/gui/gui-message.c:275
+#: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "GIMP-melding"
 
@@ -16266,7 +16286,7 @@ msgstr "Greidde ikkje opna «%s»."
 #: app/display/gimpcursorview.c:742 app/display/gimpcursorview.c:744
 #: app/display/gimpcursorview.c:746 app/display/gimpcursorview.c:826
 #: app/display/gimpcursorview.c:827 app/display/gimpcursorview.c:828
-#: app/display/gimpcursorview.c:829 app/widgets/gimphistogrameditor.c:820
+#: app/display/gimpcursorview.c:829 app/widgets/gimphistogrameditor.c:877
 msgid "n/a"
 msgstr "i/t"
 
@@ -16645,7 +16665,7 @@ msgstr "_Lagra med absolutt sti"
 msgid "_Associated path:"
 msgstr "_Tilhøyrande bane:"
 
-#: app/dialogs/layer-options-dialog.c:477 app/dialogs/resize-dialog.c:515
+#: app/dialogs/layer-options-dialog.c:477 app/dialogs/resize-dialog.c:513
 #: app/widgets/gimptemplateeditor.c:489
 msgid "_Fill with:"
 msgstr "_Fyll med:"
@@ -18687,11 +18707,11 @@ msgstr "_Tilbakestill"
 msgid "_Resize"
 msgstr "Tilbakestill _storleiken"
 
-#: app/dialogs/resize-dialog.c:296
+#: app/dialogs/resize-dialog.c:294
 msgid "Reset the template selection"
 msgstr "Tilbakestill malutvalet"
 
-#: app/dialogs/resize-dialog.c:303
+#: app/dialogs/resize-dialog.c:301
 msgid ""
 "Template and image print resolution don't match.\n"
 "Choose how to scale the canvas:"
@@ -18702,46 +18722,46 @@ msgstr ""
 #. offset frame
 #. The offset frame
 #. offset frame
-#: app/dialogs/resize-dialog.c:380 app/operations/gimpoperationoffset.c:119
+#: app/dialogs/resize-dialog.c:378 app/operations/gimpoperationoffset.c:119
 #: app/tools/gimpgradientoptions.c:90 app/tools/gimpoffsettool.c:130
 #: app/tools/gimpoffsettool.c:472 app/tools/gimptransform3dtool.c:342
 #: app/widgets/gimpgrideditor.c:216
 msgid "Offset"
 msgstr "Forskyving"
 
-#: app/dialogs/resize-dialog.c:403 app/tools/gimpoffsettool.c:496
+#: app/dialogs/resize-dialog.c:401 app/tools/gimpoffsettool.c:496
 #: app/tools/gimptransform3dtool.c:270 app/tools/gimptransform3dtool.c:382
 msgid "_X:"
 msgstr "_X:"
 
-#: app/dialogs/resize-dialog.c:404 app/tools/gimpoffsettool.c:498
+#: app/dialogs/resize-dialog.c:402 app/tools/gimpoffsettool.c:498
 #: app/tools/gimptransform3dtool.c:271 app/tools/gimptransform3dtool.c:387
 msgid "_Y:"
 msgstr "_Y:"
 
 #. Button to center the image on canvas just below the preview.
-#: app/dialogs/resize-dialog.c:449
+#: app/dialogs/resize-dialog.c:447
 msgid "C_enter"
 msgstr "_Senter"
 
-#: app/dialogs/resize-dialog.c:475
+#: app/dialogs/resize-dialog.c:473
 msgid "Resize _layers:"
 msgstr "Tilbakestill lagstorleiken:"
 
-#: app/dialogs/resize-dialog.c:525
+#: app/dialogs/resize-dialog.c:523
 msgid "Resize _text layers"
 msgstr "Endra storleiken på tekstlaga"
 
-#: app/dialogs/resize-dialog.c:538
+#: app/dialogs/resize-dialog.c:536
 msgid "Resizing text layers will make them uneditable"
 msgstr "Endrar du storleik på tekstlag, kan dei ikkje redigerast"
 
-#: app/dialogs/resize-dialog.c:773
+#: app/dialogs/resize-dialog.c:771
 #, c-format
 msgid "Scale template to %.2f ppi"
 msgstr "Skaler malen til %.2f ppi"
 
-#: app/dialogs/resize-dialog.c:778
+#: app/dialogs/resize-dialog.c:776
 #, c-format
 msgid "Set image to %.2f ppi"
 msgstr "Set biletet til %.2f ppi"
@@ -19292,32 +19312,32 @@ msgstr "H"
 msgid "_Sample Merged"
 msgstr "_Flett synlege"
 
-#: app/display/gimpdisplayshell.c:557
+#: app/display/gimpdisplayshell.c:565
 msgid "Access the image menu"
 msgstr "Opna biletmenyen"
 
-#: app/display/gimpdisplayshell.c:720
+#: app/display/gimpdisplayshell.c:728
 msgid "Zoom image when window size changes"
 msgstr "Forstørr eller forminsk biletet når vindaugeformatet vert endra"
 
-#: app/display/gimpdisplayshell.c:749
+#: app/display/gimpdisplayshell.c:757
 msgid "Toggle Quick Mask"
 msgstr "Slå av/på snarmaske"
 
-#: app/display/gimpdisplayshell.c:764
+#: app/display/gimpdisplayshell.c:772
 msgid "Navigate the image display"
 msgstr "Naviger i biletvisinga"
 
-#: app/display/gimpdisplayshell.c:818 app/display/gimpdisplayshell.c:1608
+#: app/display/gimpdisplayshell.c:826 app/display/gimpdisplayshell.c:1616
 #: app/widgets/gimptoolbox.c:273
 msgid "Drop image files here to open them"
 msgstr "Slepp biletfilene her for å opna dei"
 
-#: app/display/gimpdisplayshell-callbacks.c:660
+#: app/display/gimpdisplayshell-callbacks.c:681
 msgid "Unstable Development Version"
 msgstr "Ustabil utviklingsversjon"
 
-#: app/display/gimpdisplayshell-callbacks.c:661
+#: app/display/gimpdisplayshell-callbacks.c:682
 msgid ""
 "Please test bugs against latest git master branch before reporting them."
 msgstr "Sjekk feil mot den siste git master branch før du sender inn."
@@ -19386,8 +19406,8 @@ msgid "The image has been exported to '%s'."
 msgstr "Biletet er eksportert til «%s»."
 
 #: app/display/gimpdisplayshell-dnd.c:257
-#: app/display/gimpdisplayshell-dnd.c:787
-#: app/display/gimpdisplayshell-dnd.c:846
+#: app/display/gimpdisplayshell-dnd.c:790
+#: app/display/gimpdisplayshell-dnd.c:849
 msgid "Drop New Layer"
 msgstr "Slepp nytt lag"
 
@@ -19437,9 +19457,9 @@ msgctxt "undo-type"
 msgid "Drop color to layer"
 msgstr "Slepp farge i laget"
 
-#: app/display/gimpdisplayshell-dnd.c:820
-#: app/display/gimpdisplayshell-dnd.c:837 app/widgets/gimplayertreeview.c:932
-#: app/widgets/gimptoolbox-dnd.c:296
+#: app/display/gimpdisplayshell-dnd.c:823
+#: app/display/gimpdisplayshell-dnd.c:840 app/widgets/gimplayertreeview.c:932
+#: app/widgets/gimptoolbox-dnd.c:298
 msgid "Dropped Buffer"
 msgstr "Sluppe buffer"
 
@@ -19525,13 +19545,13 @@ msgid "(clean)"
 msgstr "(tomt)"
 
 #: app/display/gimpdisplayshell-title.c:410
-#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1205
+#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1219
 #: app/widgets/gimpbuffersourcebox.c:166 app/widgets/gimpbuffersourcebox.c:296
 #: app/widgets/gimpdeviceinfo.c:1150 app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
 msgstr "(ingen)"
 
-#: app/display/gimpdisplayshell-tool-events.c:1860
+#: app/display/gimpdisplayshell-tool-events.c:1866
 #, c-format
 msgid "Layer picked: '%s'"
 msgstr "Lag henta: «%s»"
@@ -20104,8 +20124,8 @@ msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
 msgstr "Fila «mimetype» skal vera ei vanleg fil med GIMP-utvidinga «%s»."
 
 #: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:491 app/file-data/file-data-gex.c:509
-#: app/file-data/file-data-gex.c:526 app/file-data/file-data-gex.c:540
+#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
+#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Fatal feil ved dekomprimeringa av GIMP-utvidinga «%s»: %s"
@@ -20128,12 +20148,12 @@ msgstr "Mappa %s for GIMP-utvidinga «%s» er ulik AppStream-ID: %s"
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "GIMP-utvidinga «%s» treng ei AppStream-fil: %s"
 
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:550
+#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Ugyldig GIMP-utviding «%s»: %s"
 
-#: app/file-data/file-data-gex.c:518
+#: app/file-data/file-data-gex.c:522
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Åtvaring når du dekomprimerer GIMP-utvidiinga «%s»: %s\n"
@@ -20880,8 +20900,8 @@ msgid "Writing curves file failed: "
 msgstr "Fekk ikkje skrive kurvefila: "
 
 #: app/operations/gimpcurvesconfig.c:805 app/operations/gimpcurvesconfig.c:808
-#: app/tools/gimpcurvestool.c:761 app/tools/gimpcurvestool.c:764
-#: app/tools/gimplevelstool.c:805 app/tools/gimplevelstool.c:808
+#: app/tools/gimpcurvestool.c:766 app/tools/gimpcurvestool.c:769
+#: app/tools/gimplevelstool.c:812 app/tools/gimplevelstool.c:815
 #, c-format
 msgid "Could not read header: "
 msgstr "Klarte ikkje lesa header: "
@@ -20946,17 +20966,17 @@ msgstr "Klem utdata"
 msgid "Clamp final output values."
 msgstr "Klem dei ferdige utdataverdiane."
 
-#: app/operations/gimplevelsconfig.c:884
+#: app/operations/gimplevelsconfig.c:888
 msgid "not a GIMP Levels file"
 msgstr "ikkje ei GIMP nivåfil"
 
-#: app/operations/gimplevelsconfig.c:968 app/operations/gimplevelsconfig.c:1101
-#: app/operations/gimplevelsconfig.c:1104
+#: app/operations/gimplevelsconfig.c:972 app/operations/gimplevelsconfig.c:1105
+#: app/operations/gimplevelsconfig.c:1108
 #, c-format
 msgid "parse error"
 msgstr "tolkingsfeil"
 
-#: app/operations/gimplevelsconfig.c:1003
+#: app/operations/gimplevelsconfig.c:1007
 msgid "Writing levels file failed: "
 msgstr "Skrivinga til nivåfila mislukkast: "
 
@@ -21299,11 +21319,11 @@ msgstr "Storleik på blekkdråpen"
 #. angle frame
 #: app/paint/gimpinkoptions.c:81 app/paint/gimpinkoptions.c:120
 #: app/paint/gimppaintoptions.c:227 app/tools/gimptransform3dtool.c:321
-#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:200
+#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:212
 msgid "Angle"
 msgstr "Vinkel"
 
-#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:164
+#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:172
 #: app/widgets/gimpdynamicsoutputeditor.c:73
 msgid "Tilt"
 msgstr "Helling"
@@ -21316,7 +21336,7 @@ msgstr "Helling"
 msgid "Shape"
 msgstr "Form"
 
-#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:190
+#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:202
 msgid "Aspect ratio"
 msgstr "Sideforhold"
 
@@ -21349,7 +21369,7 @@ msgid "Base Opacity"
 msgstr "Basisgjennomsikt"
 
 #: app/paint/gimpmybrushoptions.c:122 app/paint/gimppaintoptions.c:241
-#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:180
+#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:192
 msgid "Hardness"
 msgstr "Hardleik"
 
@@ -21406,7 +21426,7 @@ msgid "Aspect Ratio"
 msgstr "Sideforhold"
 
 #: app/paint/gimppaintoptions.c:234 app/tools/gimpwarpoptions.c:113
-#: app/widgets/gimpbrusheditor.c:210 app/widgets/gimpbrushfactoryview.c:102
+#: app/widgets/gimpbrusheditor.c:222 app/widgets/gimpbrushfactoryview.c:102
 #: app/widgets/gimpgrideditor.c:181
 msgid "Spacing"
 msgstr "Mellomrom"
@@ -23080,11 +23100,11 @@ msgstr "Klarte ikkje lasta inn alle skrifttypane: %s"
 msgid "Add Text Layer"
 msgstr "Legg til tekstlag"
 
-#: app/text/gimptext-parasite.c:184
+#: app/text/gimptext-parasite.c:185
 msgid "Invalid markup format in text parasite"
 msgstr "Ugyldig markeringsformat i tekstparasitt"
 
-#: app/text/gimptext-parasite.c:218
+#: app/text/gimptext-parasite.c:219
 msgid "Empty text parasite"
 msgstr "Tom tekstparasitt"
 
@@ -23364,15 +23384,15 @@ msgstr "_Lysstyrke-Kontrast …"
 msgid "Adjust Brightness and Contrast"
 msgstr "Juster lysstyrke og kontrast"
 
-#: app/tools/gimpbrightnesscontrasttool.c:283
+#: app/tools/gimpbrightnesscontrasttool.c:289
 msgid "_Brightness"
 msgstr "_Lysstyrke"
 
-#: app/tools/gimpbrightnesscontrasttool.c:291
+#: app/tools/gimpbrightnesscontrasttool.c:297
 msgid "_Contrast"
 msgstr "Kon_trast"
 
-#: app/tools/gimpbrightnesscontrasttool.c:297
+#: app/tools/gimpbrightnesscontrasttool.c:303
 msgid "Edit these Settings as Levels"
 msgstr "Rediger desse innstillingane som nivå"
 
@@ -23551,7 +23571,7 @@ msgid "Cannot fill multiple layers. Select only one layer."
 msgstr "Kan ikkje fylla fleire lag. Vel berre eitt lag."
 
 #: app/tools/gimpbucketfilltool.c:601 app/tools/gimpcagetool.c:231
-#: app/tools/gimpcurvestool.c:217 app/tools/gimpfiltertool.c:312
+#: app/tools/gimpcurvestool.c:215 app/tools/gimpfiltertool.c:312
 #: app/tools/gimpforegroundselecttool.c:297 app/tools/gimplevelstool.c:213
 #: app/tools/gimpoffsettool.c:191 app/tools/gimppainttool.c:300
 #: app/tools/gimpperspectiveclonetool.c:224 app/tools/gimpthresholdtool.c:160
@@ -23603,7 +23623,7 @@ msgstr ""
 "Fyll den opphavlege plasseringa\n"
 "buret med ein farge"
 
-#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1258
+#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "Bur-transformering"
 
@@ -23634,11 +23654,11 @@ msgstr "Det gjeldande elementet er ikkje synleg."
 msgid "Press ENTER to commit the transform"
 msgstr "Trykk <Enter> for å utføre transformeringa"
 
-#: app/tools/gimpcagetool.c:1172
+#: app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "Reknar ut koeffisientane for formendringa"
 
-#: app/tools/gimpcagetool.c:1301
+#: app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "Bur-transformering"
 
@@ -23911,60 +23931,60 @@ msgstr[1] "Endra storleik på %d lag"
 msgid "_Curves..."
 msgstr "_Kurver …"
 
-#: app/tools/gimpcurvestool.c:215 app/tools/gimpfiltertool.c:308
+#: app/tools/gimpcurvestool.c:213 app/tools/gimpfiltertool.c:308
 #: app/tools/gimplevelstool.c:211 app/tools/gimpoffsettool.c:189
 #: app/tools/gimpthresholdtool.c:158
 msgid "Cannot modify multiple drawables. Select only one."
 msgstr "Kan ikkje endra fleire teikneelement. Vel berre eitt."
 
-#: app/tools/gimpcurvestool.c:408
+#: app/tools/gimpcurvestool.c:406
 msgid "Click to add a control point"
 msgstr "Klikk for å leggja til eit kontrollpunkt"
 
-#: app/tools/gimpcurvestool.c:413
+#: app/tools/gimpcurvestool.c:411
 msgid "Click to add control points to all channels"
 msgstr "Klikk for å leggja til kontrollpunkt i alle kanalane"
 
-#: app/tools/gimpcurvestool.c:418
+#: app/tools/gimpcurvestool.c:416
 msgid "Click to locate on curve"
 msgstr "Klikk for å plassera på kurven"
 
-#: app/tools/gimpcurvestool.c:420
+#: app/tools/gimpcurvestool.c:418
 #, c-format
 msgid "%s: add control point"
 msgstr "%s: legg til eit kontrollpunkt"
 
-#: app/tools/gimpcurvestool.c:421
+#: app/tools/gimpcurvestool.c:419
 #, c-format
 msgid "%s: add control points to all channels"
 msgstr "%s: legg til kontrollpunkt i alle kanalane"
 
-#: app/tools/gimpcurvestool.c:438
+#: app/tools/gimpcurvestool.c:436
 msgid "Adjust Color Curves"
 msgstr "Juster fargekurver"
 
-#: app/tools/gimpcurvestool.c:481 app/tools/gimplevelstool.c:369
+#: app/tools/gimpcurvestool.c:484 app/tools/gimplevelstool.c:374
 #: app/tools/gimpthresholdtool.c:247
 msgid "Cha_nnel:"
 msgstr "Ka_nal:"
 
-#: app/tools/gimpcurvestool.c:510 app/tools/gimplevelstool.c:396
+#: app/tools/gimpcurvestool.c:513 app/tools/gimplevelstool.c:401
 msgid "R_eset Channel"
 msgstr "_Tilbakestilll kanal"
 
-#: app/tools/gimpcurvestool.c:617
+#: app/tools/gimpcurvestool.c:622
 msgid "_Input:"
 msgstr "_Inndata:"
 
-#: app/tools/gimpcurvestool.c:631
+#: app/tools/gimpcurvestool.c:636
 msgid "O_utput:"
 msgstr "_Utdata:"
 
-#: app/tools/gimpcurvestool.c:645
+#: app/tools/gimpcurvestool.c:650
 msgid "T_ype:"
 msgstr "_Type:"
 
-#: app/tools/gimpcurvestool.c:664 app/widgets/gimpdeviceinfoeditor.c:341
+#: app/tools/gimpcurvestool.c:669 app/widgets/gimpdeviceinfoeditor.c:341
 msgid "Curve _type:"
 msgstr "_Kurvetype:"
 
@@ -24277,7 +24297,7 @@ msgid "Color of selection preview mask"
 msgstr "Fargen på utvalsmaska i førehandsvisinga"
 
 #: app/tools/gimpforegroundselectoptions.c:124
-#: app/tools/gimpforegroundselectoptions.c:355
+#: app/tools/gimpforegroundselectoptions.c:353
 msgid "Engine"
 msgstr "Motor"
 
@@ -24310,8 +24330,8 @@ msgstr "Gjentakingar"
 msgid "Number of iterations to perform"
 msgstr "Talet på gjentakingar som skal utførast"
 
-#: app/tools/gimpforegroundselectoptions.c:332
-#: app/tools/gimppaintselectoptions.c:199
+#: app/tools/gimpforegroundselectoptions.c:330
+#: app/tools/gimppaintselectoptions.c:197
 msgid "Reset stroke width native size"
 msgstr "Tilbakestill strokbreidda til den opphavlege for penselen"
 
@@ -24825,41 +24845,41 @@ msgid "Pick white point for the selected channel"
 msgstr "Hent kvitpunkt for den valde kanalen"
 
 #. Input levels frame
-#: app/tools/gimplevelstool.c:428
+#: app/tools/gimplevelstool.c:435
 msgid "Input Levels"
 msgstr "Nivå inn"
 
-#: app/tools/gimplevelstool.c:513
+#: app/tools/gimplevelstool.c:520
 msgid "Clamp _input"
 msgstr "Lås _inngangen"
 
 #. Output levels frame
-#: app/tools/gimplevelstool.c:552
+#: app/tools/gimplevelstool.c:559
 msgid "Output Levels"
 msgstr "Nivå ut"
 
-#: app/tools/gimplevelstool.c:601
+#: app/tools/gimplevelstool.c:608
 msgid "Clamp outpu_t"
 msgstr "Lås _utgangen"
 
 #. all channels frame
-#: app/tools/gimplevelstool.c:615
+#: app/tools/gimplevelstool.c:622
 msgid "All Channels"
 msgstr "Alle kanalar"
 
-#: app/tools/gimplevelstool.c:627
+#: app/tools/gimplevelstool.c:634
 msgid "_Auto Input Levels"
 msgstr "_Automatiske inngangsnivå"
 
-#: app/tools/gimplevelstool.c:630
+#: app/tools/gimplevelstool.c:637
 msgid "Adjust levels for all channels automatically"
 msgstr "Juster nivåa for alle kanalane automatisk"
 
-#: app/tools/gimplevelstool.c:657
+#: app/tools/gimplevelstool.c:664
 msgid "Edit these Settings as Curves"
 msgstr "Rediger desse innstillingane som kurver"
 
-#: app/tools/gimplevelstool.c:1049 app/tools/gimpthresholdtool.c:429
+#: app/tools/gimplevelstool.c:1056 app/tools/gimpthresholdtool.c:429
 msgid "Calculating histogram..."
 msgstr "Reknar ut histogram …"
 
@@ -24872,7 +24892,7 @@ msgid "Resize image window to accommodate new zoom level"
 msgstr "Endra storleiken på biletvindauget slik at det passar til forstørringa"
 
 #: app/tools/gimpmagnifyoptions.c:92 app/tools/gimpshapeoptions.c:689
-#: app/tools/gimptransformoptions.c:97 app/widgets/gimpdynamicseditor.c:163
+#: app/tools/gimptransformoptions.c:97 app/widgets/gimpdynamicseditor.c:171
 #: app/widgets/gimpdynamicsoutputeditor.c:72
 msgid "Direction"
 msgstr "Retning"
@@ -25196,7 +25216,7 @@ msgstr "Innstillingar for ut/inntoning"
 msgid "Color Options"
 msgstr "Fargeinnstillingar"
 
-#: app/tools/gimppaintoptions-gui.c:615
+#: app/tools/gimppaintoptions-gui.c:613
 msgid "Link to brush default"
 msgstr "Lenk til standardpensel"
 
@@ -25994,7 +26014,7 @@ msgstr "Inge lag."
 msgid "Exactly one path must be selected."
 msgstr "Nøyaktig éin bane må merkjast."
 
-#: app/tools/gimptexttool-editor.c:1563
+#: app/tools/gimptexttool-editor.c:1565
 msgid "GIMP Text Editor"
 msgstr "GIMP teksthandsamar"
 
@@ -26350,39 +26370,39 @@ msgstr "Transformeringa lagar eit svært stort bilete."
 msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr "Denne transformeringa vil forstørra biletet %g gongar."
 
-#: app/tools/gimptransformtool.c:723
+#: app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "Det er ingen lag å transformera."
 
-#: app/tools/gimptransformtool.c:732
+#: app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "Plasseringa og storleiken på det merkte laget er låst."
 
-#: app/tools/gimptransformtool.c:746
+#: app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "Utvalet har ingen snitt saman med laget."
 
-#: app/tools/gimptransformtool.c:753
+#: app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "Det er ingen utval å omforma."
 
-#: app/tools/gimptransformtool.c:768
+#: app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "Det er ingen bane å transformera."
 
-#: app/tools/gimptransformtool.c:775
+#: app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "Stroka i det gjeldande laget er låste."
 
-#: app/tools/gimptransformtool.c:777
+#: app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "Plasseringa av dei merkte banane er låst."
 
-#: app/tools/gimptransformtool.c:779
+#: app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "Den merkte banen har ingen strok."
 
-#: app/tools/gimptransformtool.c:859
+#: app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "Den gjeldande transformeringa er ugyldig"
 
@@ -26719,7 +26739,7 @@ msgstr "Mjuk opp forvrenginga"
 msgid "_Search:"
 msgstr "_Søk:"
 
-#: app/widgets/gimpactiongroup.c:1200
+#: app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
@@ -26768,15 +26788,15 @@ msgstr "Alt+%d er brukt for å byta til vising %d og kan ikkje brukast på nytt.
 msgid "Changing shortcut failed."
 msgstr "Endring av snarveg mislukka."
 
-#: app/widgets/gimpbrusheditor.c:142
+#: app/widgets/gimpbrusheditor.c:154
 msgid "Shape:"
 msgstr "Form:"
 
-#: app/widgets/gimpbrusheditor.c:170
+#: app/widgets/gimpbrusheditor.c:182
 msgid "Spikes"
 msgstr "Spissar"
 
-#: app/widgets/gimpbrusheditor.c:215 app/widgets/gimpbrushfactoryview.c:106
+#: app/widgets/gimpbrusheditor.c:227 app/widgets/gimpbrushfactoryview.c:106
 msgid "Percentage of width of brush"
 msgstr "Prosent av penselbreidda"
 
@@ -27886,7 +27906,7 @@ msgstr ""
 "Du er i ferd med å slette innstillingane for dette utstyret.\n"
 "Neste gong det vert brukt, vil normalinnstillingane verta brukte."
 
-#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:161
+#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:169
 #: app/widgets/gimpdynamicsoutputeditor.c:70
 msgid "Pressure"
 msgstr "Trykk"
@@ -27906,7 +27926,7 @@ msgstr "Y-helling"
 #. * TODO: this should be actually tested with a device having such
 #. * feature.
 #.
-#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:165
+#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:173
 #: app/widgets/gimpdynamicsoutputeditor.c:74
 msgid "Wheel"
 msgstr "Hjul"
@@ -27915,7 +27935,7 @@ msgstr "Hjul"
 msgid "Distance"
 msgstr "Avstand"
 
-#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:166
+#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:174
 #: app/widgets/gimpdynamicsoutputeditor.c:75
 msgid "Rotation"
 msgstr "Roterering"
@@ -28004,26 +28024,26 @@ msgstr "Stripp %d"
 msgid "Select Pad Event Action"
 msgstr "Vel hendingshandling for feltet"
 
-#: app/widgets/gimpdevicestatus.c:164
+#: app/widgets/gimpdevicestatus.c:173
 msgid "Save device status"
 msgstr "Lagra status for eininga"
 
-#: app/widgets/gimpdevicestatus.c:632
+#: app/widgets/gimpdevicestatus.c:641
 #, c-format
 msgid "Foreground: %d, %d, %d (in color space of \"%s\")"
 msgstr "Forgrunn: %d, %d, %d (i fargerommet til «%s»)"
 
-#: app/widgets/gimpdevicestatus.c:636
+#: app/widgets/gimpdevicestatus.c:645
 #, c-format
 msgid "Foreground: %d, %d, %d (in sRGB)"
 msgstr "Forgrunn: %d, %d, %d (i sRGB)"
 
-#: app/widgets/gimpdevicestatus.c:643
+#: app/widgets/gimpdevicestatus.c:652
 #, c-format
 msgid "Background: %d, %d, %d (in color space of \"%s\")"
 msgstr "Bakgrunn: %d, %d, %d (i fargerommet til «%s»)"
 
-#: app/widgets/gimpdevicestatus.c:647
+#: app/widgets/gimpdevicestatus.c:656
 #, c-format
 msgid "Background: %d, %d, %d (in sRGB)"
 msgstr "Bakgrunn: %d, %d, %d (i sRGB)"
@@ -28076,11 +28096,11 @@ msgid "Configure this tab"
 msgstr "Innstillingar for fanen"
 
 #. Auto button
-#: app/widgets/gimpdockwindow.c:410
+#: app/widgets/gimpdockwindow.c:411
 msgid "Auto"
 msgstr "Auto"
 
-#: app/widgets/gimpdockwindow.c:421
+#: app/widgets/gimpdockwindow.c:422
 msgid ""
 "When enabled, the dialog automatically follows the image you are working on."
 msgstr ""
@@ -28139,26 +28159,26 @@ msgstr "Slått av fordi filtera kan ikkje flettast saman med gruppertelag."
 msgid "Cannot reorder a filter that is being edited."
 msgstr "Kan ikkje endra rekkjefølgja på eit filter som er redigert."
 
-#: app/widgets/gimpdynamicseditor.c:162
+#: app/widgets/gimpdynamicseditor.c:170
 #: app/widgets/gimpdynamicsoutputeditor.c:71
 msgid "Velocity"
 msgstr "Fart"
 
-#: app/widgets/gimpdynamicseditor.c:167
+#: app/widgets/gimpdynamicseditor.c:175
 #: app/widgets/gimpdynamicsoutputeditor.c:76
 msgid "Random"
 msgstr "Tilfeldig"
 
-#: app/widgets/gimpdynamicseditor.c:168
+#: app/widgets/gimpdynamicseditor.c:176
 #: app/widgets/gimpdynamicsoutputeditor.c:77
 msgid "Fade"
 msgstr "Ton ut/inn"
 
-#: app/widgets/gimpdynamicseditor.c:181
+#: app/widgets/gimpdynamicseditor.c:189
 msgid "Mapping matrix"
 msgstr "Mappeoversikt"
 
-#: app/widgets/gimpdynamicseditor.c:314 app/widgets/gimptoolpreseteditor.c:152
+#: app/widgets/gimpdynamicseditor.c:322 app/widgets/gimptoolpreseteditor.c:165
 msgid "Icon:"
 msgstr "Ikon:"
 
@@ -28375,35 +28395,35 @@ msgstr ""
 msgid "Read _Online"
 msgstr "Les frå _Internett"
 
-#: app/widgets/gimphistogrameditor.c:148
+#: app/widgets/gimphistogrameditor.c:154
 msgid "Mean: "
 msgstr "Middelverdi: "
 
-#: app/widgets/gimphistogrameditor.c:149
+#: app/widgets/gimphistogrameditor.c:155
 msgid "Std dev: "
 msgstr "Stdr. avvik: "
 
-#: app/widgets/gimphistogrameditor.c:150
+#: app/widgets/gimphistogrameditor.c:156
 msgid "Median: "
 msgstr "Median: "
 
-#: app/widgets/gimphistogrameditor.c:151
+#: app/widgets/gimphistogrameditor.c:157
 msgid "Pixels: "
 msgstr "Pikslar: "
 
-#: app/widgets/gimphistogrameditor.c:152
+#: app/widgets/gimphistogrameditor.c:158
 msgid "Count: "
 msgstr "Talde: "
 
-#: app/widgets/gimphistogrameditor.c:153
+#: app/widgets/gimphistogrameditor.c:159
 msgid "Percentile: "
 msgstr "Prosentil: "
 
-#: app/widgets/gimphistogrameditor.c:179
+#: app/widgets/gimphistogrameditor.c:185
 msgid "Histogram channel"
 msgstr "Histogramkanal"
 
-#: app/widgets/gimphistogrameditor.c:242
+#: app/widgets/gimphistogrameditor.c:252
 msgid "Compute unique colors:"
 msgstr "Reknar ut ulinke fargar:"
 
@@ -28708,11 +28728,11 @@ msgstr "Rediger palettfarge"
 msgid "Edit Color Palette Entry"
 msgstr "Rediger palettoppføringa"
 
-#: app/widgets/gimppdbdialog.c:317
+#: app/widgets/gimppdbdialog.c:322
 msgid "The corresponding plug-in may have crashed."
 msgstr "Det tilhøyrande programtillegget kan ha krasja."
 
-#: app/widgets/gimppdbdialog.c:321
+#: app/widgets/gimppdbdialog.c:326
 #, c-format
 msgid ""
 "Unable to run %s callback.\n"
@@ -29048,7 +29068,7 @@ msgstr "_Bruk vald skrifttype"
 msgid "Drag to move the text style editor"
 msgstr "Klikk-og-dra for å flytta stilredigeringa"
 
-#: app/widgets/gimptextstyleeditor.c:279 app/widgets/gimptextstyleeditor.c:1485
+#: app/widgets/gimptextstyleeditor.c:279 app/widgets/gimptextstyleeditor.c:1484
 msgid "Change font of selected text"
 msgstr "Endra skrifttype for den valde teksten"
 
@@ -29060,47 +29080,47 @@ msgstr "Endra storleiken på den valde teksten"
 msgid "Change color of selected text"
 msgstr "Endra farge for den valde teksten"
 
-#: app/widgets/gimptextstyleeditor.c:321
+#: app/widgets/gimptextstyleeditor.c:320
 msgid "Restore On-Canvas Editor Position"
 msgstr "Tilbakestill regjeringsposisjonen på lerretet"
 
-#: app/widgets/gimptextstyleeditor.c:343
+#: app/widgets/gimptextstyleeditor.c:342
 msgid "Clear style of selected text"
 msgstr "Endra stil for den valde teksten"
 
-#: app/widgets/gimptextstyleeditor.c:363
+#: app/widgets/gimptextstyleeditor.c:362
 msgid "Change kerning of selected text"
 msgstr "Endra kerning for den valde teksten"
 
-#: app/widgets/gimptextstyleeditor.c:379
+#: app/widgets/gimptextstyleeditor.c:378
 msgid "Change baseline of selected text"
 msgstr "Endra baselinje for den valde teksten"
 
-#: app/widgets/gimptextstyleeditor.c:420
+#: app/widgets/gimptextstyleeditor.c:419
 msgid "Bold"
 msgstr "Feit"
 
-#: app/widgets/gimptextstyleeditor.c:423
+#: app/widgets/gimptextstyleeditor.c:422
 msgid "Italic"
 msgstr "Kursiv"
 
-#: app/widgets/gimptextstyleeditor.c:426
+#: app/widgets/gimptextstyleeditor.c:425
 msgid "Underline"
 msgstr "Understreking"
 
-#: app/widgets/gimptextstyleeditor.c:429
+#: app/widgets/gimptextstyleeditor.c:428
 msgid "Strikethrough"
 msgstr "Gjennomstreking"
 
-#: app/widgets/gimptextstyleeditor.c:473
+#: app/widgets/gimptextstyleeditor.c:472
 msgid "Left-to-Right"
 msgstr "Venstre-til-høgre"
 
-#: app/widgets/gimptextstyleeditor.c:485
+#: app/widgets/gimptextstyleeditor.c:484
 msgid "Right-to-Left"
 msgstr "Høgre-til-venstre"
 
-#: app/widgets/gimptextstyleeditor.c:1477
+#: app/widgets/gimptextstyleeditor.c:1476
 #, c-format
 msgid "Font \"%s\" unavailable on this system"
 msgstr "Skrifttypen «%s» er utilgjengeleg på dette systemet"
@@ -29236,7 +29256,7 @@ msgstr "Tilbakestill verktøyforvala …"
 msgid "Delete Tool Preset..."
 msgstr "Slett verktøyforvala …"
 
-#: app/widgets/gimptoolpreseteditor.c:322
+#: app/widgets/gimptoolpreseteditor.c:335
 #, c-format
 msgid "%s Preset"
 msgstr "Forval for %s"
