@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-08 17:34+0000\n"
-"PO-Revision-Date: 2026-11-08 21:46+0200\n"
+"POT-Creation-Date: 2026-12-05 13:18+0000\n"
+"PO-Revision-Date: 2026-12-06 21:22+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -335,11 +335,11 @@ msgstr "Показувати сторінку налаштувань із екс
 msgid "Show an image submenu with debug actions"
 msgstr "Показати підменю зображення із пунктами діагностики"
 
-#: app/main.c:893
+#: app/main.c:890
 msgid "[FILE|URI...]"
 msgstr "[ФАЙЛ|URI...]"
 
-#: app/main.c:923
+#: app/main.c:920
 msgid ""
 "GIMP could not initialize the graphical user interface.\n"
 "Make sure a proper setup for your display environment exists."
@@ -347,11 +347,11 @@ msgstr ""
 "GIMP не може ініціалізувати графічний інтерфейс.\n"
 "Перевірте правильність параметрів вашого графічного середовища."
 
-#: app/main.c:1027
+#: app/main.c:1024
 msgid "Another GIMP instance is already running."
 msgstr "Вже запущена інша копія GIMP"
 
-#: app/main.c:1111
+#: app/main.c:1108
 #, c-format
 msgid "(Type any character to close this window)\n"
 msgstr "(Введіть будь-який символ для закриття цього вікна.)\n"
@@ -391,7 +391,7 @@ msgstr "Редактор пензлів"
 
 #. initialize the list of gimp brushes
 #: app/actions/actions.c:117 app/core/gimp-data-factories.c:398
-#: app/dialogs/dialogs.c:341 app/dialogs/preferences-dialog.c:3611
+#: app/dialogs/dialogs.c:341 app/dialogs/preferences-dialog.c:3613
 msgid "Brushes"
 msgstr "Пензлі"
 
@@ -440,7 +440,7 @@ msgstr "Панель"
 
 #. Document History
 #: app/actions/actions.c:150 app/dialogs/dialogs.c:368
-#: app/dialogs/preferences-dialog.c:1298
+#: app/dialogs/preferences-dialog.c:1300
 msgid "Document History"
 msgstr "Недавні зображення"
 
@@ -475,7 +475,7 @@ msgstr "Фільтри"
 
 #. initialize the list of gimp fonts
 #: app/actions/actions.c:174 app/core/gimp-data-factories.c:432
-#: app/dialogs/dialogs.c:359 app/dialogs/preferences-dialog.c:3641
+#: app/dialogs/dialogs.c:359 app/dialogs/preferences-dialog.c:3643
 msgid "Fonts"
 msgstr "Шрифти"
 
@@ -486,12 +486,12 @@ msgstr "Редактор градієнтів"
 
 #. initialize the list of gimp gradients
 #: app/actions/actions.c:180 app/core/gimp-data-factories.c:423
-#: app/dialogs/dialogs.c:353 app/dialogs/preferences-dialog.c:3635
+#: app/dialogs/dialogs.c:353 app/dialogs/preferences-dialog.c:3637
 msgid "Gradients"
 msgstr "Градієнти"
 
 #: app/actions/actions.c:183 app/core/gimp-data-factories.c:439
-#: app/dialogs/dialogs.c:365 app/dialogs/preferences-dialog.c:3647
+#: app/dialogs/dialogs.c:365 app/dialogs/preferences-dialog.c:3649
 msgid "Tool Presets"
 msgstr "Шаблони інструментів"
 
@@ -524,7 +524,7 @@ msgstr "Шари"
 
 #. initialize the list of mypaint brushes
 #: app/actions/actions.c:201 app/core/gimp-data-factories.c:408
-#: app/dialogs/dialogs.c:347 app/dialogs/preferences-dialog.c:3653
+#: app/dialogs/dialogs.c:347 app/dialogs/preferences-dialog.c:3655
 msgid "MyPaint Brushes"
 msgstr "Пензлі MyPaint"
 
@@ -535,23 +535,23 @@ msgstr "Редактор палітри"
 
 #. initialize the list of gimp palettes
 #: app/actions/actions.c:207 app/core/gimp-data-factories.c:418
-#: app/dialogs/dialogs.c:356 app/dialogs/preferences-dialog.c:3629
+#: app/dialogs/dialogs.c:356 app/dialogs/preferences-dialog.c:3631
 msgid "Palettes"
 msgstr "Палітри"
 
 #. initialize the list of gimp patterns
 #: app/actions/actions.c:210 app/core/gimp-data-factories.c:413
-#: app/dialogs/dialogs.c:350 app/dialogs/preferences-dialog.c:3623
+#: app/dialogs/dialogs.c:350 app/dialogs/preferences-dialog.c:3625
 msgid "Patterns"
 msgstr "Текстури"
 
-#: app/actions/actions.c:213 app/dialogs/preferences-dialog.c:3659
+#: app/actions/actions.c:213 app/dialogs/preferences-dialog.c:3661
 msgid "Plug-ins"
 msgstr "Додатки"
 
 #. Quick Mask Color
 #: app/actions/actions.c:216 app/core/gimpchannel.c:360
-#: app/dialogs/preferences-dialog.c:1895
+#: app/dialogs/preferences-dialog.c:1897
 msgid "Quick Mask"
 msgstr "Швидка маска"
 
@@ -1123,7 +1123,7 @@ msgstr[2] "Опустити канали додолу"
 msgstr[3] "Опустити канал додолу"
 
 #: app/actions/channels-commands.c:401 app/core/gimpimage-new.c:534
-#: app/display/gimpdisplayshell-dnd.c:784 app/widgets/gimpchanneltreeview.c:260
+#: app/display/gimpdisplayshell-dnd.c:787 app/widgets/gimpchanneltreeview.c:260
 #: app/widgets/gimplayertreeview.c:901
 #, c-format
 msgid "%s Channel Copy"
@@ -2530,7 +2530,7 @@ msgstr "240 секунд"
 #: app/widgets/gimpdnd-xds.c:228 app/widgets/gimpfiledialog.c:338
 #: app/widgets/gimphelp.c:441 app/widgets/gimphelp.c:789
 #: app/widgets/gimpiconpicker.c:490 app/widgets/gimpmodifierseditor.c:688
-#: app/widgets/gimppdbdialog.c:148 app/widgets/gimpprogressdialog.c:91
+#: app/widgets/gimppdbdialog.c:146 app/widgets/gimpprogressdialog.c:91
 #: app/widgets/gimpsettingsbox.c:707
 msgid "_Cancel"
 msgstr "_Скасувати"
@@ -2588,12 +2588,12 @@ msgid "Enter a description for the marker"
 msgstr "Введіть опис позначки"
 
 #: app/actions/data-commands.c:90 app/actions/documents-commands.c:418
-#: app/actions/edit-commands.c:790 app/actions/edit-commands.c:812
+#: app/actions/edit-commands.c:794 app/actions/edit-commands.c:820
 #: app/actions/file-commands.c:234 app/dialogs/file-open-dialog.c:254
 #: app/dialogs/file-open-dialog.c:300
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
-#: app/display/gimpdisplayshell-dnd.c:726 app/display/gimpimagewindow.c:2497
+#: app/display/gimpdisplayshell-dnd.c:726 app/display/gimpimagewindow.c:2557
 #: app/widgets/gimplayertreeview.c:859 app/widgets/gimptoolbox.c:852
 #: app/widgets/gimptoolbox-dnd.c:170 app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -2607,7 +2607,7 @@ msgstr ""
 "%s"
 
 #: app/actions/data-commands.c:115 app/actions/tool-options-commands.c:75
-#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2479
+#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2478
 #: app/core/gimppalette.c:600 app/core/gimppalette-import.c:223
 #: app/dialogs/palette-import-dialog.c:776 app/widgets/gimpdnd-xds.c:87
 msgid "Untitled"
@@ -3995,7 +3995,7 @@ msgstr "Шар скопійовано в буфер обміну."
 msgid "Copied pixels to the clipboard."
 msgstr "Пікселі скопійовано в буфер обміну."
 
-#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:927
+#: app/actions/edit-commands.c:479 app/actions/edit-commands.c:935
 #: app/tools/gimpseamlessclonetool.c:304
 msgid "There is no image data in the clipboard to paste."
 msgstr "У буфері обміну нічого немає."
@@ -4030,30 +4030,30 @@ msgstr "Канал прозорості позначеного шару забл
 msgid "Drop layers"
 msgstr "Перемістити шари"
 
-#: app/actions/edit-commands.c:884
+#: app/actions/edit-commands.c:892
 msgid ""
 "Pasted as new layer because the target is not a single layer or layer mask."
 msgstr ""
 "Вставлено як новий шар, оскільки ціль не є окремим шаром або маскою шарів."
 
-#: app/actions/edit-commands.c:891
+#: app/actions/edit-commands.c:899
 msgid "Pasted as new layer because the target is a layer group."
 msgstr "Вставлено як новий шар, тому що ціль є групою шарів."
 
-#: app/actions/edit-commands.c:898
+#: app/actions/edit-commands.c:906
 msgid "Pasted as new layer because the target's pixels are locked."
 msgstr "Вставлено як новий шар, бо цільові пікселі заблоковано."
 
-#: app/actions/edit-commands.c:944
+#: app/actions/edit-commands.c:952
 msgid "There are no selected layers or channels to cut from."
 msgstr "Немає позначених шарів або каналів для вирізання."
 
-#: app/actions/edit-commands.c:949 app/actions/edit-commands.c:982
-#: app/actions/edit-commands.c:1007
+#: app/actions/edit-commands.c:957 app/actions/edit-commands.c:990
+#: app/actions/edit-commands.c:1015
 msgid "(Unnamed Buffer)"
 msgstr "(Буфер без назви)"
 
-#: app/actions/edit-commands.c:977
+#: app/actions/edit-commands.c:985
 msgid "There are no selected layers or channels to copy from."
 msgstr "Немає позначених шарів або каналів для копіювання."
 
@@ -5130,7 +5130,7 @@ msgstr "Немає останніх використаних фільтрів"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:341 app/tools/gimppainttool.c:355
-#: app/tools/gimptransformtool.c:739
+#: app/tools/gimptransformtool.c:740
 #: app/widgets/gimpdrawabletreeview-filters.c:630
 msgid "A selected layer is not visible."
 msgstr "Вибраний шар є невидимим."
@@ -6148,7 +6148,7 @@ msgstr "Зміна розміру зображення"
 
 #. Scaling
 #: app/actions/image-commands.c:1523 app/actions/layers-commands.c:2710
-#: app/dialogs/preferences-dialog.c:1813 app/pdb/image-transform-cmds.c:124
+#: app/dialogs/preferences-dialog.c:1815 app/pdb/image-transform-cmds.c:124
 #: app/pdb/item-transform-cmds.c:595 app/pdb/layer-cmds.c:375
 #: app/tools/gimpscaletool.c:122
 msgid "Scaling"
@@ -9815,371 +9815,371 @@ msgctxt "view-zoom-action"
 msgid "Zoom 1:1"
 msgstr "Масштаб 1:1"
 
-#: app/actions/view-actions.c:418
+#: app/actions/view-actions.c:419
 msgctxt "view-zoom-action"
 msgid "Zoom 1:2 (50%)"
 msgstr "Масштаб 1:2 (50%)"
 
-#: app/actions/view-actions.c:419
+#: app/actions/view-actions.c:420
 msgctxt "view-zoom-action"
 msgid "1:_2  (50%)"
 msgstr "1:_2  (50%)"
 
-#: app/actions/view-actions.c:421
+#: app/actions/view-actions.c:422
 msgctxt "view-zoom-action"
 msgid "Zoom 1:2"
 msgstr "Масштаб 1:2"
 
-#: app/actions/view-actions.c:426
+#: app/actions/view-actions.c:428
 msgctxt "view-zoom-action"
 msgid "Zoom 1:4 (25%)"
 msgstr "Масштаб 1:4 (25%)"
 
-#: app/actions/view-actions.c:427
+#: app/actions/view-actions.c:429
 msgctxt "view-zoom-action"
 msgid "1:_4  (25%)"
 msgstr "1:_4  (25%)"
 
-#: app/actions/view-actions.c:429
+#: app/actions/view-actions.c:431
 msgctxt "view-zoom-action"
 msgid "Zoom 1:4"
 msgstr "Масштаб 1:4"
 
-#: app/actions/view-actions.c:434
+#: app/actions/view-actions.c:437
 msgctxt "view-zoom-action"
 msgid "Zoom 1:8 (12.5%)"
 msgstr "Масштаб 1:8 (12.5%)"
 
-#: app/actions/view-actions.c:435
+#: app/actions/view-actions.c:438
 msgctxt "view-zoom-action"
 msgid "1:_8  (12.5%)"
 msgstr "1:_8  (12.5%)"
 
-#: app/actions/view-actions.c:437
+#: app/actions/view-actions.c:440
 msgctxt "view-zoom-action"
 msgid "Zoom 1:8"
 msgstr "Масштаб 1:8"
 
-#: app/actions/view-actions.c:442
+#: app/actions/view-actions.c:446
 msgctxt "view-zoom-action"
 msgid "Zoom 1:16 (6.25%)"
 msgstr "Масштаб 1:16 (6.25%)"
 
-#: app/actions/view-actions.c:443
+#: app/actions/view-actions.c:447
 msgctxt "view-zoom-action"
 msgid "1:1_6  (6.25%)"
 msgstr "1:1_6  (6.25%)"
 
-#: app/actions/view-actions.c:445
+#: app/actions/view-actions.c:449
 msgctxt "view-zoom-action"
 msgid "Zoom 1:16"
 msgstr "Масштаб 1:16"
 
-#: app/actions/view-actions.c:450 app/actions/view-actions.c:453
+#: app/actions/view-actions.c:454 app/actions/view-actions.c:457
 msgctxt "view-zoom-action"
 msgid "Set a custom zoom factor"
 msgstr "Вказати інший масштаб"
 
-#: app/actions/view-actions.c:451
+#: app/actions/view-actions.c:455
 msgctxt "view-zoom-action"
 msgid "Othe_r zoom factor..."
 msgstr "І_нший масштаб…"
 
-#: app/actions/view-actions.c:461
+#: app/actions/view-actions.c:465
 msgctxt "view-action"
 msgid "Flip _Horizontally"
 msgstr "Віддзеркалити _горизонтально"
 
-#: app/actions/view-actions.c:462
+#: app/actions/view-actions.c:466
 msgctxt "view-action"
 msgid "Flip the view horizontally"
 msgstr "Віддзеркалення зображення горизонтально"
 
-#: app/actions/view-actions.c:468
+#: app/actions/view-actions.c:472
 msgctxt "view-action"
 msgid "Flip _Vertically"
 msgstr "Віддзеркалити _вертикально"
 
-#: app/actions/view-actions.c:469
+#: app/actions/view-actions.c:473
 msgctxt "view-action"
 msgid "Flip the view vertically"
 msgstr "Віддзеркалення зображення вертикально"
 
-#: app/actions/view-actions.c:478
+#: app/actions/view-actions.c:482
 msgctxt "view-action"
 msgid "Display Rotation Absolute Angle Set"
 msgstr "Показати встановлений абсолютний кут обертання"
 
-#: app/actions/view-actions.c:484
+#: app/actions/view-actions.c:488
 msgctxt "view-action"
 msgid "_Reset Rotate"
 msgstr "С_кинути обертання"
 
-#: app/actions/view-actions.c:486
+#: app/actions/view-actions.c:490
 msgctxt "view-action"
 msgid "Reset the angle of rotation to 0°"
 msgstr "Встановити кут обертання 0°"
 
-#: app/actions/view-actions.c:494
+#: app/actions/view-actions.c:498
 msgctxt "view-action"
 msgid "Rotate 15° _clockwise"
 msgstr "Обернути на 15° за _годинниковою стрілкою"
 
-#: app/actions/view-actions.c:495
+#: app/actions/view-actions.c:499
 msgctxt "view-action"
 msgid "Rotate the view 15 degrees to the right"
 msgstr "Обертання зображення на 15 градусів праворуч"
 
-#: app/actions/view-actions.c:500
+#: app/actions/view-actions.c:504
 msgctxt "view-action"
 msgid "Rotate 90° _clockwise"
 msgstr "Обернути на 90° за _годинниковою стрілкою"
 
-#: app/actions/view-actions.c:501
+#: app/actions/view-actions.c:505
 msgctxt "view-action"
 msgid "Rotate the view 90 degrees to the right"
 msgstr "Обертання зображення на 90 градусів праворуч"
 
-#: app/actions/view-actions.c:506
+#: app/actions/view-actions.c:510
 msgctxt "view-action"
 msgid "Rotate _180°"
 msgstr "Обернути на _180°"
 
-#: app/actions/view-actions.c:507
+#: app/actions/view-actions.c:511
 msgctxt "view-action"
 msgid "Turn the view upside-down"
 msgstr "Обертання зображення догори ногами"
 
-#: app/actions/view-actions.c:512
+#: app/actions/view-actions.c:516
 msgctxt "view-action"
 msgid "Rotate 90° counter-clock_wise"
 msgstr "Обернути на 90° _проти годинникової стрілки"
 
-#: app/actions/view-actions.c:513
+#: app/actions/view-actions.c:517
 msgctxt "view-action"
 msgid "Rotate the view 90 degrees to the left"
 msgstr "Обернути зображення на 90 градусів ліворуч"
 
-#: app/actions/view-actions.c:518
+#: app/actions/view-actions.c:522
 msgctxt "view-action"
 msgid "Rotate 15° counter-clock_wise"
 msgstr "Обернути на 15° _проти годинникової стрілки"
 
-#: app/actions/view-actions.c:519
+#: app/actions/view-actions.c:523
 msgctxt "view-action"
 msgid "Rotate the view 15 degrees to the left"
 msgstr "Обернути зображення на 15 градусів ліворуч"
 
-#: app/actions/view-actions.c:527
+#: app/actions/view-actions.c:531
 msgctxt "view-action"
 msgid "_Perceptual"
 msgstr "П_ридатне до сприйняття"
 
-#: app/actions/view-actions.c:528
+#: app/actions/view-actions.c:532
 msgctxt "view-action"
 msgid "Display rendering intent is perceptual"
 msgstr "Відтворення кольорів на дисплеї є придатним до сприйняття"
 
-#: app/actions/view-actions.c:533
+#: app/actions/view-actions.c:537
 msgctxt "view-action"
 msgid "_Relative Colorimetric"
 msgstr "_Відносне колориметричне"
 
-#: app/actions/view-actions.c:534
+#: app/actions/view-actions.c:538
 msgctxt "view-action"
 msgid "Display rendering intent is relative colorimetric"
 msgstr "Відтворення кольорів на дисплеї є відносним колориметричним"
 
-#: app/actions/view-actions.c:539
+#: app/actions/view-actions.c:543
 msgctxt "view-action"
 msgid "_Saturation"
 msgstr "_Насиченість"
 
-#: app/actions/view-actions.c:540
+#: app/actions/view-actions.c:544
 msgctxt "view-action"
 msgid "Display rendering intent is saturation"
 msgstr "Відтворення кольорів на дисплеї є спрямованим на насиченість"
 
-#: app/actions/view-actions.c:545
+#: app/actions/view-actions.c:549
 msgctxt "view-action"
 msgid "_Absolute Colorimetric"
 msgstr "_Абсолютне колориметричне"
 
-#: app/actions/view-actions.c:546
+#: app/actions/view-actions.c:550
 msgctxt "view-action"
 msgid "Display rendering intent is absolute colorimetric"
 msgstr "Відтворення кольорів на дисплеї є абсолютним колориметричним"
 
-#: app/actions/view-actions.c:554
+#: app/actions/view-actions.c:558
 msgctxt "view-padding-color"
 msgid "From _Theme"
 msgstr "З т_еми"
 
-#: app/actions/view-actions.c:555
+#: app/actions/view-actions.c:559
 msgctxt "view-padding-color"
 msgid "Use the current theme's background color"
 msgstr "Встановити колір тла поточної теми оформлення"
 
-#: app/actions/view-actions.c:560
+#: app/actions/view-actions.c:564
 msgctxt "view-padding-color"
 msgid "_Light Check Color"
 msgstr "_Світлий"
 
-#: app/actions/view-actions.c:561
+#: app/actions/view-actions.c:565
 msgctxt "view-padding-color"
 msgid "Use the light check color"
 msgstr "Використовувати світлий колір тла"
 
-#: app/actions/view-actions.c:566
+#: app/actions/view-actions.c:570
 msgctxt "view-padding-color"
 msgid "_Dark Check Color"
 msgstr "_Темний"
 
-#: app/actions/view-actions.c:567
+#: app/actions/view-actions.c:571
 msgctxt "view-padding-color"
 msgid "Use the dark check color"
 msgstr "Використовувати темний колір тла"
 
-#: app/actions/view-actions.c:572
+#: app/actions/view-actions.c:576
 msgctxt "view-padding-color"
 msgid "_Custom Color..."
 msgstr "Інший _колір…"
 
-#: app/actions/view-actions.c:573
+#: app/actions/view-actions.c:577
 msgctxt "view-padding-color"
 msgid "Use an arbitrary color"
 msgstr "Використовувати довільний колір тла"
 
-#: app/actions/view-actions.c:578
+#: app/actions/view-actions.c:582
 msgctxt "view-padding-color"
 msgid "As in _Preferences"
 msgstr "Як у п_араметрах"
 
-#: app/actions/view-actions.c:580
+#: app/actions/view-actions.c:584
 msgctxt "view-padding-color"
 msgid "Reset padding color to what's configured in preferences"
 msgstr "Скинути колір тла до вказаного у параметрах програми"
 
-#: app/actions/view-actions.c:588
+#: app/actions/view-actions.c:592
 msgctxt "view-padding-color"
 msgid "Keep Padding in \"Show _All\" Mode"
 msgstr "Зберігати підкладку у режимі «Показати _усе»"
 
-#: app/actions/view-actions.c:590
+#: app/actions/view-actions.c:594
 msgctxt "view-padding-color"
 msgid "Keep canvas padding when \"View -> Show All\" is enabled"
 msgstr ""
 "Зберігати підкладку полотна, якщо позначено пункт меню «Перегляд → Показати "
 "усе»"
 
-#: app/actions/view-actions.c:599
+#: app/actions/view-actions.c:603
 msgctxt "view-action"
 msgid "Set horizontal scroll offset"
 msgstr "Встановити горизонтальне зміщення гортання"
 
-#: app/actions/view-actions.c:604
+#: app/actions/view-actions.c:608
 msgctxt "view-action"
 msgid "Scroll to left border"
 msgstr "Гортати до лівої межі"
 
-#: app/actions/view-actions.c:609
+#: app/actions/view-actions.c:613
 msgctxt "view-action"
 msgid "Scroll to right border"
 msgstr "Гортати до правої межі"
 
-#: app/actions/view-actions.c:614
+#: app/actions/view-actions.c:618
 msgctxt "view-action"
 msgid "Scroll left"
 msgstr "Гортати ліворуч"
 
-#: app/actions/view-actions.c:619
+#: app/actions/view-actions.c:623
 msgctxt "view-action"
 msgid "Scroll right"
 msgstr "Гортати праворуч"
 
-#: app/actions/view-actions.c:624
+#: app/actions/view-actions.c:628
 msgctxt "view-action"
 msgid "Scroll page left"
 msgstr "Гортати на сторінку ліворуч"
 
-#: app/actions/view-actions.c:629
+#: app/actions/view-actions.c:633
 msgctxt "view-action"
 msgid "Scroll page right"
 msgstr "Гортати на сторінку праворуч"
 
-#: app/actions/view-actions.c:637
+#: app/actions/view-actions.c:641
 msgctxt "view-action"
 msgid "Set vertical scroll offset"
 msgstr "Встановити вертикальне зміщення гортання"
 
-#: app/actions/view-actions.c:642
+#: app/actions/view-actions.c:646
 msgctxt "view-action"
 msgid "Scroll to top border"
 msgstr "Гортати до верхньої межі"
 
-#: app/actions/view-actions.c:647
+#: app/actions/view-actions.c:651
 msgctxt "view-action"
 msgid "Scroll to bottom border"
 msgstr "Гортати до нижньої межі"
 
-#: app/actions/view-actions.c:652
+#: app/actions/view-actions.c:656
 msgctxt "view-action"
 msgid "Scroll up"
 msgstr "Гортати вгору"
 
-#: app/actions/view-actions.c:657
+#: app/actions/view-actions.c:661
 msgctxt "view-action"
 msgid "Scroll down"
 msgstr "Гортати вниз"
 
-#: app/actions/view-actions.c:662
+#: app/actions/view-actions.c:666
 msgctxt "view-action"
 msgid "Scroll page up"
 msgstr "Гортати на сторінку вгору"
 
-#: app/actions/view-actions.c:667
+#: app/actions/view-actions.c:671
 msgctxt "view-action"
 msgid "Scroll page down"
 msgstr "Гортати на сторінку вниз"
 
-#: app/actions/view-actions.c:853
+#: app/actions/view-actions.c:857
 #, c-format
 msgid "Re_vert Zoom (%d%%)"
 msgstr "Повернути _масштаб (%d%%)"
 
-#: app/actions/view-actions.c:861
+#: app/actions/view-actions.c:865
 msgid "Re_vert Zoom"
 msgstr "_Вернути масштаб"
 
-#: app/actions/view-actions.c:1010
+#: app/actions/view-actions.c:1014
 #, c-format
 msgid "_Zoom (%.0f%%)"
 msgstr "Мас_штаб (%.0f%%)"
 
-#: app/actions/view-actions.c:1012
+#: app/actions/view-actions.c:1016
 #, c-format
 msgid "_Zoom (%.2f%%)"
 msgstr "Мас_штаб (%.2f%%)"
 
 #. please preserve the trailing space
 #. H: Horizontal, V: Vertical
-#: app/actions/view-actions.c:1031
+#: app/actions/view-actions.c:1035
 msgid "(H+V) "
 msgstr "(H+V) "
 
 #. please preserve the trailing space
 #. H: Horizontal
-#: app/actions/view-actions.c:1037
+#: app/actions/view-actions.c:1041
 msgid "(H) "
 msgstr "(H) "
 
 #. please preserve the trailing space
 #. V: Vertical
-#: app/actions/view-actions.c:1043
+#: app/actions/view-actions.c:1047
 msgid "(V) "
 msgstr "(V) "
 
-#: app/actions/view-actions.c:1052
+#: app/actions/view-actions.c:1056
 #, c-format
 msgid "_Flip %s& Rotate (%d°)"
 msgstr "_Віддзеркалити %s і обернути (%d°)"
@@ -10221,7 +10221,7 @@ msgstr "Відкрити дисплей"
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
 #: app/widgets/gimpfiledialog.c:181 app/widgets/gimpmodifierseditor.c:689
-#: app/widgets/gimppdbdialog.c:146
+#: app/widgets/gimppdbdialog.c:148
 msgid "_OK"
 msgstr "_Гаразд"
 
@@ -10620,7 +10620,7 @@ msgstr ""
 "Помилка зчитування файла «%s». Будуть використані типові значення. Резервна "
 "копія конфігурації створена у «%s»."
 
-#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1978
+#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1980
 msgid "Pattern syntax for searching and selecting items:"
 msgstr "Синтаксис взірця для пошуку і позначення записів:"
 
@@ -10901,7 +10901,7 @@ msgstr "Експортувати типовий колірний профіль 
 msgid "Export the image's comment by default."
 msgstr "Типово експортувати коментар до зображення."
 
-#: app/config/gimprc-blurbs.h:246 app/dialogs/preferences-dialog.c:1629
+#: app/config/gimprc-blurbs.h:246 app/dialogs/preferences-dialog.c:1631
 msgid "Export the image's thumbnail by default"
 msgstr "Типово експортувати мініатюру до зображення"
 
@@ -12910,7 +12910,7 @@ msgstr "Шуми"
 
 #. initialize the module list
 #. Modules
-#: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3671
+#: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3673
 #: app/menus/menus.c:686
 msgid "Modules"
 msgstr "Модулі"
@@ -12966,7 +12966,7 @@ msgstr "Не вдалось вилучити «%s»: %s"
 
 #. initialize the list of gimp dynamics
 #: app/core/gimp-data-factories.c:403 app/core/gimpcontext.c:706
-#: app/dialogs/preferences-dialog.c:3617 app/tools/gimppaintoptions-gui.c:329
+#: app/dialogs/preferences-dialog.c:3619 app/tools/gimppaintoptions-gui.c:329
 msgid "Dynamics"
 msgstr "Динаміка малювання"
 
@@ -13212,11 +13212,11 @@ msgstr "Створення теки «%s»…"
 msgid "Cannot create folder '%s': %s"
 msgstr "Не вдалось створити теку \"%s\": %s"
 
-#: app/core/gimp-utils.c:593 app/core/gimpfilloptions.c:450
+#: app/core/gimp-utils.c:651 app/core/gimpfilloptions.c:450
 msgid "No patterns available for this operation."
 msgstr "Немає доступних текстур для цієї операції."
 
-#: app/core/gimp-utils.c:1136
+#: app/core/gimp-utils.c:1194
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13224,18 +13224,18 @@ msgstr ""
 "Критична помилка під час обробки файла ресурсів Photoshop: пошкоджено "
 "стиснені RLE дані."
 
-#: app/core/gimp-utils.c:1788
+#: app/core/gimp-utils.c:1846
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr ""
 "У цьому засобі обробки не передбачено підтримки упорядкованих списків."
 
-#: app/core/gimp-utils.c:1811
+#: app/core/gimp-utils.c:1869
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> має бути вкладено до теґів <ol> або <ul>."
 
-#: app/core/gimp-utils.c:1816
+#: app/core/gimp-utils.c:1874
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "Невідомий програмі теґ <%s>."
@@ -13838,7 +13838,7 @@ msgstr "Перевпорядкувати фільтр"
 msgid "Rasterize filters"
 msgstr "Растеризувати фільтри"
 
-#: app/core/gimpdrawable-filters.c:357
+#: app/core/gimpdrawable-filters.c:376
 msgid "Merge filter"
 msgstr "Злити фільтр"
 
@@ -13947,7 +13947,7 @@ msgstr "Увімкнути розмазування країв заповнен�
 #: app/core/gimpfilloptions.c:145 app/paint/gimpmybrushoptions.c:107
 #: app/tools/gimpbucketfilloptions.c:200 app/tools/gimpcoloroptions.c:86
 #: app/tools/gimprectangleselectoptions.c:101
-#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:160
+#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:172
 msgid "Radius"
 msgstr "Радіус"
 
@@ -14130,152 +14130,152 @@ msgstr "Перетворити групу шарів"
 msgid "Symmetry"
 msgstr "Симетрія"
 
-#: app/core/gimpimage.c:2114 app/pdb/drawable-filter-cmds.c:661
+#: app/core/gimpimage.c:2113 app/pdb/drawable-filter-cmds.c:661
 #: app/widgets/gimpdrawabletreeview-filters.c:796
 msgid "Remove filter"
 msgstr "Вилучити фільтр"
 
-#: app/core/gimpimage.c:2724
+#: app/core/gimpimage.c:2723
 msgid " (exported)"
 msgstr " (експортовано)"
 
-#: app/core/gimpimage.c:2728
+#: app/core/gimpimage.c:2727
 msgid " (overwritten)"
 msgstr " (перезаписано)"
 
-#: app/core/gimpimage.c:2737
+#: app/core/gimpimage.c:2736
 msgid " (imported)"
 msgstr " (імпортовано)"
 
-#: app/core/gimpimage.c:2911 app/core/gimpimage.c:2925
-#: app/core/gimpimage.c:2968
+#: app/core/gimpimage.c:2910 app/core/gimpimage.c:2924
+#: app/core/gimpimage.c:2967
 #, c-format
 msgid "Layer mode '%s' was added in %s"
 msgstr "Режим шару «%s» було додано у %s"
 
-#: app/core/gimpimage.c:2993 app/core/gimpimage.c:3107
+#: app/core/gimpimage.c:2992 app/core/gimpimage.c:3106
 #, c-format
 msgid "Channel effects were saved in %s"
 msgstr "Ефекти каналу було збережено до %s"
 
-#: app/core/gimpimage.c:3002
+#: app/core/gimpimage.c:3001
 #, c-format
 msgid "Layer groups were added in %s"
 msgstr "Групи шарів було додано у %s"
 
-#: app/core/gimpimage.c:3009
+#: app/core/gimpimage.c:3008
 #, c-format
 msgid "Masks on layer groups were added in %s"
 msgstr "Маски для груп шарів було додано у %s"
 
-#: app/core/gimpimage.c:3016
+#: app/core/gimpimage.c:3015
 #, c-format
 msgid "Position locks on layer groups were added in %s"
 msgstr "Блокування позицій для груп шарів було додано у %s"
 
-#: app/core/gimpimage.c:3023
+#: app/core/gimpimage.c:3022
 #, c-format
 msgid "Alpha channel locks on layer groups were added in %s"
 msgstr "Блокування каналу прозорості для груп шарів було додано у %s"
 
-#: app/core/gimpimage.c:3031 app/core/gimpimage.c:3099
+#: app/core/gimpimage.c:3030 app/core/gimpimage.c:3098
 #, c-format
 msgid "Visibility locks were added in %s"
 msgstr "Блокування видимості було додано у %s"
 
-#: app/core/gimpimage.c:3042
+#: app/core/gimpimage.c:3041
 #, c-format
 msgid "Format of font information in text layer was changed in %s"
 msgstr "Формат даних щодо шрифту у текстовому шарі було змінено у %s"
 
-#: app/core/gimpimage.c:3050
+#: app/core/gimpimage.c:3049
 #, c-format
 msgid "Layer effects were added in %s"
 msgstr "До %s було додано ефекти шарів"
 
-#: app/core/gimpimage.c:3062
+#: app/core/gimpimage.c:3061
 #, c-format
 msgid "A new perceptual blending space was added in %s"
 msgstr "Новий простір відчуттєвого злиття кольорів було додано у %s"
 
-#: app/core/gimpimage.c:3076
+#: app/core/gimpimage.c:3075
 #, c-format
 msgid "Vector layers were added in %s"
 msgstr "У %s було додано векторні шари"
 
-#: app/core/gimpimage.c:3084
+#: app/core/gimpimage.c:3083
 #, c-format
 msgid "Link layers were added in %s"
 msgstr "У %s було додано пов'язані шари"
 
-#: app/core/gimpimage.c:3116
+#: app/core/gimpimage.c:3115
 #, c-format
 msgid "Multiple path selection was added in %s"
 msgstr "Було додано позначення декількох контурів у %s"
 
-#: app/core/gimpimage.c:3128
+#: app/core/gimpimage.c:3127
 #, c-format
 msgid "Storing color tags in path was added in %s"
 msgstr "Зберігання міток кольорів у контурі було додано у %s"
 
-#: app/core/gimpimage.c:3135
+#: app/core/gimpimage.c:3134
 #, c-format
 msgid "Storing locks in path was added in %s"
 msgstr "Зберігання блокувань у контурі було додано у %s"
 
-#: app/core/gimpimage.c:3149
+#: app/core/gimpimage.c:3148
 #, c-format
 msgid "High bit-depth images were added in %s"
 msgstr ""
 "Підтримку зображень із великою бітовою розрядністю кольорів було додано у %s"
 
-#: app/core/gimpimage.c:3157
+#: app/core/gimpimage.c:3156
 #, c-format
 msgid "Encoding of high bit-depth images was fixed in %s"
 msgstr "Кодування зображень із великою глибиною кольорів було виправлено у %s"
 
-#: app/core/gimpimage.c:3165
+#: app/core/gimpimage.c:3164
 #, c-format
 msgid "Internal zlib compression was added in %s"
 msgstr "Додано вбудовані засоби стискання zlib у %s"
 
-#: app/core/gimpimage.c:3182
+#: app/core/gimpimage.c:3181
 #, c-format
 msgid "Support for image files larger than 4GB was added in %s"
 msgstr ""
 "Підтримку файлів зображень, розмір яких перевищує 4 ГБ, було додано у %s"
 
-#: app/core/gimpimage.c:3189
+#: app/core/gimpimage.c:3188
 #, c-format
 msgid "Multiple layer selection was added in %s"
 msgstr "Було додано позначення декількох шарів у %s"
 
-#: app/core/gimpimage.c:3206
+#: app/core/gimpimage.c:3205
 #, c-format
 msgid "Off-canvas guides added in %s"
 msgstr "У %s додано напрямні поза полотном"
 
-#: app/core/gimpimage.c:3217
+#: app/core/gimpimage.c:3216
 #, c-format
 msgid "Item set and pattern search in item's name were added in %s"
 msgstr "Набір записів та пошук за взірцем у назві запису було додано у %s"
 
-#: app/core/gimpimage.c:3223
+#: app/core/gimpimage.c:3222
 #, c-format
 msgid "Multiple channel selection was added in %s"
 msgstr "Було додано позначення декількох каналів у %s"
 
-#: app/core/gimpimage.c:3354
+#: app/core/gimpimage.c:3353
 msgctxt "undo-type"
 msgid "Change Image Resolution"
 msgstr "Змінити роздільність зображення"
 
-#: app/core/gimpimage.c:3406
+#: app/core/gimpimage.c:3405
 msgctxt "undo-type"
 msgid "Change Image Unit"
 msgstr "Змінити одиницю вимірювання"
 
-#: app/core/gimpimage.c:4439
+#: app/core/gimpimage.c:4438
 #, c-format
 msgid ""
 "'gimp-comment' parasite validation failed: comment contains invalid UTF-8"
@@ -14283,47 +14283,47 @@ msgstr ""
 "не вдалося перевірити додаток «gimp-comment»: коментар містить некоректні "
 "символи UTF-8"
 
-#: app/core/gimpimage.c:4501
+#: app/core/gimpimage.c:4500
 msgctxt "undo-type"
 msgid "Attach Parasite to Image"
 msgstr "Додати шум до зображення"
 
-#: app/core/gimpimage.c:4546
+#: app/core/gimpimage.c:4545
 msgctxt "undo-type"
 msgid "Remove Parasite from Image"
 msgstr "Вилучити шум із зображення"
 
-#: app/core/gimpimage.c:5519
+#: app/core/gimpimage.c:5518
 msgctxt "undo-type"
 msgid "Add Layer"
 msgstr "Додати шар"
 
-#: app/core/gimpimage.c:5579 app/core/gimpimage.c:5610
+#: app/core/gimpimage.c:5578 app/core/gimpimage.c:5609
 msgctxt "undo-type"
 msgid "Remove Layer"
 msgstr "Вилучити шар"
 
-#: app/core/gimpimage.c:5604
+#: app/core/gimpimage.c:5603
 msgctxt "undo-type"
 msgid "Remove Floating Selection"
 msgstr "Вилучити рухомий вибір"
 
-#: app/core/gimpimage.c:5760
+#: app/core/gimpimage.c:5759
 msgctxt "undo-type"
 msgid "Add Channel"
 msgstr "Додати канал"
 
-#: app/core/gimpimage.c:5790 app/core/gimpimage.c:5815
+#: app/core/gimpimage.c:5789 app/core/gimpimage.c:5814
 msgctxt "undo-type"
 msgid "Remove Channel"
 msgstr "Вилучити канал"
 
-#: app/core/gimpimage.c:5875
+#: app/core/gimpimage.c:5874
 msgctxt "undo-type"
 msgid "Add Path"
 msgstr "Додати контур"
 
-#: app/core/gimpimage.c:5910 app/core/gimpimage.c:5918
+#: app/core/gimpimage.c:5909 app/core/gimpimage.c:5917
 msgctxt "undo-type"
 msgid "Remove Path"
 msgstr "Вилучити контур"
@@ -14680,7 +14680,7 @@ msgid "Could not open thumbnail '%s': %s"
 msgstr "Не вдалось відкрити файл мініатюри «%s»: %s"
 
 #: app/core/gimpitem.c:1861 app/core/gimpitem.c:1928
-#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
+#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:731
 #: app/widgets/gimpdrawabletreeview-filters.c:637
 msgid "A selected layer's pixels are locked."
 msgstr "Точки растру позначеного шару заблоковані від змін."
@@ -14945,39 +14945,39 @@ msgstr "Файл вилучено"
 msgid "No file was set"
 msgstr "Не було встановлено файл"
 
-#: app/core/gimplinklayer.c:198
+#: app/core/gimplinklayer.c:204
 msgid "Link Layer"
 msgstr "Пов'язати шар"
 
-#: app/core/gimplinklayer.c:207
+#: app/core/gimplinklayer.c:214
 msgid "Rename Link Layer"
 msgstr "Перейменувати пов'язаний шар"
 
-#: app/core/gimplinklayer.c:208
+#: app/core/gimplinklayer.c:215
 msgid "Move Link Layer"
 msgstr "Перенести пов'язаний шар"
 
-#: app/core/gimplinklayer.c:209
+#: app/core/gimplinklayer.c:216
 msgid "Scale Link Layer"
 msgstr "Масштабувати пов'язаний шар"
 
-#: app/core/gimplinklayer.c:210
+#: app/core/gimplinklayer.c:217
 msgid "Resize Link Layer"
 msgstr "Змінити розмір пов'язаного шару"
 
-#: app/core/gimplinklayer.c:211
+#: app/core/gimplinklayer.c:218
 msgid "Flip Link Layer"
 msgstr "Віддзеркалити пов'язаний шар"
 
-#: app/core/gimplinklayer.c:212
+#: app/core/gimplinklayer.c:219
 msgid "Rotate Link Layer"
 msgstr "Обернути пов'язаний шар"
 
-#: app/core/gimplinklayer.c:213 app/core/gimplinklayer.c:566
+#: app/core/gimplinklayer.c:220 app/core/gimplinklayer.c:596
 msgid "Transform Link Layer"
 msgstr "Перетворити пов'язаний шар"
 
-#: app/core/gimplinklayer.c:812
+#: app/core/gimplinklayer.c:842
 msgid "Set layer link"
 msgstr "Встановити посилання на шар"
 
@@ -15416,7 +15416,7 @@ msgstr "Імітувати динаміку пензля"
 
 #. no undo (or redo) steps available
 #: app/core/gimpsymmetry.c:137 app/display/gimpstatusbar.c:509
-#: app/display/gimpstatusbar.c:2162 app/widgets/gimpimagepropview.c:407
+#: app/display/gimpstatusbar.c:2159 app/widgets/gimpimagepropview.c:407
 #: app/widgets/gimpsymmetryeditor.c:167 app/widgets/gimpsymmetryeditor.c:177
 msgid "None"
 msgstr "Немає"
@@ -15674,22 +15674,22 @@ msgstr "Файл шаблону інструментів - пошкоджени�
 #. * installer/package revision.
 #. * For instance: "2.10.18 (revision 2)"
 #.
-#: app/dialogs/about-dialog.c:250
+#: app/dialogs/about-dialog.c:264
 #, c-format
 msgid "%s (revision %d)"
 msgstr "%s (модифікація %d)"
 
-#: app/dialogs/about-dialog.c:263
+#: app/dialogs/about-dialog.c:277
 msgid "About GIMP"
 msgstr "Про програму GIMP"
 
-#: app/dialogs/about-dialog.c:272
+#: app/dialogs/about-dialog.c:286
 msgid "Visit the GIMP website"
 msgstr "Відвідайте сайт GIMP"
 
 #. Translators: insert your names here,
 #. separated by newline
-#: app/dialogs/about-dialog.c:278
+#: app/dialogs/about-dialog.c:292
 msgid "translator-credits"
 msgstr ""
 "Юрій Сирота\n"
@@ -15697,33 +15697,33 @@ msgstr ""
 "Максим Дзюманенко <dziumanenko@gmail.com>\n"
 "Daniel Korostil <ted.korostiled@gmail.com>"
 
-#: app/dialogs/about-dialog.c:348 app/widgets/gimpfiledialog.c:361
+#: app/dialogs/about-dialog.c:363 app/widgets/gimpfiledialog.c:361
 msgid "_Help"
 msgstr "_Довідка"
 
-#: app/dialogs/about-dialog.c:549
+#: app/dialogs/about-dialog.c:555
 msgid "Update available!"
 msgstr "Маємо оновлення!"
 
 #. This is actually a new revision of current version.
-#: app/dialogs/about-dialog.c:579
+#: app/dialogs/about-dialog.c:585
 #, c-format
 msgid "Download GIMP %s revision %d (released on %s)\n"
 msgstr "Отримати GIMP %s, модифікація %d (випущено %s)\n"
 
 #. Translators: <> tags are Pango markup. Please keep these
 #. * markups in your translation.
-#: app/dialogs/about-dialog.c:589
+#: app/dialogs/about-dialog.c:595
 #, c-format
 msgid "<u>Release comment</u>: <i>%s</i>"
 msgstr "<u>Коментар до випуску</u>: <i>%s</i>"
 
-#: app/dialogs/about-dialog.c:594
+#: app/dialogs/about-dialog.c:600
 #, c-format
 msgid "Download GIMP %s (released on %s)\n"
 msgstr "Отримати GIMP %s (випущено %s)\n"
 
-#: app/dialogs/about-dialog.c:619 app/dialogs/about-dialog.c:642
+#: app/dialogs/about-dialog.c:625 app/dialogs/about-dialog.c:648
 msgid "Check for updates"
 msgstr "Шукати оновлення"
 
@@ -15731,7 +15731,7 @@ msgstr "Шукати оновлення"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:663
+#: app/dialogs/about-dialog.c:669
 #, c-format
 msgid "Last checked on %s at %s"
 msgstr "Остання перевірка на %s, %s"
@@ -15740,35 +15740,29 @@ msgstr "Остання перевірка на %s, %s"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:669
+#: app/dialogs/about-dialog.c:675
 #, c-format
 msgid "Up to date as of %s at %s"
 msgstr "Є актуальним станом на %s, %s"
 
-#: app/dialogs/about-dialog.c:897
+#: app/dialogs/about-dialog.c:903
 msgid "GIMP is brought to you by"
 msgstr "GIMP створили для вас"
 
-#: app/dialogs/about-dialog.c:970
-#| msgid ""
-#| "This is a development build\n"
-#| "commit %s"
+#: app/dialogs/about-dialog.c:976
 msgid "This is a test release build"
 msgstr "Це найсвіжіша версія у розробці"
 
-#: app/dialogs/about-dialog.c:972
-#| msgid ""
-#| "This is a development build\n"
-#| "commit %s"
+#: app/dialogs/about-dialog.c:978
 msgid "This is a development build"
 msgstr "Це версія у розробці"
 
-#: app/dialogs/about-dialog.c:978 app/display/gimpdisplayshell-callbacks.c:667
+#: app/dialogs/about-dialog.c:984 app/display/gimpdisplayshell-callbacks.c:688
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "Запит щодо об'єднання !%d - внесок %s"
 
-#: app/dialogs/about-dialog.c:980
+#: app/dialogs/about-dialog.c:986
 #, c-format
 msgid ""
 "%s\n"
@@ -15777,13 +15771,12 @@ msgstr ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: app/dialogs/about-dialog.c:983 app/display/gimpdisplayshell-callbacks.c:670
+#: app/dialogs/about-dialog.c:989 app/display/gimpdisplayshell-callbacks.c:691
 #, c-format
-#| msgid "Comment"
 msgid "Commit %s"
 msgstr "Внесок %s"
 
-#: app/dialogs/about-dialog.c:984
+#: app/dialogs/about-dialog.c:990
 #, c-format
 msgid ""
 "%s\n"
@@ -15791,6 +15784,84 @@ msgid ""
 msgstr ""
 "%s\n"
 "%s"
+
+#: app/dialogs/about-dialog.c:1129
+msgid "built from source"
+msgstr "зібрано з початкового коду"
+
+#. Translators: build id, revision number
+#: app/dialogs/about-dialog.c:1132
+#, c-format
+#| msgid "%s (revision %d)"
+msgid "%s revision %d"
+msgstr "%s, модифікація %d"
+
+#: app/dialogs/about-dialog.c:1139 app/dialogs/module-dialog.c:364
+msgid "Version:"
+msgstr "Версія:"
+
+#: app/dialogs/about-dialog.c:1148
+#| msgctxt "HSV color space"
+#| msgid "S:"
+msgid "OS:"
+msgstr "ОС:"
+
+#: app/dialogs/about-dialog.c:1150 app/dialogs/about-dialog.c:1183
+#| msgctxt "matting-draw-mode"
+#| msgid "Draw unknown"
+msgid "unknown"
+msgstr "невідомий"
+
+#. Translators: total RAM, then how much of it is free
+#: app/dialogs/about-dialog.c:1167 app/dialogs/about-dialog.c:1174
+#: app/dialogs/about-dialog.c:1182
+#| msgctxt "dashboard-group"
+#| msgid "Memory"
+msgid "Memory:"
+msgstr "Пам’ять:"
+
+#: app/dialogs/about-dialog.c:1168
+#, c-format
+#| msgid "%s (%s)"
+msgid "%s (%s free)"
+msgstr "%s (%s вільні)"
+
+#: app/dialogs/about-dialog.c:1205
+#| msgctxt "dashboard-group"
+#| msgid "Swap"
+msgid "Swap:"
+msgstr "Резервна пам'ять:"
+
+#: app/dialogs/about-dialog.c:1206
+#, c-format
+msgid "%s free on partition"
+msgstr "Вільні на розділі %s"
+
+#: app/dialogs/about-dialog.c:1216
+#| msgid "Version:"
+msgid "Library Versions:"
+msgstr "Версії бібліотек:"
+
+#: app/dialogs/about-dialog.c:1294 app/dialogs/about-dialog.c:1356
+#| msgid "Copy Bug Information"
+msgid "Copy Version Information"
+msgstr "Копіювати дані щодо версії"
+
+#: app/dialogs/about-dialog.c:1353
+#| msgid "Pointer Information"
+msgid "Version Information"
+msgstr "Дані щодо версії"
+
+#: app/dialogs/about-dialog.c:1355
+#| msgctxt "edit-action"
+#| msgid "_Copy"
+msgid "_Copy"
+msgstr "_Копіювати"
+
+#: app/dialogs/about-dialog.c:1411
+#| msgid "Pointer Information"
+msgid "Copied Version Information"
+msgstr "Дані щодо версії скопійовано"
 
 #: app/dialogs/action-search-dialog.c:68
 msgid "Search Actions"
@@ -16069,7 +16140,7 @@ msgid ""
 msgstr "Вилучити «%s» зі списку зображень на диску?"
 
 #: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
-#: app/gui/gui-message.c:275
+#: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "Повідомлення GIMP"
 
@@ -16333,7 +16404,7 @@ msgstr "_Відмовитися від невидимих шарів"
 msgid "Create a New Image"
 msgstr "Створення нового зображення"
 
-#: app/dialogs/image-new-dialog.c:139 app/dialogs/preferences-dialog.c:1878
+#: app/dialogs/image-new-dialog.c:139 app/dialogs/preferences-dialog.c:1880
 #: app/dialogs/resize-dialog.c:259
 msgid "_Template:"
 msgstr "Ша_блони:"
@@ -16686,10 +16757,6 @@ msgstr "Більше не доступний"
 msgid "Author:"
 msgstr "Автор:"
 
-#: app/dialogs/module-dialog.c:364
-msgid "Version:"
-msgstr "Версія:"
-
 #: app/dialogs/module-dialog.c:365
 msgid "Date:"
 msgstr "Дата:"
@@ -16716,7 +16783,7 @@ msgid "Select Source"
 msgstr "Вибір джерела"
 
 #: app/dialogs/palette-import-dialog.c:211
-#: app/dialogs/preferences-dialog.c:1838
+#: app/dialogs/preferences-dialog.c:1840
 msgid "_Gradient"
 msgstr "_Градієнт"
 
@@ -16877,11 +16944,11 @@ msgstr ""
 "При наступному запуску GIMP для параметрів інструментів будуть використані "
 "типові значення."
 
-#: app/dialogs/preferences-dialog.c:839 app/dialogs/preferences-dialog.c:2795
+#: app/dialogs/preferences-dialog.c:839 app/dialogs/preferences-dialog.c:2797
 msgid "There's a local installation of the user manual."
 msgstr "Посібник користувача встановлено локально"
 
-#: app/dialogs/preferences-dialog.c:844 app/dialogs/preferences-dialog.c:2801
+#: app/dialogs/preferences-dialog.c:844 app/dialogs/preferences-dialog.c:2803
 msgid "The user manual is not installed locally."
 msgstr "Посібник користувача не встановлено локально"
 
@@ -16969,69 +17036,69 @@ msgstr "Прилипання до _рівновіддалених"
 msgid "Preferences"
 msgstr "Параметри"
 
-#: app/dialogs/preferences-dialog.c:1233 app/dialogs/preferences-dialog.c:1234
+#: app/dialogs/preferences-dialog.c:1235 app/dialogs/preferences-dialog.c:1236
 msgid "System Resources"
 msgstr "Системні ресурси"
 
-#: app/dialogs/preferences-dialog.c:1242
+#: app/dialogs/preferences-dialog.c:1244
 msgid "Resource Consumption"
 msgstr "Використання ресурсів"
 
-#: app/dialogs/preferences-dialog.c:1248
+#: app/dialogs/preferences-dialog.c:1250
 msgid "Minimal number of _undo levels:"
 msgstr "Мінімальна кількість рівнів по_вернення:"
 
-#: app/dialogs/preferences-dialog.c:1251
+#: app/dialogs/preferences-dialog.c:1253
 msgid "Maximum undo _memory:"
 msgstr "Максимальна _пам'ять для скасувань:"
 
-#: app/dialogs/preferences-dialog.c:1254
+#: app/dialogs/preferences-dialog.c:1256
 msgid "Tile cache _size:"
 msgstr "Розмір _кешу:"
 
-#: app/dialogs/preferences-dialog.c:1257
+#: app/dialogs/preferences-dialog.c:1259
 msgid "Maximum _new image size:"
 msgstr "Максимальний розмір _нового зображення:"
 
-#: app/dialogs/preferences-dialog.c:1261
+#: app/dialogs/preferences-dialog.c:1263
 msgid "S_wap compression:"
 msgstr "С_тискання файла резервної пам'яті:"
 
-#: app/dialogs/preferences-dialog.c:1266
+#: app/dialogs/preferences-dialog.c:1268
 msgid "Number of _threads to use:"
 msgstr "Кількість п_отоків обробки:"
 
-#: app/dialogs/preferences-dialog.c:1274
+#: app/dialogs/preferences-dialog.c:1276
 msgid "Network access"
 msgstr "Доступ до мережі"
 
-#: app/dialogs/preferences-dialog.c:1278
+#: app/dialogs/preferences-dialog.c:1280
 msgid "Check for updates (requires internet)"
 msgstr "Шукати оновлення (потрібне з'єднання із інтернетом)"
 
 #. Image Thumbnails
-#: app/dialogs/preferences-dialog.c:1285
+#: app/dialogs/preferences-dialog.c:1287
 msgid "Image Thumbnails"
 msgstr "Мініатюри зображень"
 
-#: app/dialogs/preferences-dialog.c:1290
+#: app/dialogs/preferences-dialog.c:1292
 msgid "Size of _thumbnails:"
 msgstr "Розмір файлів _мініатюр:"
 
-#: app/dialogs/preferences-dialog.c:1294
+#: app/dialogs/preferences-dialog.c:1296
 msgid "Maximum _filesize for thumbnailing:"
 msgstr "Максимальний розмір _файла перегляду:"
 
-#: app/dialogs/preferences-dialog.c:1301
+#: app/dialogs/preferences-dialog.c:1303
 msgid "_Keep record of used files in the Recent Documents list"
 msgstr "З_берігати список нещодавно відкритих файлів"
 
 #. TODO: icon needed.
-#: app/dialogs/preferences-dialog.c:1319 app/dialogs/preferences-dialog.c:1320
+#: app/dialogs/preferences-dialog.c:1321 app/dialogs/preferences-dialog.c:1322
 msgid "Debugging"
 msgstr "Діагностика"
 
-#: app/dialogs/preferences-dialog.c:1327
+#: app/dialogs/preferences-dialog.c:1329
 msgid ""
 "We hope you will never need these settings, but as all software, GIMP has "
 "bugs, and crashes can occur. If it happens, you can help us by reporting "
@@ -17042,19 +17109,19 @@ msgstr ""
 "режимі. Якщо таке станеться, ви можете допомогти в усуванні вад, повідомивши "
 "розробникам про помилку."
 
-#: app/dialogs/preferences-dialog.c:1336
+#: app/dialogs/preferences-dialog.c:1338
 msgid "Bug Reporting"
 msgstr "Звітування про вади"
 
-#: app/dialogs/preferences-dialog.c:1342
+#: app/dialogs/preferences-dialog.c:1344
 msgid "Debug _policy:"
 msgstr "П_равила діагностики:"
 
-#: app/dialogs/preferences-dialog.c:1354
+#: app/dialogs/preferences-dialog.c:1356
 msgid "This feature requires \"gdb\" or \"lldb\" installed on your system."
 msgstr "Щоб скористатися цією можливістю, вам слід встановити gdb або lldb."
 
-#: app/dialogs/preferences-dialog.c:1358
+#: app/dialogs/preferences-dialog.c:1360
 msgid ""
 "This feature is more efficient with \"gdb\" or \"lldb\" installed on your "
 "system."
@@ -17062,151 +17129,151 @@ msgstr ""
 "Ефективніші результати від використання цієї можливості можна отримати, якщо "
 "у системі буде встановлено gdb або lldb."
 
-#: app/dialogs/preferences-dialog.c:1371 app/dialogs/preferences-dialog.c:1372
+#: app/dialogs/preferences-dialog.c:1373 app/dialogs/preferences-dialog.c:1374
 msgid "Color Management"
 msgstr "Керування кольором"
 
-#: app/dialogs/preferences-dialog.c:1381
+#: app/dialogs/preferences-dialog.c:1383
 msgid "R_eset Color Management"
 msgstr "С_кинути керування кольорами"
 
-#: app/dialogs/preferences-dialog.c:1404
+#: app/dialogs/preferences-dialog.c:1406
 msgid "Image display _mode:"
 msgstr "_Режим показу зображення:"
 
 #. Color Managed Display
-#: app/dialogs/preferences-dialog.c:1408
+#: app/dialogs/preferences-dialog.c:1410
 msgid "Color Managed Display"
 msgstr "Дисплей із керуванням кольорами"
 
-#: app/dialogs/preferences-dialog.c:1417
+#: app/dialogs/preferences-dialog.c:1419
 msgid "Select Monitor Color Profile"
 msgstr "Вибір колірного профілю монітору"
 
-#: app/dialogs/preferences-dialog.c:1418
+#: app/dialogs/preferences-dialog.c:1420
 msgid "_Monitor profile:"
 msgstr "Профіль _монітору:"
 
-#: app/dialogs/preferences-dialog.c:1459 app/dialogs/preferences-dialog.c:1463
+#: app/dialogs/preferences-dialog.c:1461 app/dialogs/preferences-dialog.c:1465
 msgid "_Try to use the system monitor profile"
 msgstr "_Спробувати використати системний профіль монітору"
 
-#: app/dialogs/preferences-dialog.c:1477
+#: app/dialogs/preferences-dialog.c:1479
 msgid "_Rendering intent:"
 msgstr "Ві_дтворення кольорів:"
 
-#: app/dialogs/preferences-dialog.c:1482
+#: app/dialogs/preferences-dialog.c:1484
 msgid "Use _black point compensation"
 msgstr "Використовувати компенсацію _чорної точки"
 
-#: app/dialogs/preferences-dialog.c:1488 app/dialogs/preferences-dialog.c:1503
+#: app/dialogs/preferences-dialog.c:1490 app/dialogs/preferences-dialog.c:1505
 #: app/display/gimpstatusbar.c:574 app/paint/gimpinkoptions.c:94
 msgid "Speed"
 msgstr "Швидкість"
 
-#: app/dialogs/preferences-dialog.c:1489 app/dialogs/preferences-dialog.c:1504
+#: app/dialogs/preferences-dialog.c:1491 app/dialogs/preferences-dialog.c:1506
 #: app/display/gimpstatusbar.c:575
 msgid "Precision / Color Fidelity"
 msgstr "Точність відтворення кольорів"
 
-#: app/dialogs/preferences-dialog.c:1490
+#: app/dialogs/preferences-dialog.c:1492
 msgid "_Optimize image display for:"
 msgstr "_Оптимізувати показ зображення для:"
 
 #. Print Simulation (Soft-proofing)
-#: app/dialogs/preferences-dialog.c:1494 app/display/gimpstatusbar.c:486
+#: app/dialogs/preferences-dialog.c:1496 app/display/gimpstatusbar.c:486
 msgid "Soft-Proofing"
 msgstr "Проба кольорів"
 
-#: app/dialogs/preferences-dialog.c:1505
+#: app/dialogs/preferences-dialog.c:1507
 msgid "O_ptimize soft-proofing for:"
 msgstr "_Оптимізувати пробу для:"
 
-#: app/dialogs/preferences-dialog.c:1514
+#: app/dialogs/preferences-dialog.c:1516
 msgid "Mar_k out of gamut colors"
 msgstr "Позна_чити кольори поза кольоровим охопленням"
 
-#: app/dialogs/preferences-dialog.c:1518
+#: app/dialogs/preferences-dialog.c:1520
 msgid "Select Warning Color"
 msgstr "Виберіть колір попередження"
 
 #. Preferred profiles
-#: app/dialogs/preferences-dialog.c:1528
+#: app/dialogs/preferences-dialog.c:1530
 msgid "Preferred Profiles"
 msgstr "Бажані профілі"
 
-#: app/dialogs/preferences-dialog.c:1537
+#: app/dialogs/preferences-dialog.c:1539
 msgid "Select Preferred RGB Color Profile"
 msgstr "Виберіть бажаний колірний профіль RGB"
 
-#: app/dialogs/preferences-dialog.c:1538
+#: app/dialogs/preferences-dialog.c:1540
 msgid "_RGB profile:"
 msgstr "Профіль _RGB:"
 
-#: app/dialogs/preferences-dialog.c:1545
+#: app/dialogs/preferences-dialog.c:1547
 msgid "Select Preferred Grayscale Color Profile"
 msgstr "Виберіть бажаний колірний профіль відтінків сірого"
 
-#: app/dialogs/preferences-dialog.c:1546
+#: app/dialogs/preferences-dialog.c:1548
 msgid "_Grayscale profile:"
 msgstr "Профіль відтінків _сірого:"
 
-#: app/dialogs/preferences-dialog.c:1553
+#: app/dialogs/preferences-dialog.c:1555
 msgid "Select CMYK Color Profile"
 msgstr "Вибір профілю CMYK"
 
-#: app/dialogs/preferences-dialog.c:1554
+#: app/dialogs/preferences-dialog.c:1556
 msgid "_CMYK profile:"
 msgstr "Профіль _CMYK:"
 
 #. Policies
-#: app/dialogs/preferences-dialog.c:1559
+#: app/dialogs/preferences-dialog.c:1561
 msgid "Policies"
 msgstr "Політики"
 
-#: app/dialogs/preferences-dialog.c:1564
+#: app/dialogs/preferences-dialog.c:1566
 msgid "_File Open behavior:"
 msgstr "Поведінка при відкриванні _файла:"
 
-#: app/dialogs/preferences-dialog.c:1578 app/dialogs/preferences-dialog.c:1579
+#: app/dialogs/preferences-dialog.c:1580 app/dialogs/preferences-dialog.c:1581
 msgid "Image Import & Export"
 msgstr "Імпортування та експортування зображень"
 
 #. Import Policies
-#: app/dialogs/preferences-dialog.c:1589
+#: app/dialogs/preferences-dialog.c:1591
 msgid "Import Policies"
 msgstr "Правила імпортування"
 
-#: app/dialogs/preferences-dialog.c:1593
+#: app/dialogs/preferences-dialog.c:1595
 msgid "Promote imported images to _floating point precision"
 msgstr "Перетворити зображення у 16-бітне з рухомою комою"
 
-#: app/dialogs/preferences-dialog.c:1602
+#: app/dialogs/preferences-dialog.c:1604
 msgid "_Dither images when promoting to floating point"
 msgstr "Роз_мивати зображення при переході до значень із рухомою комою"
 
-#: app/dialogs/preferences-dialog.c:1607
+#: app/dialogs/preferences-dialog.c:1609
 msgid "_Add an alpha channel to imported images"
 msgstr "_Додавати канал прозорості до імпортованих зображень"
 
-#: app/dialogs/preferences-dialog.c:1612
+#: app/dialogs/preferences-dialog.c:1614
 msgid "Color _profile policy:"
 msgstr "Правила пр_офілів кольорів:"
 
-#: app/dialogs/preferences-dialog.c:1615
+#: app/dialogs/preferences-dialog.c:1617
 msgid "Metadata _rotation policy:"
 msgstr "Правила _обертання за метаданими:"
 
 #. Export Policies
-#: app/dialogs/preferences-dialog.c:1619
+#: app/dialogs/preferences-dialog.c:1621
 msgid "Export Policies"
 msgstr "Правила експортування"
 
-#: app/dialogs/preferences-dialog.c:1623
+#: app/dialogs/preferences-dialog.c:1625
 msgid "Export the i_mage's color profile by default"
 msgstr "Експортувати типовий колірний профіль зо_браження"
 
-#: app/dialogs/preferences-dialog.c:1626
+#: app/dialogs/preferences-dialog.c:1628
 msgid "Export the image's comment by default"
 msgstr "Типово експортувати коментар до зображення"
 
@@ -17215,7 +17282,7 @@ msgstr "Типово експортувати коментар до зображ
 #. * It determines how file export
 #. * plug-ins handle Exif by default.
 #.
-#: app/dialogs/preferences-dialog.c:1637
+#: app/dialogs/preferences-dialog.c:1639
 msgid "Export _Exif metadata by default when available"
 msgstr "Типово експортувати ме_тадані Exif, якщо доступні"
 
@@ -17224,7 +17291,7 @@ msgstr "Типово експортувати ме_тадані Exif, якщо �
 #. * It determines how file export
 #. * plug-ins handle XMP by default.
 #.
-#: app/dialogs/preferences-dialog.c:1645
+#: app/dialogs/preferences-dialog.c:1647
 msgid "Export _XMP metadata by default when available"
 msgstr "Типово е_кспортувати метадані XMP, якщо доступні"
 
@@ -17233,41 +17300,41 @@ msgstr "Типово е_кспортувати метадані XMP, якщо д
 #. * It determines how file export
 #. * plug-ins handle IPTC by default.
 #.
-#: app/dialogs/preferences-dialog.c:1653
+#: app/dialogs/preferences-dialog.c:1655
 msgid "Export _IPTC metadata by default when available"
 msgstr "Типово _експортувати метадані IPTC, якщо доступні"
 
-#: app/dialogs/preferences-dialog.c:1656
+#: app/dialogs/preferences-dialog.c:1658
 msgid "Update metadata automatically"
 msgstr "Автоматично оновлювати метадані"
 
-#: app/dialogs/preferences-dialog.c:1659
+#: app/dialogs/preferences-dialog.c:1661
 msgid "Metadata can contain sensitive information."
 msgstr "Метадані можуть містити конфіденційні відомості."
 
 #. Export File Type
-#: app/dialogs/preferences-dialog.c:1663
+#: app/dialogs/preferences-dialog.c:1665
 msgid "Export File Type"
 msgstr "Тип файла для експорту"
 
-#: app/dialogs/preferences-dialog.c:1667
+#: app/dialogs/preferences-dialog.c:1669
 msgid "Default export file t_ype:"
 msgstr "Типовий т_ип файла для експорту:"
 
 #. Raw Image Importer
-#: app/dialogs/preferences-dialog.c:1671
+#: app/dialogs/preferences-dialog.c:1673
 msgid "Raw Image Importer"
 msgstr "Засіб імпортування цифрових негативів"
 
-#: app/dialogs/preferences-dialog.c:1707
+#: app/dialogs/preferences-dialog.c:1709
 msgid "Experimental Playground"
 msgstr "Експериментальна площадка"
 
-#: app/dialogs/preferences-dialog.c:1708
+#: app/dialogs/preferences-dialog.c:1710
 msgid "Playground"
 msgstr "Площадка"
 
-#: app/dialogs/preferences-dialog.c:1715
+#: app/dialogs/preferences-dialog.c:1717
 msgid ""
 "These features are unfinished, buggy and may crash GIMP. It is unadvised to "
 "use them unless you really know what you are doing or you intend to "
@@ -17279,11 +17346,11 @@ msgstr ""
 "відповідного досвіду, і ви не маєте наміру брати участь у розробці програми."
 
 #. Hardware Acceleration
-#: app/dialogs/preferences-dialog.c:1725
+#: app/dialogs/preferences-dialog.c:1727
 msgid "Hardware Acceleration"
 msgstr "Апаратне прискорення"
 
-#: app/dialogs/preferences-dialog.c:1729
+#: app/dialogs/preferences-dialog.c:1731
 msgid ""
 "OpenCL drivers and support are experimental, expect slowdowns and possible "
 "crashes (please report)."
@@ -17291,32 +17358,32 @@ msgstr ""
 "Підтримка OpenCL та драйвери є експериментальними. Можливе уповільнення "
 "роботи та аварії (будь ласка, повідомляйте про них розробникам)."
 
-#: app/dialogs/preferences-dialog.c:1735
+#: app/dialogs/preferences-dialog.c:1737
 msgid "Use O_penCL"
 msgstr "В_икористовувати OpenCL"
 
 #. Very unstable tools
-#: app/dialogs/preferences-dialog.c:1740
+#: app/dialogs/preferences-dialog.c:1742
 msgid "Experimental"
 msgstr "Експериментальний"
 
-#: app/dialogs/preferences-dialog.c:1744
+#: app/dialogs/preferences-dialog.c:1746
 msgid "_N-Point Deformation tool"
 msgstr "Інструмент «Деформація за N _точками»"
 
-#: app/dialogs/preferences-dialog.c:1747
+#: app/dialogs/preferences-dialog.c:1749
 msgid "_Seamless Clone tool"
 msgstr "Інструмент _безшовного клонування"
 
-#: app/dialogs/preferences-dialog.c:1750
+#: app/dialogs/preferences-dialog.c:1752
 msgid "_Paint Select tool"
 msgstr "Інструмент «_Малювання позначеного»"
 
-#: app/dialogs/preferences-dialog.c:1765
+#: app/dialogs/preferences-dialog.c:1767
 msgid "Use GtkListBox in simple lists"
 msgstr "Використовувати GtkListBox у простих списках"
 
-#: app/dialogs/preferences-dialog.c:1775 app/dialogs/preferences-dialog.c:1776
+#: app/dialogs/preferences-dialog.c:1777 app/dialogs/preferences-dialog.c:1778
 msgctxt "preferences"
 msgid "Tool Options"
 msgstr "Параметри інструменту"
@@ -17325,578 +17392,578 @@ msgstr "Параметри інструменту"
 #. Snapping Distance
 #. General
 #. general device information
-#: app/dialogs/preferences-dialog.c:1785 app/dialogs/preferences-dialog.c:2742
-#: app/dialogs/preferences-dialog.c:3180 app/dialogs/preferences-dialog.c:3204
+#: app/dialogs/preferences-dialog.c:1787 app/dialogs/preferences-dialog.c:2744
+#: app/dialogs/preferences-dialog.c:3182 app/dialogs/preferences-dialog.c:3206
 #: app/widgets/gimpcontrollereditor.c:190
 #: app/widgets/gimpdeviceinfoeditor.c:227
 msgid "General"
 msgstr "Загальне"
 
-#: app/dialogs/preferences-dialog.c:1788
+#: app/dialogs/preferences-dialog.c:1790
 msgid "Allow _editing on non-visible layers"
 msgstr "Дозволити _редагування невидимих шарів"
 
-#: app/dialogs/preferences-dialog.c:1792
+#: app/dialogs/preferences-dialog.c:1794
 msgid "_Save tool options on exit"
 msgstr "З_берігати параметри інструментів при виході"
 
-#: app/dialogs/preferences-dialog.c:1796
+#: app/dialogs/preferences-dialog.c:1798
 msgid "Save Tool Options _Now"
 msgstr "Зберігати _параметри інструментів"
 
-#: app/dialogs/preferences-dialog.c:1803
+#: app/dialogs/preferences-dialog.c:1805
 msgid "_Reset Saved Tool Options to Default Values"
 msgstr "_Відновлювати початкові параметри інструментів"
 
-#: app/dialogs/preferences-dialog.c:1817
+#: app/dialogs/preferences-dialog.c:1819
 msgid "Default _interpolation:"
 msgstr "Типова _інтерполяція:"
 
 #. Global Brush, Pattern, ...
-#: app/dialogs/preferences-dialog.c:1825
+#: app/dialogs/preferences-dialog.c:1827
 msgid "Paint Options Shared Between Tools"
 msgstr "Параметри малювання спільні для інструментів"
 
-#: app/dialogs/preferences-dialog.c:1829
+#: app/dialogs/preferences-dialog.c:1831
 msgid "_Brush"
 msgstr "_Пензель"
 
-#: app/dialogs/preferences-dialog.c:1832
+#: app/dialogs/preferences-dialog.c:1834
 msgid "_Dynamics"
 msgstr "_Динаміка"
 
-#: app/dialogs/preferences-dialog.c:1835
+#: app/dialogs/preferences-dialog.c:1837
 msgid "_Pattern"
 msgstr "_Текстура"
 
-#: app/dialogs/preferences-dialog.c:1841
+#: app/dialogs/preferences-dialog.c:1843
 msgid "E_xpand Layers"
 msgstr "Р_озширити шари"
 
 #. Move Tool
-#: app/dialogs/preferences-dialog.c:1845
+#: app/dialogs/preferences-dialog.c:1847
 msgid "Move Tool"
 msgstr "Інструмент переміщення"
 
-#: app/dialogs/preferences-dialog.c:1849
+#: app/dialogs/preferences-dialog.c:1851
 msgid "Set _layer or path as active"
 msgstr "Додати _шар чи контур активним"
 
-#: app/dialogs/preferences-dialog.c:1861
+#: app/dialogs/preferences-dialog.c:1863
 msgid "Default New Image"
 msgstr "Властивості нового зображення"
 
-#: app/dialogs/preferences-dialog.c:1862
+#: app/dialogs/preferences-dialog.c:1864
 msgid "Default Image"
 msgstr "Типове зображення"
 
-#: app/dialogs/preferences-dialog.c:1899
+#: app/dialogs/preferences-dialog.c:1901
 msgid "Quick Mask color:"
 msgstr "Колір швидкої маски:"
 
-#: app/dialogs/preferences-dialog.c:1900
+#: app/dialogs/preferences-dialog.c:1902
 msgid "Set the default Quick Mask color"
 msgstr "Вказує типовий колір швидкої маски"
 
-#: app/dialogs/preferences-dialog.c:1910
+#: app/dialogs/preferences-dialog.c:1912
 msgid "Default Image Grid"
 msgstr "Параметри сітки"
 
-#: app/dialogs/preferences-dialog.c:1911
+#: app/dialogs/preferences-dialog.c:1913
 msgid "Default Grid"
 msgstr "Типова сітка"
 
-#: app/dialogs/preferences-dialog.c:1931
+#: app/dialogs/preferences-dialog.c:1933
 msgid "User Interface"
 msgstr "Інтерфейс користувача"
 
-#: app/dialogs/preferences-dialog.c:1932
+#: app/dialogs/preferences-dialog.c:1934
 msgid "Interface"
 msgstr "Інтерфейс"
 
-#: app/dialogs/preferences-dialog.c:1942 app/tools/gimptextoptions.c:195
+#: app/dialogs/preferences-dialog.c:1944 app/tools/gimptextoptions.c:195
 msgid "Language"
 msgstr "Мова"
 
 #. Previews
-#: app/dialogs/preferences-dialog.c:1948
+#: app/dialogs/preferences-dialog.c:1950
 msgid "Previews"
 msgstr "Попередній перегляд"
 
-#: app/dialogs/preferences-dialog.c:1951
+#: app/dialogs/preferences-dialog.c:1953
 msgid "_Enable layer & channel previews"
 msgstr "_Попередній перегляд шарів та каналів"
 
-#: app/dialogs/preferences-dialog.c:1959
+#: app/dialogs/preferences-dialog.c:1961
 msgid "Enable layer _group previews"
 msgstr "Увімкнути попередній перегляд _груп шарів"
 
-#: app/dialogs/preferences-dialog.c:1965
+#: app/dialogs/preferences-dialog.c:1967
 msgid "_Default layer & channel preview size:"
 msgstr "Розмір перегляду _шарів та каналів:"
 
-#: app/dialogs/preferences-dialog.c:1968
+#: app/dialogs/preferences-dialog.c:1970
 msgid "_Undo preview size:"
 msgstr "Розмір перегляду с_касовування:"
 
-#: app/dialogs/preferences-dialog.c:1971
+#: app/dialogs/preferences-dialog.c:1973
 msgid "Na_vigation preview size:"
 msgstr "Розмір вікна _навігації:"
 
 #. Item
-#: app/dialogs/preferences-dialog.c:1975
+#: app/dialogs/preferences-dialog.c:1977
 msgid "Item search"
 msgstr "Пошук запису"
 
 #. Keyboard Shortcuts
-#: app/dialogs/preferences-dialog.c:1982 app/menus/menus.c:679
+#: app/dialogs/preferences-dialog.c:1984 app/menus/menus.c:679
 msgid "Keyboard Shortcuts"
 msgstr "Комбінації клавіш"
 
-#: app/dialogs/preferences-dialog.c:1986
+#: app/dialogs/preferences-dialog.c:1988
 msgid "Configure _Keyboard Shortcuts..."
 msgstr "Налаштувати _комбінації клавіш…"
 
-#: app/dialogs/preferences-dialog.c:1993
+#: app/dialogs/preferences-dialog.c:1995
 msgid "_Save keyboard shortcuts on exit"
 msgstr "З_берігати комбінації клавіш при виході"
 
-#: app/dialogs/preferences-dialog.c:1997
+#: app/dialogs/preferences-dialog.c:1999
 msgid "Save Keyboard Shortcuts _Now"
 msgstr "Зберегти комбінації клавіш _зараз"
 
-#: app/dialogs/preferences-dialog.c:2004
+#: app/dialogs/preferences-dialog.c:2006
 msgid "_Reset Keyboard Shortcuts to Default Values"
 msgstr "_Відновити початкові комбінації клавіш"
 
-#: app/dialogs/preferences-dialog.c:2013
+#: app/dialogs/preferences-dialog.c:2015
 msgid "Remove _All Keyboard Shortcuts"
 msgstr "Вилучити всі _клавіатурні скорочення"
 
 #. Themes
-#: app/dialogs/preferences-dialog.c:2025 app/dialogs/preferences-dialog.c:2026
+#: app/dialogs/preferences-dialog.c:2027 app/dialogs/preferences-dialog.c:2028
 #: app/dialogs/welcome-dialog.c:618
 msgid "Theme"
 msgstr "Тема"
 
-#: app/dialogs/preferences-dialog.c:2031
+#: app/dialogs/preferences-dialog.c:2033
 msgid "Select Theme"
 msgstr "Вибір теми"
 
-#: app/dialogs/preferences-dialog.c:2134
+#: app/dialogs/preferences-dialog.c:2136
 msgid "Color scheme variant (if available)"
 msgstr "Варіант схеми кольорів (якщо доступний)"
 
-#: app/dialogs/preferences-dialog.c:2139 app/dialogs/welcome-dialog.c:671
+#: app/dialogs/preferences-dialog.c:2141 app/dialogs/welcome-dialog.c:671
 msgid "_Override icon sizes set by the theme"
 msgstr "П_еревизначити розміри піктограм, які встановлено темою"
 
-#: app/dialogs/preferences-dialog.c:2152 app/dialogs/welcome-dialog.c:680
+#: app/dialogs/preferences-dialog.c:2154 app/dialogs/welcome-dialog.c:680
 msgid "Small"
 msgstr "Малий"
 
-#: app/dialogs/preferences-dialog.c:2154 app/dialogs/welcome-dialog.c:682
+#: app/dialogs/preferences-dialog.c:2156 app/dialogs/welcome-dialog.c:682
 msgid "Medium"
 msgstr "Середній"
 
-#: app/dialogs/preferences-dialog.c:2156 app/dialogs/welcome-dialog.c:684
+#: app/dialogs/preferences-dialog.c:2158 app/dialogs/welcome-dialog.c:684
 msgid "Large"
 msgstr "Великий"
 
-#: app/dialogs/preferences-dialog.c:2158 app/dialogs/welcome-dialog.c:686
+#: app/dialogs/preferences-dialog.c:2160 app/dialogs/welcome-dialog.c:686
 msgid "Huge"
 msgstr "Величезний"
 
 #. Font sizes.
-#: app/dialogs/preferences-dialog.c:2174 app/dialogs/welcome-dialog.c:705
+#: app/dialogs/preferences-dialog.c:2176 app/dialogs/welcome-dialog.c:705
 msgid "Font Scaling"
 msgstr "Масштабування шрифтів"
 
-#: app/dialogs/preferences-dialog.c:2176 app/dialogs/welcome-dialog.c:707
+#: app/dialogs/preferences-dialog.c:2178 app/dialogs/welcome-dialog.c:707
 msgid "Font scaling will not work with themes using absolute sizes."
 msgstr ""
 "Масштабування шрифтів не працюватиме з темами, де використано абсолютні "
 "розміри."
 
-#: app/dialogs/preferences-dialog.c:2182 app/dialogs/welcome-dialog.c:713
+#: app/dialogs/preferences-dialog.c:2184 app/dialogs/welcome-dialog.c:713
 msgid "50%"
 msgstr "50%"
 
-#: app/dialogs/preferences-dialog.c:2184 app/dialogs/welcome-dialog.c:715
+#: app/dialogs/preferences-dialog.c:2186 app/dialogs/welcome-dialog.c:715
 msgid "100%"
 msgstr "100%"
 
-#: app/dialogs/preferences-dialog.c:2186 app/dialogs/welcome-dialog.c:717
+#: app/dialogs/preferences-dialog.c:2188 app/dialogs/welcome-dialog.c:717
 msgid "150%"
 msgstr "150%"
 
-#: app/dialogs/preferences-dialog.c:2188 app/dialogs/welcome-dialog.c:719
+#: app/dialogs/preferences-dialog.c:2190 app/dialogs/welcome-dialog.c:719
 msgid "200%"
 msgstr "200%"
 
-#: app/dialogs/preferences-dialog.c:2209
+#: app/dialogs/preferences-dialog.c:2211
 msgid "Reload C_urrent Theme"
 msgstr "Оновити поточну _тему"
 
-#: app/dialogs/preferences-dialog.c:2221 app/dialogs/preferences-dialog.c:2222
+#: app/dialogs/preferences-dialog.c:2223 app/dialogs/preferences-dialog.c:2224
 msgid "Icon Theme"
 msgstr "Тема піктограм"
 
-#: app/dialogs/preferences-dialog.c:2227
+#: app/dialogs/preferences-dialog.c:2229
 msgid "Select an Icon Theme"
 msgstr "Виберіть тему піктограм"
 
-#: app/dialogs/preferences-dialog.c:2343 app/dialogs/welcome-dialog.c:664
+#: app/dialogs/preferences-dialog.c:2345 app/dialogs/welcome-dialog.c:664
 msgid "Use symbolic icons if available"
 msgstr "Використовувати символічні піктограми, якщо доступні"
 
-#: app/dialogs/preferences-dialog.c:2353 app/dialogs/preferences-dialog.c:2354
+#: app/dialogs/preferences-dialog.c:2355 app/dialogs/preferences-dialog.c:2356
 #: app/widgets/gimptoolbox.c:547
 msgid "Toolbox"
 msgstr "Панель інструментів"
 
 #. Appearance
-#: app/dialogs/preferences-dialog.c:2362 app/dialogs/preferences-dialog.c:3263
+#: app/dialogs/preferences-dialog.c:2364 app/dialogs/preferences-dialog.c:3265
 #: app/widgets/gimpgrideditor.c:133
 msgid "Appearance"
 msgstr "Зовнішній вигляд"
 
-#: app/dialogs/preferences-dialog.c:2366
+#: app/dialogs/preferences-dialog.c:2368
 msgid "Show GIMP _logo (drag-and-drop target)"
 msgstr "Показувати _логотип GIMP (на нього можна перетягувати зображення)"
 
-#: app/dialogs/preferences-dialog.c:2370
+#: app/dialogs/preferences-dialog.c:2372
 msgid "Show _foreground & background color"
 msgstr "_Колір переднього плану та тла"
 
-#: app/dialogs/preferences-dialog.c:2374
+#: app/dialogs/preferences-dialog.c:2376
 msgid "Show active _brush, pattern & gradient"
 msgstr "_Пензлі, текстури та градієнти"
 
-#: app/dialogs/preferences-dialog.c:2378
+#: app/dialogs/preferences-dialog.c:2380
 msgid "Show active _image"
 msgstr "Показувати _активне зображення"
 
-#: app/dialogs/preferences-dialog.c:2387 app/dialogs/welcome-dialog.c:758
+#: app/dialogs/preferences-dialog.c:2389 app/dialogs/welcome-dialog.c:758
 msgid "Use tool _groups"
 msgstr "_Групувати інструменти"
 
 #. Tool Editor
-#: app/dialogs/preferences-dialog.c:2394
+#: app/dialogs/preferences-dialog.c:2396
 msgid "Tools Configuration"
 msgstr "Конфігурація інструментів"
 
-#: app/dialogs/preferences-dialog.c:2409 app/dialogs/preferences-dialog.c:2410
+#: app/dialogs/preferences-dialog.c:2411 app/dialogs/preferences-dialog.c:2412
 msgid "Dialog Defaults"
 msgstr "Типові параметри вікон"
 
-#: app/dialogs/preferences-dialog.c:2419
+#: app/dialogs/preferences-dialog.c:2421
 msgid "Reset Dialog _Defaults"
 msgstr "Відновити _типові параметри"
 
 #. Color profile import dialog
-#: app/dialogs/preferences-dialog.c:2427
+#: app/dialogs/preferences-dialog.c:2429
 msgid "Color Profile Import Dialog"
 msgstr "Вікно імпортування профілю кольорів"
 
-#: app/dialogs/preferences-dialog.c:2432
+#: app/dialogs/preferences-dialog.c:2434
 msgid "Color profile policy:"
 msgstr "Правила профілів кольорів:"
 
 #. All color profile chooser dialogs
-#: app/dialogs/preferences-dialog.c:2436
+#: app/dialogs/preferences-dialog.c:2438
 msgid "Color Profile File Dialogs"
 msgstr "Вікна файлів профілів кольорів"
 
-#: app/dialogs/preferences-dialog.c:2441
+#: app/dialogs/preferences-dialog.c:2443
 msgid "Profile folder:"
 msgstr "Тека профілів:"
 
-#: app/dialogs/preferences-dialog.c:2442
+#: app/dialogs/preferences-dialog.c:2444
 msgid "Select Default Folder for Color Profiles"
 msgstr "Виберіть типову теку для профілів кольорів"
 
 #. Convert to Color Profile Dialog
-#: app/dialogs/preferences-dialog.c:2446
+#: app/dialogs/preferences-dialog.c:2448
 msgid "Convert to Color Profile Dialog"
 msgstr "Вікно перетворення до профілю кольорів"
 
-#: app/dialogs/preferences-dialog.c:2451
+#: app/dialogs/preferences-dialog.c:2453
 msgid "Rendering intent:"
 msgstr "Відтворення кольорів:"
 
-#: app/dialogs/preferences-dialog.c:2455
+#: app/dialogs/preferences-dialog.c:2457
 msgid "Black point compensation"
 msgstr "Компенсація чорної точки"
 
 #. Convert Precision Dialog
-#: app/dialogs/preferences-dialog.c:2459
+#: app/dialogs/preferences-dialog.c:2461
 msgid "Precision Conversion Dialog"
 msgstr "Вікно перетворення точності"
 
-#: app/dialogs/preferences-dialog.c:2466
+#: app/dialogs/preferences-dialog.c:2468
 msgid "Dither layers:"
 msgstr "Розмивання шарів:"
 
-#: app/dialogs/preferences-dialog.c:2471
+#: app/dialogs/preferences-dialog.c:2473
 msgid "Dither text layers:"
 msgstr "Розмивання текстових шарів:"
 
-#: app/dialogs/preferences-dialog.c:2476
+#: app/dialogs/preferences-dialog.c:2478
 msgid "Dither channels/masks:"
 msgstr "Розмивання каналів/масок:"
 
 #. Convert Indexed Dialog
-#: app/dialogs/preferences-dialog.c:2480
+#: app/dialogs/preferences-dialog.c:2482
 msgid "Indexed Conversion Dialog"
 msgstr "Вікно перетворення зображення на індексоване"
 
-#: app/dialogs/preferences-dialog.c:2485
+#: app/dialogs/preferences-dialog.c:2487
 msgid "Colormap:"
 msgstr "Мапа кольорів:"
 
-#: app/dialogs/preferences-dialog.c:2488
+#: app/dialogs/preferences-dialog.c:2490
 msgid "Maximum number of colors:"
 msgstr "Максимальна кількість кольорів:"
 
-#: app/dialogs/preferences-dialog.c:2492
+#: app/dialogs/preferences-dialog.c:2494
 msgid "Remove unused and duplicate colors from colormap"
 msgstr "Вилучити невикористані кольори та дублікати з мапи кольорів"
 
-#: app/dialogs/preferences-dialog.c:2498
+#: app/dialogs/preferences-dialog.c:2500
 msgid "Color dithering:"
 msgstr "Розмиття кольору:"
 
-#: app/dialogs/preferences-dialog.c:2502
+#: app/dialogs/preferences-dialog.c:2504
 msgid "Enable dithering of transparency"
 msgstr "Увімкнути розмивання прозорості"
 
-#: app/dialogs/preferences-dialog.c:2505
+#: app/dialogs/preferences-dialog.c:2507
 msgid "Enable dithering of text layers"
 msgstr "Увімкнути розмивання _текстових шарів"
 
 #. Filter Dialogs
-#: app/dialogs/preferences-dialog.c:2509
+#: app/dialogs/preferences-dialog.c:2511
 msgid "Filter Dialogs"
 msgstr "Вікна фільтрування"
 
-#: app/dialogs/preferences-dialog.c:2514
+#: app/dialogs/preferences-dialog.c:2516
 msgid "Keep recent settings:"
 msgstr "К-ть збережених параметрів:"
 
-#: app/dialogs/preferences-dialog.c:2518
+#: app/dialogs/preferences-dialog.c:2520
 msgid "Default to the last used settings"
 msgstr "Типово використовувати останні параметри"
 
 #. Canvas Size Dialog
-#: app/dialogs/preferences-dialog.c:2522
+#: app/dialogs/preferences-dialog.c:2524
 msgid "Canvas Size Dialog"
 msgstr "Вікно розмірів полотна"
 
-#: app/dialogs/preferences-dialog.c:2527
+#: app/dialogs/preferences-dialog.c:2529
 msgid "Resize layers:"
 msgstr "Змінити розмір шарів:"
 
-#: app/dialogs/preferences-dialog.c:2530 app/dialogs/preferences-dialog.c:2556
+#: app/dialogs/preferences-dialog.c:2532 app/dialogs/preferences-dialog.c:2558
 msgid "Fill with:"
 msgstr "Заповнення:"
 
-#: app/dialogs/preferences-dialog.c:2534
+#: app/dialogs/preferences-dialog.c:2536
 msgid "Resize text layers"
 msgstr "Змінити розмір текстових шарів"
 
 #. New Layer Dialog
-#: app/dialogs/preferences-dialog.c:2538
+#: app/dialogs/preferences-dialog.c:2540
 msgid "New Layer Dialog"
 msgstr "Вікно створення шару"
 
-#: app/dialogs/preferences-dialog.c:2543
+#: app/dialogs/preferences-dialog.c:2545
 msgid "Layer name:"
 msgstr "Назва шару:"
 
-#: app/dialogs/preferences-dialog.c:2547
+#: app/dialogs/preferences-dialog.c:2549
 msgid "Fill type:"
 msgstr "Тип заповнення:"
 
 #. Layer Boundary Size Dialog
-#: app/dialogs/preferences-dialog.c:2551
+#: app/dialogs/preferences-dialog.c:2553
 msgid "Layer Boundary Size Dialog"
 msgstr "Вікно розмірів меж шару"
 
 #. Add Layer Mask Dialog
-#: app/dialogs/preferences-dialog.c:2560
+#: app/dialogs/preferences-dialog.c:2562
 msgid "Add Layer Mask Dialog"
 msgstr "Вікно додавання маски шару"
 
-#: app/dialogs/preferences-dialog.c:2565
+#: app/dialogs/preferences-dialog.c:2567
 msgid "Layer mask type:"
 msgstr "Тип маски шару:"
 
-#: app/dialogs/preferences-dialog.c:2569
+#: app/dialogs/preferences-dialog.c:2571
 msgid "Invert mask"
 msgstr "Інвертувати маску"
 
-#: app/dialogs/preferences-dialog.c:2572
+#: app/dialogs/preferences-dialog.c:2574
 msgid "Edit mask immediately"
 msgstr "Редагувати маску негайно"
 
 #. Merge Layers Dialog
-#: app/dialogs/preferences-dialog.c:2576
+#: app/dialogs/preferences-dialog.c:2578
 msgid "Merge Layers Dialog"
 msgstr "Вікно об'єднання шарів"
 
-#: app/dialogs/preferences-dialog.c:2583
+#: app/dialogs/preferences-dialog.c:2585
 msgid "Merged layer size:"
 msgstr "Розмір об'єднаного шару:"
 
-#: app/dialogs/preferences-dialog.c:2587
+#: app/dialogs/preferences-dialog.c:2589
 msgid "Merge within active groups only"
 msgstr "Об'єднувати лише у межах активних груп"
 
-#: app/dialogs/preferences-dialog.c:2590
+#: app/dialogs/preferences-dialog.c:2592
 msgid "Discard invisible layers"
 msgstr "Відкинути невидимі шари"
 
 #. New Channel Dialog
-#: app/dialogs/preferences-dialog.c:2594
+#: app/dialogs/preferences-dialog.c:2596
 msgid "New Channel Dialog"
 msgstr "Діалог Новий канал"
 
-#: app/dialogs/preferences-dialog.c:2599
+#: app/dialogs/preferences-dialog.c:2601
 msgid "Channel name:"
 msgstr "Назва каналу:"
 
-#: app/dialogs/preferences-dialog.c:2603
+#: app/dialogs/preferences-dialog.c:2605
 msgid "Color and opacity:"
 msgstr "Колір і непрозорість:"
 
-#: app/dialogs/preferences-dialog.c:2604
+#: app/dialogs/preferences-dialog.c:2606
 msgid "Default New Channel Color and Opacity"
 msgstr "Типовий колір та прозорість нового каналу"
 
 #. New Path Dialog
-#: app/dialogs/preferences-dialog.c:2609
+#: app/dialogs/preferences-dialog.c:2611
 msgid "New Path Dialog"
 msgstr "Вікно створення контурів"
 
-#: app/dialogs/preferences-dialog.c:2614
+#: app/dialogs/preferences-dialog.c:2616
 msgid "Path name:"
 msgstr "Назва контуру:"
 
 #. Export Path Dialog
-#: app/dialogs/preferences-dialog.c:2618
+#: app/dialogs/preferences-dialog.c:2620
 msgid "Export Paths Dialog"
 msgstr "Вікно експортування контурів"
 
-#: app/dialogs/preferences-dialog.c:2623
+#: app/dialogs/preferences-dialog.c:2625
 msgid "Export folder:"
 msgstr "Тека експортування:"
 
-#: app/dialogs/preferences-dialog.c:2624
+#: app/dialogs/preferences-dialog.c:2626
 msgid "Select Default Folder for Exporting Paths"
 msgstr "Виберіть типову теку для експортованих контурів"
 
-#: app/dialogs/preferences-dialog.c:2628
+#: app/dialogs/preferences-dialog.c:2630
 msgid "Export the selected paths only"
 msgstr "Експортувати лише позначені контури"
 
 #. Import Path Dialog
-#: app/dialogs/preferences-dialog.c:2632
+#: app/dialogs/preferences-dialog.c:2634
 msgid "Import Paths Dialog"
 msgstr "Діалог Шлях імпорту"
 
-#: app/dialogs/preferences-dialog.c:2637
+#: app/dialogs/preferences-dialog.c:2639
 msgid "Import folder:"
 msgstr "Тека імпорту:"
 
-#: app/dialogs/preferences-dialog.c:2638
+#: app/dialogs/preferences-dialog.c:2640
 msgid "Select Default Folder for Importing Paths"
 msgstr "Виберіть типову теку для імпортування контурів"
 
-#: app/dialogs/preferences-dialog.c:2642
+#: app/dialogs/preferences-dialog.c:2644
 msgid "Merge imported paths"
 msgstr "Об'єднати імпортовані контури"
 
-#: app/dialogs/preferences-dialog.c:2645
+#: app/dialogs/preferences-dialog.c:2647
 msgid "Scale imported paths"
 msgstr "Масштабувати імпортовані контури"
 
 #. Feather Selection Dialog
-#: app/dialogs/preferences-dialog.c:2649
+#: app/dialogs/preferences-dialog.c:2651
 msgid "Feather Selection Dialog"
 msgstr "Вікно розмивання позначеного"
 
-#: app/dialogs/preferences-dialog.c:2654
+#: app/dialogs/preferences-dialog.c:2656
 msgid "Feather radius:"
 msgstr "Радіус пера:"
 
-#: app/dialogs/preferences-dialog.c:2658 app/dialogs/preferences-dialog.c:2680
-#: app/dialogs/preferences-dialog.c:2697
+#: app/dialogs/preferences-dialog.c:2660 app/dialogs/preferences-dialog.c:2682
+#: app/dialogs/preferences-dialog.c:2699
 msgid "Selected areas continue outside the image"
 msgstr "Позначені ділянки продовжити за межі зображення"
 
 #. Grow Selection Dialog
-#: app/dialogs/preferences-dialog.c:2662
+#: app/dialogs/preferences-dialog.c:2664
 msgid "Grow Selection Dialog"
 msgstr "Вікно збільшення позначеного"
 
-#: app/dialogs/preferences-dialog.c:2667
+#: app/dialogs/preferences-dialog.c:2669
 msgid "Grow radius:"
 msgstr "Радіус збільшення:"
 
 #. Shrink Selection Dialog
-#: app/dialogs/preferences-dialog.c:2671
+#: app/dialogs/preferences-dialog.c:2673
 msgid "Shrink Selection Dialog"
 msgstr "Вікно зменшення позначеного"
 
-#: app/dialogs/preferences-dialog.c:2676
+#: app/dialogs/preferences-dialog.c:2678
 msgid "Shrink radius:"
 msgstr "Радіус зменшення:"
 
 #. Border Selection Dialog
-#: app/dialogs/preferences-dialog.c:2684
+#: app/dialogs/preferences-dialog.c:2686
 msgid "Border Selection Dialog"
 msgstr "Вікно вибору рамки"
 
-#: app/dialogs/preferences-dialog.c:2689
+#: app/dialogs/preferences-dialog.c:2691
 msgid "Border radius:"
 msgstr "Радіус рамки:"
 
-#: app/dialogs/preferences-dialog.c:2693
+#: app/dialogs/preferences-dialog.c:2695
 msgid "Border style:"
 msgstr "Стиль рамки:"
 
 #. Fill Options Dialog
-#: app/dialogs/preferences-dialog.c:2701
+#: app/dialogs/preferences-dialog.c:2703
 msgid "Fill Selection Outline & Fill Path Dialogs"
 msgstr "Вікна «Заповнити контур позначеного» та «Заповнити контур»"
 
 #. Stroke Options Dialog
-#: app/dialogs/preferences-dialog.c:2710
+#: app/dialogs/preferences-dialog.c:2712
 msgid "Stroke Selection & Stroke Path Dialogs"
 msgstr "Вікна «Обвести позначене» і «Обвести контур»"
 
-#: app/dialogs/preferences-dialog.c:2733 app/dialogs/preferences-dialog.c:2734
+#: app/dialogs/preferences-dialog.c:2735 app/dialogs/preferences-dialog.c:2736
 msgid "Help System"
 msgstr "Система довідки"
 
-#: app/dialogs/preferences-dialog.c:2745
+#: app/dialogs/preferences-dialog.c:2747
 msgid "Show help _buttons"
 msgstr "Показувати _кнопку \"Довідка\""
 
-#: app/dialogs/preferences-dialog.c:2750
+#: app/dialogs/preferences-dialog.c:2752
 msgid "Use the online version"
 msgstr "Використовувати версію з Інтернету"
 
-#: app/dialogs/preferences-dialog.c:2751
+#: app/dialogs/preferences-dialog.c:2753
 msgid "Use a locally installed copy"
 msgstr "Використовувати локальну копію"
 
-#: app/dialogs/preferences-dialog.c:2752
+#: app/dialogs/preferences-dialog.c:2754
 msgid "U_ser manual:"
 msgstr "Підру_чник користувача:"
 
-#: app/dialogs/preferences-dialog.c:2763
+#: app/dialogs/preferences-dialog.c:2765
 msgid "User interface language"
 msgstr "Мова інтерфейсу користувача"
 
@@ -17904,15 +17971,15 @@ msgstr "Мова інтерфейсу користувача"
 #. *  that doesn't use the help browser, so don't bother showing
 #. *  the combo.
 #.
-#: app/dialogs/preferences-dialog.c:2822
+#: app/dialogs/preferences-dialog.c:2824
 msgid "Help Browser"
 msgstr "Перегляд довідки"
 
-#: app/dialogs/preferences-dialog.c:2829
+#: app/dialogs/preferences-dialog.c:2831
 msgid "H_elp browser to use:"
 msgstr "П_рограма перегляду довідки:"
 
-#: app/dialogs/preferences-dialog.c:2835
+#: app/dialogs/preferences-dialog.c:2837
 msgid ""
 "The GIMP help browser doesn't seem to be installed. Using the web browser "
 "instead."
@@ -17921,187 +17988,187 @@ msgstr ""
 "замість нього вашу програму для перегляду сторінок інтернету."
 
 #. Action Search
-#: app/dialogs/preferences-dialog.c:2852
+#: app/dialogs/preferences-dialog.c:2854
 msgid "Action Search"
 msgstr "Пошук дії"
 
-#: app/dialogs/preferences-dialog.c:2856
+#: app/dialogs/preferences-dialog.c:2858
 msgid "_Maximum History Size:"
 msgstr "_Максимальний розмір історії:"
 
-#: app/dialogs/preferences-dialog.c:2860
+#: app/dialogs/preferences-dialog.c:2862
 msgid "C_lear Action History"
 msgstr "_Очистити історію дій"
 
-#: app/dialogs/preferences-dialog.c:2874 app/dialogs/preferences-dialog.c:2875
+#: app/dialogs/preferences-dialog.c:2876 app/dialogs/preferences-dialog.c:2877
 msgid "Display"
 msgstr "Показ"
 
 #. Transparency
-#: app/dialogs/preferences-dialog.c:2884
+#: app/dialogs/preferences-dialog.c:2886
 msgid "Transparency"
 msgstr "Прозорість"
 
-#: app/dialogs/preferences-dialog.c:2888
+#: app/dialogs/preferences-dialog.c:2890
 msgid "_Check style:"
 msgstr "_Стиль кліток:"
 
-#: app/dialogs/preferences-dialog.c:2922
+#: app/dialogs/preferences-dialog.c:2924
 msgid "Check _size:"
 msgstr "_Розмір клітин:"
 
 #. Zoom Quality
-#: app/dialogs/preferences-dialog.c:2926
+#: app/dialogs/preferences-dialog.c:2928
 msgid "Zoom Quality"
 msgstr "Якість масштабування"
 
-#: app/dialogs/preferences-dialog.c:2930
+#: app/dialogs/preferences-dialog.c:2932
 msgid "_Zoom quality:"
 msgstr "Якість _масштабування:"
 
 #. Monitor Resolution
-#: app/dialogs/preferences-dialog.c:2934
+#: app/dialogs/preferences-dialog.c:2936
 msgid "Monitor Resolution"
 msgstr "Роздільність монітора"
 
 #. Pixels
-#: app/dialogs/preferences-dialog.c:2938 app/display/gimpcursorview.c:224
+#: app/dialogs/preferences-dialog.c:2940 app/display/gimpcursorview.c:224
 #: app/widgets/gimpgrideditor.c:207 app/widgets/gimpgrideditor.c:242
 msgid "Pixels"
 msgstr "Точок"
 
-#: app/dialogs/preferences-dialog.c:2956 app/widgets/gimpgrideditor.c:203
+#: app/dialogs/preferences-dialog.c:2958 app/widgets/gimpgrideditor.c:203
 #: app/widgets/gimpgrideditor.c:238
 msgid "Horizontal"
 msgstr "Горизонтальне"
 
-#: app/dialogs/preferences-dialog.c:2958 app/widgets/gimpgrideditor.c:205
+#: app/dialogs/preferences-dialog.c:2960 app/widgets/gimpgrideditor.c:205
 #: app/widgets/gimpgrideditor.c:240
 msgid "Vertical"
 msgstr "Вертикальне"
 
-#: app/dialogs/preferences-dialog.c:2960 app/widgets/gimpimagepropview.c:466
+#: app/dialogs/preferences-dialog.c:2962 app/widgets/gimpimagepropview.c:466
 msgid "ppi"
 msgstr "ppi"
 
-#: app/dialogs/preferences-dialog.c:2978
+#: app/dialogs/preferences-dialog.c:2980
 #, c-format
 msgid "_Detect automatically (currently %d × %d ppi)"
 msgstr "_Визначити автоматично (наразі %d × %d ppi)"
 
-#: app/dialogs/preferences-dialog.c:2996
+#: app/dialogs/preferences-dialog.c:2998
 msgid "_Enter manually"
 msgstr "Вр_учну"
 
-#: app/dialogs/preferences-dialog.c:3011
+#: app/dialogs/preferences-dialog.c:3013
 msgid "C_alibrate..."
 msgstr "_Калібрувати"
 
-#: app/dialogs/preferences-dialog.c:3041 app/dialogs/preferences-dialog.c:3042
+#: app/dialogs/preferences-dialog.c:3043 app/dialogs/preferences-dialog.c:3044
 msgid "Window Management"
 msgstr "Поведінка вікон"
 
-#: app/dialogs/preferences-dialog.c:3047
+#: app/dialogs/preferences-dialog.c:3049
 msgid "Window Manager Hints"
 msgstr "Керування зовнішнім виглядом виглядом вікон"
 
-#: app/dialogs/preferences-dialog.c:3053
+#: app/dialogs/preferences-dialog.c:3055
 msgid "Hint for _docks and toolbox:"
 msgstr "Тип вікна для _панелей:"
 
-#: app/dialogs/preferences-dialog.c:3056
+#: app/dialogs/preferences-dialog.c:3058
 msgid "Focus"
 msgstr "Фокус вводу"
 
-#: app/dialogs/preferences-dialog.c:3060
+#: app/dialogs/preferences-dialog.c:3062
 msgid "Activate the _focused image"
 msgstr "Робити активним зображення під _фокусом"
 
 #. Window Positions
-#: app/dialogs/preferences-dialog.c:3064
+#: app/dialogs/preferences-dialog.c:3066
 msgid "Window Positions"
 msgstr "Позиція вікна"
 
-#: app/dialogs/preferences-dialog.c:3067
+#: app/dialogs/preferences-dialog.c:3069
 msgid "_Save window positions on exit"
 msgstr "З_берігати позиції вікон при виході"
 
-#: app/dialogs/preferences-dialog.c:3070
+#: app/dialogs/preferences-dialog.c:3072
 msgid "Open windows on the same _monitor they were open before"
 msgstr ""
 "Відкривати вікна на тому самому _моніторі, на якому були відкриті перед цим"
 
-#: app/dialogs/preferences-dialog.c:3074
+#: app/dialogs/preferences-dialog.c:3076
 msgid "Save Window Positions _Now"
 msgstr "Зберегти позицію вікон _зараз"
 
-#: app/dialogs/preferences-dialog.c:3081
+#: app/dialogs/preferences-dialog.c:3083
 msgid "_Reset Saved Window Positions to Default Values"
 msgstr "_Відновити позиції вікон на типові"
 
-#: app/dialogs/preferences-dialog.c:3096 app/dialogs/preferences-dialog.c:3097
+#: app/dialogs/preferences-dialog.c:3098 app/dialogs/preferences-dialog.c:3099
 msgid "Canvas Interaction"
 msgstr "Взаємодія із полотном"
 
 #. Space Bar
-#: app/dialogs/preferences-dialog.c:3106
+#: app/dialogs/preferences-dialog.c:3108
 msgid "Space Bar"
 msgstr "Пробіл"
 
-#: app/dialogs/preferences-dialog.c:3112
+#: app/dialogs/preferences-dialog.c:3114
 msgid "_While space bar is pressed:"
 msgstr "_При натисканні пробілу:"
 
 #. Zoom by drag Behavior
-#: app/dialogs/preferences-dialog.c:3116 app/tools/gimpmagnifytool.c:93
+#: app/dialogs/preferences-dialog.c:3118 app/tools/gimpmagnifytool.c:93
 msgid "Zoom"
 msgstr "Масштаб"
 
-#: app/dialogs/preferences-dialog.c:3122
+#: app/dialogs/preferences-dialog.c:3124
 msgid "Dra_g-to-zoom behavior:"
 msgstr "П_оведінка перетягування для масштабування:"
 
-#: app/dialogs/preferences-dialog.c:3128
+#: app/dialogs/preferences-dialog.c:3130
 msgid "Drag-to-zoom spe_ed:"
 msgstr "Шв_идкість перетягування для масштабування:"
 
-#: app/dialogs/preferences-dialog.c:3138 app/dialogs/preferences-dialog.c:3139
+#: app/dialogs/preferences-dialog.c:3140 app/dialogs/preferences-dialog.c:3141
 msgid "Modifiers"
 msgstr "Модифікатори"
 
-#: app/dialogs/preferences-dialog.c:3150
+#: app/dialogs/preferences-dialog.c:3152
 msgid "_Reset Saved Modifiers Settings to Default Values"
 msgstr "_Відновити типові параметри для збережених параметрів модифікаторів"
 
-#: app/dialogs/preferences-dialog.c:3164
+#: app/dialogs/preferences-dialog.c:3166
 msgid "Snapping Behavior"
 msgstr "Поведінка щодо прилипання"
 
-#: app/dialogs/preferences-dialog.c:3165
+#: app/dialogs/preferences-dialog.c:3167
 msgid "Snapping"
 msgstr "Прилипання"
 
-#: app/dialogs/preferences-dialog.c:3172
+#: app/dialogs/preferences-dialog.c:3174
 msgid "Default Behavior in Normal Mode"
 msgstr "Типова поведінка у звичайному режимі"
 
-#: app/dialogs/preferences-dialog.c:3176
+#: app/dialogs/preferences-dialog.c:3178
 msgid "Default Behavior in Fullscreen Mode"
 msgstr "Типовий поведінка у повноекранному режимі"
 
-#: app/dialogs/preferences-dialog.c:3185
+#: app/dialogs/preferences-dialog.c:3187
 msgid "_Snapping distance:"
 msgstr "Відстань прилипанн_я:"
 
-#: app/dialogs/preferences-dialog.c:3194 app/dialogs/preferences-dialog.c:3195
+#: app/dialogs/preferences-dialog.c:3196 app/dialogs/preferences-dialog.c:3197
 msgid "Image Windows"
 msgstr "Вікна зображення"
 
-#: app/dialogs/preferences-dialog.c:3212
+#: app/dialogs/preferences-dialog.c:3214
 msgid "Merge menu and title bar"
 msgstr "Об'єднати меню і смужку заголовка"
 
-#: app/dialogs/preferences-dialog.c:3215
+#: app/dialogs/preferences-dialog.c:3217
 msgid ""
 "GIMP will try to convince your system not to decorate image windows. If it "
 "doesn't work properly on your system (i.e. you get 2 title bars), please "
@@ -18111,384 +18178,384 @@ msgstr ""
 "не спрацює належним чином у вашій системі (тобто ви отримаєте дві смужки "
 "заголовка), будь ласка, повідомте про це розробникам програми."
 
-#: app/dialogs/preferences-dialog.c:3225
+#: app/dialogs/preferences-dialog.c:3227
 msgid "Use \"Show _all\" by default"
 msgstr "Типово використовувати «Показувати _усе»"
 
-#: app/dialogs/preferences-dialog.c:3229
+#: app/dialogs/preferences-dialog.c:3231
 msgid "Use \"_Dot for dot\" by default"
 msgstr "Типово використовувати \"То_чка за точкою\""
 
-#: app/dialogs/preferences-dialog.c:3235
+#: app/dialogs/preferences-dialog.c:3237
 msgid "Marching ants s_peed:"
 msgstr "Швидкість _мурашиної доріжки:"
 
 #. Zoom & Resize Behavior
-#: app/dialogs/preferences-dialog.c:3239
+#: app/dialogs/preferences-dialog.c:3241
 msgid "Zoom & Resize Behavior"
 msgstr "Правила масштабування та зміни розміру"
 
-#: app/dialogs/preferences-dialog.c:3243
+#: app/dialogs/preferences-dialog.c:3245
 msgid "Resize window on _zoom"
 msgstr "Змінювати розмір вікна при мас_штабуванні"
 
-#: app/dialogs/preferences-dialog.c:3246
+#: app/dialogs/preferences-dialog.c:3248
 msgid "Resize window on image _size change"
 msgstr "Змінювати розмір вікна при зміні _розміру зображення"
 
-#: app/dialogs/preferences-dialog.c:3252
+#: app/dialogs/preferences-dialog.c:3254
 msgid "Show entire image"
 msgstr "Повністю показувати зображення"
 
-#: app/dialogs/preferences-dialog.c:3254
+#: app/dialogs/preferences-dialog.c:3256
 msgid "Initial zoom _ratio:"
 msgstr "Початкові пр_опорції масштабу:"
 
-#: app/dialogs/preferences-dialog.c:3262
+#: app/dialogs/preferences-dialog.c:3264
 msgid "Image Window Appearance"
 msgstr "Вигляд вікна зображення"
 
-#: app/dialogs/preferences-dialog.c:3272
+#: app/dialogs/preferences-dialog.c:3274
 msgid "Default Appearance in Normal Mode"
 msgstr "Зовнішній вигляд з звичайному режимі"
 
-#: app/dialogs/preferences-dialog.c:3277
+#: app/dialogs/preferences-dialog.c:3279
 msgid "Default Appearance in Fullscreen Mode"
 msgstr "Зовнішній вигляд у повноекранному режимі"
 
-#: app/dialogs/preferences-dialog.c:3286
+#: app/dialogs/preferences-dialog.c:3288
 msgid "Image Title & Statusbar Format"
 msgstr "Формат заголовку зображення та рядок сану"
 
-#: app/dialogs/preferences-dialog.c:3287
+#: app/dialogs/preferences-dialog.c:3289
 msgid "Title & Status"
 msgstr "Заголовок та стан"
 
-#: app/dialogs/preferences-dialog.c:3305
+#: app/dialogs/preferences-dialog.c:3307
 msgid "Current format"
 msgstr "Поточний формат"
 
-#: app/dialogs/preferences-dialog.c:3306
+#: app/dialogs/preferences-dialog.c:3308
 msgid "Default format"
 msgstr "Типовий формат"
 
-#: app/dialogs/preferences-dialog.c:3307
+#: app/dialogs/preferences-dialog.c:3309
 msgid "Show zoom percentage"
 msgstr "Показувати масштаб у відсотках"
 
-#: app/dialogs/preferences-dialog.c:3308
+#: app/dialogs/preferences-dialog.c:3310
 msgid "Show zoom ratio"
 msgstr "Показувати масштабний коефіцієнт"
 
-#: app/dialogs/preferences-dialog.c:3309
+#: app/dialogs/preferences-dialog.c:3311
 msgid "Show image size"
 msgstr "Показувати розмір зображення"
 
-#: app/dialogs/preferences-dialog.c:3310
+#: app/dialogs/preferences-dialog.c:3312
 msgid "Show drawable size"
 msgstr "Показувати розмір промальованого"
 
-#: app/dialogs/preferences-dialog.c:3323
+#: app/dialogs/preferences-dialog.c:3325
 msgid "Image Title Format"
 msgstr "Формат заголовку зображення"
 
-#: app/dialogs/preferences-dialog.c:3325
+#: app/dialogs/preferences-dialog.c:3327
 msgid "Image Statusbar Format"
 msgstr "Формат рядка стану"
 
 #. Input Devices
-#: app/dialogs/preferences-dialog.c:3419 app/dialogs/preferences-dialog.c:3420
+#: app/dialogs/preferences-dialog.c:3421 app/dialogs/preferences-dialog.c:3422
 #: app/menus/menus.c:672
 msgid "Input Devices"
 msgstr "Пристрої вводу"
 
-#: app/dialogs/preferences-dialog.c:3431
+#: app/dialogs/preferences-dialog.c:3433
 msgid "Pointers"
 msgstr "Вказівники"
 
-#: app/dialogs/preferences-dialog.c:3438
+#: app/dialogs/preferences-dialog.c:3440
 msgid "Pointer _mode:"
 msgstr "_Режим курсору:"
 
-#: app/dialogs/preferences-dialog.c:3441
+#: app/dialogs/preferences-dialog.c:3443
 msgid "Pointer _handedness:"
 msgstr "Хіральність _курсору:"
 
-#: app/dialogs/preferences-dialog.c:3445
+#: app/dialogs/preferences-dialog.c:3447
 msgid "Paint Tools"
 msgstr "Засоби малювання"
 
-#: app/dialogs/preferences-dialog.c:3449
+#: app/dialogs/preferences-dialog.c:3451
 msgid "Show _brush outline"
 msgstr "Показувати контур _пензля"
 
-#: app/dialogs/preferences-dialog.c:3457
+#: app/dialogs/preferences-dialog.c:3459
 msgid "S_nap brush outline to stroke"
 msgstr "При_липання пензля до контуру мазків"
 
-#: app/dialogs/preferences-dialog.c:3461
+#: app/dialogs/preferences-dialog.c:3463
 msgid "Show pointer for paint _tools"
 msgstr "Показувати вказівник у режимі _малювання"
 
 #. Extended Input Devices
-#: app/dialogs/preferences-dialog.c:3465
+#: app/dialogs/preferences-dialog.c:3467
 msgid "Extended Input Devices"
 msgstr "Додаткові пристрої вводу"
 
-#: app/dialogs/preferences-dialog.c:3484
+#: app/dialogs/preferences-dialog.c:3486
 msgid "Pointer Input API:"
 msgstr "Інтерфейс введення з вказівника:"
 
-#: app/dialogs/preferences-dialog.c:3495
+#: app/dialogs/preferences-dialog.c:3497
 msgid "S_hare tool and tool options between input devices"
 msgstr ""
 "Сп_ільне використання інструментів і параметрів для пристроїв введення"
 
-#: app/dialogs/preferences-dialog.c:3499
+#: app/dialogs/preferences-dialog.c:3501
 msgid "Configure E_xtended Input Devices..."
 msgstr "Налаштувати _додаткові пристрої вводу…"
 
-#: app/dialogs/preferences-dialog.c:3506
+#: app/dialogs/preferences-dialog.c:3508
 msgid "_Save input device settings on exit"
 msgstr "З_берігати параметри пристроїв вводу при виході"
 
-#: app/dialogs/preferences-dialog.c:3510
+#: app/dialogs/preferences-dialog.c:3512
 msgid "Save Input Device Settings _Now"
 msgstr "Зберегти параметри пристроїв вводу _зараз"
 
-#: app/dialogs/preferences-dialog.c:3517
+#: app/dialogs/preferences-dialog.c:3519
 msgid "_Reset Saved Input Device Settings to Default Values"
 msgstr "_Відновити типові параметри пристроїв вводу"
 
-#: app/dialogs/preferences-dialog.c:3532
+#: app/dialogs/preferences-dialog.c:3534
 msgid "Additional Input Controllers"
 msgstr "Додаткові способи керування"
 
-#: app/dialogs/preferences-dialog.c:3533
+#: app/dialogs/preferences-dialog.c:3535
 msgid "Input Controllers"
 msgstr "Способи керування"
 
-#: app/dialogs/preferences-dialog.c:3548 app/dialogs/preferences-dialog.c:3549
+#: app/dialogs/preferences-dialog.c:3550 app/dialogs/preferences-dialog.c:3551
 msgid "Folders"
 msgstr "Теки"
 
-#: app/dialogs/preferences-dialog.c:3556
+#: app/dialogs/preferences-dialog.c:3558
 msgid "Reset _Folders"
 msgstr "Скинути _теки"
 
-#: app/dialogs/preferences-dialog.c:3572
+#: app/dialogs/preferences-dialog.c:3574
 msgid "_Temporary folder:"
 msgstr "Тека тим_часових файлів:"
 
-#: app/dialogs/preferences-dialog.c:3573
+#: app/dialogs/preferences-dialog.c:3575
 msgid "Select Folder for Temporary Files"
 msgstr "Виберіть каталог для тимчасових файлів"
 
-#: app/dialogs/preferences-dialog.c:3577
+#: app/dialogs/preferences-dialog.c:3579
 msgid "_Swap folder:"
 msgstr "_Каталог резервної пам'яті:"
 
-#: app/dialogs/preferences-dialog.c:3578
+#: app/dialogs/preferences-dialog.c:3580
 msgid "Select Swap Folder"
 msgstr "Виберіть теку свопінгу"
 
-#: app/dialogs/preferences-dialog.c:3611
+#: app/dialogs/preferences-dialog.c:3613
 msgid "Brush Folders"
 msgstr "Теки пензлів"
 
-#: app/dialogs/preferences-dialog.c:3614
+#: app/dialogs/preferences-dialog.c:3616
 msgid "Reset Brush _Folders"
 msgstr "Скинути _теки пензлів"
 
-#: app/dialogs/preferences-dialog.c:3615
+#: app/dialogs/preferences-dialog.c:3617
 msgid "Select Brush Folders"
 msgstr "Виберіть теку пензлів"
 
-#: app/dialogs/preferences-dialog.c:3617
+#: app/dialogs/preferences-dialog.c:3619
 msgid "Dynamics Folders"
 msgstr "Теки з файлами динаміки малювання"
 
-#: app/dialogs/preferences-dialog.c:3620
+#: app/dialogs/preferences-dialog.c:3622
 msgid "Reset Dynamics _Folders"
 msgstr "Скинути _теки динаміки малювання"
 
-#: app/dialogs/preferences-dialog.c:3621
+#: app/dialogs/preferences-dialog.c:3623
 msgid "Select Dynamics Folders"
 msgstr "Виберіть теку з файлами динаміки малювання"
 
-#: app/dialogs/preferences-dialog.c:3623
+#: app/dialogs/preferences-dialog.c:3625
 msgid "Pattern Folders"
 msgstr "Теки текстур"
 
-#: app/dialogs/preferences-dialog.c:3626
+#: app/dialogs/preferences-dialog.c:3628
 msgid "Reset Pattern _Folders"
 msgstr "Скинути _теки текстур"
 
-#: app/dialogs/preferences-dialog.c:3627
+#: app/dialogs/preferences-dialog.c:3629
 msgid "Select Pattern Folders"
 msgstr "Виберіть теку текстури"
 
-#: app/dialogs/preferences-dialog.c:3629
+#: app/dialogs/preferences-dialog.c:3631
 msgid "Palette Folders"
 msgstr "Теки палітр"
 
-#: app/dialogs/preferences-dialog.c:3632
+#: app/dialogs/preferences-dialog.c:3634
 msgid "Reset Palette _Folders"
 msgstr "Скинути _теки палітр"
 
-#: app/dialogs/preferences-dialog.c:3633
+#: app/dialogs/preferences-dialog.c:3635
 msgid "Select Palette Folders"
 msgstr "Виберіть теку палітр"
 
-#: app/dialogs/preferences-dialog.c:3635
+#: app/dialogs/preferences-dialog.c:3637
 msgid "Gradient Folders"
 msgstr "Теки градієнтів"
 
-#: app/dialogs/preferences-dialog.c:3638
+#: app/dialogs/preferences-dialog.c:3640
 msgid "Reset Gradient _Folders"
 msgstr "Скинути _теки градієнтів"
 
-#: app/dialogs/preferences-dialog.c:3639
+#: app/dialogs/preferences-dialog.c:3641
 msgid "Select Gradient Folders"
 msgstr "Виберіть теку градієнтів"
 
-#: app/dialogs/preferences-dialog.c:3641
+#: app/dialogs/preferences-dialog.c:3643
 msgid "Font Folders"
 msgstr "Теки шрифтів"
 
-#: app/dialogs/preferences-dialog.c:3644
+#: app/dialogs/preferences-dialog.c:3646
 msgid "Reset Font _Folders"
 msgstr "Скинути _теки шрифтів"
 
-#: app/dialogs/preferences-dialog.c:3645
+#: app/dialogs/preferences-dialog.c:3647
 msgid "Select Font Folders"
 msgstr "Виберіть теку шрифтів"
 
-#: app/dialogs/preferences-dialog.c:3647
+#: app/dialogs/preferences-dialog.c:3649
 msgid "Tool Preset Folders"
 msgstr "Теки шаблону інструментів"
 
-#: app/dialogs/preferences-dialog.c:3650
+#: app/dialogs/preferences-dialog.c:3652
 msgid "Reset Tool Preset _Folders"
 msgstr "Скинути _теки типових наборів інструментів"
 
-#: app/dialogs/preferences-dialog.c:3651
+#: app/dialogs/preferences-dialog.c:3653
 msgid "Select Tool Preset Folders"
 msgstr "Вибрати теки шаблону інструментів"
 
-#: app/dialogs/preferences-dialog.c:3653
+#: app/dialogs/preferences-dialog.c:3655
 msgid "MyPaint Brush Folders"
 msgstr "Теки пензлів MyPaint"
 
-#: app/dialogs/preferences-dialog.c:3656
+#: app/dialogs/preferences-dialog.c:3658
 msgid "Reset MyPaint Brush _Folders"
 msgstr "Скинути _теки пензлів MyPaint"
 
-#: app/dialogs/preferences-dialog.c:3657
+#: app/dialogs/preferences-dialog.c:3659
 msgid "Select MyPaint Brush Folders"
 msgstr "Виберіть теки пензлів MyPaint"
 
-#: app/dialogs/preferences-dialog.c:3659
+#: app/dialogs/preferences-dialog.c:3661
 msgid "Plug-in Folders"
 msgstr "Теки додатків"
 
-#: app/dialogs/preferences-dialog.c:3662
+#: app/dialogs/preferences-dialog.c:3664
 msgid "Reset plug-in _Folders"
 msgstr "Скинути _теки додатків"
 
-#: app/dialogs/preferences-dialog.c:3663
+#: app/dialogs/preferences-dialog.c:3665
 msgid "Select plug-in Folders"
 msgstr "Виберіть теки додатків"
 
-#: app/dialogs/preferences-dialog.c:3665
+#: app/dialogs/preferences-dialog.c:3667
 msgid "Scripts"
 msgstr "Скрипти"
 
-#: app/dialogs/preferences-dialog.c:3665
+#: app/dialogs/preferences-dialog.c:3667
 msgid "Script-Fu Folders"
 msgstr "Теки Script-Fu"
 
-#: app/dialogs/preferences-dialog.c:3668
+#: app/dialogs/preferences-dialog.c:3670
 msgid "Reset Script-Fu _Folders"
 msgstr "Скинути _теки Script-Fu"
 
-#: app/dialogs/preferences-dialog.c:3669
+#: app/dialogs/preferences-dialog.c:3671
 msgid "Select Script-Fu Folders"
 msgstr "Виберіть теки Script-Fu"
 
-#: app/dialogs/preferences-dialog.c:3671
+#: app/dialogs/preferences-dialog.c:3673
 msgid "Module Folders"
 msgstr "Теки модулів"
 
-#: app/dialogs/preferences-dialog.c:3674
+#: app/dialogs/preferences-dialog.c:3676
 msgid "Reset Module _Folders"
 msgstr "Скинути _теки модулів"
 
-#: app/dialogs/preferences-dialog.c:3675
+#: app/dialogs/preferences-dialog.c:3677
 msgid "Select Module Folders"
 msgstr "Виберіть теку модулів"
 
-#: app/dialogs/preferences-dialog.c:3677
+#: app/dialogs/preferences-dialog.c:3679
 msgid "Interpreters"
 msgstr "Інтерпретатори"
 
-#: app/dialogs/preferences-dialog.c:3677
+#: app/dialogs/preferences-dialog.c:3679
 msgid "Interpreter Folders"
 msgstr "Каталоги інтерпретаторів"
 
-#: app/dialogs/preferences-dialog.c:3680
+#: app/dialogs/preferences-dialog.c:3682
 msgid "Reset Interpreter _Folders"
 msgstr "Скинути _теки інтерпретаторів"
 
-#: app/dialogs/preferences-dialog.c:3681
+#: app/dialogs/preferences-dialog.c:3683
 msgid "Select Interpreter Folders"
 msgstr "Виберіть каталоги інтерпретаторів"
 
-#: app/dialogs/preferences-dialog.c:3683
+#: app/dialogs/preferences-dialog.c:3685
 msgid "Environment"
 msgstr "Середовище"
 
-#: app/dialogs/preferences-dialog.c:3683
+#: app/dialogs/preferences-dialog.c:3685
 msgid "Environment Folders"
 msgstr "Теки середовища"
 
-#: app/dialogs/preferences-dialog.c:3686
+#: app/dialogs/preferences-dialog.c:3688
 msgid "Reset Environment _Folders"
 msgstr "Скинути _теки середовища"
 
-#: app/dialogs/preferences-dialog.c:3687
+#: app/dialogs/preferences-dialog.c:3689
 msgid "Select Environment Folders"
 msgstr "Виберіть теку середовища"
 
-#: app/dialogs/preferences-dialog.c:3689
+#: app/dialogs/preferences-dialog.c:3691
 msgid "Themes"
 msgstr "Теми"
 
-#: app/dialogs/preferences-dialog.c:3689
+#: app/dialogs/preferences-dialog.c:3691
 msgid "Theme Folders"
 msgstr "Теки стилів оформлення"
 
-#: app/dialogs/preferences-dialog.c:3692
+#: app/dialogs/preferences-dialog.c:3694
 msgid "Reset Theme _Folders"
 msgstr "Скинути _теки стилів оформлення"
 
-#: app/dialogs/preferences-dialog.c:3693
+#: app/dialogs/preferences-dialog.c:3695
 msgid "Select Theme Folders"
 msgstr "Виберіть теки стилів оформлення"
 
-#: app/dialogs/preferences-dialog.c:3695
+#: app/dialogs/preferences-dialog.c:3697
 msgid "Icon Themes"
 msgstr "Теми піктограм"
 
-#: app/dialogs/preferences-dialog.c:3695
+#: app/dialogs/preferences-dialog.c:3697
 msgid "Icon Theme Folders"
 msgstr "Теки тем піктограм"
 
-#: app/dialogs/preferences-dialog.c:3698
+#: app/dialogs/preferences-dialog.c:3700
 msgid "Reset Icon Theme _Folders"
 msgstr "Скинути _теки тем піктограм"
 
-#: app/dialogs/preferences-dialog.c:3699
+#: app/dialogs/preferences-dialog.c:3701
 msgid "Select Icon Theme Folders"
 msgstr "Виберіть теки тем піктограм"
 
@@ -19232,44 +19299,37 @@ msgstr "В"
 msgid "_Sample Merged"
 msgstr "_Об'єднувати за зразком"
 
-#: app/display/gimpdisplayshell.c:557
+#: app/display/gimpdisplayshell.c:565
 msgid "Access the image menu"
 msgstr "Доступ до меню зображення"
 
-#: app/display/gimpdisplayshell.c:720
+#: app/display/gimpdisplayshell.c:728
 msgid "Zoom image when window size changes"
 msgstr "При зміні розмірів вікна змінювати розміри зображення"
 
-#: app/display/gimpdisplayshell.c:749
+#: app/display/gimpdisplayshell.c:757
 msgid "Toggle Quick Mask"
 msgstr "Перемикнути швидку маску"
 
-#: app/display/gimpdisplayshell.c:764
+#: app/display/gimpdisplayshell.c:772
 msgid "Navigate the image display"
 msgstr "Навігація на зображенні"
 
-#: app/display/gimpdisplayshell.c:818 app/display/gimpdisplayshell.c:1608
+#: app/display/gimpdisplayshell.c:826 app/display/gimpdisplayshell.c:1616
 #: app/widgets/gimptoolbox.c:273
 msgid "Drop image files here to open them"
 msgstr "Перетягніть сюди зображення, які хочете відкрити"
 
-#: app/display/gimpdisplayshell-callbacks.c:660
+#: app/display/gimpdisplayshell-callbacks.c:681
 msgid "Unstable Development Version"
 msgstr "Нестабільна версія у розробці"
 
-#: app/display/gimpdisplayshell-callbacks.c:661
-#| msgid ""
-#| "<big>Unstable Development Version</big>\n"
-#| "\n"
-#| "<small>commit <tt>%s</tt></small>\n"
-#| "\n"
-#| "<small>Please test bugs against latest git master branch\n"
-#| "before reporting them.</small>"
+#: app/display/gimpdisplayshell-callbacks.c:682
 msgid ""
 "Please test bugs against latest git master branch before reporting them."
 msgstr ""
-"Будь ласка, перш ніж повідомляти про вади, перевірте, чи є вони в останній ве"
-"рсії із git master."
+"Будь ласка, перш ніж повідомляти про вади, перевірте, чи є вони в останній "
+"версії із git master."
 
 #: app/display/gimpdisplayshell-close.c:170
 #: app/display/gimpdisplayshell-close.c:268
@@ -19347,8 +19407,8 @@ msgid "The image has been exported to '%s'."
 msgstr "Зображення експортовано у «%s»."
 
 #: app/display/gimpdisplayshell-dnd.c:257
-#: app/display/gimpdisplayshell-dnd.c:787
-#: app/display/gimpdisplayshell-dnd.c:846
+#: app/display/gimpdisplayshell-dnd.c:790
+#: app/display/gimpdisplayshell-dnd.c:849
 msgid "Drop New Layer"
 msgstr "Опускання нового шару"
 
@@ -19398,9 +19458,9 @@ msgctxt "undo-type"
 msgid "Drop color to layer"
 msgstr "Опустити колір на шар"
 
-#: app/display/gimpdisplayshell-dnd.c:820
-#: app/display/gimpdisplayshell-dnd.c:837 app/widgets/gimplayertreeview.c:927
-#: app/widgets/gimptoolbox-dnd.c:296
+#: app/display/gimpdisplayshell-dnd.c:823
+#: app/display/gimpdisplayshell-dnd.c:840 app/widgets/gimplayertreeview.c:927
+#: app/widgets/gimptoolbox-dnd.c:298
 msgid "Dropped Buffer"
 msgstr "Переміщений буфер"
 
@@ -19486,13 +19546,13 @@ msgid "(clean)"
 msgstr "(не змінено)"
 
 #: app/display/gimpdisplayshell-title.c:410
-#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1205
+#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1219
 #: app/widgets/gimpbuffersourcebox.c:166 app/widgets/gimpbuffersourcebox.c:296
-#: app/widgets/gimpdeviceinfo.c:1154 app/widgets/gimpdeviceinfo.c:1179
+#: app/widgets/gimpdeviceinfo.c:1150 app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
 msgstr "(немає)"
 
-#: app/display/gimpdisplayshell-tool-events.c:1860
+#: app/display/gimpdisplayshell-tool-events.c:1866
 #, c-format
 msgid "Layer picked: '%s'"
 msgstr "Вибрано шар: '%s'"
@@ -19524,7 +19584,7 @@ msgstr ""
 msgid "_Proof Colors"
 msgstr "Пр_оба кольорів"
 
-#: app/display/gimpstatusbar.c:508 app/display/gimpstatusbar.c:2169
+#: app/display/gimpstatusbar.c:508 app/display/gimpstatusbar.c:2166
 msgid "Current Soft-Proofing Profile"
 msgstr "Поточний профіль для проби кольорів"
 
@@ -19948,34 +20008,34 @@ msgstr "Натисніть і перетягніть, щоб пересунут�
 msgid "Click-Drag to shear"
 msgstr "Натисніть і перетягніть для перекошування"
 
-#: app/file/file-open.c:216
+#: app/file/file-open.c:226
 #, c-format
 msgid "%s plug-in returned SUCCESS but did not return an image"
 msgstr "Доповнення %s успішно завершило роботу, але не повернуло зображення."
 
-#: app/file/file-open.c:227
+#: app/file/file-open.c:237
 #, c-format
 msgid "%s plug-in could not open image"
 msgstr "Доповненню %s не вдалось відкрити зображення"
 
-#: app/file/file-open.c:643
+#: app/file/file-open.c:655
 msgid "Image doesn't contain any layers"
 msgstr "Зображення не містить шарів"
 
-#: app/file/file-open.c:702
+#: app/file/file-open.c:714
 #, c-format
 msgid "Opening '%s' failed: %s"
 msgstr "Не вдалось відкрити «%s»: %s"
 
-#: app/file/file-open.c:899 app/file/file-save.c:122
+#: app/file/file-open.c:911 app/file/file-save.c:129
 msgid "Not a regular file"
 msgstr "Не є звичайним файлом"
 
-#: app/file/file-open.c:908 app/file/file-save.c:131
+#: app/file/file-open.c:920 app/file/file-save.c:138
 msgid "Permission denied"
 msgstr "Доступ заборонений"
 
-#: app/file/file-open.c:972
+#: app/file/file-open.c:984
 #, c-format
 msgid ""
 "Only platform-native file paths are supported: '%s' cannot be opened as link."
@@ -19983,7 +20043,7 @@ msgstr ""
 "Передбачено підтримку лише рідних для платформи шляхів до файлів: «%s» не "
 "можна відкривати як посилання."
 
-#: app/file/file-open.c:1012
+#: app/file/file-open.c:1024
 #, c-format
 msgid "Circular reference detected with '%s'."
 msgstr "Виявлено циклічне посилання з «%s»."
@@ -20016,11 +20076,11 @@ msgstr "Завантажено %s даних зображення"
 msgid "Uploaded %s of image data"
 msgstr "Вивантажено %s даних зображення"
 
-#: app/file/file-save.c:115
+#: app/file/file-save.c:122
 msgid "Failed to get file information"
 msgstr "Не вдалось отримати інформацію про файл"
 
-#: app/file/file-save.c:287
+#: app/file/file-save.c:294
 #, c-format
 msgid "%s plug-in could not save image"
 msgstr "Доповненню %s не вдалось зберегти зображення"
@@ -20889,17 +20949,17 @@ msgstr "Затиснути виведення"
 msgid "Clamp final output values."
 msgstr "Затиснути остаточні виведені значення."
 
-#: app/operations/gimplevelsconfig.c:884
+#: app/operations/gimplevelsconfig.c:888
 msgid "not a GIMP Levels file"
 msgstr "не є файлом рівнів GIMP"
 
-#: app/operations/gimplevelsconfig.c:968 app/operations/gimplevelsconfig.c:1101
-#: app/operations/gimplevelsconfig.c:1104
+#: app/operations/gimplevelsconfig.c:972 app/operations/gimplevelsconfig.c:1105
+#: app/operations/gimplevelsconfig.c:1108
 #, c-format
 msgid "parse error"
 msgstr "помилка при синтаксичному розборі"
 
-#: app/operations/gimplevelsconfig.c:1003
+#: app/operations/gimplevelsconfig.c:1007
 msgid "Writing levels file failed: "
 msgstr "Запис у файл рівнів не вдався:"
 
@@ -21245,11 +21305,11 @@ msgstr "Розмір каплі Пера"
 #. angle frame
 #: app/paint/gimpinkoptions.c:81 app/paint/gimpinkoptions.c:120
 #: app/paint/gimppaintoptions.c:227 app/tools/gimptransform3dtool.c:321
-#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:200
+#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:212
 msgid "Angle"
 msgstr "Кут"
 
-#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:164
+#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:172
 #: app/widgets/gimpdynamicsoutputeditor.c:73
 msgid "Tilt"
 msgstr "Нахил"
@@ -21260,7 +21320,7 @@ msgstr "Нахил"
 msgid "Shape"
 msgstr "Форма"
 
-#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:190
+#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:202
 msgid "Aspect ratio"
 msgstr "Відношення сторін"
 
@@ -21293,7 +21353,7 @@ msgid "Base Opacity"
 msgstr "Базова непрозорість"
 
 #: app/paint/gimpmybrushoptions.c:121 app/paint/gimppaintoptions.c:241
-#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:180
+#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:192
 msgid "Hardness"
 msgstr "Жорсткість"
 
@@ -21334,7 +21394,7 @@ msgid "Aspect Ratio"
 msgstr "Співвідношення сторін"
 
 #: app/paint/gimppaintoptions.c:234 app/tools/gimpwarpoptions.c:113
-#: app/widgets/gimpbrusheditor.c:210 app/widgets/gimpbrushfactoryview.c:102
+#: app/widgets/gimpbrusheditor.c:222 app/widgets/gimpbrushfactoryview.c:102
 #: app/widgets/gimpgrideditor.c:181
 msgid "Spacing"
 msgstr "Проміжок"
@@ -22447,7 +22507,7 @@ msgstr ""
 msgid "Bad binary format string in interpreter file %s"
 msgstr "Неправильний двійковий формат рядка у інтерпретованому файлі %s"
 
-#: app/plug-in/gimpplugin.c:252
+#: app/plug-in/gimpplugin.c:259
 #, c-format
 msgid ""
 "Plug-in crashed: \"%s\"\n"
@@ -22999,11 +23059,11 @@ msgstr "Не вдалося завантажити деякі шрифти:%s"
 msgid "Add Text Layer"
 msgstr "Додавання текстового шару"
 
-#: app/text/gimptext-parasite.c:184
+#: app/text/gimptext-parasite.c:185
 msgid "Invalid markup format in text parasite"
 msgstr "Некоректний формат розмітки у текстовому шарі"
 
-#: app/text/gimptext-parasite.c:218
+#: app/text/gimptext-parasite.c:219
 msgid "Empty text parasite"
 msgstr "Порожній текстовий шар"
 
@@ -23524,7 +23584,7 @@ msgstr ""
 "Заповнити початкові позиції\n"
 "клітки простим кольором"
 
-#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1258
+#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "Перетворення кліткою"
 
@@ -23553,11 +23613,11 @@ msgstr "Активний пункт — невидимий."
 msgid "Press ENTER to commit the transform"
 msgstr "Натисніть «ENTER», щоб здійснити перетворення"
 
-#: app/tools/gimpcagetool.c:1172
+#: app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "Обчислення коефіцієнту клітки"
 
-#: app/tools/gimpcagetool.c:1301
+#: app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "Перетворення клітки"
 
@@ -24808,7 +24868,7 @@ msgstr ""
 "Змінити розмір вікна зображення, щоб умістити новий рівень масштабування "
 
 #: app/tools/gimpmagnifyoptions.c:92 app/tools/gimptransformoptions.c:97
-#: app/widgets/gimpdynamicseditor.c:163
+#: app/widgets/gimpdynamicseditor.c:171
 #: app/widgets/gimpdynamicsoutputeditor.c:72
 msgid "Direction"
 msgstr "Напрямок"
@@ -25851,7 +25911,7 @@ msgstr "Немає шару."
 msgid "Exactly one path must be selected."
 msgstr "Слід позначити точно один контур."
 
-#: app/tools/gimptexttool-editor.c:1463
+#: app/tools/gimptexttool-editor.c:1509
 msgid "GIMP Text Editor"
 msgstr "Текстовий редактор GIMP"
 
@@ -26201,39 +26261,39 @@ msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr ""
 "Застосування перетворення призведе до збільшення зображення у %g разів."
 
-#: app/tools/gimptransformtool.c:723
+#: app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "Немає шару для перетворення."
 
-#: app/tools/gimptransformtool.c:732
+#: app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "Позиція і розмір позначеного шару заблоковані від змін"
 
-#: app/tools/gimptransformtool.c:746
+#: app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "Позначене не перетинається з позначеним шаром."
 
-#: app/tools/gimptransformtool.c:753
+#: app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "Немає позначеної ділянки для перетворення."
 
-#: app/tools/gimptransformtool.c:768
+#: app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "Немає контуру для перетворення."
 
-#: app/tools/gimptransformtool.c:775
+#: app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "Елементи позначеного контуру заблоковані від змін"
 
-#: app/tools/gimptransformtool.c:777
+#: app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "Позиція позначеного контуру заблокована від змін."
 
-#: app/tools/gimptransformtool.c:779
+#: app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "Позначений контур не містить штрихів."
 
-#: app/tools/gimptransformtool.c:859
+#: app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "Поточне перетворення є некоректним"
 
@@ -26573,7 +26633,7 @@ msgstr "Гладке викривлення"
 msgid "_Search:"
 msgstr "З_найти:"
 
-#: app/widgets/gimpactiongroup.c:1200
+#: app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
@@ -26626,15 +26686,15 @@ msgstr ""
 msgid "Changing shortcut failed."
 msgstr "Не вдалось змінити комбінації клавіші."
 
-#: app/widgets/gimpbrusheditor.c:142
+#: app/widgets/gimpbrusheditor.c:154
 msgid "Shape:"
 msgstr "Форма:"
 
-#: app/widgets/gimpbrusheditor.c:170
+#: app/widgets/gimpbrusheditor.c:182
 msgid "Spikes"
 msgstr "Шипи"
 
-#: app/widgets/gimpbrusheditor.c:215 app/widgets/gimpbrushfactoryview.c:106
+#: app/widgets/gimpbrusheditor.c:227 app/widgets/gimpbrushfactoryview.c:106
 msgid "Percentage of width of brush"
 msgstr "Відсоток ширини пензлів"
 
@@ -27725,7 +27785,7 @@ msgstr ""
 "Наступного разу, коли приєднаєте цей пристрій, буде використано типові "
 "налаштування.  "
 
-#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:161
+#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:169
 #: app/widgets/gimpdynamicsoutputeditor.c:70
 msgid "Pressure"
 msgstr "Натиск"
@@ -27745,7 +27805,7 @@ msgstr "Нахил по Y"
 #. * TODO: this should be actually tested with a device having such
 #. * feature.
 #.
-#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:165
+#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:173
 #: app/widgets/gimpdynamicsoutputeditor.c:74
 msgid "Wheel"
 msgstr "Колесо"
@@ -27754,7 +27814,7 @@ msgstr "Колесо"
 msgid "Distance"
 msgstr "Відстань"
 
-#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:166
+#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:174
 #: app/widgets/gimpdynamicsoutputeditor.c:75
 msgid "Rotation"
 msgstr "Обертання"
@@ -27771,11 +27831,11 @@ msgstr "Крива натиску"
 msgid "Pad actions"
 msgstr "Дії панелі"
 
-#: app/widgets/gimpdeviceinfo.c:1139 app/widgets/gimpdeviceinfo.c:1164
+#: app/widgets/gimpdeviceinfo.c:1135 app/widgets/gimpdeviceinfo.c:1160
 msgid "(Device not present)"
 msgstr "(Немає пристрою)"
 
-#: app/widgets/gimpdeviceinfo.c:1147 app/widgets/gimpdeviceinfo.c:1172
+#: app/widgets/gimpdeviceinfo.c:1143 app/widgets/gimpdeviceinfo.c:1168
 msgid "(Virtual device)"
 msgstr "(Віртуальний пристрій)"
 
@@ -27843,26 +27903,26 @@ msgstr "Стрічка %d"
 msgid "Select Pad Event Action"
 msgstr "Виберіть дію для події панелі"
 
-#: app/widgets/gimpdevicestatus.c:164
+#: app/widgets/gimpdevicestatus.c:173
 msgid "Save device status"
 msgstr "Зберегти стан пристрою"
 
-#: app/widgets/gimpdevicestatus.c:632
+#: app/widgets/gimpdevicestatus.c:641
 #, c-format
 msgid "Foreground: %d, %d, %d (in color space of \"%s\")"
 msgstr "Передній план: %d, %d, %d (у просторі кольорів «%s»)"
 
-#: app/widgets/gimpdevicestatus.c:636
+#: app/widgets/gimpdevicestatus.c:645
 #, c-format
 msgid "Foreground: %d, %d, %d (in sRGB)"
 msgstr "Передній план: %d, %d, %d (у sRGB)"
 
-#: app/widgets/gimpdevicestatus.c:643
+#: app/widgets/gimpdevicestatus.c:652
 #, c-format
 msgid "Background: %d, %d, %d (in color space of \"%s\")"
 msgstr "Тло: %d, %d, %d (у просторі кольорів «%s»)"
 
-#: app/widgets/gimpdevicestatus.c:647
+#: app/widgets/gimpdevicestatus.c:656
 #, c-format
 msgid "Background: %d, %d, %d (in sRGB)"
 msgstr "Тло: %d, %d, %d (у sRGB)"
@@ -27915,11 +27975,11 @@ msgid "Configure this tab"
 msgstr "Налаштовувати цю вкладку"
 
 #. Auto button
-#: app/widgets/gimpdockwindow.c:410
+#: app/widgets/gimpdockwindow.c:411
 msgid "Auto"
 msgstr "Авто"
 
-#: app/widgets/gimpdockwindow.c:421
+#: app/widgets/gimpdockwindow.c:422
 msgid ""
 "When enabled, the dialog automatically follows the image you are working on."
 msgstr ""
@@ -27978,26 +28038,26 @@ msgstr "Вилучити позначений фільтр."
 msgid "Cannot reorder a filter that is being edited."
 msgstr "Не можна змінювати місце у порядку для фільтра, який редагують."
 
-#: app/widgets/gimpdynamicseditor.c:162
+#: app/widgets/gimpdynamicseditor.c:170
 #: app/widgets/gimpdynamicsoutputeditor.c:71
 msgid "Velocity"
 msgstr "Швидкість"
 
-#: app/widgets/gimpdynamicseditor.c:167
+#: app/widgets/gimpdynamicseditor.c:175
 #: app/widgets/gimpdynamicsoutputeditor.c:76
 msgid "Random"
 msgstr "Випадковість"
 
-#: app/widgets/gimpdynamicseditor.c:168
+#: app/widgets/gimpdynamicseditor.c:176
 #: app/widgets/gimpdynamicsoutputeditor.c:77
 msgid "Fade"
 msgstr "Згасання"
 
-#: app/widgets/gimpdynamicseditor.c:181
+#: app/widgets/gimpdynamicseditor.c:189
 msgid "Mapping matrix"
 msgstr "Матриця прилипання"
 
-#: app/widgets/gimpdynamicseditor.c:314 app/widgets/gimptoolpreseteditor.c:152
+#: app/widgets/gimpdynamicseditor.c:322 app/widgets/gimptoolpreseteditor.c:165
 msgid "Icon:"
 msgstr "Піктограма:"
 
@@ -28583,11 +28643,11 @@ msgstr "Змінити колір палітри"
 msgid "Edit Color Palette Entry"
 msgstr "Змінити запис палітри кольорів"
 
-#: app/widgets/gimppdbdialog.c:319
+#: app/widgets/gimppdbdialog.c:324
 msgid "The corresponding plug-in may have crashed."
 msgstr "Можливо, відповідний додаток завершив роботу аварійно."
 
-#: app/widgets/gimppdbdialog.c:323
+#: app/widgets/gimppdbdialog.c:328
 #, c-format
 msgid ""
 "Unable to run %s callback.\n"
@@ -29103,7 +29163,7 @@ msgstr "Відновити шаблон інструментів…"
 msgid "Delete Tool Preset..."
 msgstr "Вилучити шаблон інструментів…"
 
-#: app/widgets/gimptoolpreseteditor.c:322
+#: app/widgets/gimptoolpreseteditor.c:335
 #, c-format
 msgid "%s Preset"
 msgstr "Шаблон %s"
