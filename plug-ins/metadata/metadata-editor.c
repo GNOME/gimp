@@ -542,7 +542,7 @@ static const me_table_info  table_info[] =
 {
   { location_shown_info,        n_location_shown_info,        iptc_extension_tab_data, C_LOCATION_SHOWN },
   { featured_organization_info, n_featured_organization_info, iptc_extension_tab_data, C_FEATURED_ORG },
-  { featured_organization_code_info, n_featured_organization_code_info, 
+  { featured_organization_code_info, n_featured_organization_code_info,
                                                               iptc_extension_tab_data, C_FEATURED_ORG_CODE },
   { artwork_object_info,        n_artwork_object_info,        iptc_extension_tab_data, C_ART_OBJECT },
   { model_release_id_info,      n_model_release_id_info,      iptc_extension_tab_data, C_MODEL_RELEASE_ID },
@@ -1530,7 +1530,9 @@ on_date_button_clicked (GtkButton *widget,
   GtkWidget      *calendar;
   const gchar    *date_text;
   GDateTime      *current_datetime;
-  guint           year, month, day;
+  guint           year  = 0;
+  guint           month = 1;
+  guint           day   = 0;
 
   date_text = gtk_entry_get_text (GTK_ENTRY (entry_widget));
   if (date_text && date_text[0] != '\0')
@@ -1545,9 +1547,12 @@ on_date_button_clicked (GtkButton *widget,
   else
     {
       current_datetime = g_date_time_new_now_local ();
-      year = g_date_time_get_year (current_datetime);
+
+      year  = g_date_time_get_year (current_datetime);
       month = g_date_time_get_month (current_datetime) - 1;
-      day = g_date_time_get_day_of_month (current_datetime);
+      day   = g_date_time_get_day_of_month (current_datetime);
+
+      g_date_time_unref (current_datetime);
     }
 
   calendar_dialog =
@@ -1587,6 +1592,7 @@ on_date_button_clicked (GtkButton *widget,
   if (gtk_dialog_run (GTK_DIALOG (calendar_dialog)) == GTK_RESPONSE_OK)
     {
       GString *date;
+
       gtk_calendar_get_date (GTK_CALENDAR (calendar), &year, &month, &day);
       date = g_string_new ("");
       g_string_printf (date, "%u-%02u-%02uT00:00:00+00:00", year, month + 1, day);
@@ -2243,7 +2249,7 @@ metadata_dialog_editor_set_metadata (metadata_editor *meta_info)
 
   /* Setup Comboboxes */
 
-  /* FIXME: Eventually we should create a dedicated rating widget 
+  /* FIXME: Eventually we should create a dedicated rating widget
    * for Xmp.xmp.Rating, but for now treat it as a regular combo.
    */
 
@@ -3285,7 +3291,7 @@ metadata_editor_set_value (metadata_editor *args,
   if (mode == MODE_SINGLE)
     {
       GtkEntry *entry_widget = GTK_ENTRY (widget);
-      
+
       gtk_entry_set_text (entry_widget, value);
     }
   else if (mode == MODE_MULTI)
@@ -3350,7 +3356,7 @@ metadata_editor_write_callback (GtkWidget       *dialog,
           const gchar         **primary     = NULL;
           const gchar         **secondary   = NULL;
 
-          /* FIXME For now we base whether to use type BAG or SEQ on whether 
+          /* FIXME For now we base whether to use type BAG or SEQ on whether
            * there is an alternative subtag defined. If we add more multi tags
            * to the list this may have to be revised! */
           if (list_metadata[i].alt_subtags == NULL)
@@ -3776,7 +3782,7 @@ metadata_editor_write_callback (GtkWidget       *dialog,
                       gexiv2_metadata_try_clear_tag (GEXIV2_METADATA (g_metadata),
                                                      equivalent_metadata_tags[oti].tag,
                                                      NULL);
-                    }  
+                    }
                 }
               else
                 {
@@ -3790,7 +3796,7 @@ metadata_editor_write_callback (GtkWidget       *dialog,
                       set_tag_string (g_metadata, equivalent_metadata_tags[oti].tag,
                                       combo_metadata[ci].metadata_values[value].data,
                                       FALSE);
-                    }  
+                    }
                 }
             }
         }
