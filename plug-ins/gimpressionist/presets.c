@@ -101,7 +101,8 @@ static char presetdesc[4096] = "";
 static const char *factory_defaults = "<Factory defaults>";
 
 static gchar *
-get_early_line_from_preset (gchar *full_path, const gchar *prefix)
+get_early_line_from_preset (gchar       *full_path,
+                            const gchar *prefix)
 {
   FILE *f;
   gchar line[4096];
@@ -112,18 +113,18 @@ get_early_line_from_preset (gchar *full_path, const gchar *prefix)
   if (f)
     {
       /* Skip the preset magic. */
-      fgets (line, 10, f);
-      if (!strncmp (line, PRESETMAGIC, 4))
+      if (fgets (line, 10, f) &&
+          ! strncmp (line, PRESETMAGIC, 4))
         {
           for (line_idx = 0; line_idx < 5; line_idx++)
             {
-              if (!fgets (line, sizeof (line), f))
+              if (! fgets (line, sizeof (line), f))
                 break;
               g_strchomp (line);
-              if (!strncmp (line, prefix, prefix_len))
+              if (! strncmp (line, prefix, prefix_len))
                 {
                   fclose(f);
-                  return g_strdup (line+prefix_len);
+                  return g_strdup (line + prefix_len);
                 }
             }
         }
@@ -477,22 +478,25 @@ load_preset (const gchar *fn)
   FILE *f;
 
   f = g_fopen (fn, "rt");
-  if (!f)
+  if (! f)
     {
       g_printerr ("Error opening file \"%s\" for reading!\n",
                   gimp_filename_to_utf8 (fn));
       return -1;
     }
-  fgets (line, 10, f);
-  if (strncmp (line, PRESETMAGIC, 4))
+
+  if (fgets (line, 10, f))
     {
-      fclose (f);
-      return load_old_preset (fn);
+      if (strncmp (line, PRESETMAGIC, 4))
+        {
+          fclose (f);
+          return load_old_preset (fn);
+        }
     }
 
   restore_default_values ();
 
-  while (!feof (f))
+  while (! feof (f))
     {
       char *tmps;
 

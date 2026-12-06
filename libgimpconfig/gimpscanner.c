@@ -108,7 +108,7 @@ gimp_scanner_new_file (GFile   *file,
 
       if (! mapped)
         {
-          if (error)
+          if (error && *error)
             {
               (*error)->domain = GIMP_CONFIG_ERROR;
               (*error)->code   = ((*error)->code == G_FILE_ERROR_NOENT ?
@@ -135,7 +135,7 @@ gimp_scanner_new_file (GFile   *file,
 
       if (! input)
         {
-          if (error)
+          if (error && *error)
             {
               (*error)->domain = GIMP_CONFIG_ERROR;
               (*error)->code   = ((*error)->code == G_IO_ERROR_NOT_FOUND ?

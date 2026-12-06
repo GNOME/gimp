@@ -690,6 +690,7 @@ read_dds (GFile                *file,
                             pixels, buf, error))
             {
               fclose (fp);
+              g_free (elem);
               gimp_image_delete (image);
               return GIMP_PDB_EXECUTION_ERROR;
             }
@@ -698,6 +699,7 @@ read_dds (GFile                *file,
                               pixels, buf, read_mipmaps, error))
             {
               fclose (fp);
+              g_free (elem);
               gimp_image_delete (image);
               return GIMP_PDB_EXECUTION_ERROR;
             }

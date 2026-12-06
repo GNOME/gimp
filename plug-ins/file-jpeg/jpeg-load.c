@@ -318,13 +318,13 @@ load_image (GFile        *file,
                   memcpy (photoshop_data + photoshop_len,
                           data + sizeof (JPEG_APP_HEADER_PS),
                           len - sizeof (JPEG_APP_HEADER_PS));
-                  
+
                   photoshop_len += len;
                   photoshop_len -= sizeof (JPEG_APP_HEADER_PS);
-                  
+
                   if (ps_metadata_loaded)
                     *ps_metadata_loaded = TRUE;
-                  
+
 #ifdef GIMP_UNSTABLE
                   g_print ("jpeg-load: found Photoshop block (%d bytes) %s\n",
                            (gint) (len - sizeof (JPEG_APP_HEADER_PS)), data);
@@ -411,6 +411,7 @@ load_image (GFile        *file,
         encoding = "cmyk u8";
       else
         encoding = "cmyk u16";
+
       if (cmyk_profile)
         {
           space = gimp_color_profile_get_space (cmyk_profile,
@@ -819,8 +820,7 @@ load_mpo_image (GFile      *file,
   file_size = ftell (fp);
   fseek (fp, 0, SEEK_SET);
 
-  data = g_try_malloc0 (file_size);
-  if (! data)
+  if (! (data = g_try_malloc0 (file_size)))
     {
       fclose (fp);
       return FALSE;
@@ -916,6 +916,7 @@ load_mpo_image (GFile      *file,
           data++;
         }
     }
+  g_free (data);
 
   return TRUE;
 }
