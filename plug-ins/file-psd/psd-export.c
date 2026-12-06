@@ -1694,14 +1694,20 @@ save_layer_and_mask (GOutputStream       *output,
       else
         layerName = g_strdup ("</Layer group>");
       if (! write_pascalstring (output, layerName, 4, "layer name", error))
-        return FALSE;
+        {
+          g_free (layerName);
+          return FALSE;
+        }
 
       IFDBG(1) g_debug ("\t\tLayer name: %s", layerName);
 
       /* Additional layer information blocks */
       /* Unicode layer name */
       if (! write_datablock_luni (output, layerName, "luni extra data block", error))
-        return FALSE;
+        {
+          g_free (layerName);
+          return FALSE;
+        }
 
       g_free (layerName);
 
@@ -2570,7 +2576,7 @@ get_pixel_format (GimpDrawable  *drawable,
                                           GIMP_COLOR_RENDERING_INTENT_RELATIVE_COLORIMETRIC,
                                           error);
 
-          if (! space)
+          if (! space && (error && *error))
             {
               g_printerr ("%s: error getting the profile space: %s",
                           G_STRFUNC, (*error)->message);

@@ -253,6 +253,7 @@ debug_show_image_graph (GimpImage *source_image)
 
   if (buffer)
     {
+      GFile *file;
       gchar *new_name;
 
       /* This should not happen but "gegl:introspect" is a bit fickle as
@@ -265,9 +266,11 @@ debug_show_image_graph (GimpImage *source_image)
 
       new_image = gimp_create_image_from_buffer (source_image->gimp,
                                                  buffer, new_name);
-      gimp_image_set_file (new_image, g_file_new_for_uri (new_name));
+      file = g_file_new_for_uri (new_name);
+      gimp_image_set_file (new_image, file);
 
       g_free (new_name);
+      g_object_unref (file);
       g_object_unref (buffer);
     }
 

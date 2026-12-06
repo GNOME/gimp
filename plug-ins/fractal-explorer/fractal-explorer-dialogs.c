@@ -1646,9 +1646,9 @@ gint
 load_options (fractalexplorerOBJ *xxx,
               FILE               *fp)
 {
-  gchar load_buf[MAX_LOAD_LINE];
-  gchar str_buf[MAX_LOAD_LINE];
-  gchar opt_buf[MAX_LOAD_LINE];
+  gchar load_buf[MAX_LOAD_LINE] = { 0 };
+  gchar str_buf[MAX_LOAD_LINE]  = { 0 };
+  gchar opt_buf[MAX_LOAD_LINE]  = { 0 };
 
   /*  default values  */
   xxx->opts            = standardvals;

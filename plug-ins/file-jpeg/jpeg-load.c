@@ -311,13 +311,13 @@ load_image (GFile        *file,
                   memcpy (photoshop_data + photoshop_len,
                           data + sizeof (JPEG_APP_HEADER_PS),
                           len - sizeof (JPEG_APP_HEADER_PS));
-                  
+
                   photoshop_len += len;
                   photoshop_len -= sizeof (JPEG_APP_HEADER_PS);
-                  
+
                   if (ps_metadata_loaded)
                     *ps_metadata_loaded = TRUE;
-                  
+
 #ifdef GIMP_UNSTABLE
                   g_print ("jpeg-load: found Photoshop block (%d bytes) %s\n",
                            (gint) (len - sizeof (JPEG_APP_HEADER_PS)), data);
@@ -401,6 +401,7 @@ load_image (GFile        *file,
   if (cinfo.out_color_space == JCS_CMYK)
     {
       encoding = "cmyk u8";
+
       if (cmyk_profile)
         {
           space = gimp_color_profile_get_space (cmyk_profile,

@@ -67,19 +67,24 @@ gimp_init_signal_handlers (gchar **backtrace_file)
 #ifdef G_OS_WIN32
 #ifdef ENABLE_RELOCATABLE_RESOURCES
   /* FIXME: https://github.com/jrfonseca/drmingw/issues/91 */
-  bin_dir = g_build_filename (gimp_installation_directory (), "bin", NULL);
+  bin_dir           = g_build_filename (gimp_installation_directory (), "bin",
+                                        NULL);
   codeview_path_len = strlen (g_getenv ("_NT_SYMBOL_PATH") ? g_getenv ("_NT_SYMBOL_PATH") : "") + strlen (bin_dir) + 2;
-  codeview_path = g_try_malloc (codeview_path_len);
+  codeview_path     = g_try_malloc0 (codeview_path_len);
   if (codeview_path == NULL)
     {
       g_warning ("Failed to allocate memory");
     }
-  if (g_getenv ("_NT_SYMBOL_PATH"))
-    g_snprintf (codeview_path, codeview_path_len, "%s;%s", bin_dir, g_getenv ("_NT_SYMBOL_PATH"));
   else
-    g_snprintf (codeview_path, codeview_path_len, "%s", bin_dir);
-  g_setenv ("_NT_SYMBOL_PATH", codeview_path, TRUE);
-  g_free (codeview_path);
+    {
+      if (g_getenv ("_NT_SYMBOL_PATH"))
+        g_snprintf (codeview_path, codeview_path_len, "%s;%s", bin_dir,
+                    g_getenv ("_NT_SYMBOL_PATH"));
+      else
+        g_snprintf (codeview_path, codeview_path_len, "%s", bin_dir);
+      g_setenv ("_NT_SYMBOL_PATH", codeview_path, TRUE);
+      g_free (codeview_path);
+    }
   g_free (bin_dir);
 #endif
 

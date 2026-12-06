@@ -102,7 +102,7 @@ delta_e (gfloat* src1,
   h1_ = (tmp >= 0.0) ? tmp : tmp + 360;
   tmp = atan2 (b2, a2_) * 180 / G_PI;
   h2_ = (tmp >= 0) ? tmp: tmp + 360;
-  tmp = abs (h1_ - h2_);
+  tmp = fabs (h1_ - h2_);
   Ha_ = (tmp > 180) ? (h1_ + h2_ + 360) / 2.0 : (h1_ + h2_) / 2.0;
   T = 1 - 0.17 * cos ((Ha_ - 30) * G_PI / 180) +
     0.24 * cos ((Ha_ * 2) * G_PI / 180) +
@@ -146,6 +146,7 @@ image_compare (gchar *composition_path,
 
   {
     GeglNode *graph, *sink;
+
     graph = gegl_graph (sink=gegl_node ("gegl:buffer-sink", "buffer", &bufferA, NULL,
                                         gegl_node ("gegl:load", "path", composition_path, NULL)));
     gegl_node_process (sink);
@@ -204,7 +205,7 @@ image_compare (gchar *composition_path,
      b = bufB;
      d = debug;
 
-     for (i=0; i < pixels; i++)
+     for (i = 0; i < pixels; i++)
        {
          gdouble diff = delta_e (a, b);
 
@@ -263,29 +264,32 @@ image_compare (gchar *composition_path,
        {
          GeglNode *graph, *sink;
          gchar    *debug_path;
-         gint      ext_length;
+         gchar    *ext;
+         gint      ext_length = 0;
 
          g_print ("\nBuffers differ\n"
                   "  wrong pixels   : %i/%i (%2.2f%%)\n"
                   "  max Δe         : %2.3f\n"
                   "  avg Δe (wrong) : %2.3f(wrong) %2.3f(total)\n",
-                  wrong_pixels, pixels, (wrong_pixels*100.0/pixels),
+                  wrong_pixels, pixels, (wrong_pixels * 100.0/pixels),
                   max_diff,
                   diffsum/wrong_pixels,
                   diffsum/pixels);
 
-         debug_path = g_malloc (strlen (composition_path)+16);
-         ext_length = strlen (strrchr (composition_path, '.'));
+         debug_path = g_malloc (strlen (composition_path) + 16);
+         ext        = strrchr (composition_path, '.');
+         if (ext)
+           ext_length = strlen (ext);
 
-         memcpy (debug_path, composition_path, strlen (composition_path)+1);
-         memcpy (debug_path + strlen(composition_path)-ext_length, "-diff.png", 11);
-         graph = gegl_graph (sink=gegl_node ("gegl:png-save",
-                                             "path", debug_path, NULL,
-                                             gegl_node ("gegl:buffer-source",
-                                                        "buffer", debug_buf, NULL)));
+         memcpy (debug_path, composition_path, strlen (composition_path) + 1);
+         memcpy (debug_path + strlen (composition_path) - ext_length,
+                 "-diff.png", 11);
+         graph = gegl_graph (sink = gegl_node ("gegl:png-save",
+                                               "path", debug_path, NULL,
+                                               gegl_node ("gegl:buffer-source",
+                                                          "buffer", debug_buf, NULL)));
          gegl_node_process (sink);
          g_object_unref (graph);
-         g_object_unref (debug_buf);
 
          result = FALSE;
        }
