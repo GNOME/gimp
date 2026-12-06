@@ -33,8 +33,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-04 23:58+0000\n"
-"PO-Revision-Date: 2026-12-05 10:11+0100\n"
+"POT-Creation-Date: 2026-12-05 13:18+0000\n"
+"PO-Revision-Date: 2026-12-06 13:45+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -5196,7 +5196,7 @@ msgstr "Geen laatst gebruikte filters"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:341 app/tools/gimppainttool.c:355
-#: app/tools/gimptransformtool.c:739
+#: app/tools/gimptransformtool.c:740
 #: app/widgets/gimpdrawabletreeview-filters.c:630
 msgid "A selected layer is not visible."
 msgstr "Een geselecteerde laag is niet zichtbaar."
@@ -12249,7 +12249,7 @@ msgstr "Kracht"
 #: app/core/core-enums.c:570
 msgctxt "dynamics-output-type"
 msgid "Aspect ratio"
-msgstr "Helling"
+msgstr "Verhouding"
 
 #: app/core/core-enums.c:571
 msgctxt "dynamics-output-type"
@@ -13579,7 +13579,7 @@ msgstr "Hardheid van penseel"
 
 #: app/core/gimpbrushgenerated.c:167 app/paint/gimppaintoptions.c:221
 msgid "Brush Aspect Ratio"
-msgstr "Helling van penseel"
+msgstr "Vernouding van penseel"
 
 #: app/core/gimpbrushgenerated.c:174 app/paint/gimppaintoptions.c:228
 msgid "Brush Angle"
@@ -14836,7 +14836,7 @@ msgid "Could not open thumbnail '%s': %s"
 msgstr "Kon miniatuurbestand ‘%s’ niet openen: %s"
 
 #: app/core/gimpitem.c:1861 app/core/gimpitem.c:1928
-#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
+#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:731
 #: app/widgets/gimpdrawabletreeview-filters.c:637
 msgid "A selected layer's pixels are locked."
 msgstr "De pixels van een geselecteerde laag zijn vergrendeld."
@@ -15966,7 +15966,6 @@ msgstr "gebouwd uit de bron"
 #. Translators: build id, revision number
 #: app/dialogs/about-dialog.c:1132
 #, c-format
-#| msgid "%s (revision %d)"
 msgid "%s revision %d"
 msgstr "%s revisie %d"
 
@@ -15975,34 +15974,25 @@ msgid "Version:"
 msgstr "Versie:"
 
 #: app/dialogs/about-dialog.c:1148
-#| msgctxt "HSV color space"
-#| msgid "S:"
 msgid "OS:"
 msgstr "OS:"
 
 #: app/dialogs/about-dialog.c:1150 app/dialogs/about-dialog.c:1183
-#| msgctxt "matting-draw-mode"
-#| msgid "Draw unknown"
 msgid "unknown"
 msgstr "onbekend"
 
 #. Translators: total RAM, then how much of it is free
 #: app/dialogs/about-dialog.c:1167 app/dialogs/about-dialog.c:1174
 #: app/dialogs/about-dialog.c:1182
-#| msgctxt "dashboard-group"
-#| msgid "Memory"
 msgid "Memory:"
 msgstr "Geheugen:"
 
 #: app/dialogs/about-dialog.c:1168
 #, c-format
-#| msgid "%s (%s)"
 msgid "%s (%s free)"
 msgstr "%s (%s vrij)"
 
 #: app/dialogs/about-dialog.c:1205
-#| msgctxt "dashboard-group"
-#| msgid "Swap"
 msgid "Swap:"
 msgstr "Wisselgeheugen:"
 
@@ -16012,30 +16002,24 @@ msgid "%s free on partition"
 msgstr "%s vrij op partitie"
 
 #: app/dialogs/about-dialog.c:1216
-#| msgid "Version:"
 msgid "Library Versions:"
 msgstr "Versies bibliotheek:"
 
 #: app/dialogs/about-dialog.c:1294 app/dialogs/about-dialog.c:1356
-#| msgid "Copy Bug Information"
 msgid "Copy Version Information"
 msgstr "Versie-informatie kopiëren"
 
 # muisaanwijzer/pointer
 #: app/dialogs/about-dialog.c:1353
-#| msgid "Pointer Information"
 msgid "Version Information"
 msgstr "Versie-informatie"
 
 #: app/dialogs/about-dialog.c:1355
-#| msgctxt "edit-action"
-#| msgid "_Copy"
 msgid "_Copy"
 msgstr "_Kopiëren"
 
 # muisaanwijzer/pointer
 #: app/dialogs/about-dialog.c:1411
-#| msgid "Pointer Information"
 msgid "Copied Version Information"
 msgstr "Gekopieerde versie-informatie"
 
@@ -19405,7 +19389,7 @@ msgstr "Lijnafstand"
 #: app/display/display-enums.c:384
 msgctxt "rectangle-fixed-rule"
 msgid "Aspect ratio"
-msgstr "Helling"
+msgstr "Verhouding"
 
 #: app/display/display-enums.c:385
 msgctxt "rectangle-fixed-rule"
@@ -19788,7 +19772,7 @@ msgid "(clean)"
 msgstr "(ongewijzigd)"
 
 #: app/display/gimpdisplayshell-title.c:410
-#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1205
+#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1219
 #: app/widgets/gimpbuffersourcebox.c:166 app/widgets/gimpbuffersourcebox.c:296
 #: app/widgets/gimpdeviceinfo.c:1150 app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
@@ -21493,7 +21477,7 @@ msgstr "Snelheid"
 
 #: app/paint/gimpairbrushoptions.c:79
 msgid "Motion only"
-msgstr "Enkel beweging"
+msgstr "Alleen beweging"
 
 #: app/paint/gimpairbrushoptions.c:86
 msgid "Flow"
@@ -21505,7 +21489,7 @@ msgstr "Geen penselen beschikbaar voor dit gereedschap."
 
 #: app/paint/gimpbrushcore.c:390
 msgid "No paint dynamics available for use with this tool."
-msgstr "Er zijn geen opties penseelgedrag beschikbaar voor dit gereedschap."
+msgstr "Er is geen penseelgedrag beschikbaar voor dit gereedschap."
 
 #: app/paint/gimpclone.c:90 app/tools/gimpclonetool.c:63
 msgid "Clone"
@@ -21594,7 +21578,7 @@ msgstr "Vorm"
 
 #: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:202
 msgid "Aspect ratio"
-msgstr "Helling"
+msgstr "Verhouding"
 
 #: app/paint/gimpinkoptions.c:115
 msgid "Ink Blob Aspect Ratio"
@@ -23899,7 +23883,7 @@ msgstr ""
 "De oorspronkelijke positie van de kooi\n"
 "vullen met een kleur"
 
-#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1258
+#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "Kooitransformatie"
 
@@ -23928,11 +23912,11 @@ msgstr "Het actieve object is niet zichtbaar."
 msgid "Press ENTER to commit the transform"
 msgstr "Druk op Enter om de transformatie toe te passen"
 
-#: app/tools/gimpcagetool.c:1172
+#: app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "Kooicoëfficiënten berekenen"
 
-#: app/tools/gimpcagetool.c:1301
+#: app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "Kooitransformatie"
 
@@ -26242,7 +26226,7 @@ msgstr "Geen laag."
 msgid "Exactly one path must be selected."
 msgstr "U moet precies één pad selecteren."
 
-#: app/tools/gimptexttool-editor.c:1507
+#: app/tools/gimptexttool-editor.c:1509
 msgid "GIMP Text Editor"
 msgstr "GIMP-tekstbewerker"
 
@@ -26596,39 +26580,39 @@ msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr ""
 "Deze transformatie uitvoeren zal de afbeelding met een factor %g vergroten."
 
-#: app/tools/gimptransformtool.c:723
+#: app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "Er is geen laag om te transformeren."
 
-#: app/tools/gimptransformtool.c:732
+#: app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "De positie en grootte van een geselecteerde laag zijn vergrendeld."
 
-#: app/tools/gimptransformtool.c:746
+#: app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "De selectie overlapt niet met een geselecteerde laag."
 
-#: app/tools/gimptransformtool.c:753
+#: app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "Er is geen selectie om te transformeren."
 
-#: app/tools/gimptransformtool.c:768
+#: app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "Er is geen pad om te transformeren."
 
-#: app/tools/gimptransformtool.c:775
+#: app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "De lijnen van het geselecteerde pad zijn vergrendeld."
 
-#: app/tools/gimptransformtool.c:777
+#: app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "De positie van het geselecteerde pad is vergrendeld."
 
-#: app/tools/gimptransformtool.c:779
+#: app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "Het geselecteerde pad heeft geen penseelstreken."
 
-#: app/tools/gimptransformtool.c:859
+#: app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "Deze vervorming is ongeldig"
 
@@ -26977,7 +26961,7 @@ msgstr "Vloeiend verdraaien"
 msgid "_Search:"
 msgstr "_Zoeken:"
 
-#: app/widgets/gimpactiongroup.c:1200
+#: app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
