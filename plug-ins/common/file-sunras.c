@@ -1089,15 +1089,22 @@ load_sun_d1 (GFile           *file,
   guchar            sun_bwcolmap[6] = { 255,0,255,0,255,0 };
   int               err = 0;
   gboolean          rle = (sunhdr->l_ras_type == RAS_TYPE_RLE);
+  gsize             alloc;
 
   width = sunhdr->l_ras_width;
   height = sunhdr->l_ras_height;
 
+  tile_height = gimp_tile_height ();
+
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height, GIMP_INDEXED,
                             &layer, &buffer);
-
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * width);
 
   if (suncolmap != NULL)   /* Set up the specified color map */
     {
@@ -1194,6 +1201,7 @@ load_sun_d8 (GFile           *file,
   GeglBuffer *buffer;
   int         err = 0;
   gboolean    rle = (sunhdr->l_ras_type == RAS_TYPE_RLE);
+  gsize       alloc;
 
   width  = sunhdr->l_ras_width;
   height = sunhdr->l_ras_height;
@@ -1217,14 +1225,19 @@ load_sun_d8 (GFile           *file,
         }
     }
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height,
                             grayscale ? GIMP_GRAY : GIMP_INDEXED,
                             &layer, &buffer);
 
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * width);
-
-  if (!grayscale)
+  if (! grayscale)
     set_color_table (image, sunhdr, suncolmap);
 
   linepad = (sunhdr->l_ras_width % 2);
@@ -1287,15 +1300,22 @@ load_sun_d24 (GFile            *file,
   GeglBuffer *buffer;
   int         err = 0;
   gboolean    rle = (sunhdr->l_ras_type == RAS_TYPE_RLE);
+  gsize       alloc;
 
   width  = sunhdr->l_ras_width;
   height = sunhdr->l_ras_height;
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! g_size_checked_mul (&alloc, alloc, 3)           ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height, GIMP_RGB,
                             &layer, &buffer);
-
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * width * 3);
 
   linepad = ((sunhdr->l_ras_width*3) % 2);
 
@@ -1373,6 +1393,7 @@ load_sun_d32 (GFile           *file,
   int         err = 0;
   int         cerr;
   gboolean    rle = (sunhdr->l_ras_type == RAS_TYPE_RLE);
+  gsize       alloc;
 
   width  = sunhdr->l_ras_width;
   height = sunhdr->l_ras_height;
@@ -1381,11 +1402,17 @@ load_sun_d32 (GFile           *file,
 
   cerr = 0;
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! g_size_checked_mul (&alloc, alloc, 3)           ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height, GIMP_RGB,
                             &layer, &buffer);
-
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * width * 3);
 
   if (rle)
     rle_startread (ifp);  /* Initialize RLE-buffer */
@@ -1476,6 +1503,7 @@ save_index (FILE         *ofp,
   GeglBuffer     *buffer;
   const Babl     *format;
   WRITE_FUN      *write_fun;
+  gsize           alloc;
 
   buffer = gimp_drawable_get_buffer (drawable);
 
@@ -1490,8 +1518,16 @@ save_index (FILE         *ofp,
     format = gegl_buffer_get_format (buffer);
 
   /* allocate a buffer for retrieving information from the buffer  */
-  src = data = g_malloc (tile_height * width *
-                         babl_format_get_bytes_per_pixel (format));
+  if (! g_size_checked_mul (&alloc, tile_height, width)               ||
+      ! g_size_checked_mul (&alloc, alloc,
+                            babl_format_get_bytes_per_pixel (format)) ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      g_free (data);
+      return FALSE;
+    }
+  src = data;
 
   /* Fill SUN-color map */
   if (grey)
@@ -1646,6 +1682,7 @@ save_rgb (FILE         *ofp,
   L_SUNFILEHEADER  sunhdr;
   GeglBuffer      *buffer;
   const Babl      *format;
+  gsize            alloc;
 
   buffer = gimp_drawable_get_buffer (drawable);
 
@@ -1657,8 +1694,16 @@ save_rgb (FILE         *ofp,
   format = babl_format ("R'G'B' u8");
 
   /* allocate a buffer for retrieving information from the pixel region  */
-  src = data = g_malloc (tile_height * width *
-                         babl_format_get_bytes_per_pixel (format));
+  if (! g_size_checked_mul (&alloc, tile_height, width)               ||
+      ! g_size_checked_mul (&alloc, alloc,
+                            babl_format_get_bytes_per_pixel (format)) ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      g_free (data);
+      return FALSE;
+    }
+  src = data;
 
 /* #define SUNRAS_32 */
 #ifdef SUNRAS_32
