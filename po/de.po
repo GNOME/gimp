@@ -26,9 +26,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-09-08 20:40+0000\n"
-"PO-Revision-Date: 2026-09-13 21:09+0200\n"
-"Last-Translator: Christian Kirbach <christian.kirbach@gmail.com>\n"
+"POT-Creation-Date: 2026-10-03 02:37+0000\n"
+"PO-Revision-Date: 2026-10-06 15:02+0200\n"
+"Last-Translator: Uwe Senkler\n"
 "Language-Team: Deutsch <gnome-de@gnome.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -243,120 +243,120 @@ msgstr "verwendet %s Version %s"
 msgid "System Language"
 msgstr "Systemsprache"
 
-#: app/main.c:164
+#: app/main.c:169
 msgid "Show version information and exit"
 msgstr "Versionsinformationen anzeigen und Programm beenden"
 
-#: app/main.c:169
+#: app/main.c:174
 msgid "Show license information and exit"
 msgstr "Lizenzinformationen anzeigen und Programm beenden"
 
-#: app/main.c:174
+#: app/main.c:179
 msgid "Be more verbose"
 msgstr "Ausführlicher verhalten"
 
-#: app/main.c:179
+#: app/main.c:184
 msgid "Start a new GIMP instance"
 msgstr "Eine neue GIMP-Instanz starten"
 
-#: app/main.c:184
+#: app/main.c:189
 msgid "Open images as new"
 msgstr "Bilder als neu öffnen"
 
-#: app/main.c:202
+#: app/main.c:207
 msgid "Run without a user interface"
 msgstr "Ohne Benutzeroberfläche starten"
 
-#: app/main.c:207
+#: app/main.c:212
 msgid "Do not load brushes, gradients, patterns, ..."
 msgstr "Keine Pinsel, Muster, Farbverläufe usw. laden …"
 
-#: app/main.c:212
+#: app/main.c:217
 msgid "Do not load any fonts"
 msgstr "Keine Schriften laden"
 
-#: app/main.c:217
+#: app/main.c:222
 msgid "Do not show a splash screen"
 msgstr "Kein Startfenster anzeigen"
 
-#: app/main.c:222
+#: app/main.c:227
 msgid "Do not use shared memory between GIMP and plug-ins"
 msgstr ""
 "Keinen gemeinsam genutzten Speicher zwischen GIMP und den Plugins verwenden"
 
-#: app/main.c:227
+#: app/main.c:232
 msgid "Do not use special CPU acceleration functions"
 msgstr "Keine speziellen Prozessorbeschleunigungen verwenden"
 
-#: app/main.c:232
+#: app/main.c:237
 msgid "Use an alternate sessionrc file"
 msgstr "Ein alternatives Sitzungsprofil verwenden"
 
-#: app/main.c:237
+#: app/main.c:242
 msgid "Use an alternate user gimprc file"
 msgstr "Ein alternatives Benutzerprofil verwenden"
 
-#: app/main.c:242
+#: app/main.c:247
 msgid "Use an alternate system gimprc file"
 msgstr "Ein alternatives Systemprofil verwenden"
 
-#: app/main.c:247
+#: app/main.c:252
 msgid "Batch command to run (can be used multiple times)"
 msgstr "Auszuführender Stapelbefehl (kann mehrfach verwendet werden)"
 
-#: app/main.c:252
+#: app/main.c:257
 msgid "The procedure to process batch commands with"
 msgstr "Die Prozedur zum Abarbeiten von Befehlsabfolgen"
 
-#: app/main.c:257
+#: app/main.c:262
 msgid "Quit immediately after performing requested actions"
 msgstr "Sofort nach Ausführung der angeforderten Aktion beenden"
 
-#: app/main.c:262
+#: app/main.c:267
 msgid "Send messages to console instead of using a dialog"
 msgstr "Warnungen auf der Befehlszeile anstatt in einem Dialogfenster ausgeben"
 
 #. don't translate the mode names (off|on|warn)
-#: app/main.c:268
+#: app/main.c:273
 msgid "PDB compatibility mode (off|on|warn)"
 msgstr "PDB-Kompatibilitätsmodus (off|on|warn)"
 
 #. don't translate the mode names (never|query|always)
-#: app/main.c:274
+#: app/main.c:279
 msgid "Debug in case of a crash (never|query|always)"
 msgstr "Fehlersuche beim Absturz (never|query|always)"
 
-#: app/main.c:279
+#: app/main.c:284
 msgid "Enable non-fatal debugging signal handlers"
 msgstr "Aktiviert Fehlersuchroutinen für nicht-schwerwiegende Signale"
 
-#: app/main.c:284
+#: app/main.c:289
 msgid "Make all warnings fatal"
 msgstr "Alle Warnungen als kritisch einstufen"
 
-#: app/main.c:289
+#: app/main.c:294
 msgid "Output a gimprc file with default settings"
 msgstr "Eine gimprc-Datei mit den Standardeinstellungen ausgeben"
 
-#: app/main.c:305
+#: app/main.c:310
 msgid "Output a sorted list of deprecated procedures in the PDB"
 msgstr ""
 "Eine sortierte Liste von als veraltet markierten Prozeduren in der PDB "
 "ausgeben"
 
-#: app/main.c:310
+#: app/main.c:315
 msgid "Show a preferences page with experimental features"
 msgstr "Eine Seite mit experimentellen Einstellungen anzeigen"
 
-#: app/main.c:315
+#: app/main.c:320
 msgid "Show an image submenu with debug actions"
 msgstr "Kontextmenü mit Aktionen zur Fehlerdiagnose anzeigen"
 
-#: app/main.c:832
+#: app/main.c:884
 msgid "[FILE|URI...]"
 msgstr "[DATEI|URI …]"
 
-#: app/main.c:862
+#: app/main.c:914
 msgid ""
 "GIMP could not initialize the graphical user interface.\n"
 "Make sure a proper setup for your display environment exists."
@@ -365,11 +365,11 @@ msgstr ""
 "Bitte stellen Sie sicher, dass Ihre grafische Oberfläche korrekt "
 "eingerichtet ist."
 
-#: app/main.c:966
+#: app/main.c:1018
 msgid "Another GIMP instance is already running."
 msgstr "Eine andere GIMP-Instanz wird bereits ausgeführt."
 
-#: app/main.c:1050
+#: app/main.c:1102
 #, c-format
 msgid "(Type any character to close this window)\n"
 msgstr "(Drücken Sie eine beliebige Taste, um dieses Fenster zu schließen)\n"
@@ -410,7 +410,7 @@ msgstr "Pinseleditor"
 
 #. initialize the list of gimp brushes
 #: app/actions/actions.c:117 app/core/gimp-data-factories.c:398
-#: app/dialogs/dialogs.c:341 app/dialogs/preferences-dialog.c:3565
+#: app/dialogs/dialogs.c:341 app/dialogs/preferences-dialog.c:3583
 msgid "Brushes"
 msgstr "Pinsel"
 
@@ -488,13 +488,13 @@ msgstr "Fehlerausgabe"
 msgid "File"
 msgstr "Datei"
 
-#: app/actions/actions.c:171 app/widgets/gimpdrawabletreeview-filters.c:192
+#: app/actions/actions.c:171 app/widgets/gimpdrawabletreeview-filters.c:194
 msgid "Filters"
 msgstr "Filter"
 
 #. initialize the list of gimp fonts
 #: app/actions/actions.c:174 app/core/gimp-data-factories.c:432
-#: app/dialogs/dialogs.c:359 app/dialogs/preferences-dialog.c:3595
+#: app/dialogs/dialogs.c:359 app/dialogs/preferences-dialog.c:3613
 msgid "Fonts"
 msgstr "Schriften"
 
@@ -505,12 +505,12 @@ msgstr "Farbverlaufseditor"
 
 #. initialize the list of gimp gradients
 #: app/actions/actions.c:180 app/core/gimp-data-factories.c:423
-#: app/dialogs/dialogs.c:353 app/dialogs/preferences-dialog.c:3589
+#: app/dialogs/dialogs.c:353 app/dialogs/preferences-dialog.c:3607
 msgid "Gradients"
 msgstr "Farbverläufe"
 
 #: app/actions/actions.c:183 app/core/gimp-data-factories.c:439
-#: app/dialogs/dialogs.c:365 app/dialogs/preferences-dialog.c:3601
+#: app/dialogs/dialogs.c:365 app/dialogs/preferences-dialog.c:3619
 msgid "Tool Presets"
 msgstr "Werkzeug-Voreinstellungen"
 
@@ -543,7 +543,7 @@ msgstr "Ebenen"
 
 #. initialize the list of mypaint brushes
 #: app/actions/actions.c:201 app/core/gimp-data-factories.c:408
-#: app/dialogs/dialogs.c:347 app/dialogs/preferences-dialog.c:3607
+#: app/dialogs/dialogs.c:347 app/dialogs/preferences-dialog.c:3625
 msgid "MyPaint Brushes"
 msgstr "MyPaint-Pinsel"
 
@@ -554,17 +554,17 @@ msgstr "Paletteneditor"
 
 #. initialize the list of gimp palettes
 #: app/actions/actions.c:207 app/core/gimp-data-factories.c:418
-#: app/dialogs/dialogs.c:356 app/dialogs/preferences-dialog.c:3583
+#: app/dialogs/dialogs.c:356 app/dialogs/preferences-dialog.c:3601
 msgid "Palettes"
 msgstr "Paletten"
 
 #. initialize the list of gimp patterns
 #: app/actions/actions.c:210 app/core/gimp-data-factories.c:413
-#: app/dialogs/dialogs.c:350 app/dialogs/preferences-dialog.c:3577
+#: app/dialogs/dialogs.c:350 app/dialogs/preferences-dialog.c:3595
 msgid "Patterns"
 msgstr "Muster"
 
-#: app/actions/actions.c:213 app/dialogs/preferences-dialog.c:3613
+#: app/actions/actions.c:213 app/dialogs/preferences-dialog.c:3631
 msgid "Plug-ins"
 msgstr "Plugins"
 
@@ -595,7 +595,7 @@ msgstr "Textwerkzeug"
 msgid "Text Editor"
 msgstr "Texteditor"
 
-#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:549
+#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:614
 msgid "Tool Options"
 msgstr "Werkzeugeinstellungen"
 
@@ -2531,7 +2531,7 @@ msgstr "240 Sekunden"
 #: app/dialogs/layer-add-mask-dialog.c:122
 #: app/dialogs/palette-import-dialog.c:161 app/dialogs/preferences-dialog.c:223
 #: app/dialogs/preferences-dialog.c:608 app/dialogs/preferences-dialog.c:1181
-#: app/dialogs/print-size-dialog.c:123 app/dialogs/quit-dialog.c:151
+#: app/dialogs/print-size-dialog.c:123 app/dialogs/quit-dialog.c:149
 #: app/dialogs/resize-dialog.c:228 app/dialogs/resolution-calibrate-dialog.c:73
 #: app/dialogs/scale-dialog.c:138 app/dialogs/stroke-dialog.c:129
 #: app/dialogs/template-options-dialog.c:118
@@ -2541,7 +2541,7 @@ msgstr "240 Sekunden"
 #: app/display/gimpdisplayshell-rotate-dialog.c:123
 #: app/display/gimpdisplayshell-scale-dialog.c:131
 #: app/tools/gimpfiltertool.c:370 app/tools/gimpforegroundselecttool.c:333
-#: app/tools/gimppathtool.c:1123 app/tools/gimptexttool.c:1870
+#: app/tools/gimppathtool.c:1127 app/tools/gimptexttool.c:1870
 #: app/tools/gimptransformgridtool.c:1264 app/tools/gimptransformtool.c:429
 #: app/widgets/gimpactionview.c:621 app/widgets/gimpcolordialog.c:492
 #: app/widgets/gimpcontrollereditor.c:665 app/widgets/gimpcontrollerlist.c:573
@@ -2613,7 +2613,7 @@ msgstr "Geben Sie eine Beschreibung für die Markierung ein"
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1257 app/display/gimpdisplayshell-dnd.c:707
-#: app/display/gimpimagewindow.c:2383 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2395 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:178
 #, c-format
 msgid ""
@@ -3191,7 +3191,8 @@ msgctxt "dialogs-action"
 msgid "Show some helpful tips on using GIMP"
 msgstr "Zeigt hilfreiche Tipps zur Benutzung von GIMP"
 
-#: app/actions/dialogs-actions.c:353
+#. Welcome Dialog
+#: app/actions/dialogs-actions.c:353 app/menus/menus.c:660
 msgctxt "dialogs-action"
 msgid "Welcome Dialog"
 msgstr "Willkommen-Dialog"
@@ -5139,32 +5140,32 @@ msgstr "Letzten Filterdialog anzeigen"
 msgid "%s..."
 msgstr "%s …"
 
-#: app/actions/filters-actions.c:1208
+#: app/actions/filters-actions.c:1204
 #, c-format
 msgid "Re_peat \"%s\""
 msgstr "»%s« _wiederholen"
 
-#: app/actions/filters-actions.c:1209
+#: app/actions/filters-actions.c:1205
 #, c-format
 msgid "R_e-Show \"%s\""
 msgstr "»%s« _erneut anzeigen"
 
-#: app/actions/filters-actions.c:1247
+#: app/actions/filters-actions.c:1243
 msgid "Repeat Last"
 msgstr "Letzte Aktion wiederholen"
 
-#: app/actions/filters-actions.c:1249
+#: app/actions/filters-actions.c:1245
 msgid "Re-Show Last"
 msgstr "Letzte Aktion erneut anzeigen"
 
-#: app/actions/filters-actions.c:1252 app/actions/filters-actions.c:1254
+#: app/actions/filters-actions.c:1248 app/actions/filters-actions.c:1250
 msgid "No last used filters"
 msgstr "Keine zuletzt verwendeten Filter"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:334 app/tools/gimppainttool.c:355
 #: app/tools/gimptransformtool.c:739
-#: app/widgets/gimpdrawabletreeview-filters.c:767
+#: app/widgets/gimpdrawabletreeview-filters.c:824
 msgid "A selected layer is not visible."
 msgstr "Eine gewählte Ebene ist nicht sichtbar."
 
@@ -5178,7 +5179,7 @@ msgctxt "fonts-action"
 msgid "Rescan the installed fonts"
 msgstr "Die installierten Schriften neu durchsuchen"
 
-#: app/actions/gimpgeglprocedure.c:348
+#: app/actions/gimpgeglprocedure.c:349
 #, c-format
 msgid "There are no last settings for '%s', showing the filter dialog instead."
 msgstr ""
@@ -6158,7 +6159,7 @@ msgid "Set Image Canvas Size"
 msgstr "Leinwandgröße festlegen"
 
 #: app/actions/image-commands.c:696 app/actions/image-commands.c:721
-#: app/actions/image-commands.c:1405
+#: app/actions/image-commands.c:1408
 msgid "Resizing"
 msgstr "Größe wird geändert"
 
@@ -6207,30 +6208,30 @@ msgstr "Wird in Graustufen umgewandelt (%s)"
 msgid "Converting to indexed colors"
 msgstr "Bild wird in indizierte Farben umgewandelt"
 
-#: app/actions/image-commands.c:1271
+#: app/actions/image-commands.c:1274
 #, c-format
 msgid "Converting image to %s"
 msgstr "Bild nach %s umwandeln"
 
-#: app/actions/image-commands.c:1334
+#: app/actions/image-commands.c:1337
 #, c-format
 msgid "Converting to '%s'"
 msgstr "Umwandeln nach »%s«"
 
-#: app/actions/image-commands.c:1418
+#: app/actions/image-commands.c:1421
 msgid "Change Canvas Size"
 msgstr "Leinwandgröße ändern"
 
-#: app/actions/image-commands.c:1467
+#: app/actions/image-commands.c:1470
 msgid "Change Print Size"
 msgstr "Druckgröße ändern"
 
-#: app/actions/image-commands.c:1511
+#: app/actions/image-commands.c:1514
 msgid "Scale Image"
 msgstr "Bild skalieren"
 
 #. Scaling
-#: app/actions/image-commands.c:1520 app/actions/layers-commands.c:2696
+#: app/actions/image-commands.c:1523 app/actions/layers-commands.c:2696
 #: app/dialogs/preferences-dialog.c:1805 app/pdb/image-transform-cmds.c:124
 #: app/pdb/item-transform-cmds.c:595 app/pdb/layer-cmds.c:375
 #: app/tools/gimpscaletool.c:122
@@ -8134,12 +8135,12 @@ msgctxt "patterns-action"
 msgid "Edit pattern"
 msgstr "Muster bearbeiten"
 
-#: app/actions/plug-in-actions.c:69
+#: app/actions/plug-in-actions.c:68
 msgctxt "plug-in-action"
 msgid "Reset all _Filters"
 msgstr "Alle _Filter zurücksetzen"
 
-#: app/actions/plug-in-actions.c:70
+#: app/actions/plug-in-actions.c:69
 msgctxt "plug-in-action"
 msgid "Reset all plug-ins to their default settings"
 msgstr "Die Einstellungen aller Plugins auf die Standardwerte zurücksetzen"
@@ -10382,7 +10383,7 @@ msgstr "Anzeige öffnen"
 #: app/dialogs/template-options-dialog.c:119
 #: app/display/gimpdisplayshell-filter-dialog.c:88
 #: app/display/gimpdisplayshell-rotate-dialog.c:124
-#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:192
+#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:199
 #: app/tools/gimpfiltertool.c:371 app/widgets/gimpcolordialog.c:493
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
@@ -10746,7 +10747,7 @@ msgstr "Fehler beim Verarbeiten von »%%s«: Zeile länger als %s Zeichen."
 
 #: app/config/gimpconfig-file.c:154 app/config/gimpconfig-file.c:206
 #: app/config/gimpconfig-file.c:223 app/core/gimp-tags.c:145
-#: app/gui/themes.c:804 app/tools/gimpfiltertool-settings.c:229
+#: app/gui/themes.c:860 app/tools/gimpfiltertool-settings.c:229
 #, c-format
 msgid "Error writing '%s': %s"
 msgstr "Fehler beim Schreiben von »%s«: %s"
@@ -12563,544 +12564,554 @@ msgctxt "trc-type"
 msgid "Perceptual"
 msgstr "Wahrnehmung"
 
-#: app/core/core-enums.c:1300
+#: app/core/core-enums.c:1302
 msgctxt "undo-type"
 msgid "<<invalid>>"
 msgstr "<<ungültig>>"
 
-#: app/core/core-enums.c:1301
+#: app/core/core-enums.c:1303
 msgctxt "undo-type"
 msgid "Scale image"
 msgstr "Bild skalieren"
 
-#: app/core/core-enums.c:1302
+#: app/core/core-enums.c:1304
 msgctxt "undo-type"
 msgid "Resize image"
 msgstr "Bildgröße ändern"
 
-#: app/core/core-enums.c:1303
+#: app/core/core-enums.c:1305
 msgctxt "undo-type"
 msgid "Flip image"
 msgstr "Bild spiegeln"
 
-#: app/core/core-enums.c:1304
+#: app/core/core-enums.c:1306
 msgctxt "undo-type"
 msgid "Rotate image"
 msgstr "Bild drehen"
 
-#: app/core/core-enums.c:1305
+#: app/core/core-enums.c:1307
 msgctxt "undo-type"
 msgid "Transform image"
 msgstr "Bild transformieren"
 
-#: app/core/core-enums.c:1306
+#: app/core/core-enums.c:1308
 msgctxt "undo-type"
 msgid "Crop image"
 msgstr "Bild zuschneiden"
 
-#: app/core/core-enums.c:1307
+#: app/core/core-enums.c:1309
 msgctxt "undo-type"
 msgid "Convert image"
 msgstr "Bild umwandeln"
 
-#: app/core/core-enums.c:1308
+#: app/core/core-enums.c:1310
 msgctxt "undo-type"
 msgid "Remove item"
 msgstr "Objekt entfernen"
 
-#: app/core/core-enums.c:1309 app/core/core-enums.c:1364
+#: app/core/core-enums.c:1311 app/core/core-enums.c:1367
 msgctxt "undo-type"
 msgid "Reorder item"
 msgstr "Objekt neu anordnen"
 
-#: app/core/core-enums.c:1310
+#: app/core/core-enums.c:1312
 msgctxt "undo-type"
 msgid "Merge layers"
 msgstr "Ebenen vereinen"
 
-#: app/core/core-enums.c:1311
+#: app/core/core-enums.c:1313
 msgctxt "undo-type"
 msgid "Merge paths"
 msgstr "Pfade vereinen"
 
-#: app/core/core-enums.c:1312
+#: app/core/core-enums.c:1314
 msgctxt "undo-type"
 msgid "Quick Mask"
 msgstr "Schnellmaske"
 
-#: app/core/core-enums.c:1313 app/core/core-enums.c:1354
+#: app/core/core-enums.c:1315 app/core/core-enums.c:1357
 #: app/core/gimpimage-grid.c:64
 msgctxt "undo-type"
 msgid "Grid"
 msgstr "Raster"
 
-#: app/core/core-enums.c:1314
+#: app/core/core-enums.c:1316
 msgctxt "undo-type"
 msgid "Colormap remapping"
 msgstr "Farbtabelle umsortieren"
 
-#: app/core/core-enums.c:1315 app/core/core-enums.c:1358
+#: app/core/core-enums.c:1317 app/core/core-enums.c:1361
 msgctxt "undo-type"
 msgid "Guide"
 msgstr "Hilfslinie"
 
-#: app/core/core-enums.c:1316 app/core/core-enums.c:1359
+#: app/core/core-enums.c:1318 app/core/core-enums.c:1362
 msgctxt "undo-type"
 msgid "Sample Point"
 msgstr "Prüfpunkt"
 
-#: app/core/core-enums.c:1317 app/core/core-enums.c:1360
+#: app/core/core-enums.c:1319 app/core/core-enums.c:1363
 msgctxt "undo-type"
 msgid "Layer/Channel"
 msgstr "Ebene/Kanal"
 
-#: app/core/core-enums.c:1318 app/core/core-enums.c:1361
+#: app/core/core-enums.c:1320 app/core/core-enums.c:1364
 msgctxt "undo-type"
 msgid "Layer/Channel modification"
 msgstr "Ebene/Kanal modifizieren"
 
-#: app/core/core-enums.c:1319 app/core/core-enums.c:1363
+#: app/core/core-enums.c:1321 app/core/core-enums.c:1366
 msgctxt "undo-type"
 msgid "Selection mask"
 msgstr "Auswahlmaske"
 
-#: app/core/core-enums.c:1320 app/core/core-enums.c:1367
+#: app/core/core-enums.c:1322 app/core/core-enums.c:1370
 msgctxt "undo-type"
 msgid "Item visibility"
 msgstr "Objektsichtbarkeit"
 
-#: app/core/core-enums.c:1321
+#: app/core/core-enums.c:1323
 msgctxt "undo-type"
 msgid "Lock/Unlock contents"
 msgstr "Inhalt sperren/entsperren"
 
-#: app/core/core-enums.c:1322 app/core/core-enums.c:1370
+#: app/core/core-enums.c:1324 app/core/core-enums.c:1373
 msgctxt "undo-type"
 msgid "Lock/Unlock position"
 msgstr "Position sperren/entsperren"
 
-#: app/core/core-enums.c:1323 app/core/core-enums.c:1371
+#: app/core/core-enums.c:1325 app/core/core-enums.c:1374
 msgctxt "undo-type"
 msgid "Lock/Unlock visibility"
 msgstr "Sichtbarkeit sperren/entsperren"
 
-#: app/core/core-enums.c:1324
+#: app/core/core-enums.c:1326
 msgctxt "undo-type"
 msgid "Item properties"
 msgstr "Objekteigenschaften"
 
-#: app/core/core-enums.c:1325 app/core/core-enums.c:1366
+#: app/core/core-enums.c:1327 app/core/core-enums.c:1369
 msgctxt "undo-type"
 msgid "Move item"
 msgstr "Objekt verschieben"
 
-#: app/core/core-enums.c:1326
+#: app/core/core-enums.c:1328
 msgctxt "undo-type"
 msgid "Scale item"
 msgstr "Bild skalieren"
 
-#: app/core/core-enums.c:1327
+#: app/core/core-enums.c:1329
 msgctxt "undo-type"
 msgid "Resize item"
 msgstr "Bildgröße ändern"
 
-#: app/core/core-enums.c:1328
+#: app/core/core-enums.c:1330
 msgctxt "undo-type"
 msgid "Add layer"
 msgstr "Ebene hinzufügen"
 
-#: app/core/core-enums.c:1329
+#: app/core/core-enums.c:1331
 msgctxt "undo-type"
 msgid "Add alpha channel"
 msgstr "Alphakanal hinzufügen"
 
-#: app/core/core-enums.c:1330 app/core/core-enums.c:1388
+#: app/core/core-enums.c:1332 app/core/core-enums.c:1391
 msgctxt "undo-type"
 msgid "Add layer masks"
 msgstr "Ebenenmasken hinzufügen"
 
-#: app/core/core-enums.c:1331 app/core/core-enums.c:1390
+#: app/core/core-enums.c:1333 app/core/core-enums.c:1393
 msgctxt "undo-type"
 msgid "Apply layer masks"
 msgstr "Ebenenmasken anwenden"
 
-#: app/core/core-enums.c:1332
+#: app/core/core-enums.c:1334
 msgctxt "undo-type"
 msgid "Remove alpha channel"
 msgstr "Alphakanal entfernen"
 
-#: app/core/core-enums.c:1333
+#: app/core/core-enums.c:1335
 msgctxt "undo-type"
 msgid "Lock/Unlock alpha channels"
 msgstr "Alphakanal sperren/entsperren"
 
-#: app/core/core-enums.c:1334
+#: app/core/core-enums.c:1336
 msgctxt "undo-type"
 msgid "Set layers opacity"
 msgstr "Ebenendeckkraft festlegen"
 
-#: app/core/core-enums.c:1335
+#: app/core/core-enums.c:1337
 msgctxt "undo-type"
 msgid "Set layers mode"
 msgstr "Ebenenmodus festlegen"
 
-#: app/core/core-enums.c:1336
+#: app/core/core-enums.c:1338
 msgctxt "undo-type"
 msgid "Add channels"
 msgstr "Kanäle hinzufügen"
 
-#: app/core/core-enums.c:1337 app/core/core-enums.c:1398
+#: app/core/core-enums.c:1339 app/core/core-enums.c:1401
 msgctxt "undo-type"
 msgid "Floating selection to layer"
 msgstr "Schwebende Auswahl in Ebene"
 
-#: app/core/core-enums.c:1338
+#: app/core/core-enums.c:1340
 msgctxt "undo-type"
 msgid "Float selection"
 msgstr "Auswahl schwebend"
 
-#: app/core/core-enums.c:1339
+#: app/core/core-enums.c:1341
 msgctxt "undo-type"
 msgid "Anchor floating selection"
 msgstr "Schwebende Auswahl verankern"
 
-#: app/core/core-enums.c:1340 app/core/gimp-edit.c:845
+#: app/core/core-enums.c:1342 app/core/gimp-edit.c:845
 msgctxt "undo-type"
 msgid "Paste"
 msgstr "Einfügen"
 
-#: app/core/core-enums.c:1341 app/core/gimp-edit.c:1207
+#: app/core/core-enums.c:1343 app/core/gimp-edit.c:1207
 msgctxt "undo-type"
 msgid "Cut"
 msgstr "Ausschneiden"
 
-#: app/core/core-enums.c:1342
+#: app/core/core-enums.c:1344
 msgctxt "undo-type"
 msgid "Text"
 msgstr "Text"
 
-#: app/core/core-enums.c:1343
+#: app/core/core-enums.c:1345
 msgctxt "undo-type"
 msgid "Vector"
 msgstr "Vektor"
 
-#: app/core/core-enums.c:1344 app/core/gimpdrawable-transform.c:718
+#: app/core/core-enums.c:1346 app/core/gimpdrawable-transform.c:718
 msgctxt "undo-type"
 msgid "Transform"
 msgstr "Transformation"
 
-#: app/core/core-enums.c:1345 app/core/core-enums.c:1400
+#: app/core/core-enums.c:1347 app/core/core-enums.c:1403
 msgctxt "undo-type"
 msgid "Paint"
 msgstr "Zeichnen"
 
-#: app/core/core-enums.c:1346 app/core/core-enums.c:1403
+#: app/core/core-enums.c:1348 app/core/core-enums.c:1406
 msgctxt "undo-type"
 msgid "Attach parasite"
 msgstr "Parasit zuweisen"
 
-#: app/core/core-enums.c:1347 app/core/core-enums.c:1404
+#: app/core/core-enums.c:1349 app/core/core-enums.c:1407
 msgctxt "undo-type"
 msgid "Remove parasite"
 msgstr "Parasit entfernen"
 
-#: app/core/core-enums.c:1348
+#: app/core/core-enums.c:1350
 msgctxt "undo-type"
 msgid "Import paths"
 msgstr "Pfade importieren"
 
-#: app/core/core-enums.c:1349
+#: app/core/core-enums.c:1351
+msgctxt "undo-type"
+msgid "Effects visibility"
+msgstr "Sichtbarkeit der Effekte"
+
+#: app/core/core-enums.c:1352
 msgctxt "undo-type"
 msgid "Plug-In"
 msgstr "Plugin"
 
-#: app/core/core-enums.c:1350
+#: app/core/core-enums.c:1353
 msgctxt "undo-type"
 msgid "Image type"
 msgstr "Bildart"
 
-#: app/core/core-enums.c:1351
+#: app/core/core-enums.c:1354
 msgctxt "undo-type"
 msgid "Image precision"
 msgstr "Bildgenauigkeit"
 
-#: app/core/core-enums.c:1352
+#: app/core/core-enums.c:1355
 msgctxt "undo-type"
 msgid "Image size"
 msgstr "Bildgröße"
 
-#: app/core/core-enums.c:1353
+#: app/core/core-enums.c:1356
 msgctxt "undo-type"
 msgid "Image resolution change"
 msgstr "Bildauflösung ändern"
 
-#: app/core/core-enums.c:1355
+#: app/core/core-enums.c:1358
 msgctxt "undo-type"
 msgid "Change metadata"
 msgstr "Metadaten ändern"
 
-#: app/core/core-enums.c:1356
+#: app/core/core-enums.c:1359
 msgctxt "undo-type"
 msgid "Change indexed palette"
 msgstr "Indizierte Palette ändern"
 
-#: app/core/core-enums.c:1357
+#: app/core/core-enums.c:1360
 msgctxt "undo-type"
 msgid "Hide/Unhide color profile"
 msgstr "Farbprofil verbergen/anzeigen"
 
-#: app/core/core-enums.c:1362
+#: app/core/core-enums.c:1365
 msgctxt "undo-type"
 msgid "Layer/Channel format"
 msgstr "Ebenen-/Kanalformat"
 
-#: app/core/core-enums.c:1365
+#: app/core/core-enums.c:1368
 msgctxt "undo-type"
 msgid "Rename item"
 msgstr "Objekt umbenennen"
 
-#: app/core/core-enums.c:1368
+#: app/core/core-enums.c:1371
 msgctxt "undo-type"
 msgid "Item color tag"
 msgstr "Farbmarkierung"
 
-#: app/core/core-enums.c:1369
+#: app/core/core-enums.c:1372
 msgctxt "undo-type"
 msgid "Lock/Unlock content"
 msgstr "Inhalt sperren/entsperren"
 
-#: app/core/core-enums.c:1372
+#: app/core/core-enums.c:1375
 msgctxt "undo-type"
 msgid "New layer"
 msgstr "Neue Ebene"
 
-#: app/core/core-enums.c:1373
+#: app/core/core-enums.c:1376
 msgctxt "undo-type"
 msgid "Delete layer"
 msgstr "Ebene löschen"
 
-#: app/core/core-enums.c:1374
+#: app/core/core-enums.c:1377
 msgctxt "undo-type"
 msgid "Set layer mode"
 msgstr "Ebenenmodus festlegen"
 
-#: app/core/core-enums.c:1375
+#: app/core/core-enums.c:1378
 msgctxt "undo-type"
 msgid "Set layer opacity"
 msgstr "Ebenentransparenz ändern"
 
-#: app/core/core-enums.c:1376
+#: app/core/core-enums.c:1379
 msgctxt "undo-type"
 msgid "Lock/Unlock alpha channel"
 msgstr "Alphakanal sperren/entsperren"
 
-#: app/core/core-enums.c:1377
+#: app/core/core-enums.c:1380
 msgctxt "undo-type"
 msgid "Link layer"
 msgstr "Verknüpfte Ebene"
 
-#: app/core/core-enums.c:1378
+#: app/core/core-enums.c:1381
 msgctxt "undo-type"
 msgid "Suspend group layer resize"
 msgstr "Anpassen der Gruppenebenengröße unterbrechen"
 
-#: app/core/core-enums.c:1379
+#: app/core/core-enums.c:1382
 msgctxt "undo-type"
 msgid "Resume group layer resize"
 msgstr "Anpassen der Gruppenebenengröße fortsetzen"
 
-#: app/core/core-enums.c:1380
+#: app/core/core-enums.c:1383
 msgctxt "undo-type"
 msgid "Suspend group layer mask"
 msgstr "Anpassen der Gruppenebenenmaske unterbrechen"
 
-#: app/core/core-enums.c:1381
+#: app/core/core-enums.c:1384
 msgctxt "undo-type"
 msgid "Resume group layer mask"
 msgstr "Anpassen der Gruppenebenenmaske fortsetzen"
 
-#: app/core/core-enums.c:1382
+#: app/core/core-enums.c:1385
 msgctxt "undo-type"
 msgid "Start transforming group layer"
 msgstr "Umwandlung der Gruppenebene starten"
 
-#: app/core/core-enums.c:1383
+#: app/core/core-enums.c:1386
 msgctxt "undo-type"
 msgid "End transforming group layer"
 msgstr "Umwandlung der Gruppenebene beenden"
 
-#: app/core/core-enums.c:1384
+#: app/core/core-enums.c:1387
 msgctxt "undo-type"
 msgid "Convert group layer"
 msgstr "Gruppenebene umwandeln"
 
-#: app/core/core-enums.c:1385
+#: app/core/core-enums.c:1388
 msgctxt "undo-type"
 msgid "Text layer"
 msgstr "Textebene"
 
-#: app/core/core-enums.c:1386
+#: app/core/core-enums.c:1389
 msgctxt "undo-type"
 msgid "Convert text layer"
 msgstr "Textebene umwandeln"
 
-#: app/core/core-enums.c:1387
+#: app/core/core-enums.c:1390
 msgctxt "undo-type"
 msgid "Vector layer"
 msgstr "Vektorebene"
 
-#: app/core/core-enums.c:1389
+#: app/core/core-enums.c:1392
 msgctxt "undo-type"
 msgid "Delete layer masks"
 msgstr "Ebenenmasken löschen"
 
-#: app/core/core-enums.c:1391
+#: app/core/core-enums.c:1394
 msgctxt "undo-type"
 msgid "Show layer masks"
 msgstr "Ebenenmasken anzeigen"
 
-#: app/core/core-enums.c:1392
+#: app/core/core-enums.c:1395
 msgctxt "undo-type"
 msgid "New channel"
 msgstr "Neuer Kanal"
 
-#: app/core/core-enums.c:1393
+#: app/core/core-enums.c:1396
 msgctxt "undo-type"
 msgid "Delete channel"
 msgstr "Kanal löschen"
 
-#: app/core/core-enums.c:1394
+#: app/core/core-enums.c:1397
 msgctxt "undo-type"
 msgid "Channel color"
 msgstr "Kanalfarbe"
 
-#: app/core/core-enums.c:1395
+#: app/core/core-enums.c:1398
 msgctxt "undo-type"
 msgid "New path"
 msgstr "Neuer Pfad"
 
-#: app/core/core-enums.c:1396
+#: app/core/core-enums.c:1399
 msgctxt "undo-type"
 msgid "Delete path"
 msgstr "Pfad löschen"
 
-#: app/core/core-enums.c:1397
+#: app/core/core-enums.c:1400
 msgctxt "undo-type"
 msgid "Path modification"
 msgstr "Pfadänderung"
 
-#: app/core/core-enums.c:1399
+#: app/core/core-enums.c:1402
 msgctxt "undo-type"
 msgid "Transform grid"
 msgstr "Raster transformieren"
 
-#: app/core/core-enums.c:1401
+#: app/core/core-enums.c:1404
 msgctxt "undo-type"
 msgid "Ink"
 msgstr "Tinte"
 
-#: app/core/core-enums.c:1402
+#: app/core/core-enums.c:1405
 msgctxt "undo-type"
 msgid "Select foreground"
 msgstr "Vordergrund auswählen"
 
-#: app/core/core-enums.c:1405
+#: app/core/core-enums.c:1408
 msgctxt "undo-type"
 msgid "Add effect"
 msgstr "Effekt hinzufügen"
 
-#: app/core/core-enums.c:1406
+#: app/core/core-enums.c:1409
 msgctxt "undo-type"
 msgid "Remove effect"
 msgstr "Effekt entfernen"
 
-#: app/core/core-enums.c:1407
+#: app/core/core-enums.c:1410
 msgctxt "undo-type"
 msgid "Reorder effect"
 msgstr "Effekt neu anordnen"
 
-#: app/core/core-enums.c:1408
+#: app/core/core-enums.c:1411
 msgctxt "undo-type"
 msgid "Effect modification"
 msgstr "Effektänderung"
 
-#: app/core/core-enums.c:1409
+#: app/core/core-enums.c:1412
+msgctxt "undo-type"
+msgid "Effect visibility"
+msgstr "Sichtbarkeit des Effekts"
+
+#: app/core/core-enums.c:1413
 msgctxt "undo-type"
 msgid "Text, link or vector layer"
 msgstr "Text-, Verknüpfte oder Vektorebene"
 
-#: app/core/core-enums.c:1410
+#: app/core/core-enums.c:1414
 msgctxt "undo-type"
 msgid "Not undoable"
 msgstr "Kann nicht rückgängig gemacht werden"
 
-#: app/core/core-enums.c:1445
+#: app/core/core-enums.c:1449
 msgctxt "view-size"
 msgid "Tiny"
 msgstr "Winzig"
 
-#: app/core/core-enums.c:1446
+#: app/core/core-enums.c:1450
 msgctxt "view-size"
 msgid "Very small"
 msgstr "Sehr klein"
 
-#: app/core/core-enums.c:1447
+#: app/core/core-enums.c:1451
 msgctxt "view-size"
 msgid "Small"
 msgstr "Klein"
 
-#: app/core/core-enums.c:1448
+#: app/core/core-enums.c:1452
 msgctxt "view-size"
 msgid "Medium"
 msgstr "Mittel"
 
-#: app/core/core-enums.c:1449
+#: app/core/core-enums.c:1453
 msgctxt "view-size"
 msgid "Large"
 msgstr "Groß"
 
-#: app/core/core-enums.c:1450
+#: app/core/core-enums.c:1454
 msgctxt "view-size"
 msgid "Very large"
 msgstr "Sehr groß"
 
-#: app/core/core-enums.c:1451
+#: app/core/core-enums.c:1455
 msgctxt "view-size"
 msgid "Huge"
 msgstr "Riesig"
 
-#: app/core/core-enums.c:1452
+#: app/core/core-enums.c:1456
 msgctxt "view-size"
 msgid "Enormous"
 msgstr "Enorm"
 
-#: app/core/core-enums.c:1453
+#: app/core/core-enums.c:1457
 msgctxt "view-size"
 msgid "Gigantic"
 msgstr "Gigantisch"
 
-#: app/core/core-enums.c:1481
+#: app/core/core-enums.c:1485
 msgctxt "view-type"
 msgid "View as list"
 msgstr "Als Liste anzeigen"
 
-#: app/core/core-enums.c:1482
+#: app/core/core-enums.c:1486
 msgctxt "view-type"
 msgid "View as grid"
 msgstr "Als Raster anzeigen"
 
-#: app/core/core-enums.c:1511
+#: app/core/core-enums.c:1515
 msgctxt "select-method"
 msgid "Selection by basic text search"
 msgstr "Auswahl nach einfacher Textsuche"
 
-#: app/core/core-enums.c:1512
+#: app/core/core-enums.c:1516
 msgctxt "select-method"
 msgid "Selection by regular expression search"
 msgstr "Auswahl nach Suche mit regulärem Ausdruck"
 
 # https://en.wikipedia.org/wiki/Glob_(programming) - ts
-#: app/core/core-enums.c:1513
+#: app/core/core-enums.c:1517
 msgctxt "select-method"
 msgid "Selection by glob pattern search"
 msgstr "Auswahl nach Suche mit Glob-Muster"
@@ -13126,7 +13137,7 @@ msgstr "Parasiten"
 
 #. initialize the module list
 #. Modules
-#: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3625
+#: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3643
 #: app/menus/menus.c:686
 msgid "Modules"
 msgstr "Module"
@@ -13183,7 +13194,7 @@ msgstr "Das Öffnen von »%s« ist fehlgeschlagen: %s"
 
 #. initialize the list of gimp dynamics
 #: app/core/gimp-data-factories.c:403 app/core/gimpcontext.c:706
-#: app/dialogs/preferences-dialog.c:3571 app/tools/gimppaintoptions-gui.c:329
+#: app/dialogs/preferences-dialog.c:3589 app/tools/gimppaintoptions-gui.c:329
 msgid "Dynamics"
 msgstr "Zeichendynamiken"
 
@@ -13386,7 +13397,7 @@ msgid "tags-locale:C"
 msgstr "tags-locale:de"
 
 #: app/core/gimp-tags.c:156 app/core/gimpimage-savable.c:188
-#: app/gui/themes.c:816
+#: app/gui/themes.c:872
 #, c-format
 msgid "Error closing '%s': %s"
 msgstr "Fehler beim Schließen von »%s«: %s"
@@ -13513,7 +13524,7 @@ msgid "Invalid UTF-8 string in brush file '%s'."
 msgstr "Ungültige UTF-8-Zeichenkette in Pinseldatei »%s«."
 
 #: app/core/gimpbrush-load.c:265 app/core/gimppattern-load.c:167
-#: app/dialogs/template-options-dialog.c:110 app/display/gimptoolpath.c:618
+#: app/dialogs/template-options-dialog.c:110 app/display/gimptoolpath.c:635
 msgid "Unnamed"
 msgstr "Unbenannt"
 
@@ -14371,7 +14382,7 @@ msgid "Symmetry"
 msgstr "Symmetrie"
 
 #: app/core/gimpimage.c:2206 app/pdb/drawable-filter-cmds.c:661
-#: app/widgets/gimpdrawabletreeview-filters.c:976
+#: app/widgets/gimpdrawabletreeview-filters.c:1033
 msgid "Remove filter"
 msgstr "Filter entfernen"
 
@@ -14800,7 +14811,7 @@ msgid "Cannot merge down to a layer group."
 msgstr "Ebenengruppe kann nicht nach unten vereint werden."
 
 #: app/core/gimpimage-merge.c:362
-#: app/widgets/gimpdrawabletreeview-filters.c:950
+#: app/widgets/gimpdrawabletreeview-filters.c:1007
 msgid "The layer to merge down to is locked."
 msgstr "Die Ebene zum Vereinen nach unten ist gesperrt."
 
@@ -14869,7 +14880,12 @@ msgctxt "undo-type"
 msgid "Scale Image"
 msgstr "Bild skalieren"
 
-#: app/core/gimpimage-undo-push.c:1198
+#: app/core/gimpimage-undo-push.c:431
+#: app/widgets/gimpdrawabletreeview-filters.c:778
+msgid "Filter visibility"
+msgstr "Sichtbarkeit des Filters"
+
+#: app/core/gimpimage-undo-push.c:1247
 #, c-format
 msgid "Can't undo %s"
 msgstr "%s konnte nicht rückgängig gemacht werden"
@@ -14929,7 +14945,7 @@ msgstr "Vorschaudatei »%s« konnte nicht geöffnet werden: %s"
 
 #: app/core/gimpitem.c:2015 app/core/gimpitem.c:2082
 #: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
-#: app/widgets/gimpdrawabletreeview-filters.c:774
+#: app/widgets/gimpdrawabletreeview-filters.c:831
 msgid "A selected layer's pixels are locked."
 msgstr "Die Pixel einer ausgewählten Ebene sind gesperrt."
 
@@ -15949,22 +15965,22 @@ msgstr "Werkzeug-Voreinstellungsdatei ist beschädigt."
 #. * installer/package revision.
 #. * For instance: "2.10.18 (revision 2)"
 #.
-#: app/dialogs/about-dialog.c:258
+#: app/dialogs/about-dialog.c:264
 #, c-format
 msgid "%s (revision %d)"
 msgstr "%s (Revision %d)"
 
-#: app/dialogs/about-dialog.c:271
+#: app/dialogs/about-dialog.c:277
 msgid "About GIMP"
 msgstr "Über GIMP"
 
-#: app/dialogs/about-dialog.c:280
+#: app/dialogs/about-dialog.c:286
 msgid "Visit the GIMP website"
 msgstr "Die Internet-Seite von GIMP öffnen"
 
 #. Translators: insert your names here,
 #. separated by newline
-#: app/dialogs/about-dialog.c:286
+#: app/dialogs/about-dialog.c:292
 msgid "translator-credits"
 msgstr ""
 "Daniel Egger\n"
@@ -15983,33 +15999,33 @@ msgstr ""
 "Jürgen Benvenuti\n"
 "Ulf Martin Prill"
 
-#: app/dialogs/about-dialog.c:347 app/widgets/gimpfiledialog.c:360
+#: app/dialogs/about-dialog.c:360 app/widgets/gimpfiledialog.c:360
 msgid "_Help"
 msgstr "_Hilfe"
 
-#: app/dialogs/about-dialog.c:549
+#: app/dialogs/about-dialog.c:553
 msgid "Update available!"
 msgstr "Aktualisierung verfügbar!"
 
 #. This is actually a new revision of current version.
-#: app/dialogs/about-dialog.c:579
+#: app/dialogs/about-dialog.c:583
 #, c-format
 msgid "Download GIMP %s revision %d (released on %s)\n"
 msgstr "GIMP %s, Revision %d herunterladen (veröffentlicht am %s)\n"
 
 #. Translators: <> tags are Pango markup. Please keep these
 #. * markups in your translation.
-#: app/dialogs/about-dialog.c:589
+#: app/dialogs/about-dialog.c:593
 #, c-format
 msgid "<u>Release comment</u>: <i>%s</i>"
 msgstr "<u>Veröffentlichungshinweis</u>: <i>%s</i>"
 
-#: app/dialogs/about-dialog.c:594
+#: app/dialogs/about-dialog.c:598
 #, c-format
 msgid "Download GIMP %s (released on %s)\n"
 msgstr "GIMP %s herunterladen (veröffentlicht am %s)\n"
 
-#: app/dialogs/about-dialog.c:619 app/dialogs/about-dialog.c:642
+#: app/dialogs/about-dialog.c:623 app/dialogs/about-dialog.c:646
 msgid "Check for updates"
 msgstr "Nach Aktualisierungen suchen"
 
@@ -16017,7 +16033,7 @@ msgstr "Nach Aktualisierungen suchen"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:663
+#: app/dialogs/about-dialog.c:667
 #, c-format
 msgid "Last checked on %s at %s"
 msgstr "Zuletzt überprüft am %s um %s"
@@ -16026,16 +16042,16 @@ msgstr "Zuletzt überprüft am %s um %s"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: app/dialogs/about-dialog.c:669
+#: app/dialogs/about-dialog.c:673
 #, c-format
 msgid "Up to date as of %s at %s"
 msgstr "Aktuell zum Zeitpunkt %s um %s"
 
-#: app/dialogs/about-dialog.c:897
+#: app/dialogs/about-dialog.c:901
 msgid "GIMP is brought to you by"
 msgstr "GIMP wurde Ihnen gebracht von"
 
-#: app/dialogs/about-dialog.c:972
+#: app/dialogs/about-dialog.c:976
 #, c-format
 msgid ""
 "This is a development build\n"
@@ -16044,48 +16060,65 @@ msgstr ""
 "Dies ist eine Entwicklungsversion\n"
 "Commit %s"
 
-#: app/dialogs/about-dialog.c:1057
+#: app/dialogs/about-dialog.c:1084
 msgid "built from source"
 msgstr "aus Quellcode erstellt"
 
-#: app/dialogs/about-dialog.c:1067 app/dialogs/module-dialog.c:366
+#. Translators: build id, revision number
+#: app/dialogs/about-dialog.c:1087
+#, c-format
+msgid "%s revision %d"
+msgstr "%s Revision %d"
+
+#: app/dialogs/about-dialog.c:1094 app/dialogs/module-dialog.c:366
 msgid "Version:"
 msgstr "Version:"
 
-#: app/dialogs/about-dialog.c:1069
+#: app/dialogs/about-dialog.c:1096
 msgid "OS:"
 msgstr "OS:"
 
-#: app/dialogs/about-dialog.c:1085
-#, c-format
-msgid "Memory: %s (%s free)\n"
-msgstr "Arbeitsspeicher: %s (%s frei)\n"
+#: app/dialogs/about-dialog.c:1098 app/dialogs/about-dialog.c:1129
+msgid "unknown"
+msgstr "unbekannt"
 
-#: app/dialogs/about-dialog.c:1091 app/dialogs/about-dialog.c:1098
+#. Translators: total RAM, then how much of it is free
+#: app/dialogs/about-dialog.c:1115 app/dialogs/about-dialog.c:1122
+#: app/dialogs/about-dialog.c:1129
 msgid "Memory:"
 msgstr "Arbeitsspeicher:"
 
-#: app/dialogs/about-dialog.c:1120
+#: app/dialogs/about-dialog.c:1116
+#, c-format
+msgid "%s (%s free)"
+msgstr "%s (%s frei)"
+
+#: app/dialogs/about-dialog.c:1151
 msgid "Swap:"
 msgstr "Auslagerungsspeicher:"
 
-#: app/dialogs/about-dialog.c:1131
+#: app/dialogs/about-dialog.c:1152
+#, c-format
+msgid "%s free on partition"
+msgstr "%s frei auf der Partition"
+
+#: app/dialogs/about-dialog.c:1162
 msgid "Library Versions:"
 msgstr "Version der Bibliothek:"
 
-#: app/dialogs/about-dialog.c:1243 app/dialogs/about-dialog.c:1303
+#: app/dialogs/about-dialog.c:1236 app/dialogs/about-dialog.c:1294
 msgid "Copy Version Information"
 msgstr "Versonsinformationen kopieren"
 
-#: app/dialogs/about-dialog.c:1300
+#: app/dialogs/about-dialog.c:1291
 msgid "Version Information"
 msgstr "Versionsinformationen"
 
-#: app/dialogs/about-dialog.c:1302
+#: app/dialogs/about-dialog.c:1293
 msgid "_Copy"
 msgstr "_Kopiere"
 
-#: app/dialogs/about-dialog.c:1359
+#: app/dialogs/about-dialog.c:1349
 msgid "Copied Version Information"
 msgstr "Kopierte Versionsinformationen"
 
@@ -16310,7 +16343,7 @@ msgstr "Dithering für Te_xtebenen aktivieren"
 msgid "Dithering text layers will make them uneditable"
 msgstr "Das Dithering von Textebenen macht diese unbearbeitbar"
 
-#: app/dialogs/convert-indexed-dialog.c:414 app/pdb/image-convert-cmds.c:164
+#: app/dialogs/convert-indexed-dialog.c:417 app/pdb/image-convert-cmds.c:164
 msgid "Cannot convert to a palette with more than 256 colors."
 msgstr ""
 "Es kann nicht in eine Palette mit mehr als 256 Farben umwandelt werden."
@@ -16372,7 +16405,7 @@ msgstr ""
 "Sind Sie sicher, dass »%s« aus der Liste entfernt und von der Festplatte "
 "gelöscht werden soll?"
 
-#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:189
+#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:196
 #: app/gui/gui-message.c:268
 msgid "GIMP Message"
 msgstr "GIMP-Meldung"
@@ -16872,7 +16905,7 @@ msgstr "Speicher mit absolu_tem Pfad"
 
 #: app/dialogs/layer-options-dialog.c:467
 msgid "_Associated path:"
-msgstr "Zugehöriger Pf_ad"
+msgstr "Zugehöriger Pf_ad:"
 
 #: app/dialogs/layer-options-dialog.c:477 app/dialogs/resize-dialog.c:515
 #: app/widgets/gimptemplateeditor.c:489
@@ -17188,11 +17221,11 @@ msgstr ""
 "Die Werkzeugeinstellungen werden beim nächsten Start von GIMP auf die "
 "Standardwerte zurückgesetzt."
 
-#: app/dialogs/preferences-dialog.c:831 app/dialogs/preferences-dialog.c:2785
+#: app/dialogs/preferences-dialog.c:831 app/dialogs/preferences-dialog.c:2803
 msgid "There's a local installation of the user manual."
 msgstr "Das Benutzerhandbuch ist lokal installiert."
 
-#: app/dialogs/preferences-dialog.c:836 app/dialogs/preferences-dialog.c:2791
+#: app/dialogs/preferences-dialog.c:836 app/dialogs/preferences-dialog.c:2809
 msgid "The user manual is not installed locally."
 msgstr "Das Benutzerhandbuch ist nicht lokal installiert."
 
@@ -17641,8 +17674,8 @@ msgstr "Werkzeugeinstellungen"
 #. Snapping Distance
 #. General
 #. general device information
-#: app/dialogs/preferences-dialog.c:1777 app/dialogs/preferences-dialog.c:2732
-#: app/dialogs/preferences-dialog.c:3135 app/dialogs/preferences-dialog.c:3159
+#: app/dialogs/preferences-dialog.c:1777 app/dialogs/preferences-dialog.c:2750
+#: app/dialogs/preferences-dialog.c:3153 app/dialogs/preferences-dialog.c:3177
 #: app/widgets/gimpcontrollereditor.c:190
 #: app/widgets/gimpdeviceinfoeditor.c:227
 msgid "General"
@@ -17801,607 +17834,636 @@ msgstr "Thema"
 msgid "Select Theme"
 msgstr "Thema auswählen"
 
-#: app/dialogs/preferences-dialog.c:2128
+#. TRANSLATORS: this is the name of GIMP's "System" theme
+#. * (which makes only minor styling over the real system
+#. * theme). The part between parenthese will be the name of
+#. * the actual system theme. E.g.: "System (Adwaita)"
+#.
+#: app/dialogs/preferences-dialog.c:2088
+#, c-format
+msgctxt "theme-name"
+msgid "System (%s)"
+msgstr "System (%s)"
+
+#. TRANSLATORS: this is the name of GIMP's "Default" theme.
+#: app/dialogs/preferences-dialog.c:2097
+msgctxt "theme-name"
+msgid "Default"
+msgstr "Standard"
+
+#: app/dialogs/preferences-dialog.c:2138
 msgid "Color scheme (if available)"
 msgstr "Farbschema (falls verfügbar)"
 
-#: app/dialogs/preferences-dialog.c:2133 app/dialogs/welcome-dialog.c:668
+#: app/dialogs/preferences-dialog.c:2143 app/dialogs/welcome-dialog.c:668
 msgid "_Override icon sizes set by the theme"
 msgstr "_Symbolgrößen des Themas überschreiben"
 
-#: app/dialogs/preferences-dialog.c:2146 app/dialogs/welcome-dialog.c:677
+#: app/dialogs/preferences-dialog.c:2156 app/dialogs/welcome-dialog.c:677
 msgid "Small"
 msgstr "Klein"
 
-#: app/dialogs/preferences-dialog.c:2148 app/dialogs/welcome-dialog.c:679
+#: app/dialogs/preferences-dialog.c:2158 app/dialogs/welcome-dialog.c:679
 msgid "Medium"
 msgstr "Mittel"
 
-#: app/dialogs/preferences-dialog.c:2150 app/dialogs/welcome-dialog.c:681
+#: app/dialogs/preferences-dialog.c:2160 app/dialogs/welcome-dialog.c:681
 msgid "Large"
 msgstr "Groß"
 
-#: app/dialogs/preferences-dialog.c:2152 app/dialogs/welcome-dialog.c:683
+#: app/dialogs/preferences-dialog.c:2162 app/dialogs/welcome-dialog.c:683
 msgid "Huge"
 msgstr "Riesig"
 
 #. Font sizes.
-#: app/dialogs/preferences-dialog.c:2165 app/dialogs/welcome-dialog.c:699
+#: app/dialogs/preferences-dialog.c:2175 app/dialogs/welcome-dialog.c:699
 msgid "Font Scaling"
 msgstr "Schrift-Skalierung"
 
-#: app/dialogs/preferences-dialog.c:2167 app/dialogs/welcome-dialog.c:701
+#: app/dialogs/preferences-dialog.c:2177 app/dialogs/welcome-dialog.c:701
 msgid "Font scaling will not work with themes using absolute sizes."
 msgstr ""
 "Die Schrift-Skalierung funktioniert nicht bei Themen, die absolute Größen "
 "verwenden."
 
-#: app/dialogs/preferences-dialog.c:2173 app/dialogs/welcome-dialog.c:707
+#: app/dialogs/preferences-dialog.c:2183 app/dialogs/welcome-dialog.c:707
 msgid "50%"
 msgstr "50%"
 
-#: app/dialogs/preferences-dialog.c:2175 app/dialogs/welcome-dialog.c:709
+#: app/dialogs/preferences-dialog.c:2185 app/dialogs/welcome-dialog.c:709
 msgid "100%"
 msgstr "100%"
 
-#: app/dialogs/preferences-dialog.c:2177 app/dialogs/welcome-dialog.c:711
+#: app/dialogs/preferences-dialog.c:2187 app/dialogs/welcome-dialog.c:711
 msgid "150%"
 msgstr "150%"
 
-#: app/dialogs/preferences-dialog.c:2179 app/dialogs/welcome-dialog.c:713
+#: app/dialogs/preferences-dialog.c:2189 app/dialogs/welcome-dialog.c:713
 msgid "200%"
 msgstr "200%"
 
-#: app/dialogs/preferences-dialog.c:2197
+#: app/dialogs/preferences-dialog.c:2207
 msgid "Reload C_urrent Theme"
 msgstr "_Aktuelles Thema neu laden"
 
-#: app/dialogs/preferences-dialog.c:2209 app/dialogs/preferences-dialog.c:2210
+#: app/dialogs/preferences-dialog.c:2219 app/dialogs/preferences-dialog.c:2220
 msgid "Icon Theme"
 msgstr "Symbol-Thema"
 
-#: app/dialogs/preferences-dialog.c:2215
+#: app/dialogs/preferences-dialog.c:2225
 msgid "Select an Icon Theme"
 msgstr "Symbol-Thema auswählen"
 
-#: app/dialogs/preferences-dialog.c:2333 app/dialogs/welcome-dialog.c:661
+#. TRANSLATORS: this is the name of GIMP's "Default" icon theme.
+#: app/dialogs/preferences-dialog.c:2306
+msgctxt "icon-theme-name"
+msgid "Default"
+msgstr "Standard"
+
+#. TRANSLATORS: this is the name of GIMP's "Legacy" icon theme.
+#: app/dialogs/preferences-dialog.c:2309
+msgctxt "icon-theme-name"
+msgid "Legacy"
+msgstr "Veraltet"
+
+#: app/dialogs/preferences-dialog.c:2351 app/dialogs/welcome-dialog.c:661
 msgid "Use symbolic icons if available"
 msgstr "Stilisierte Symbole verwenden, falls verfügbar"
 
-#: app/dialogs/preferences-dialog.c:2343 app/dialogs/preferences-dialog.c:2344
+#: app/dialogs/preferences-dialog.c:2361 app/dialogs/preferences-dialog.c:2362
 #: app/widgets/gimptoolbox.c:547
 msgid "Toolbox"
 msgstr "Werkzeugkasten"
 
 #. Appearance
-#: app/dialogs/preferences-dialog.c:2352 app/dialogs/preferences-dialog.c:3218
+#: app/dialogs/preferences-dialog.c:2370 app/dialogs/preferences-dialog.c:3236
 #: app/widgets/gimpgrideditor.c:133
 msgid "Appearance"
 msgstr "Darstellung"
 
-#: app/dialogs/preferences-dialog.c:2356
+#: app/dialogs/preferences-dialog.c:2374
 msgid "Show GIMP _logo (drag-and-drop target)"
 msgstr "GIMP-_Logo anzeigen (Ziel beim Ziehen und Ablegen)"
 
-#: app/dialogs/preferences-dialog.c:2360
+#: app/dialogs/preferences-dialog.c:2378
 msgid "Show _foreground & background color"
 msgstr "_Vordergrund- und Hintergrundfarbe anzeigen"
 
-#: app/dialogs/preferences-dialog.c:2364
+#: app/dialogs/preferences-dialog.c:2382
 msgid "Show active _brush, pattern & gradient"
 msgstr "Aktive _Pinsel, Muster und Farbverläufe anzeigen"
 
-#: app/dialogs/preferences-dialog.c:2368
+#: app/dialogs/preferences-dialog.c:2386
 msgid "Show active _image"
 msgstr "Aktuelles _Bild anzeigen"
 
-#: app/dialogs/preferences-dialog.c:2377 app/dialogs/welcome-dialog.c:749
+#: app/dialogs/preferences-dialog.c:2395 app/dialogs/welcome-dialog.c:749
 msgid "Use tool _groups"
 msgstr "Werkzeug_gruppen verwenden"
 
 #. Tool Editor
-#: app/dialogs/preferences-dialog.c:2384
+#: app/dialogs/preferences-dialog.c:2402
 msgid "Tools Configuration"
 msgstr "Konfiguration der Werkzeuge"
 
-#: app/dialogs/preferences-dialog.c:2399 app/dialogs/preferences-dialog.c:2400
+#: app/dialogs/preferences-dialog.c:2417 app/dialogs/preferences-dialog.c:2418
 msgid "Dialog Defaults"
 msgstr "Dialogvorgaben"
 
-#: app/dialogs/preferences-dialog.c:2409
+#: app/dialogs/preferences-dialog.c:2427
 msgid "Reset Dialog _Defaults"
 msgstr "Dialogvorgaben _zurücksetzen"
 
 #. Color profile import dialog
-#: app/dialogs/preferences-dialog.c:2417
+#: app/dialogs/preferences-dialog.c:2435
 msgid "Color Profile Import Dialog"
 msgstr "Farbprofil-Importdialog"
 
-#: app/dialogs/preferences-dialog.c:2422
+#: app/dialogs/preferences-dialog.c:2440
 msgid "Color profile policy:"
 msgstr "Richtlinie des Farbprofils:"
 
 #. All color profile chooser dialogs
-#: app/dialogs/preferences-dialog.c:2426
+#: app/dialogs/preferences-dialog.c:2444
 msgid "Color Profile File Dialogs"
 msgstr "Farbprofil-Dateidialoge"
 
-#: app/dialogs/preferences-dialog.c:2431
+#: app/dialogs/preferences-dialog.c:2449
 msgid "Profile folder:"
 msgstr "Profilordner:"
 
-#: app/dialogs/preferences-dialog.c:2432
+#: app/dialogs/preferences-dialog.c:2450
 msgid "Select Default Folder for Color Profiles"
 msgstr "Vorgabe-Ordner für Farbprofile auswählen"
 
 #. Convert to Color Profile Dialog
-#: app/dialogs/preferences-dialog.c:2436
+#: app/dialogs/preferences-dialog.c:2454
 msgid "Convert to Color Profile Dialog"
 msgstr "Dialog zum Umwandeln in Farbprofil"
 
 # http://de.wikipedia.org/wiki/Rendering_intent
-#: app/dialogs/preferences-dialog.c:2441
+#: app/dialogs/preferences-dialog.c:2459
 msgid "Rendering intent:"
 msgstr "Wiedergabeziel:"
 
 # https://www.drucker-kalibrieren.com/blog/tiefenkompensation-black-point-compensation/
-#: app/dialogs/preferences-dialog.c:2445
+#: app/dialogs/preferences-dialog.c:2463
 msgid "Black point compensation"
 msgstr "Tiefenkompensation"
 
 #. Convert Precision Dialog
-#: app/dialogs/preferences-dialog.c:2449
+#: app/dialogs/preferences-dialog.c:2467
 msgid "Precision Conversion Dialog"
 msgstr "Dialog zur Genauigkeitsumwandlung"
 
-#: app/dialogs/preferences-dialog.c:2456
+#: app/dialogs/preferences-dialog.c:2474
 msgid "Dither layers:"
 msgstr "Dithering für Ebenen:"
 
-#: app/dialogs/preferences-dialog.c:2461
+#: app/dialogs/preferences-dialog.c:2479
 msgid "Dither text layers:"
 msgstr "Dithering für Textebenen:"
 
-#: app/dialogs/preferences-dialog.c:2466
+#: app/dialogs/preferences-dialog.c:2484
 msgid "Dither channels/masks:"
 msgstr "Dithering für Kanäle/Masken:"
 
 #. Convert Indexed Dialog
-#: app/dialogs/preferences-dialog.c:2470
+#: app/dialogs/preferences-dialog.c:2488
 msgid "Indexed Conversion Dialog"
 msgstr "Dialog zur indizierten Farbumwandlung"
 
-#: app/dialogs/preferences-dialog.c:2475
+#: app/dialogs/preferences-dialog.c:2493
 msgid "Colormap:"
 msgstr "Farbtabelle:"
 
-#: app/dialogs/preferences-dialog.c:2478
+#: app/dialogs/preferences-dialog.c:2496
 msgid "Maximum number of colors:"
 msgstr "Maximale Anzahl der Farben:"
 
-#: app/dialogs/preferences-dialog.c:2482
+#: app/dialogs/preferences-dialog.c:2500
 msgid "Remove unused and duplicate colors from colormap"
 msgstr "Nicht verwendete und doppelte Farben aus der Palette entfernen"
 
-#: app/dialogs/preferences-dialog.c:2488
+#: app/dialogs/preferences-dialog.c:2506
 msgid "Color dithering:"
 msgstr "Farb-Dithering:"
 
-#: app/dialogs/preferences-dialog.c:2492
+#: app/dialogs/preferences-dialog.c:2510
 msgid "Enable dithering of transparency"
 msgstr "Dithering für Transparenz aktivieren"
 
-#: app/dialogs/preferences-dialog.c:2495
+#: app/dialogs/preferences-dialog.c:2513
 msgid "Enable dithering of text layers"
 msgstr "Dithering basierend auf Textebenen aktivieren"
 
 #. Filter Dialogs
-#: app/dialogs/preferences-dialog.c:2499
+#: app/dialogs/preferences-dialog.c:2517
 msgid "Filter Dialogs"
 msgstr "Filterdialoge"
 
-#: app/dialogs/preferences-dialog.c:2504
+#: app/dialogs/preferences-dialog.c:2522
 msgid "Keep recent settings:"
 msgstr "Die letzten Einstellungen behalten:"
 
-#: app/dialogs/preferences-dialog.c:2508
+#: app/dialogs/preferences-dialog.c:2526
 msgid "Default to the last used settings"
 msgstr "Die zuletzt benutzten Einstellungen verwenden"
 
 #. Canvas Size Dialog
-#: app/dialogs/preferences-dialog.c:2512
+#: app/dialogs/preferences-dialog.c:2530
 msgid "Canvas Size Dialog"
 msgstr "Leinwandgröße-Dialog"
 
-#: app/dialogs/preferences-dialog.c:2517
+#: app/dialogs/preferences-dialog.c:2535
 msgid "Resize layers:"
 msgstr "Ebenengrößen ändern:"
 
-#: app/dialogs/preferences-dialog.c:2520 app/dialogs/preferences-dialog.c:2546
+#: app/dialogs/preferences-dialog.c:2538 app/dialogs/preferences-dialog.c:2564
 msgid "Fill with:"
 msgstr "Füllen mit:"
 
-#: app/dialogs/preferences-dialog.c:2524
+#: app/dialogs/preferences-dialog.c:2542
 msgid "Resize text layers"
 msgstr "Textebenengröße ändern"
 
 #. New Layer Dialog
-#: app/dialogs/preferences-dialog.c:2528
+#: app/dialogs/preferences-dialog.c:2546
 msgid "New Layer Dialog"
 msgstr "Dialog für neue Ebene"
 
-#: app/dialogs/preferences-dialog.c:2533
+#: app/dialogs/preferences-dialog.c:2551
 msgid "Layer name:"
 msgstr "Ebenenname:"
 
-#: app/dialogs/preferences-dialog.c:2537
+#: app/dialogs/preferences-dialog.c:2555
 msgid "Fill type:"
 msgstr "Füllungstyp:"
 
 #. Layer Boundary Size Dialog
-#: app/dialogs/preferences-dialog.c:2541
+#: app/dialogs/preferences-dialog.c:2559
 msgid "Layer Boundary Size Dialog"
 msgstr "Größendialog für Ebenenbegrenzungen"
 
 #. Add Layer Mask Dialog
-#: app/dialogs/preferences-dialog.c:2550
+#: app/dialogs/preferences-dialog.c:2568
 msgid "Add Layer Mask Dialog"
 msgstr "Dialog zum Hinzufügen einer Ebenenmaske"
 
-#: app/dialogs/preferences-dialog.c:2555
+#: app/dialogs/preferences-dialog.c:2573
 msgid "Layer mask type:"
 msgstr "Typ der Ebenenmaske:"
 
-#: app/dialogs/preferences-dialog.c:2559
+#: app/dialogs/preferences-dialog.c:2577
 msgid "Invert mask"
 msgstr "Maske invertieren"
 
-#: app/dialogs/preferences-dialog.c:2562
+#: app/dialogs/preferences-dialog.c:2580
 msgid "Edit mask immediately"
 msgstr "Maske sofort bearbeiten"
 
 #. Merge Layers Dialog
-#: app/dialogs/preferences-dialog.c:2566
+#: app/dialogs/preferences-dialog.c:2584
 msgid "Merge Layers Dialog"
 msgstr "Dialog zum Vereinen von Ebenen"
 
-#: app/dialogs/preferences-dialog.c:2573
+#: app/dialogs/preferences-dialog.c:2591
 msgid "Merged layer size:"
 msgstr "Größe der vereinten Ebene:"
 
-#: app/dialogs/preferences-dialog.c:2577
+#: app/dialogs/preferences-dialog.c:2595
 msgid "Merge within active groups only"
 msgstr "Nur innerhalb aktiver Gruppen vereinen"
 
-#: app/dialogs/preferences-dialog.c:2580
+#: app/dialogs/preferences-dialog.c:2598
 msgid "Discard invisible layers"
 msgstr "Unsichtbare Ebenen verwerfen"
 
 #. New Channel Dialog
-#: app/dialogs/preferences-dialog.c:2584
+#: app/dialogs/preferences-dialog.c:2602
 msgid "New Channel Dialog"
 msgstr "Dialog für neuen Kanal"
 
-#: app/dialogs/preferences-dialog.c:2589
+#: app/dialogs/preferences-dialog.c:2607
 msgid "Channel name:"
 msgstr "Kanalname:"
 
-#: app/dialogs/preferences-dialog.c:2593
+#: app/dialogs/preferences-dialog.c:2611
 msgid "Color and opacity:"
 msgstr "Farbe und Deckkraft:"
 
-#: app/dialogs/preferences-dialog.c:2594
+#: app/dialogs/preferences-dialog.c:2612
 msgid "Default New Channel Color and Opacity"
 msgstr "Voreingestellte Farbe und Deckkraft für neue Kanäle"
 
 #. New Path Dialog
-#: app/dialogs/preferences-dialog.c:2599
+#: app/dialogs/preferences-dialog.c:2617
 msgid "New Path Dialog"
 msgstr "Dialog für neuen Pfad"
 
-#: app/dialogs/preferences-dialog.c:2604
+#: app/dialogs/preferences-dialog.c:2622
 msgid "Path name:"
 msgstr "Pfadname:"
 
 #. Export Path Dialog
-#: app/dialogs/preferences-dialog.c:2608
+#: app/dialogs/preferences-dialog.c:2626
 msgid "Export Paths Dialog"
 msgstr "Dialog zum Exportieren von Pfaden"
 
-#: app/dialogs/preferences-dialog.c:2613
+#: app/dialogs/preferences-dialog.c:2631
 msgid "Export folder:"
 msgstr "Export-Ordner:"
 
-#: app/dialogs/preferences-dialog.c:2614
+#: app/dialogs/preferences-dialog.c:2632
 msgid "Select Default Folder for Exporting Paths"
 msgstr "Vorgabe-Ordner zum Exportieren von Pfaden auswählen"
 
-#: app/dialogs/preferences-dialog.c:2618
+#: app/dialogs/preferences-dialog.c:2636
 msgid "Export the selected paths only"
 msgstr "Nur die ausgewählten Pfade exportieren"
 
 #. Import Path Dialog
-#: app/dialogs/preferences-dialog.c:2622
+#: app/dialogs/preferences-dialog.c:2640
 msgid "Import Paths Dialog"
 msgstr "Dialog zum Importieren von Pfaden"
 
-#: app/dialogs/preferences-dialog.c:2627
+#: app/dialogs/preferences-dialog.c:2645
 msgid "Import folder:"
 msgstr "Import-Ordner:"
 
-#: app/dialogs/preferences-dialog.c:2628
+#: app/dialogs/preferences-dialog.c:2646
 msgid "Select Default Folder for Importing Paths"
 msgstr "Vorgabe-Ordner zum Importieren von Pfaden auswählen"
 
-#: app/dialogs/preferences-dialog.c:2632
+#: app/dialogs/preferences-dialog.c:2650
 msgid "Merge imported paths"
 msgstr "Importierte Pfade vereinen"
 
-#: app/dialogs/preferences-dialog.c:2635
+#: app/dialogs/preferences-dialog.c:2653
 msgid "Scale imported paths"
 msgstr "Importierte Pfade skalieren"
 
 #. Feather Selection Dialog
-#: app/dialogs/preferences-dialog.c:2639
+#: app/dialogs/preferences-dialog.c:2657
 msgid "Feather Selection Dialog"
 msgstr "Dialog zum Ausblenden der Auswahl"
 
-#: app/dialogs/preferences-dialog.c:2644
+#: app/dialogs/preferences-dialog.c:2662
 msgid "Feather radius:"
 msgstr "Ausblendradius:"
 
-#: app/dialogs/preferences-dialog.c:2648 app/dialogs/preferences-dialog.c:2670
-#: app/dialogs/preferences-dialog.c:2687
+#: app/dialogs/preferences-dialog.c:2666 app/dialogs/preferences-dialog.c:2688
+#: app/dialogs/preferences-dialog.c:2705
 msgid "Selected areas continue outside the image"
 msgstr "Die gewählten Bereiche setzen sich außerhalb des Bilds fort"
 
 #. Grow Selection Dialog
-#: app/dialogs/preferences-dialog.c:2652
+#: app/dialogs/preferences-dialog.c:2670
 msgid "Grow Selection Dialog"
 msgstr "Dialog zum Vergrößern der Auswahl"
 
-#: app/dialogs/preferences-dialog.c:2657
+#: app/dialogs/preferences-dialog.c:2675
 msgid "Grow radius:"
 msgstr "Vergrößerungsradius:"
 
 #. Shrink Selection Dialog
-#: app/dialogs/preferences-dialog.c:2661
+#: app/dialogs/preferences-dialog.c:2679
 msgid "Shrink Selection Dialog"
 msgstr "Dialog zum Verkleinern der Auswahl"
 
-#: app/dialogs/preferences-dialog.c:2666
+#: app/dialogs/preferences-dialog.c:2684
 msgid "Shrink radius:"
 msgstr "Verkleinerungsradius:"
 
 #. Border Selection Dialog
-#: app/dialogs/preferences-dialog.c:2674
+#: app/dialogs/preferences-dialog.c:2692
 msgid "Border Selection Dialog"
 msgstr "Randwahldialog"
 
-#: app/dialogs/preferences-dialog.c:2679
+#: app/dialogs/preferences-dialog.c:2697
 msgid "Border radius:"
 msgstr "Kantenradius:"
 
-#: app/dialogs/preferences-dialog.c:2683
+#: app/dialogs/preferences-dialog.c:2701
 msgid "Border style:"
 msgstr "Randstil:"
 
 #. Fill Options Dialog
-#: app/dialogs/preferences-dialog.c:2691
+#: app/dialogs/preferences-dialog.c:2709
 msgid "Fill Selection Outline & Fill Path Dialogs"
 msgstr "Dialoge zum Füllen des Umrisses der Auswahl und des Pfades"
 
 #. Stroke Options Dialog
-#: app/dialogs/preferences-dialog.c:2700
+#: app/dialogs/preferences-dialog.c:2718
 msgid "Stroke Selection & Stroke Path Dialogs"
 msgstr "Dialog zur Pinselauswahl und Pfade zu den Pinseln"
 
-#: app/dialogs/preferences-dialog.c:2723 app/dialogs/preferences-dialog.c:2724
+#: app/dialogs/preferences-dialog.c:2741 app/dialogs/preferences-dialog.c:2742
 msgid "Help System"
 msgstr "Hilfesystem"
 
-#: app/dialogs/preferences-dialog.c:2735
+#: app/dialogs/preferences-dialog.c:2753
 msgid "Show help _buttons"
 msgstr "Hilfeknöpfe an_zeigen"
 
-#: app/dialogs/preferences-dialog.c:2740
+#: app/dialogs/preferences-dialog.c:2758
 msgid "Use the online version"
 msgstr "Die online Version verwenden"
 
-#: app/dialogs/preferences-dialog.c:2741
+#: app/dialogs/preferences-dialog.c:2759
 msgid "Use a locally installed copy"
 msgstr "Die lokal installierte Kopie verwenden"
 
-#: app/dialogs/preferences-dialog.c:2742
+#: app/dialogs/preferences-dialog.c:2760
 msgid "U_ser manual:"
 msgstr "Benutzer_handbuch:"
 
-#: app/dialogs/preferences-dialog.c:2753
+#: app/dialogs/preferences-dialog.c:2771
 msgid "User interface language"
 msgstr "Sprache der Benutzeroberfläche"
 
 #. Action Search
-#: app/dialogs/preferences-dialog.c:2807
+#: app/dialogs/preferences-dialog.c:2825
 msgid "Action Search"
 msgstr "Aktionssuche"
 
-#: app/dialogs/preferences-dialog.c:2811
+#: app/dialogs/preferences-dialog.c:2829
 msgid "_Maximum History Size:"
 msgstr "Maximale _Journal-Größe:"
 
-#: app/dialogs/preferences-dialog.c:2815
+#: app/dialogs/preferences-dialog.c:2833
 msgid "C_lear Action History"
 msgstr "Aktions-Journal _leeren"
 
-#: app/dialogs/preferences-dialog.c:2829 app/dialogs/preferences-dialog.c:2830
+#: app/dialogs/preferences-dialog.c:2847 app/dialogs/preferences-dialog.c:2848
 msgid "Display"
 msgstr "Anzeige"
 
 #. Transparency
-#: app/dialogs/preferences-dialog.c:2839
+#: app/dialogs/preferences-dialog.c:2857
 msgid "Transparency"
 msgstr "Transparenz"
 
-#: app/dialogs/preferences-dialog.c:2843
+#: app/dialogs/preferences-dialog.c:2861
 msgid "_Check style:"
 msgstr "_Schachbrett-Stil:"
 
-#: app/dialogs/preferences-dialog.c:2877
+#: app/dialogs/preferences-dialog.c:2895
 msgid "Check _size:"
 msgstr "Schachbrett_größe:"
 
 #. Zoom Quality
-#: app/dialogs/preferences-dialog.c:2881
+#: app/dialogs/preferences-dialog.c:2899
 msgid "Zoom Quality"
 msgstr "Vergrößerungsqualität"
 
-#: app/dialogs/preferences-dialog.c:2885
+#: app/dialogs/preferences-dialog.c:2903
 msgid "_Zoom quality:"
 msgstr "Vergrößerungs_qualität:"
 
 #. Monitor Resolution
-#: app/dialogs/preferences-dialog.c:2889
+#: app/dialogs/preferences-dialog.c:2907
 msgid "Monitor Resolution"
 msgstr "Bildschirmauflösung"
 
 #. Pixels
-#: app/dialogs/preferences-dialog.c:2893 app/display/gimpcursorview.c:224
+#: app/dialogs/preferences-dialog.c:2911 app/display/gimpcursorview.c:224
 #: app/widgets/gimpgrideditor.c:207 app/widgets/gimpgrideditor.c:242
 msgid "Pixels"
 msgstr "Pixel"
 
-#: app/dialogs/preferences-dialog.c:2911 app/widgets/gimpgrideditor.c:203
+#: app/dialogs/preferences-dialog.c:2929 app/widgets/gimpgrideditor.c:203
 #: app/widgets/gimpgrideditor.c:238
 msgid "Horizontal"
 msgstr "Horizontal"
 
-#: app/dialogs/preferences-dialog.c:2913 app/widgets/gimpgrideditor.c:205
+#: app/dialogs/preferences-dialog.c:2931 app/widgets/gimpgrideditor.c:205
 #: app/widgets/gimpgrideditor.c:240
 msgid "Vertical"
 msgstr "Vertikal"
 
-#: app/dialogs/preferences-dialog.c:2915 app/widgets/gimpimagepropview.c:466
+#: app/dialogs/preferences-dialog.c:2933 app/widgets/gimpimagepropview.c:466
 msgid "ppi"
 msgstr "PPI"
 
 # c-format
-#: app/dialogs/preferences-dialog.c:2933
+#: app/dialogs/preferences-dialog.c:2951
 #, c-format
 msgid "_Detect automatically (currently %d × %d ppi)"
 msgstr "Automatisch _erkennen (aktuell %d × %d DPI)"
 
-#: app/dialogs/preferences-dialog.c:2951
+#: app/dialogs/preferences-dialog.c:2969
 msgid "_Enter manually"
 msgstr "_Manuell eingeben"
 
-#: app/dialogs/preferences-dialog.c:2966
+#: app/dialogs/preferences-dialog.c:2984
 msgid "C_alibrate..."
 msgstr "_Kalibrieren …"
 
-#: app/dialogs/preferences-dialog.c:2996 app/dialogs/preferences-dialog.c:2997
+#: app/dialogs/preferences-dialog.c:3014 app/dialogs/preferences-dialog.c:3015
 msgid "Window Management"
 msgstr "Fensterverwaltung"
 
-#: app/dialogs/preferences-dialog.c:3002
+#: app/dialogs/preferences-dialog.c:3020
 msgid "Window Manager Hints"
 msgstr "Fenster-Manager-Hinweise"
 
-#: app/dialogs/preferences-dialog.c:3008
+#: app/dialogs/preferences-dialog.c:3026
 msgid "Hint for _docks and toolbox:"
 msgstr "Hinweis für _Docks und den Werkzeugkasten:"
 
-#: app/dialogs/preferences-dialog.c:3011
+#: app/dialogs/preferences-dialog.c:3029
 msgid "Focus"
 msgstr "Fokus"
 
-#: app/dialogs/preferences-dialog.c:3015
+#: app/dialogs/preferences-dialog.c:3033
 msgid "Activate the _focused image"
 msgstr "Das _fokussierte Bild aktivieren"
 
 #. Window Positions
-#: app/dialogs/preferences-dialog.c:3019
+#: app/dialogs/preferences-dialog.c:3037
 msgid "Window Positions"
 msgstr "Fensterpositionen"
 
-#: app/dialogs/preferences-dialog.c:3022
+#: app/dialogs/preferences-dialog.c:3040
 msgid "_Save window positions on exit"
 msgstr "Fensterpositionen beim Beenden _speichern"
 
-#: app/dialogs/preferences-dialog.c:3025
+#: app/dialogs/preferences-dialog.c:3043
 msgid "Open windows on the same _monitor they were open before"
 msgstr "Fenster am selben _Monitor wie zuvor öffnen"
 
-#: app/dialogs/preferences-dialog.c:3029
+#: app/dialogs/preferences-dialog.c:3047
 msgid "Save Window Positions _Now"
 msgstr "Fensterpositionen _jetzt speichern"
 
-#: app/dialogs/preferences-dialog.c:3036
+#: app/dialogs/preferences-dialog.c:3054
 msgid "_Reset Saved Window Positions to Default Values"
 msgstr "Fensterpositionen _jetzt auf Standardwerte setzen"
 
-#: app/dialogs/preferences-dialog.c:3051 app/dialogs/preferences-dialog.c:3052
+#: app/dialogs/preferences-dialog.c:3069 app/dialogs/preferences-dialog.c:3070
 msgid "Canvas Interaction"
 msgstr "Leinwand-Interaktion"
 
 #. Space Bar
-#: app/dialogs/preferences-dialog.c:3061
+#: app/dialogs/preferences-dialog.c:3079
 msgid "Space Bar"
 msgstr "Leertaste"
 
-#: app/dialogs/preferences-dialog.c:3067
+#: app/dialogs/preferences-dialog.c:3085
 msgid "_While space bar is pressed:"
 msgstr "_Während die Leertaste gedrückt ist:"
 
 #. Zoom by drag Behavior
-#: app/dialogs/preferences-dialog.c:3071 app/tools/gimpmagnifytool.c:93
+#: app/dialogs/preferences-dialog.c:3089 app/tools/gimpmagnifytool.c:93
 msgid "Zoom"
 msgstr "Vergrößerung"
 
-#: app/dialogs/preferences-dialog.c:3077
+#: app/dialogs/preferences-dialog.c:3095
 msgid "Dra_g-to-zoom behavior:"
 msgstr "Ziehen-zum-Vergrößern _Verhalten:"
 
-#: app/dialogs/preferences-dialog.c:3083
+#: app/dialogs/preferences-dialog.c:3101
 msgid "Drag-to-zoom spe_ed:"
 msgstr "Ziehen-zum-Vergrößern _Geschwindigkeit:"
 
-#: app/dialogs/preferences-dialog.c:3093 app/dialogs/preferences-dialog.c:3094
+#: app/dialogs/preferences-dialog.c:3111 app/dialogs/preferences-dialog.c:3112
 msgid "Modifiers"
 msgstr "Zusatztasten"
 
-#: app/dialogs/preferences-dialog.c:3105
+#: app/dialogs/preferences-dialog.c:3123
 msgid "_Reset Saved Modifiers Settings to Default Values"
 msgstr "Gespeicherte Zusatztasten auf Standardwerte _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3119
+#: app/dialogs/preferences-dialog.c:3137
 msgid "Snapping Behavior"
 msgstr "Einrastverhalten"
 
-#: app/dialogs/preferences-dialog.c:3120
+#: app/dialogs/preferences-dialog.c:3138
 msgid "Snapping"
 msgstr "Einrasten"
 
-#: app/dialogs/preferences-dialog.c:3127
+#: app/dialogs/preferences-dialog.c:3145
 msgid "Default Behavior in Normal Mode"
 msgstr "Voreingestelltes Verhalten im normalen Modus"
 
-#: app/dialogs/preferences-dialog.c:3131
+#: app/dialogs/preferences-dialog.c:3149
 msgid "Default Behavior in Fullscreen Mode"
 msgstr "Voreingestelltes Verhalten im Vollbildmodus"
 
-#: app/dialogs/preferences-dialog.c:3140
+#: app/dialogs/preferences-dialog.c:3158
 msgid "_Snapping distance:"
 msgstr "Einrast_abstand:"
 
-#: app/dialogs/preferences-dialog.c:3149 app/dialogs/preferences-dialog.c:3150
+#: app/dialogs/preferences-dialog.c:3167 app/dialogs/preferences-dialog.c:3168
 msgid "Image Windows"
 msgstr "Bildfenster"
 
-#: app/dialogs/preferences-dialog.c:3167
+#: app/dialogs/preferences-dialog.c:3185
 msgid "Merge menu and title bar"
 msgstr "Menüleiste und Titelleiste vereinen"
 
-#: app/dialogs/preferences-dialog.c:3170
+#: app/dialogs/preferences-dialog.c:3188
 msgid ""
 "GIMP will try to convince your system not to decorate image windows. If it "
 "doesn't work properly on your system (i.e. you get 2 title bars), please "
@@ -18411,383 +18473,383 @@ msgstr ""
 "dekorieren. Wenn es auf Ihrem System nicht richtig funktioniert (d.h. Sie "
 "erhalten 2 Titelleisten), melden Sie dies bitte."
 
-#: app/dialogs/preferences-dialog.c:3180
+#: app/dialogs/preferences-dialog.c:3198
 msgid "Use \"Show _all\" by default"
 msgstr "»_Alles anzeigen« als Standard verwenden"
 
-#: app/dialogs/preferences-dialog.c:3184
+#: app/dialogs/preferences-dialog.c:3202
 msgid "Use \"_Dot for dot\" by default"
 msgstr "»_Punkt für Punkt« als Standard verwenden"
 
-#: app/dialogs/preferences-dialog.c:3190
+#: app/dialogs/preferences-dialog.c:3208
 msgid "Marching ants s_peed:"
 msgstr "Geschwindigkeit der laufenden _Ameisen:"
 
 #. Zoom & Resize Behavior
-#: app/dialogs/preferences-dialog.c:3194
+#: app/dialogs/preferences-dialog.c:3212
 msgid "Zoom & Resize Behavior"
 msgstr "Verhalten bei Größenänderungen"
 
-#: app/dialogs/preferences-dialog.c:3198
+#: app/dialogs/preferences-dialog.c:3216
 msgid "Resize window on _zoom"
 msgstr "Fenstergröße beim _Vergrößern und Verkleinern anpassen"
 
-#: app/dialogs/preferences-dialog.c:3201
+#: app/dialogs/preferences-dialog.c:3219
 msgid "Resize window on image _size change"
 msgstr "Fenstergröße anpassen, wenn sich die _Bildgröße ändert"
 
-#: app/dialogs/preferences-dialog.c:3207
+#: app/dialogs/preferences-dialog.c:3225
 msgid "Show entire image"
 msgstr "Das gesamte Bild anzeigen"
 
-#: app/dialogs/preferences-dialog.c:3209
+#: app/dialogs/preferences-dialog.c:3227
 msgid "Initial zoom _ratio:"
 msgstr "Anfänglicher _Vergrößerungsfaktor:"
 
-#: app/dialogs/preferences-dialog.c:3217
+#: app/dialogs/preferences-dialog.c:3235
 msgid "Image Window Appearance"
 msgstr "Darstellung der Bildfenster"
 
-#: app/dialogs/preferences-dialog.c:3227
+#: app/dialogs/preferences-dialog.c:3245
 msgid "Default Appearance in Normal Mode"
 msgstr "Voreingestellte Darstellung im normalen Modus"
 
-#: app/dialogs/preferences-dialog.c:3232
+#: app/dialogs/preferences-dialog.c:3250
 msgid "Default Appearance in Fullscreen Mode"
 msgstr "Voreingestellte Darstellung im Vollbildmodus"
 
-#: app/dialogs/preferences-dialog.c:3241
+#: app/dialogs/preferences-dialog.c:3259
 msgid "Image Title & Statusbar Format"
 msgstr "Format des Bildtitels und der Statusleiste"
 
-#: app/dialogs/preferences-dialog.c:3242
+#: app/dialogs/preferences-dialog.c:3260
 msgid "Title & Status"
 msgstr "Titel und Status"
 
-#: app/dialogs/preferences-dialog.c:3260
+#: app/dialogs/preferences-dialog.c:3278
 msgid "Current format"
 msgstr "Derzeitiges Format"
 
-#: app/dialogs/preferences-dialog.c:3261
+#: app/dialogs/preferences-dialog.c:3279
 msgid "Default format"
 msgstr "Standardformat"
 
-#: app/dialogs/preferences-dialog.c:3262
+#: app/dialogs/preferences-dialog.c:3280
 msgid "Show zoom percentage"
 msgstr "Bildgröße in Prozent anzeigen"
 
-#: app/dialogs/preferences-dialog.c:3263
+#: app/dialogs/preferences-dialog.c:3281
 msgid "Show zoom ratio"
 msgstr "Maßstab als Verhältnis anzeigen"
 
-#: app/dialogs/preferences-dialog.c:3264
+#: app/dialogs/preferences-dialog.c:3282
 msgid "Show image size"
 msgstr "Bildgröße anzeigen"
 
-#: app/dialogs/preferences-dialog.c:3265
+#: app/dialogs/preferences-dialog.c:3283
 msgid "Show drawable size"
 msgstr "Größe der Zeichenfläche anzeigen"
 
-#: app/dialogs/preferences-dialog.c:3278
+#: app/dialogs/preferences-dialog.c:3296
 msgid "Image Title Format"
 msgstr "Format des Bildtitels"
 
-#: app/dialogs/preferences-dialog.c:3280
+#: app/dialogs/preferences-dialog.c:3298
 msgid "Image Statusbar Format"
 msgstr "Format der Statusleiste"
 
 #. Input Devices
-#: app/dialogs/preferences-dialog.c:3376 app/dialogs/preferences-dialog.c:3377
+#: app/dialogs/preferences-dialog.c:3394 app/dialogs/preferences-dialog.c:3395
 #: app/menus/menus.c:672
 msgid "Input Devices"
 msgstr "Eingabegeräte"
 
-#: app/dialogs/preferences-dialog.c:3388
+#: app/dialogs/preferences-dialog.c:3406
 msgid "Pointers"
 msgstr "Zeiger"
 
-#: app/dialogs/preferences-dialog.c:3395
+#: app/dialogs/preferences-dialog.c:3413
 msgid "Pointer _mode:"
 msgstr "Zeiger_modus:"
 
-#: app/dialogs/preferences-dialog.c:3398
+#: app/dialogs/preferences-dialog.c:3416
 msgid "Pointer _handedness:"
 msgstr "Mauszeiger_händigkeit:"
 
-#: app/dialogs/preferences-dialog.c:3402
+#: app/dialogs/preferences-dialog.c:3420
 msgid "Paint Tools"
 msgstr "Malwerkzeuge"
 
-#: app/dialogs/preferences-dialog.c:3406
+#: app/dialogs/preferences-dialog.c:3424
 msgid "Show _brush outline"
 msgstr "Pinsel_umriss anzeigen"
 
-#: app/dialogs/preferences-dialog.c:3414
+#: app/dialogs/preferences-dialog.c:3432
 msgid "S_nap brush outline to stroke"
 msgstr "Pinselumriss am Pinselstrich einrasten"
 
-#: app/dialogs/preferences-dialog.c:3418
+#: app/dialogs/preferences-dialog.c:3436
 msgid "Show pointer for paint _tools"
 msgstr "Zeiger des Mal_werkzeugs anzeigen"
 
 #. Extended Input Devices
-#: app/dialogs/preferences-dialog.c:3422
+#: app/dialogs/preferences-dialog.c:3440
 msgid "Extended Input Devices"
 msgstr "Erweiterte Eingabegeräte"
 
-#: app/dialogs/preferences-dialog.c:3438
+#: app/dialogs/preferences-dialog.c:3456
 msgid "Pointer Input API:"
 msgstr "Zeigereingabe-Schnittstelle:"
 
-#: app/dialogs/preferences-dialog.c:3449
+#: app/dialogs/preferences-dialog.c:3467
 msgid "S_hare tool and tool options between input devices"
 msgstr "Werkzeug und Werkzeugeinstellungen zwischen Eingabegeräten teilen"
 
-#: app/dialogs/preferences-dialog.c:3453
+#: app/dialogs/preferences-dialog.c:3471
 msgid "Configure E_xtended Input Devices..."
 msgstr "_Erweiterte Eingabegeräte konfigurieren …"
 
-#: app/dialogs/preferences-dialog.c:3460
+#: app/dialogs/preferences-dialog.c:3478
 msgid "_Save input device settings on exit"
 msgstr "Gerätestatus beim Beenden _speichern"
 
-#: app/dialogs/preferences-dialog.c:3464
+#: app/dialogs/preferences-dialog.c:3482
 msgid "Save Input Device Settings _Now"
 msgstr "Gerätestatus _jetzt speichern"
 
-#: app/dialogs/preferences-dialog.c:3471
+#: app/dialogs/preferences-dialog.c:3489
 msgid "_Reset Saved Input Device Settings to Default Values"
 msgstr "Gerätestatus _jetzt auf Standardwerte setzen"
 
-#: app/dialogs/preferences-dialog.c:3486
+#: app/dialogs/preferences-dialog.c:3504
 msgid "Additional Input Controllers"
 msgstr "Zusätzliche Eingabegeräte"
 
-#: app/dialogs/preferences-dialog.c:3487
+#: app/dialogs/preferences-dialog.c:3505
 msgid "Input Controllers"
 msgstr "Eingabesteuerung"
 
-#: app/dialogs/preferences-dialog.c:3502 app/dialogs/preferences-dialog.c:3503
+#: app/dialogs/preferences-dialog.c:3520 app/dialogs/preferences-dialog.c:3521
 msgid "Folders"
 msgstr "Ordner"
 
-#: app/dialogs/preferences-dialog.c:3510
+#: app/dialogs/preferences-dialog.c:3528
 msgid "Reset _Folders"
 msgstr "Ordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3526
+#: app/dialogs/preferences-dialog.c:3544
 msgid "_Temporary folder:"
 msgstr "_Temporärer Ordner:"
 
-#: app/dialogs/preferences-dialog.c:3527
+#: app/dialogs/preferences-dialog.c:3545
 msgid "Select Folder for Temporary Files"
 msgstr "Ordner für temporäre Dateien auswählen"
 
-#: app/dialogs/preferences-dialog.c:3531
+#: app/dialogs/preferences-dialog.c:3549
 msgid "_Swap folder:"
 msgstr "_Auslagerungsordner:"
 
-#: app/dialogs/preferences-dialog.c:3532
+#: app/dialogs/preferences-dialog.c:3550
 msgid "Select Swap Folder"
 msgstr "Auslagerungsordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3565
+#: app/dialogs/preferences-dialog.c:3583
 msgid "Brush Folders"
 msgstr "Pinselordner"
 
-#: app/dialogs/preferences-dialog.c:3568
+#: app/dialogs/preferences-dialog.c:3586
 msgid "Reset Brush _Folders"
 msgstr "Pinselordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3569
+#: app/dialogs/preferences-dialog.c:3587
 msgid "Select Brush Folders"
 msgstr "Pinselordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3571
+#: app/dialogs/preferences-dialog.c:3589
 msgid "Dynamics Folders"
 msgstr "Ordner mit Dynamiken"
 
-#: app/dialogs/preferences-dialog.c:3574
+#: app/dialogs/preferences-dialog.c:3592
 msgid "Reset Dynamics _Folders"
 msgstr "Ordner mit Dynamiken _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3575
+#: app/dialogs/preferences-dialog.c:3593
 msgid "Select Dynamics Folders"
 msgstr "Ordner mit Dynamiken auswählen"
 
-#: app/dialogs/preferences-dialog.c:3577
+#: app/dialogs/preferences-dialog.c:3595
 msgid "Pattern Folders"
 msgstr "Ordner für Muster"
 
-#: app/dialogs/preferences-dialog.c:3580
+#: app/dialogs/preferences-dialog.c:3598
 msgid "Reset Pattern _Folders"
 msgstr "Ordner für Muster _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3581
+#: app/dialogs/preferences-dialog.c:3599
 msgid "Select Pattern Folders"
 msgstr "Ordner für Muster auswählen"
 
-#: app/dialogs/preferences-dialog.c:3583
+#: app/dialogs/preferences-dialog.c:3601
 msgid "Palette Folders"
 msgstr "Palettenordner"
 
-#: app/dialogs/preferences-dialog.c:3586
+#: app/dialogs/preferences-dialog.c:3604
 msgid "Reset Palette _Folders"
 msgstr "Palettenordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3587
+#: app/dialogs/preferences-dialog.c:3605
 msgid "Select Palette Folders"
 msgstr "Palettenordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3589
+#: app/dialogs/preferences-dialog.c:3607
 msgid "Gradient Folders"
 msgstr "Farbverlaufsordner"
 
-#: app/dialogs/preferences-dialog.c:3592
+#: app/dialogs/preferences-dialog.c:3610
 msgid "Reset Gradient _Folders"
 msgstr "Farbverlaufsordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3593
+#: app/dialogs/preferences-dialog.c:3611
 msgid "Select Gradient Folders"
 msgstr "Farbverlaufsordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3595
+#: app/dialogs/preferences-dialog.c:3613
 msgid "Font Folders"
 msgstr "Schriftenordner"
 
-#: app/dialogs/preferences-dialog.c:3598
+#: app/dialogs/preferences-dialog.c:3616
 msgid "Reset Font _Folders"
 msgstr "Schriftenordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3599
+#: app/dialogs/preferences-dialog.c:3617
 msgid "Select Font Folders"
 msgstr "Schriftenordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3601
+#: app/dialogs/preferences-dialog.c:3619
 msgid "Tool Preset Folders"
 msgstr "Ordner für Werkzeug-Voreinstellungen"
 
-#: app/dialogs/preferences-dialog.c:3604
+#: app/dialogs/preferences-dialog.c:3622
 msgid "Reset Tool Preset _Folders"
 msgstr "Ordner für Werkzeug-Voreinstellungen _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3605
+#: app/dialogs/preferences-dialog.c:3623
 msgid "Select Tool Preset Folders"
 msgstr "Ordner für Werkzeug-Voreinstellungen auswählen"
 
-#: app/dialogs/preferences-dialog.c:3607
+#: app/dialogs/preferences-dialog.c:3625
 msgid "MyPaint Brush Folders"
 msgstr "MyPaint-Pinselordner"
 
-#: app/dialogs/preferences-dialog.c:3610
+#: app/dialogs/preferences-dialog.c:3628
 msgid "Reset MyPaint Brush _Folders"
 msgstr "MyPaint-Pinselordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3611
+#: app/dialogs/preferences-dialog.c:3629
 msgid "Select MyPaint Brush Folders"
 msgstr "MyPaint-Pinselordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3613
+#: app/dialogs/preferences-dialog.c:3631
 msgid "Plug-in Folders"
 msgstr "Plugin-Ordner"
 
-#: app/dialogs/preferences-dialog.c:3616
+#: app/dialogs/preferences-dialog.c:3634
 msgid "Reset plug-in _Folders"
 msgstr "Plugin-Ordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3617
+#: app/dialogs/preferences-dialog.c:3635
 msgid "Select plug-in Folders"
 msgstr "Plugin-Ordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3619
+#: app/dialogs/preferences-dialog.c:3637
 msgid "Scripts"
 msgstr "Skripte"
 
-#: app/dialogs/preferences-dialog.c:3619
+#: app/dialogs/preferences-dialog.c:3637
 msgid "Script-Fu Folders"
 msgstr "Skript-Fu-Ordner"
 
-#: app/dialogs/preferences-dialog.c:3622
+#: app/dialogs/preferences-dialog.c:3640
 msgid "Reset Script-Fu _Folders"
 msgstr "Skript-Fu-Ordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3623
+#: app/dialogs/preferences-dialog.c:3641
 msgid "Select Script-Fu Folders"
 msgstr "Skript-Fu-Ordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3625
+#: app/dialogs/preferences-dialog.c:3643
 msgid "Module Folders"
 msgstr "Modulordner"
 
-#: app/dialogs/preferences-dialog.c:3628
+#: app/dialogs/preferences-dialog.c:3646
 msgid "Reset Module _Folders"
 msgstr "Modulordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3629
+#: app/dialogs/preferences-dialog.c:3647
 msgid "Select Module Folders"
 msgstr "Modulordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3631
+#: app/dialogs/preferences-dialog.c:3649
 msgid "Interpreters"
 msgstr "Interpreter"
 
-#: app/dialogs/preferences-dialog.c:3631
+#: app/dialogs/preferences-dialog.c:3649
 msgid "Interpreter Folders"
 msgstr "Interpreterordner"
 
-#: app/dialogs/preferences-dialog.c:3634
+#: app/dialogs/preferences-dialog.c:3652
 msgid "Reset Interpreter _Folders"
 msgstr "Interpreterordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3635
+#: app/dialogs/preferences-dialog.c:3653
 msgid "Select Interpreter Folders"
 msgstr "Interpreterordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3637
+#: app/dialogs/preferences-dialog.c:3655
 msgid "Environment"
 msgstr "Umgebung"
 
-#: app/dialogs/preferences-dialog.c:3637
+#: app/dialogs/preferences-dialog.c:3655
 msgid "Environment Folders"
 msgstr "Umgebungsordner"
 
-#: app/dialogs/preferences-dialog.c:3640
+#: app/dialogs/preferences-dialog.c:3658
 msgid "Reset Environment _Folders"
 msgstr "Umgebungsordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3641
+#: app/dialogs/preferences-dialog.c:3659
 msgid "Select Environment Folders"
 msgstr "Umgebungsordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3643
+#: app/dialogs/preferences-dialog.c:3661
 msgid "Themes"
 msgstr "Themen"
 
-#: app/dialogs/preferences-dialog.c:3643
+#: app/dialogs/preferences-dialog.c:3661
 msgid "Theme Folders"
 msgstr "Themenordner"
 
-#: app/dialogs/preferences-dialog.c:3646
+#: app/dialogs/preferences-dialog.c:3664
 msgid "Reset Theme _Folders"
 msgstr "Themenordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3647
+#: app/dialogs/preferences-dialog.c:3665
 msgid "Select Theme Folders"
 msgstr "Themenordner auswählen"
 
-#: app/dialogs/preferences-dialog.c:3649
+#: app/dialogs/preferences-dialog.c:3667
 msgid "Icon Themes"
 msgstr "Symbolthemen"
 
-#: app/dialogs/preferences-dialog.c:3649
+#: app/dialogs/preferences-dialog.c:3667
 msgid "Icon Theme Folders"
 msgstr "Symbolthemen-Ordner"
 
-#: app/dialogs/preferences-dialog.c:3652
+#: app/dialogs/preferences-dialog.c:3670
 msgid "Reset Icon Theme _Folders"
 msgstr "Symbolthemen-Ordner _zurücksetzen"
 
-#: app/dialogs/preferences-dialog.c:3653
+#: app/dialogs/preferences-dialog.c:3671
 msgid "Select Icon Theme Folders"
 msgstr "Symbolthemen-Ordner auswählen"
 
@@ -18823,62 +18885,62 @@ msgstr "_Y-Auflösung:"
 msgid "pixels/%a"
 msgstr "Pixel/%a"
 
-#: app/dialogs/quit-dialog.c:144
+#: app/dialogs/quit-dialog.c:142
 msgid "Quit GIMP"
 msgstr "GIMP beenden"
 
-#: app/dialogs/quit-dialog.c:144
+#: app/dialogs/quit-dialog.c:142
 msgid "Close All Images"
 msgstr "Alle Bilder schließen"
 
-#: app/dialogs/quit-dialog.c:222
+#: app/dialogs/quit-dialog.c:220
 msgid "If you quit GIMP now, these changes will be lost."
 msgstr "Wenn Sie GIMP jetzt beenden, gehen diese Änderungen verloren."
 
-#: app/dialogs/quit-dialog.c:225
+#: app/dialogs/quit-dialog.c:223
 msgid "If you close these images now, changes will be lost."
 msgstr "Wenn Sie diese Bilder jetzt schließen, gehen die Änderungen verloren."
 
 #. TRANSLATORS: unless your language
 #. msgstr[0] applies to 1 only (as
 #. in English), replace "one" with %d.
-#: app/dialogs/quit-dialog.c:312
+#: app/dialogs/quit-dialog.c:310
 #, c-format
 msgid "There is one image with unsaved changes:"
 msgid_plural "There are %d images with unsaved changes:"
 msgstr[0] "Es ist ein Bild mit ungesicherten Änderungen geöffnet:"
 msgstr[1] "Es sind %d Bilder mit ungesicherten Änderungen geöffnet:"
 
-#: app/dialogs/quit-dialog.c:323
+#: app/dialogs/quit-dialog.c:321
 #, c-format
 msgid "Press %s to quit."
 msgstr "Drücken Sie %s zum Beenden."
 
-#: app/dialogs/quit-dialog.c:326
+#: app/dialogs/quit-dialog.c:324
 #, c-format
 msgid "Press %s to close all images."
 msgstr "Drücken Sie %s zum Schließen aller Bilder."
 
-#: app/dialogs/quit-dialog.c:330 app/dialogs/user-install-dialog.c:90
+#: app/dialogs/quit-dialog.c:328 app/dialogs/user-install-dialog.c:90
 msgid "_Quit"
 msgstr "_Beenden"
 
-#: app/dialogs/quit-dialog.c:330
+#: app/dialogs/quit-dialog.c:328
 msgid "Cl_ose"
 msgstr "Sch_ließen"
 
-#: app/dialogs/quit-dialog.c:354
+#: app/dialogs/quit-dialog.c:352
 #, c-format
 msgid "Press %s to discard all changes and quit."
 msgstr "Drücken Sie %s, um alle Änderungen zu verwerfen und zu beenden."
 
-#: app/dialogs/quit-dialog.c:357
+#: app/dialogs/quit-dialog.c:355
 #, c-format
 msgid "Press %s to discard all changes and close all images."
 msgstr ""
 "Drücken Sie %s, um alle Änderungen zu verwerfen und alle Bilder zu schließen."
 
-#: app/dialogs/quit-dialog.c:365 app/display/gimpdisplayshell-close.c:182
+#: app/dialogs/quit-dialog.c:363 app/display/gimpdisplayshell-close.c:182
 msgid "_Discard Changes"
 msgstr "Änderungen _verwerfen"
 
@@ -19530,7 +19592,7 @@ msgstr "In der Bildansicht navigieren"
 msgid "Drop image files here to open them"
 msgstr "Ziehen Sie Bilddateien hierher, um sie zu öffnen"
 
-#: app/display/gimpdisplayshell-callbacks.c:658
+#: app/display/gimpdisplayshell-callbacks.c:663
 #, c-format
 msgid ""
 "<big>Unstable Development Version</big>\n"
@@ -19763,7 +19825,7 @@ msgstr "(bereinigt)"
 msgid "(none)"
 msgstr "(kein)"
 
-#: app/display/gimpdisplayshell-tool-events.c:1824
+#: app/display/gimpdisplayshell-tool-events.c:1811
 #, c-format
 msgid "Layer picked: '%s'"
 msgstr "Ausgewählte Ebene: »%s«"
@@ -20027,156 +20089,166 @@ msgstr "Klicken und ziehen Sie zum Verschieben der Linie"
 msgid "%s to move the whole line"
 msgstr "%s zum Verschieben der ganzen Linie"
 
-#: app/display/gimptoolpath.c:281 app/tools/gimppathoptions.c:122
+#: app/display/gimptoolpath.c:283 app/tools/gimppathoptions.c:123
 msgid "Edit Mode"
 msgstr "Bearbeitungsmodus"
 
-#: app/display/gimptoolpath.c:290 app/tools/gimppathoptions.c:130
+#: app/display/gimptoolpath.c:292 app/tools/gimppathoptions.c:131
 msgid "Polygonal"
 msgstr "Polygonal"
 
-#: app/display/gimptoolpath.c:291 app/tools/gimppathoptions.c:131
+#: app/display/gimptoolpath.c:293 app/tools/gimppathoptions.c:132
 msgid "Restrict editing to polygons"
 msgstr "Bearbeiten auf Polygone beschränken"
 
-#: app/display/gimptoolpath.c:550
+#: app/display/gimptoolpath.c:300 app/tools/gimppathoptions.c:138
+msgid "Auto-connect on click"
+msgstr "Automatische Verbindung per Klick"
+
+#: app/display/gimptoolpath.c:301 app/tools/gimppathoptions.c:139
+msgid "If checked, clicking on the end node in Design mode will close the path"
+msgstr ""
+"Wenn aktiviert, wird der Pfad beim Klicken auf den Endknoten im Entwurfmodus "
+"geschlossen"
+
+#: app/display/gimptoolpath.c:567
 msgid "The selected path is locked."
 msgstr "Der gewählte Pfad ist gesperrt."
 
-#: app/display/gimptoolpath.c:640
+#: app/display/gimptoolpath.c:657
 msgid "Add Stroke"
 msgstr "Nachziehen"
 
-#: app/display/gimptoolpath.c:664
+#: app/display/gimptoolpath.c:681
 msgid "Add Anchor"
 msgstr "Anker hinzufügen"
 
-#: app/display/gimptoolpath.c:688 app/display/gimptoolpath.c:2073
-#: app/display/gimptoolpath.c:2115
+#: app/display/gimptoolpath.c:705 app/display/gimptoolpath.c:2091
+#: app/display/gimptoolpath.c:2133
 msgid "Insert Anchor"
 msgstr "Anker einfügen"
 
-#: app/display/gimptoolpath.c:717
+#: app/display/gimptoolpath.c:734
 msgid "Drag Handle"
 msgstr "Marker ziehen"
 
-#: app/display/gimptoolpath.c:748
+#: app/display/gimptoolpath.c:765
 msgid "Drag Anchor"
 msgstr "Anker ziehen"
 
-#: app/display/gimptoolpath.c:766
+#: app/display/gimptoolpath.c:783
 msgid "Drag Anchors"
 msgstr "Anker ziehen"
 
-#: app/display/gimptoolpath.c:788
+#: app/display/gimptoolpath.c:805
 msgid "Drag Curve"
 msgstr "Kurve ziehen"
 
 # CHECK
-#: app/display/gimptoolpath.c:817
+#: app/display/gimptoolpath.c:834
 msgid "Connect Strokes"
 msgstr "Nachziehungen verbinden"
 
-#: app/display/gimptoolpath.c:849
+#: app/display/gimptoolpath.c:866
 msgid "Drag Path"
 msgstr "Pfad ziehen"
 
-#: app/display/gimptoolpath.c:860
+#: app/display/gimptoolpath.c:877
 msgid "Convert Edge"
 msgstr "Kante umwandeln"
 
-#: app/display/gimptoolpath.c:891
+#: app/display/gimptoolpath.c:908
 msgid "Delete Anchor"
 msgstr "Anker löschen"
 
-#: app/display/gimptoolpath.c:914 app/display/gimptoolpath.c:2093
+#: app/display/gimptoolpath.c:931 app/display/gimptoolpath.c:2111
 msgid "Delete Segment"
 msgstr "Segment löschen"
 
-#: app/display/gimptoolpath.c:1166
+#: app/display/gimptoolpath.c:1183
 msgid "Move Anchors"
 msgstr "Anker verschieben"
 
-#: app/display/gimptoolpath.c:1601
+#: app/display/gimptoolpath.c:1619
 msgid "Click to pick path to edit"
 msgstr "Klicken Sie zum Bearbeiten des Pfades"
 
-#: app/display/gimptoolpath.c:1605
+#: app/display/gimptoolpath.c:1623
 msgid "Click to create a new path"
 msgstr "Klicken Sie zum Erstellen eines Pfades"
 
-#: app/display/gimptoolpath.c:1609
+#: app/display/gimptoolpath.c:1627
 msgid "Click to create a new component of the path"
 msgstr "Klicken Sie um eine neue Komponenten für den Pfad zu erstellen"
 
-#: app/display/gimptoolpath.c:1613
+#: app/display/gimptoolpath.c:1631
 msgid "Click or Click-Drag to create a new anchor"
 msgstr "Klicken oder klicken und ziehen Sie, um einen Anker zu erzeugen"
 
-#: app/display/gimptoolpath.c:1623 app/display/gimptoolpath.c:1630
+#: app/display/gimptoolpath.c:1641 app/display/gimptoolpath.c:1648
 msgid "Click-Drag to move the anchor around"
 msgstr "Klicken und ziehen Sie, um die Anker zu verschieben"
 
-#: app/display/gimptoolpath.c:1634 app/display/gimptoolpath.c:1657
+#: app/display/gimptoolpath.c:1652 app/display/gimptoolpath.c:1675
 msgid "Click-Drag to move the anchors around"
 msgstr "Klicken und ziehen Sie, um den Anker zu verschieben"
 
-#: app/display/gimptoolpath.c:1640
+#: app/display/gimptoolpath.c:1658
 msgid "Click-Drag to move the handle around"
 msgstr "Klicken und ziehen Sie, um den Griffpunkt zu verschieben"
 
-#: app/display/gimptoolpath.c:1647
+#: app/display/gimptoolpath.c:1665
 msgid "Click-Drag to move the handles around symmetrically"
 msgstr "Klicken und ziehen Sie, um den Griffpunkt symmetrisch zu verschieben"
 
-#: app/display/gimptoolpath.c:1662
+#: app/display/gimptoolpath.c:1680
 msgid "Click-Drag to change the shape of the curve"
 msgstr "Klicken und ziehen Sie, um die Form der Kurve zu ändern"
 
-#: app/display/gimptoolpath.c:1665
+#: app/display/gimptoolpath.c:1683
 #, c-format
 msgid "%s: symmetrical"
 msgstr "%s: symmetrisch"
 
-#: app/display/gimptoolpath.c:1670
+#: app/display/gimptoolpath.c:1688
 msgid "Click-Drag to move the component around"
 msgstr "Klicken und ziehen Sie, um die Komponente zu verschieben"
 
-#: app/display/gimptoolpath.c:1678
+#: app/display/gimptoolpath.c:1696
 msgid "Click-Drag to move the path around"
 msgstr "Klicken und ziehen Sie, um den Pfad zu verschieben"
 
-#: app/display/gimptoolpath.c:1682
+#: app/display/gimptoolpath.c:1700
 msgid "Click-Drag to insert an anchor on the path"
 msgstr "Klicken und ziehen Sie, um, um einen Anker in den Pfad einzufügen"
 
-#: app/display/gimptoolpath.c:1690
+#: app/display/gimptoolpath.c:1708
 msgid "Click to delete this anchor"
 msgstr "Klicken Sie zum Löschen des Ankers"
 
-#: app/display/gimptoolpath.c:1694
+#: app/display/gimptoolpath.c:1712
 msgid "Click to connect this anchor with the selected endpoint"
 msgstr "Klicken Sie, um diesen Anker mit dem aktivierten Endpunkt zu verbinden"
 
-#: app/display/gimptoolpath.c:1699
+#: app/display/gimptoolpath.c:1717
 msgid "Click to open up the path"
 msgstr "Klicken Sie zum Öffnen des Pfades"
 
-#: app/display/gimptoolpath.c:1703
+#: app/display/gimptoolpath.c:1721
 msgid "Click to make this node angular"
 msgstr "Klicken Sie um den Knoten abzuwinkeln"
 
-#: app/display/gimptoolpath.c:1707
+#: app/display/gimptoolpath.c:1725
 msgid "Clicking here does nothing, try clicking on path elements."
 msgstr ""
 "Hier zu klicken bringt nichts, versuchen Sie auf Pfadelemente zu klicken."
 
-#: app/display/gimptoolpath.c:1915 app/display/gimptoolpath.c:2026
+#: app/display/gimptoolpath.c:1933 app/display/gimptoolpath.c:2044
 msgid "Delete Anchors"
 msgstr "Anker löschen"
 
 # Nach meinem Verständnis kann hierdurch der Startpunkt eines Pfades geändert werden - ts
-#: app/display/gimptoolpath.c:2055
+#: app/display/gimptoolpath.c:2073
 msgid "Shift start"
 msgstr "Start verschieben"
 
@@ -21368,19 +21440,19 @@ msgstr "Wert"
 msgid "The alpha value"
 msgstr "Der Alphawert"
 
-#: app/gui/gui.c:336
+#: app/gui/gui.c:346
 msgid "Image Recovery"
 msgstr "Bildwiederherstellung"
 
-#: app/gui/gui.c:338
+#: app/gui/gui.c:348
 msgid "_Discard"
 msgstr "_Verwerfen"
 
-#: app/gui/gui.c:339
+#: app/gui/gui.c:349
 msgid "_Recover"
 msgstr "_Wiederherstellen"
 
-#: app/gui/gui.c:350
+#: app/gui/gui.c:360
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr "Offensichtlich wurde GIMP nach einem Absturz wiederhergestellt!"
 
@@ -21390,7 +21462,7 @@ msgstr "Offensichtlich wurde GIMP nach einem Absturz wiederhergestellt!"
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: app/gui/gui.c:359
+#: app/gui/gui.c:369
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -21406,7 +21478,7 @@ msgstr[1] ""
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: app/gui/gui.c:575
+#: app/gui/gui.c:640
 msgid "Documents"
 msgstr "Dokumente"
 
@@ -21418,7 +21490,7 @@ msgstr "GIMP-Start"
 msgid "Loading"
 msgstr "Laden"
 
-#: app/gui/themes.c:515
+#: app/gui/themes.c:571
 #, c-format
 msgid ""
 "Invalid theme: directory '%s' contains neither gimp-dark.css, gimp-gray.css, "
@@ -22035,7 +22107,7 @@ msgstr "Es wurden keine Pfade in der Ablage gefunden"
 msgid "Failed to import paths from '%s': %s"
 msgstr "Fehler beim Pfad-Import aus »%s«: %s"
 
-#: app/path/gimpvectorlayer.c:200 app/tools/gimppathtool.c:886
+#: app/path/gimpvectorlayer.c:200 app/tools/gimppathtool.c:890
 msgid "Vector Layer"
 msgstr "Vektorebene"
 
@@ -22806,11 +22878,11 @@ msgstr ""
 msgid "Cancelled"
 msgstr "Abgebrochen"
 
-#: app/plug-in/gimppluginmanager.c:265
+#: app/plug-in/gimppluginmanager.c:248
 msgid "Plug-in Interpreters"
 msgstr "Plugin-Interpreter"
 
-#: app/plug-in/gimppluginmanager.c:275
+#: app/plug-in/gimppluginmanager.c:258
 msgid "Plug-in Environment"
 msgstr "Plugin-Umgebung"
 
@@ -24383,7 +24455,7 @@ msgstr "Deaktiviert, da dieses Filter von einem anderen Bild abhängig ist."
 #. TRANSLATORS: The %s will be replaced by the name of the
 #. * layer type.
 #: app/tools/gimpfiltertool.c:458
-#: app/widgets/gimpdrawabletreeview-filters.c:622
+#: app/widgets/gimpdrawabletreeview-filters.c:624
 #, c-format
 msgid "Disabled because filters cannot be merged on: %s."
 msgstr "Deaktiviert, da Filter für %s nicht zusammengeführt werden können."
@@ -25516,15 +25588,15 @@ msgstr "Die ausgewählte Zeichenfläche hat keinen Alphakanal."
 msgid "The selected layer's alpha channel is locked."
 msgstr "Der Alphakanal der ausgewählten Ebene ist gesperrt."
 
-#: app/tools/gimppathoptions.c:138
+#: app/tools/gimppathoptions.c:147
 msgid "Enable Fill"
 msgstr "Füllen aktivieren"
 
-#: app/tools/gimppathoptions.c:144
+#: app/tools/gimppathoptions.c:153
 msgid "Enable Stroke"
 msgstr "Strich aktivieren"
 
-#: app/tools/gimppathoptions.c:539
+#: app/tools/gimppathoptions.c:557
 #, c-format
 msgid ""
 "Path to Selection\n"
@@ -25538,12 +25610,12 @@ msgstr ""
 "%s schneiden"
 
 #. Create a selection from the current path
-#: app/tools/gimppathoptions.c:550
+#: app/tools/gimppathoptions.c:568
 msgid "Selection from Path"
 msgstr "Auswahl aus Pfad"
 
-#: app/tools/gimppathoptions.c:560 app/tools/gimppathtool.c:765
-#: app/tools/gimppathtool.c:1092
+#: app/tools/gimppathoptions.c:578 app/tools/gimppathtool.c:769
+#: app/tools/gimppathtool.c:1096
 msgid "Create New Vector Layer"
 msgstr "Neue Vektorebene erstellen"
 
@@ -25555,27 +25627,27 @@ msgstr "Pfade: Pfade erstellen und bearbeiten"
 msgid "Pat_hs"
 msgstr "_Pfade"
 
-#: app/tools/gimppathtool.c:768
+#: app/tools/gimppathtool.c:772
 msgid "Create Vector Layer from Path"
 msgstr "Neue Vektorebene aus Pfad erstellen"
 
-#: app/tools/gimppathtool.c:884
+#: app/tools/gimppathtool.c:888
 msgid "Add Vector Layer"
 msgstr "Vektorebene hinzufügen"
 
-#: app/tools/gimppathtool.c:1115 app/tools/gimppathtool.c:1118
+#: app/tools/gimppathtool.c:1119 app/tools/gimppathtool.c:1122
 msgid "Confirm Path Editing"
 msgstr "Pfadbearbeitung bestätigen"
 
-#: app/tools/gimppathtool.c:1122 app/tools/gimptexttool.c:1869
+#: app/tools/gimppathtool.c:1126 app/tools/gimptexttool.c:1869
 msgid "Create _New Layer"
 msgstr "_Neue Ebene"
 
-#: app/tools/gimppathtool.c:1124 app/tools/gimptexttool.c:1871
+#: app/tools/gimppathtool.c:1128 app/tools/gimptexttool.c:1871
 msgid "_Edit Anyway"
 msgstr "Trotzdem b_earbeiten"
 
-#: app/tools/gimppathtool.c:1146
+#: app/tools/gimppathtool.c:1150
 msgid ""
 "The vector layer you picked was rasterized. Editing its path will discard "
 "any modifications."
@@ -26976,7 +27048,7 @@ msgstr "Prozentsatz der Pinselbreite"
 msgid "(None)"
 msgstr "(Keine)"
 
-#: app/widgets/gimpclipboard.c:442
+#: app/widgets/gimpclipboard.c:442 app/widgets/gimpclipboard.c:456
 msgid "Clipboard"
 msgstr "Zwischenablage"
 
@@ -28296,40 +28368,40 @@ msgctxt "singular"
 msgid "New Layer"
 msgstr "Neue Ebene"
 
-#: app/widgets/gimpdrawabletreeview-filters.c:222
+#: app/widgets/gimpdrawabletreeview-filters.c:224
 msgid "Toggle the visibility of all filters."
 msgstr "Die Sichtbarkeit aller Filter umschalten."
 
-#: app/widgets/gimpdrawabletreeview-filters.c:238
+#: app/widgets/gimpdrawabletreeview-filters.c:240
 msgid "Edit the selected filter."
 msgstr "Den gewählten Filter bearbeiten."
 
-#: app/widgets/gimpdrawabletreeview-filters.c:254
+#: app/widgets/gimpdrawabletreeview-filters.c:256
 msgid "Raise filter one step up in the stack."
 msgstr "Den Filter um einen Schritt im Stapel anheben."
 
-#: app/widgets/gimpdrawabletreeview-filters.c:269
+#: app/widgets/gimpdrawabletreeview-filters.c:271
 msgid "Lower filter one step down in the stack."
 msgstr "Den Filter um einen Schritt im Stapel absenken."
 
-#: app/widgets/gimpdrawabletreeview-filters.c:285
-#: app/widgets/gimpdrawabletreeview-filters.c:627
-#: app/widgets/gimpdrawabletreeview-filters.c:638
+#: app/widgets/gimpdrawabletreeview-filters.c:287
+#: app/widgets/gimpdrawabletreeview-filters.c:629
+#: app/widgets/gimpdrawabletreeview-filters.c:640
 msgid "Merge all active filters down."
 msgstr "Alle gewählten Filter nach unten vereinen."
 
-#: app/widgets/gimpdrawabletreeview-filters.c:301
+#: app/widgets/gimpdrawabletreeview-filters.c:303
 msgid "Remove the selected filter."
 msgstr "Den gewählten Filter entfernen."
 
-#: app/widgets/gimpdrawabletreeview-filters.c:617
+#: app/widgets/gimpdrawabletreeview-filters.c:619
 msgid "Disabled because filters cannot be merged on group layers."
 msgstr ""
 "Deaktiviert, da Filter auf gruppierten Ebenen nicht zusammengeführt werden "
 "können."
 
-#: app/widgets/gimpdrawabletreeview-filters.c:875
-#: app/widgets/gimpdrawabletreeview-filters.c:903
+#: app/widgets/gimpdrawabletreeview-filters.c:932
+#: app/widgets/gimpdrawabletreeview-filters.c:960
 msgid "Cannot reorder a filter that is being edited."
 msgstr ""
 "Ein Filter, das gerade bearbeitet wird, kann nicht neu angeordnet werden."
@@ -28995,12 +29067,12 @@ msgstr ""
 #. * it will be used within the generic "%s: %s" (also localized) string.
 #. * e.g.: "Menu: Filters > Generic"
 #.
-#: app/widgets/gimpsearchpopup.c:340
+#: app/widgets/gimpsearchpopup.c:334
 msgid "menu"
 msgstr "Menü"
 
 #. TRANSLATORS: generic "title: value" label which will be used in various ways.
-#: app/widgets/gimpsearchpopup.c:344
+#: app/widgets/gimpsearchpopup.c:338
 #, c-format
 msgid "%s: %s"
 msgstr "%s: %s"
@@ -30388,6 +30460,10 @@ msgstr "Menü für Werkzeug-Voreinstellungen"
 msgctxt "edit-action"
 msgid "Undo History Menu"
 msgstr "Journal-Menü"
+
+#, c-format
+#~ msgid "Memory: %s (%s free)\n"
+#~ msgstr "Arbeitsspeicher: %s (%s frei)\n"
 
 #~ msgid "GIMP output. Type any character to close this window."
 #~ msgstr ""
