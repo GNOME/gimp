@@ -1124,8 +1124,12 @@ load_image (GFile                 *file,
                         {
                           if (! gimp_metadata_set_from_xmp (metadata, xml_box->data, xml_box->len, error))
                             {
-                              g_printerr ("%s: Failed to set XMP metadata: %s\n", G_STRFUNC, (*error)->message);
-                              g_clear_error (error);
+                              if (error && *error)
+                                {
+                                  g_printerr ("%s: Failed to set XMP metadata: %s\n",
+                                              G_STRFUNC, (*error)->message);
+                                  g_clear_error (error);
+                                }
                             }
                         }
                     }

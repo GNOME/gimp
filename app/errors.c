@@ -59,7 +59,9 @@
 
 static Gimp                *the_errors_gimp    = NULL;
 static gboolean             use_debug_handler  = FALSE;
+#ifndef G_OS_WIN32
 static GimpStackTraceMode   stack_trace_mode   = GIMP_STACK_TRACE_QUERY;
+#endif
 static gchar               *full_prog_name     = NULL;
 static gchar               *backtrace_file     = NULL;
 static gchar               *backup_path        = NULL;
@@ -104,7 +106,9 @@ errors_init (Gimp               *gimp,
 
   the_errors_gimp   = gimp;
   use_debug_handler = _use_debug_handler ? TRUE : FALSE;
+#ifndef G_OS_WIN32
   stack_trace_mode  = _stack_trace_mode;
+#endif
   full_prog_name    = g_strdup (_full_prog_name);
 
   /* Create parent directories for both the crash and backup files. */

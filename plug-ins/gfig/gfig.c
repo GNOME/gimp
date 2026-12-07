@@ -363,7 +363,7 @@ gfig_name_encode (gchar *dest,
     {
       if (g_ascii_iscntrl (*src) || g_ascii_isspace (*src) || *src == '\\')
         {
-          sprintf (dest, "\\%03o", *src++);
+          g_snprintf (dest, 4, "\\%03o", *src++);
           dest += 4;
         }
       else

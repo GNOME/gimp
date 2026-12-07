@@ -421,6 +421,8 @@ load_image (GFile        *file,
                            _("Memory could not be allocated."));
               g_free (pixels);
               g_free (row);
+              g_object_unref (buffer);
+              gimp_image_delete (image);
               return NULL;
             }
 
@@ -445,10 +447,13 @@ load_image (GFile        *file,
       else
         {
           guchar *pixels = g_try_malloc0 (width * 3);
+
           if (! pixels)
             {
               g_set_error (error, G_FILE_ERROR, 0,
                            _("Memory could not be allocated."));
+              g_object_unref (buffer);
+              gimp_image_delete (image);
               return NULL;
             }
 
@@ -576,7 +581,10 @@ load_image (GFile        *file,
                 g_set_error (error, G_FILE_ERROR, 0,
                              _("Memory could not be allocated."));
                 g_free (pixels);
+                g_free (rgb_pixels);
                 g_free (row);
+                g_object_unref (buffer);
+                gimp_image_delete (image);
                 return NULL;
               }
 
@@ -644,6 +652,8 @@ load_image (GFile        *file,
                              _("Memory could not be allocated."));
                 g_free (pixels);
                 g_free (rgb_pixels);
+                g_object_unref (buffer);
+                gimp_image_delete (image);
                 return NULL;
               }
 
@@ -753,7 +763,7 @@ export_image (GFile                *file,
                      "The TIM file format does not support images that are "
                      "more than %d pixels wide or tall."),
                    gimp_file_get_utf8_name (file), G_MAXUSHORT);
-
+      g_object_unref (buffer);
       return FALSE;
     }
 
@@ -767,6 +777,7 @@ export_image (GFile                *file,
       g_set_error (error, G_FILE_ERROR, g_file_error_from_errno (errno),
                    _("Could not open '%s' for writing: %s"),
                    gimp_file_get_utf8_name (file), g_strerror (errno));
+      g_object_unref (buffer);
       return FALSE;
     }
 
@@ -941,6 +952,7 @@ export_image (GFile                *file,
               fwrite (&compressed, 1, 1, fp);
             }
         }
+      g_free (indexes);
     }
 
   gimp_progress_update (1.0);
