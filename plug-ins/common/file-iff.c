@@ -395,20 +395,14 @@ load_image (GFile        *file,
 
           camg = GUINT32_FROM_BE (camg);
         }
-      else if (! strcmp (chunk_type, "BODY"))
+      else if (! strcmp (chunk_type, "BODY") ||
+               ! strcmp (chunk_type, "ABIT")) /* ACBM body chunk */
         {
-          pixels    = g_try_malloc0 (chunk_size);
           body_size = chunk_size;
 
-          if (fread (pixels, body_size, 1, fp) == 0)
-            break;
-        }
-      else if (! strcmp (chunk_type, "ABIT")) /* ACBM body chunk */
-        {
-          pixels    = g_try_malloc0 (chunk_size);
-          body_size = chunk_size;
-
-          if (fread (pixels, body_size, 1, fp) == 0)
+          if (pixels != NULL                          || /* Prior allocation */
+              ! (pixels = g_try_malloc0 (chunk_size)) ||
+              fread (pixels, body_size, 1, fp) == 0)
             break;
         }
       else
