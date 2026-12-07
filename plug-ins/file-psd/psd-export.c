@@ -2520,7 +2520,9 @@ export_image (GFile          *file,
                                "does not support images with layers that are "
                                "more than 300,000 pixels wide or tall."),
                              gimp_file_get_utf8_name (file));
+
               clear_image_data ();
+              g_object_unref (buffer);
               return FALSE;
             }
 

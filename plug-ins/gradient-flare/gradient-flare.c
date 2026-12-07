@@ -1665,7 +1665,7 @@ static void
 gflare_write_gradient_name (GradientName  name,
                             FILE         *fp)
 {
-  gchar enc[1024];
+  gchar enc[GRADIENT_NAME_MAX * 4];
 
   /* @GRADIENT_NAME */
 
@@ -4786,7 +4786,7 @@ gradient_name_encode (gchar       *dest,
     {
       if (g_ascii_iscntrl (*src) || g_ascii_isspace (*src) || *src == '\\')
         {
-          sprintf (dest, "\\%03o", *src++);
+          g_snprintf (dest, 4, "\\%03o", *src++);
           dest += 4;
         }
       else
