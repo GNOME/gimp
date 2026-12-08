@@ -301,11 +301,11 @@ file_gex_validate (GFile        *file,
                           mimestring = g_string_append_len (mimestring, (const gchar *) buffer, size);
                         }
 
-                      if (g_strcmp0 (mimetype, "image/gimp-x-gex") != 0)
+                      if (g_strcmp0 (mimetype, "application/gimp-x-gex") != 0)
                         {
                           if (*error == NULL)
                             *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
-                                                  _("The \"mimetype\" file in GIMP extension '%s' does not contain \"image/gimp-x-gex\"."),
+                                                  _("The \"mimetype\" file in GIMP extension '%s' does not contain \"application/gimp-x-gex\"."),
                                                   gimp_file_get_utf8_name (file));
                           break;
                         }
