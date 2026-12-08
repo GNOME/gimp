@@ -1493,8 +1493,10 @@ save_index (FILE         *ofp,
   int             ncols, bw, is_bw, is_wb, bpl;
   int             tile_height;
   long            tmp = 0;
-  guchar         *cmap, *bwline = NULL;
-  guchar         *data, *src;
+  guchar         *cmap;
+  guchar         *bwline = NULL;
+  guchar         *data   = NULL;
+  guchar         *src;
   L_SUNFILEHEADER sunhdr;
   guchar          sun_colormap[256*3];
   static guchar   sun_bwmap[6] = { 0,   255, 0,   255, 0,   255 };
@@ -1527,6 +1529,7 @@ save_index (FILE         *ofp,
       g_free (data);
       return FALSE;
     }
+  g_return_val_if_fail (data != NULL, FALSE);
   src = data;
 
   /* Fill SUN-color map */
@@ -1678,7 +1681,8 @@ save_rgb (FILE         *ofp,
 {
   int              height, width, tile_height, linepad;
   int              i, j, bpp;
-  guchar          *data, *src;
+  guchar          *data = NULL;
+  gchar           *src;
   L_SUNFILEHEADER  sunhdr;
   GeglBuffer      *buffer;
   const Babl      *format;
@@ -1703,6 +1707,7 @@ save_rgb (FILE         *ofp,
       g_free (data);
       return FALSE;
     }
+  g_return_val_if_fail (data != NULL, FALSE);
   src = data;
 
 /* #define SUNRAS_32 */
