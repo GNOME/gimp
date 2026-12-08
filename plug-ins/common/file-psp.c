@@ -2527,8 +2527,8 @@ read_selection_block (FILE      *f,
     }
 
   swab_rect (rect);
-  width  = rect[2] - rect[0];
-  height = rect[3] - rect[1];
+  width  = ABS (rect[2] - rect[0]);
+  height = ABS (rect[3] - rect[1]);
 
   total_len  -= sizeof (chunk_size) + sizeof (rect) + sizeof (saved_rect);
   chunk_size -= sizeof (chunk_size) + sizeof (rect) + sizeof (saved_rect);
@@ -2617,7 +2617,14 @@ read_selection_block (FILE      *f,
   /* Per the specification, this will always be a 1 byte grayscale channel */
   if (ia->compression == PSP_COMP_NONE)
     {
-      fread (pixels, (gsize) width * height, 1, f);
+      if (fread (pixels, (gsize) width * height, 1, f) < 1)
+        {
+          g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
+                       _("Error reading channel information chunk"));
+          g_object_unref (buffer);
+          g_free (pixels);
+          return -1;
+        }
     }
   else
     {
