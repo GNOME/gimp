@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-28 22:06+0000\n"
-"PO-Revision-Date: 2026-11-29 07:23+0100\n"
+"POT-Creation-Date: 2026-12-08 12:39+0000\n"
+"PO-Revision-Date: 2026-12-08 14:13+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language: sl\n"
@@ -186,15 +186,15 @@ msgstr ""
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "Če želite namesto tega takoj prenehati, pokličite GIMP s --quit."
 
-#: app/gimp-update.c:435
+#: app/gimp-update.c:434
 msgid "Perhaps you are missing GIO backends and need to install GVFS?"
 msgstr "Morda vam manjka ogrodje GIO in morate namestiti GVFS?"
 
-#: app/gimp-update.c:440
+#: app/gimp-update.c:439
 msgid "Perhaps you are missing GIO backends."
 msgstr "Morda vam manjka ogrodje GIO."
 
-#: app/gimp-update.c:477
+#: app/gimp-update.c:476
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -2533,7 +2533,7 @@ msgstr "_Posnemi"
 #: app/widgets/gimpdeviceeditor.c:463 app/widgets/gimpdeviceinfoeditor.c:837
 #: app/widgets/gimpdnd-xds.c:228 app/widgets/gimpfiledialog.c:338
 #: app/widgets/gimphelp.c:594 app/widgets/gimpiconpicker.c:484
-#: app/widgets/gimpmodifierseditor.c:690 app/widgets/gimppdbdialog.c:148
+#: app/widgets/gimpmodifierseditor.c:690 app/widgets/gimppdbdialog.c:146
 #: app/widgets/gimpprogressdialog.c:91 app/widgets/gimpsettingsbox.c:705
 msgid "_Cancel"
 msgstr "Pre_kliči"
@@ -2562,7 +2562,7 @@ msgstr "Vnesite opis oznake"
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2537 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2557 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -2576,7 +2576,7 @@ msgstr ""
 "%s"
 
 #: app/actions/data-commands.c:115 app/actions/tool-options-commands.c:75
-#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2571
+#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2570
 #: app/core/gimppalette.c:647 app/core/gimppalette-import.c:223
 #: app/dialogs/palette-import-dialog.c:776 app/widgets/gimpdnd-xds.c:87
 msgid "Untitled"
@@ -5155,7 +5155,7 @@ msgstr "Ta filter deluje le na slojih s prosojnostjo."
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:335 app/tools/gimppainttool.c:355
-#: app/tools/gimptransformtool.c:739
+#: app/tools/gimptransformtool.c:740
 #: app/widgets/gimpdrawabletreeview-filters.c:824
 msgid "A selected layer is not visible."
 msgstr "Izbrana plast je nevidna."
@@ -10350,7 +10350,7 @@ msgstr "Odpri zaslon"
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
 #: app/widgets/gimpfiledialog.c:181 app/widgets/gimpmodifierseditor.c:691
-#: app/widgets/gimppdbdialog.c:146
+#: app/widgets/gimppdbdialog.c:148
 msgid "_OK"
 msgstr "V _redu"
 
@@ -13870,7 +13870,7 @@ msgid "Error loading '%s'"
 msgstr "Napaka pri nalaganju »%s«"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:573
+#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -13933,7 +13933,7 @@ msgstr "Prerazvrsti filter"
 msgid "Rasterize filters"
 msgstr "Rasteriziraj filtre"
 
-#: app/core/gimpdrawable-filters.c:357
+#: app/core/gimpdrawable-filters.c:376
 msgid "Merge filter"
 msgstr "Spoji filter"
 
@@ -14043,7 +14043,7 @@ msgstr "Omogoči operjanje robov polnjenja"
 #: app/core/gimpfilloptions.c:168 app/paint/gimpmybrushoptions.c:108
 #: app/tools/gimpbucketfilloptions.c:200 app/tools/gimpcoloroptions.c:86
 #: app/tools/gimprectangleselectoptions.c:101
-#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:160
+#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:172
 msgid "Radius"
 msgstr "Radij"
 
@@ -14225,156 +14225,156 @@ msgstr "Preoblikuj skupino plasti"
 msgid "Symmetry"
 msgstr "Simetrija"
 
-#: app/core/gimpimage.c:2207 app/pdb/drawable-filter-cmds.c:667
+#: app/core/gimpimage.c:2206 app/pdb/drawable-filter-cmds.c:667
 #: app/widgets/gimpdrawabletreeview-filters.c:1033
 msgid "Remove filter"
 msgstr "Odstrani filter"
 
-#: app/core/gimpimage.c:2816
+#: app/core/gimpimage.c:2815
 msgid " (exported)"
 msgstr " (izvožena)"
 
-#: app/core/gimpimage.c:2820
+#: app/core/gimpimage.c:2819
 msgid " (overwritten)"
 msgstr " (prepisana)"
 
-#: app/core/gimpimage.c:2829
+#: app/core/gimpimage.c:2828
 msgid " (imported)"
 msgstr " (uvožena)"
 
-#: app/core/gimpimage.c:3077 app/core/gimpimage.c:3091
-#: app/core/gimpimage.c:3134
+#: app/core/gimpimage.c:3076 app/core/gimpimage.c:3090
+#: app/core/gimpimage.c:3133
 #, c-format
 msgid "Layer mode '%s' was added in %s"
 msgstr "Način plasti »%s« je bil dodan v %s"
 
-#: app/core/gimpimage.c:3159 app/core/gimpimage.c:3299
+#: app/core/gimpimage.c:3158 app/core/gimpimage.c:3298
 #, c-format
 msgid "Channel effects were saved in %s"
 msgstr "Učinki kanala so bili shranjeni v %s"
 
-#: app/core/gimpimage.c:3168
+#: app/core/gimpimage.c:3167
 #, c-format
 msgid "Layer groups were added in %s"
 msgstr "Skupine plasti so bile dodane v %s"
 
-#: app/core/gimpimage.c:3175
+#: app/core/gimpimage.c:3174
 #, c-format
 msgid "Masks on layer groups were added in %s"
 msgstr "Maske na skupinah plasti so bile dodane v %s"
 
-#: app/core/gimpimage.c:3182
+#: app/core/gimpimage.c:3181
 #, c-format
 msgid "Position locks on layer groups were added in %s"
 msgstr "Zaklepi položaja na skupinah plasti so bili dodani v %s"
 
-#: app/core/gimpimage.c:3189
+#: app/core/gimpimage.c:3188
 #, c-format
 msgid "Alpha channel locks on layer groups were added in %s"
 msgstr "Zaklepi kanala alfa na skupinah plasti so bili dodani v %s"
 
-#: app/core/gimpimage.c:3197 app/core/gimpimage.c:3291
+#: app/core/gimpimage.c:3196 app/core/gimpimage.c:3290
 #, c-format
 msgid "Visibility locks were added in %s"
 msgstr "Zaklepi vidnosti so bili dodani v %s"
 
-#: app/core/gimpimage.c:3208
+#: app/core/gimpimage.c:3207
 #, c-format
 msgid "Format of font information in text layer was changed in %s"
 msgstr "Oblika informacij o pisavi v plasti besedila je bila spremenjena v %s"
 
-#: app/core/gimpimage.c:3216
+#: app/core/gimpimage.c:3215
 #, c-format
 msgid "Layer effects were added in %s"
 msgstr "Učinki plasti so bili dodani v %s"
 
-#: app/core/gimpimage.c:3228
+#: app/core/gimpimage.c:3227
 #, c-format
 msgid "A new perceptual blending space was added in %s"
 msgstr "V %s je bilo dodan nov zaznavni prostor za zlivanje"
 
-#: app/core/gimpimage.c:3242
+#: app/core/gimpimage.c:3241
 #, c-format
 msgid "Vector layers were added in %s"
 msgstr "Vektorske plasti so bile dodane v %s"
 
-#: app/core/gimpimage.c:3250
+#: app/core/gimpimage.c:3249
 #, c-format
 msgid "Link layers were added in %s"
 msgstr "Povezane plasti so bile dodane v %s"
 
-#: app/core/gimpimage.c:3274
+#: app/core/gimpimage.c:3273
 #, c-format
 msgid "Transformed text layers were added in %s"
 msgstr "Preoblikovane besedilne plasti so bile dodane v %s"
 
-#: app/core/gimpimage.c:3308
+#: app/core/gimpimage.c:3307
 #, c-format
 msgid "Multiple path selection was added in %s"
 msgstr "Izbor več plasti je bil dodan v %s"
 
-#: app/core/gimpimage.c:3320
+#: app/core/gimpimage.c:3319
 #, c-format
 msgid "Storing color tags in path was added in %s"
 msgstr "Podpora za barvne značke v poti je bila dodana v %s"
 
-#: app/core/gimpimage.c:3327
+#: app/core/gimpimage.c:3326
 #, c-format
 msgid "Storing locks in path was added in %s"
 msgstr "Shranjevanje zaklepov v poteh je bilo dodano v %s"
 
-#: app/core/gimpimage.c:3341
+#: app/core/gimpimage.c:3340
 #, c-format
 msgid "High bit-depth images were added in %s"
 msgstr "Slike z visoko bitno globino so dodane v %s"
 
-#: app/core/gimpimage.c:3349
+#: app/core/gimpimage.c:3348
 #, c-format
 msgid "Encoding of high bit-depth images was fixed in %s"
 msgstr "Kodiranje slik z visoko bitno globino je bilo popravljeno v %s"
 
-#: app/core/gimpimage.c:3357
+#: app/core/gimpimage.c:3356
 #, c-format
 msgid "Internal zlib compression was added in %s"
 msgstr "V %s je bilo dodano notranje stiskanje zlib"
 
-#: app/core/gimpimage.c:3374
+#: app/core/gimpimage.c:3373
 #, c-format
 msgid "Support for image files larger than 4GB was added in %s"
 msgstr "Podpora za slikovne datoteke, večje od 4 GB, je bila dodana v %s"
 
-#: app/core/gimpimage.c:3381
+#: app/core/gimpimage.c:3380
 #, c-format
 msgid "Multiple layer selection was added in %s"
 msgstr "Izbor več plasti je bil dodan v %s"
 
-#: app/core/gimpimage.c:3398
+#: app/core/gimpimage.c:3397
 #, c-format
 msgid "Off-canvas guides added in %s"
 msgstr "Vodila izven platna dodana v %s"
 
-#: app/core/gimpimage.c:3409
+#: app/core/gimpimage.c:3408
 #, c-format
 msgid "Item set and pattern search in item's name were added in %s"
 msgstr ""
 "Element določen in iskanje vzorca v imenu elementa so bili dodani v %s."
 
-#: app/core/gimpimage.c:3415
+#: app/core/gimpimage.c:3414
 #, c-format
 msgid "Multiple channel selection was added in %s"
 msgstr "Izbor več kanalov je bil dodan v %s"
 
-#: app/core/gimpimage.c:3550
+#: app/core/gimpimage.c:3549
 msgctxt "undo-type"
 msgid "Change Image Resolution"
 msgstr "Spremeni ločljivost slike"
 
-#: app/core/gimpimage.c:3602
+#: app/core/gimpimage.c:3601
 msgctxt "undo-type"
 msgid "Change Image Unit"
 msgstr "Spremeni enoto slike"
 
-#: app/core/gimpimage.c:4649
+#: app/core/gimpimage.c:4648
 #, c-format
 msgid ""
 "'gimp-comment' parasite validation failed: comment contains invalid UTF-8"
@@ -14382,47 +14382,47 @@ msgstr ""
 "Preverjanje veljavnosti parazita »gimp-comment« ni uspelo: komentar vsebuje "
 "neveljaven UTF-8"
 
-#: app/core/gimpimage.c:4711
+#: app/core/gimpimage.c:4710
 msgctxt "undo-type"
 msgid "Attach Parasite to Image"
 msgstr "Sliki dodaj zajedalca"
 
-#: app/core/gimpimage.c:4756
+#: app/core/gimpimage.c:4755
 msgctxt "undo-type"
 msgid "Remove Parasite from Image"
 msgstr "Odstrani zajedalca s slike"
 
-#: app/core/gimpimage.c:5729
+#: app/core/gimpimage.c:5728
 msgctxt "undo-type"
 msgid "Add Layer"
 msgstr "Dodaj plast"
 
-#: app/core/gimpimage.c:5789 app/core/gimpimage.c:5820
+#: app/core/gimpimage.c:5788 app/core/gimpimage.c:5819
 msgctxt "undo-type"
 msgid "Remove Layer"
 msgstr "Odstrani plast"
 
-#: app/core/gimpimage.c:5814
+#: app/core/gimpimage.c:5813
 msgctxt "undo-type"
 msgid "Remove Floating Selection"
 msgstr "Odstrani plavajoči izbor"
 
-#: app/core/gimpimage.c:5977
+#: app/core/gimpimage.c:5976
 msgctxt "undo-type"
 msgid "Add Channel"
 msgstr "Dodaj kanal"
 
-#: app/core/gimpimage.c:6007 app/core/gimpimage.c:6035
+#: app/core/gimpimage.c:6006 app/core/gimpimage.c:6034
 msgctxt "undo-type"
 msgid "Remove Channel"
 msgstr "Odstrani kanal"
 
-#: app/core/gimpimage.c:6097
+#: app/core/gimpimage.c:6096
 msgctxt "undo-type"
 msgid "Add Path"
 msgstr "Dodaj pot"
 
-#: app/core/gimpimage.c:6132 app/core/gimpimage.c:6140
+#: app/core/gimpimage.c:6131 app/core/gimpimage.c:6139
 msgctxt "undo-type"
 msgid "Remove Path"
 msgstr "Odstrani pot"
@@ -14786,7 +14786,7 @@ msgid "Could not open thumbnail '%s': %s"
 msgstr "Sličice za predogled »%s« ni mogoče odpreti: %s"
 
 #: app/core/gimpitem.c:2015 app/core/gimpitem.c:2082
-#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
+#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:731
 #: app/widgets/gimpdrawabletreeview-filters.c:831
 msgid "A selected layer's pixels are locked."
 msgstr "Slikovne točke izbrane plasti so zaklenjene."
@@ -15001,44 +15001,44 @@ msgstr "Maska plasti v izbor"
 msgid "Cannot rename layer masks."
 msgstr "Mask plasti ni mogoče preimenovati."
 
-#: app/core/gimplineart.c:342 app/core/gimplineart.c:343
+#: app/core/gimplineart.c:345 app/core/gimplineart.c:346
 msgid "Select transparent pixels instead of gray ones"
 msgstr "Izberi prosojne slikovne točke namesto sivih"
 
-#: app/core/gimplineart.c:349 app/tools/gimpbucketfilloptions.c:236
+#: app/core/gimplineart.c:352 app/tools/gimpbucketfilloptions.c:236
 msgid "Line art detection threshold"
 msgstr "Prag zaznave črtne grafike"
 
-#: app/core/gimplineart.c:350 app/tools/gimpbucketfilloptions.c:237
+#: app/core/gimplineart.c:353 app/tools/gimpbucketfilloptions.c:237
 msgid "Threshold to detect contour (higher values will include more pixels)"
 msgstr ""
 "Prag za zaznavanje obrisa (višje vrednosti bodo vsebovale več slikovnih pik)"
 
-#: app/core/gimplineart.c:356 app/tools/gimpbucketfilloptions.c:243
+#: app/core/gimplineart.c:359 app/tools/gimpbucketfilloptions.c:243
 msgid "Maximum growing size"
 msgstr "Največja velikost naraščanja"
 
-#: app/core/gimplineart.c:357 app/tools/gimpbucketfilloptions.c:244
+#: app/core/gimplineart.c:360 app/tools/gimpbucketfilloptions.c:244
 msgid "Maximum number of pixels grown under the line art"
 msgstr "Največje število slikovnih točk, nastalih pod črtno sliko"
 
-#: app/core/gimplineart.c:363 app/core/gimplineart.c:364
+#: app/core/gimplineart.c:366 app/core/gimplineart.c:367
 msgid "Whether or not we should perform the closing step"
 msgstr "Ali naj se izvede zaključni korak ali ne"
 
-#: app/core/gimplineart.c:370
+#: app/core/gimplineart.c:373
 msgid "Maximum curved closing length"
 msgstr "Največja dolžina ukrivljenega sklenjanja"
 
-#: app/core/gimplineart.c:371
+#: app/core/gimplineart.c:374
 msgid "Maximum curved length (in pixels) to close the line art"
 msgstr "Največja dolžina ukrivljenosti (v slikovnih točkah) za zapiranje črt"
 
-#: app/core/gimplineart.c:377
+#: app/core/gimplineart.c:380
 msgid "Maximum straight closing length"
 msgstr "Največja dolžina ravnega sklenjanja"
 
-#: app/core/gimplineart.c:378
+#: app/core/gimplineart.c:381
 msgid "Maximum straight length (in pixels) to close the line art"
 msgstr "Največja ravna dolžina (v slikovnih točkah) za zapiranje črt"
 
@@ -15867,7 +15867,7 @@ msgstr "To je preskusna različica"
 msgid "This is a development build"
 msgstr "To je razvojna različica"
 
-#: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:667
+#: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:688
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "Zahteva za združitev !%d – objavek %s"
@@ -15881,7 +15881,7 @@ msgstr ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:670
+#: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:691
 #, c-format
 msgid "Commit %s"
 msgstr "Objavek %s"
@@ -15895,65 +15895,65 @@ msgstr ""
 "%s\n"
 "%s"
 
-#: app/dialogs/about-dialog.c:1102
+#: app/dialogs/about-dialog.c:1130
 msgid "built from source"
 msgstr "gradnja iz izvorne kode"
 
 #. Translators: build id, revision number
-#: app/dialogs/about-dialog.c:1105
+#: app/dialogs/about-dialog.c:1133
 #, c-format
 msgid "%s revision %d"
 msgstr "%s, rev. %d"
 
-#: app/dialogs/about-dialog.c:1112 app/dialogs/module-dialog.c:366
+#: app/dialogs/about-dialog.c:1140 app/dialogs/module-dialog.c:366
 msgid "Version:"
 msgstr "Različica:"
 
-#: app/dialogs/about-dialog.c:1114
+#: app/dialogs/about-dialog.c:1149
 msgid "OS:"
 msgstr "Operacijski sistem:"
 
-#: app/dialogs/about-dialog.c:1116 app/dialogs/about-dialog.c:1147
+#: app/dialogs/about-dialog.c:1151 app/dialogs/about-dialog.c:1184
 msgid "unknown"
 msgstr "neznano"
 
 #. Translators: total RAM, then how much of it is free
-#: app/dialogs/about-dialog.c:1133 app/dialogs/about-dialog.c:1140
-#: app/dialogs/about-dialog.c:1147
+#: app/dialogs/about-dialog.c:1168 app/dialogs/about-dialog.c:1175
+#: app/dialogs/about-dialog.c:1183
 msgid "Memory:"
 msgstr "Pomnilnik:"
 
-#: app/dialogs/about-dialog.c:1134
+#: app/dialogs/about-dialog.c:1169
 #, c-format
 msgid "%s (%s free)"
 msgstr "%s (prosto %s)"
 
-#: app/dialogs/about-dialog.c:1169
+#: app/dialogs/about-dialog.c:1206
 msgid "Swap:"
 msgstr "Izmenjalna datoteka:"
 
-#: app/dialogs/about-dialog.c:1170
+#: app/dialogs/about-dialog.c:1207
 #, c-format
 msgid "%s free on partition"
 msgstr "%s prostora na razdelku"
 
-#: app/dialogs/about-dialog.c:1180
+#: app/dialogs/about-dialog.c:1217
 msgid "Library Versions:"
 msgstr "Različice knjižnic:"
 
-#: app/dialogs/about-dialog.c:1254 app/dialogs/about-dialog.c:1312
+#: app/dialogs/about-dialog.c:1295 app/dialogs/about-dialog.c:1357
 msgid "Copy Version Information"
 msgstr "Kopiraj podatke o različici"
 
-#: app/dialogs/about-dialog.c:1309
+#: app/dialogs/about-dialog.c:1354
 msgid "Version Information"
 msgstr "Podatki o različici"
 
-#: app/dialogs/about-dialog.c:1311
+#: app/dialogs/about-dialog.c:1356
 msgid "_Copy"
 msgstr "_Kopiraj"
 
-#: app/dialogs/about-dialog.c:1367
+#: app/dialogs/about-dialog.c:1412
 msgid "Copied Version Information"
 msgstr "Podatki o različici kopirani"
 
@@ -16233,7 +16233,7 @@ msgid ""
 msgstr "Ste prepričani, da želite izbrisati »%s« s seznama in z diska?"
 
 #: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
-#: app/gui/gui-message.c:275
+#: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "Sporočilo GIMP"
 
@@ -19381,32 +19381,32 @@ msgstr "V"
 msgid "_Sample Merged"
 msgstr "_Vzorči spojeno"
 
-#: app/display/gimpdisplayshell.c:557
+#: app/display/gimpdisplayshell.c:565
 msgid "Access the image menu"
 msgstr "Dostopi do menija slike"
 
-#: app/display/gimpdisplayshell.c:720
+#: app/display/gimpdisplayshell.c:728
 msgid "Zoom image when window size changes"
 msgstr "Prilagodi povečavo slike ob spremenjeni velikosti okna"
 
-#: app/display/gimpdisplayshell.c:749
+#: app/display/gimpdisplayshell.c:757
 msgid "Toggle Quick Mask"
 msgstr "Vključi/izključi hitro masko"
 
-#: app/display/gimpdisplayshell.c:764
+#: app/display/gimpdisplayshell.c:772
 msgid "Navigate the image display"
 msgstr "Krmari po prikazu slike"
 
-#: app/display/gimpdisplayshell.c:818 app/display/gimpdisplayshell.c:1608
+#: app/display/gimpdisplayshell.c:826 app/display/gimpdisplayshell.c:1616
 #: app/widgets/gimptoolbox.c:273
 msgid "Drop image files here to open them"
 msgstr "Semkaj spustite datoteke slik, ki jih želite odpreti."
 
-#: app/display/gimpdisplayshell-callbacks.c:660
+#: app/display/gimpdisplayshell-callbacks.c:681
 msgid "Unstable Development Version"
 msgstr "Nestabilna razvojna različica"
 
-#: app/display/gimpdisplayshell-callbacks.c:661
+#: app/display/gimpdisplayshell-callbacks.c:682
 msgid ""
 "Please test bugs against latest git master branch before reporting them."
 msgstr ""
@@ -19615,7 +19615,7 @@ msgid "(clean)"
 msgstr "(čisto)"
 
 #: app/display/gimpdisplayshell-title.c:410
-#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1205
+#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1219
 #: app/widgets/gimpbuffersourcebox.c:166 app/widgets/gimpbuffersourcebox.c:296
 #: app/widgets/gimpdeviceinfo.c:1150 app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
@@ -20195,8 +20195,8 @@ msgstr ""
 "Datoteka »mimetype« mora biti običajna datoteka v razširitvi GIMP-a »%s«."
 
 #: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:491 app/file-data/file-data-gex.c:509
-#: app/file-data/file-data-gex.c:526 app/file-data/file-data-gex.c:540
+#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
+#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Usodna napaka pri razširjanju razširitve GIMP »%s«: %s"
@@ -20204,10 +20204,11 @@ msgstr "Usodna napaka pri razširjanju razširitve GIMP »%s«: %s"
 #: app/file-data/file-data-gex.c:308
 #, c-format
 msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"image/gimp-x-"
-"gex\"."
+"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
+"gimp-x-gex\"."
 msgstr ""
-"Datoteka »mimetype« v razširitvi GIMP-a »%s« ne vsebuje »image/gimp-x-gex«."
+"Datoteka »mimetype« v razširitvi GIMP-a »%s« ne vsebuje »application/gimp-x-"
+"gex«."
 
 #: app/file-data/file-data-gex.c:373
 #, c-format
@@ -20219,12 +20220,12 @@ msgstr "Mapa razširitve GIMP »%s« (%s) se razlikuje od id-ja AppStream: %s"
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "Razširitev GIMP »%s« zahteva datoteko AppStream: %s"
 
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:550
+#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Neveljavna razširitev GIMP »%s«: %s"
 
-#: app/file-data/file-data-gex.c:518
+#: app/file-data/file-data-gex.c:522
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Opozorilo pri razširjanju razširitve GIMP »%s«: %s\n"
@@ -21392,11 +21393,11 @@ msgstr "Velikost kapljice črnila"
 #. angle frame
 #: app/paint/gimpinkoptions.c:81 app/paint/gimpinkoptions.c:120
 #: app/paint/gimppaintoptions.c:227 app/tools/gimptransform3dtool.c:321
-#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:200
+#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:212
 msgid "Angle"
 msgstr "Kot"
 
-#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:164
+#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:172
 #: app/widgets/gimpdynamicsoutputeditor.c:73
 msgid "Tilt"
 msgstr "Nagni"
@@ -21409,7 +21410,7 @@ msgstr "Nagni"
 msgid "Shape"
 msgstr "Oblika"
 
-#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:190
+#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:202
 msgid "Aspect ratio"
 msgstr "Razmerje stranic"
 
@@ -21442,7 +21443,7 @@ msgid "Base Opacity"
 msgstr "Prekrivnost osnove"
 
 #: app/paint/gimpmybrushoptions.c:122 app/paint/gimppaintoptions.c:241
-#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:180
+#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:192
 msgid "Hardness"
 msgstr "Trdota"
 
@@ -21499,7 +21500,7 @@ msgid "Aspect Ratio"
 msgstr "Razmerje stranic"
 
 #: app/paint/gimppaintoptions.c:234 app/tools/gimpwarpoptions.c:113
-#: app/widgets/gimpbrusheditor.c:210 app/widgets/gimpbrushfactoryview.c:102
+#: app/widgets/gimpbrusheditor.c:222 app/widgets/gimpbrushfactoryview.c:102
 #: app/widgets/gimpgrideditor.c:181
 msgid "Spacing"
 msgstr "Razmik"
@@ -23691,7 +23692,7 @@ msgstr ""
 "Zapolni izvorni položaj\n"
 "kletke z barvo"
 
-#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1258
+#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "Preoblikovanje kletke"
 
@@ -23720,11 +23721,11 @@ msgstr "Aktivni element je neviden."
 msgid "Press ENTER to commit the transform"
 msgstr "Pritisnite Enter za potrditev preoblikovanja"
 
-#: app/tools/gimpcagetool.c:1172
+#: app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "Računanje koeficientov kletke"
 
-#: app/tools/gimpcagetool.c:1301
+#: app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "Preoblikovanje kletke"
 
@@ -24283,7 +24284,7 @@ msgstr "Uvozi nastavitve »%s«"
 msgid "Export '%s' Settings"
 msgstr "Izvozi nastavitve »%s«"
 
-#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1389
+#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1388
 #, c-format
 msgid "Editing '%s'..."
 msgstr "Urejanje »%s« ..."
@@ -24967,7 +24968,7 @@ msgid "Resize image window to accommodate new zoom level"
 msgstr "Prilagodi velikost okna novi ravni povečave"
 
 #: app/tools/gimpmagnifyoptions.c:92 app/tools/gimpshapeoptions.c:689
-#: app/tools/gimptransformoptions.c:97 app/widgets/gimpdynamicseditor.c:163
+#: app/tools/gimptransformoptions.c:97 app/widgets/gimpdynamicseditor.c:171
 #: app/widgets/gimpdynamicsoutputeditor.c:72
 msgid "Direction"
 msgstr "Smer"
@@ -26087,7 +26088,7 @@ msgstr "Ni plasti."
 msgid "Exactly one path must be selected."
 msgstr "Izbrana mora biti natanko ena pot."
 
-#: app/tools/gimptexttool-editor.c:1563
+#: app/tools/gimptexttool-editor.c:1565
 msgid "GIMP Text Editor"
 msgstr "Urejevalnik besedila GIMP"
 
@@ -26441,39 +26442,39 @@ msgstr "Transformacija ustvari zelo veliko sliko."
 msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr "Z uveljavitvijo preoblikovanja bo slika povečana za faktor %g."
 
-#: app/tools/gimptransformtool.c:723
+#: app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "Ni plasti za preoblikovanje."
 
-#: app/tools/gimptransformtool.c:732
+#: app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "Položaj in velikost izbrane plasti sta zaklenjena."
 
-#: app/tools/gimptransformtool.c:746
+#: app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "Izbor nima preseka z izbrano plastjo."
 
-#: app/tools/gimptransformtool.c:753
+#: app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "Ni izbora, da bi ga preoblikovali."
 
-#: app/tools/gimptransformtool.c:768
+#: app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "Ni poti za preoblikovanje."
 
-#: app/tools/gimptransformtool.c:775
+#: app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "Poteze izbrane poti so zaklenjene."
 
-#: app/tools/gimptransformtool.c:777
+#: app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "Položaj izbrane poti je zaklenjen."
 
-#: app/tools/gimptransformtool.c:779
+#: app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "Izbrana pot nima potez."
 
-#: app/tools/gimptransformtool.c:859
+#: app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "Trenutno preoblikovanje ni veljavno"
 
@@ -26808,7 +26809,7 @@ msgstr "Gladko ukrivljanje"
 msgid "_Search:"
 msgstr "_Išči:"
 
-#: app/widgets/gimpactiongroup.c:1200
+#: app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
@@ -26859,15 +26860,15 @@ msgstr ""
 msgid "Changing shortcut failed."
 msgstr "Sprememba bližnjice ni uspela."
 
-#: app/widgets/gimpbrusheditor.c:142
+#: app/widgets/gimpbrusheditor.c:154
 msgid "Shape:"
 msgstr "Oblika:"
 
-#: app/widgets/gimpbrusheditor.c:170
+#: app/widgets/gimpbrusheditor.c:182
 msgid "Spikes"
 msgstr "Konice"
 
-#: app/widgets/gimpbrusheditor.c:215 app/widgets/gimpbrushfactoryview.c:106
+#: app/widgets/gimpbrusheditor.c:227 app/widgets/gimpbrushfactoryview.c:106
 msgid "Percentage of width of brush"
 msgstr "Odstotek širine čopiča"
 
@@ -27985,7 +27986,7 @@ msgstr ""
 "Ko jo boste naslednjič priključili napravo, bodo uporabljene privzete "
 "nastavitve."
 
-#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:161
+#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:169
 #: app/widgets/gimpdynamicsoutputeditor.c:70
 msgid "Pressure"
 msgstr "Pritisk"
@@ -28005,7 +28006,7 @@ msgstr "Nagib Y"
 #. * TODO: this should be actually tested with a device having such
 #. * feature.
 #.
-#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:165
+#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:173
 #: app/widgets/gimpdynamicsoutputeditor.c:74
 msgid "Wheel"
 msgstr "Kolešček"
@@ -28014,7 +28015,7 @@ msgstr "Kolešček"
 msgid "Distance"
 msgstr "Razdalja"
 
-#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:166
+#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:174
 #: app/widgets/gimpdynamicsoutputeditor.c:75
 msgid "Rotation"
 msgstr "Sukanje"
@@ -28103,26 +28104,26 @@ msgstr "Trak %d"
 msgid "Select Pad Event Action"
 msgstr "Izberite dejanja za dogodke sledilne ploščice"
 
-#: app/widgets/gimpdevicestatus.c:164
+#: app/widgets/gimpdevicestatus.c:173
 msgid "Save device status"
 msgstr "Shrani stanje naprave"
 
-#: app/widgets/gimpdevicestatus.c:632
+#: app/widgets/gimpdevicestatus.c:641
 #, c-format
 msgid "Foreground: %d, %d, %d (in color space of \"%s\")"
 msgstr "Ospredje: %d, %d, %d (v barvnem prostoru »%s«)"
 
-#: app/widgets/gimpdevicestatus.c:636
+#: app/widgets/gimpdevicestatus.c:645
 #, c-format
 msgid "Foreground: %d, %d, %d (in sRGB)"
 msgstr "Ospredje: %d, %d, %d (v sRGB)"
 
-#: app/widgets/gimpdevicestatus.c:643
+#: app/widgets/gimpdevicestatus.c:652
 #, c-format
 msgid "Background: %d, %d, %d (in color space of \"%s\")"
 msgstr "Ozadje: %d, %d, %d (v barvnem prostoru »%s«)"
 
-#: app/widgets/gimpdevicestatus.c:647
+#: app/widgets/gimpdevicestatus.c:656
 #, c-format
 msgid "Background: %d, %d, %d (in sRGB)"
 msgstr "Ozadje: %d, %d, %d (v sRGB)"
@@ -28175,11 +28176,11 @@ msgid "Configure this tab"
 msgstr "Prilagodi ta zavihek"
 
 #. Auto button
-#: app/widgets/gimpdockwindow.c:410
+#: app/widgets/gimpdockwindow.c:411
 msgid "Auto"
 msgstr "Samodejno"
 
-#: app/widgets/gimpdockwindow.c:421
+#: app/widgets/gimpdockwindow.c:422
 msgid ""
 "When enabled, the dialog automatically follows the image you are working on."
 msgstr ""
@@ -28237,26 +28238,26 @@ msgstr "Onemogočeno, ker filtrov na skupinskih plasteh ni možno združiti."
 msgid "Cannot reorder a filter that is being edited."
 msgstr "Filtra, ki ga urejate, ni mogoče prerazvrstiti."
 
-#: app/widgets/gimpdynamicseditor.c:162
+#: app/widgets/gimpdynamicseditor.c:170
 #: app/widgets/gimpdynamicsoutputeditor.c:71
 msgid "Velocity"
 msgstr "Hitrost"
 
-#: app/widgets/gimpdynamicseditor.c:167
+#: app/widgets/gimpdynamicseditor.c:175
 #: app/widgets/gimpdynamicsoutputeditor.c:76
 msgid "Random"
 msgstr "Naključno"
 
-#: app/widgets/gimpdynamicseditor.c:168
+#: app/widgets/gimpdynamicseditor.c:176
 #: app/widgets/gimpdynamicsoutputeditor.c:77
 msgid "Fade"
 msgstr "Pojemanje"
 
-#: app/widgets/gimpdynamicseditor.c:181
+#: app/widgets/gimpdynamicseditor.c:189
 msgid "Mapping matrix"
 msgstr "Matrika preslikave"
 
-#: app/widgets/gimpdynamicseditor.c:314 app/widgets/gimptoolpreseteditor.c:152
+#: app/widgets/gimpdynamicseditor.c:322 app/widgets/gimptoolpreseteditor.c:165
 msgid "Icon:"
 msgstr "Ikona:"
 
@@ -28813,11 +28814,11 @@ msgstr "Uredi paletne barve"
 msgid "Edit Color Palette Entry"
 msgstr "Uredi vnos barvne palete"
 
-#: app/widgets/gimppdbdialog.c:317
+#: app/widgets/gimppdbdialog.c:322
 msgid "The corresponding plug-in may have crashed."
 msgstr "Ustrezni vtičnik se je morda sesul."
 
-#: app/widgets/gimppdbdialog.c:321
+#: app/widgets/gimppdbdialog.c:326
 #, c-format
 msgid ""
 "Unable to run %s callback.\n"
@@ -29342,7 +29343,7 @@ msgstr "Obnovi prednastavitev orodja ..."
 msgid "Delete Tool Preset..."
 msgstr "Izbriši prednastavitev orodja ..."
 
-#: app/widgets/gimptoolpreseteditor.c:322
+#: app/widgets/gimptoolpreseteditor.c:335
 #, c-format
 msgid "%s Preset"
 msgstr "Prednastavitev orodja %s"
