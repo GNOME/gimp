@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-29 18:53+0000\n"
-"PO-Revision-Date: 2026-11-29 21:53+0200\n"
+"POT-Creation-Date: 2026-12-08 12:39+0000\n"
+"PO-Revision-Date: 2026-12-08 15:33+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -190,15 +190,15 @@ msgstr ""
 "Якщо ви хочете негайно завершити роботу програми, запустіть GIMP з "
 "параметром --quit."
 
-#: app/gimp-update.c:435
+#: app/gimp-update.c:434
 msgid "Perhaps you are missing GIO backends and need to install GVFS?"
 msgstr "Можливо, не вистачає механізму GIO, і треба встановити GVFS?"
 
-#: app/gimp-update.c:440
+#: app/gimp-update.c:439
 msgid "Perhaps you are missing GIO backends."
 msgstr "Можливо, у вас не вистачає модулів обробки GIO."
 
-#: app/gimp-update.c:477
+#: app/gimp-update.c:476
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -2537,7 +2537,7 @@ msgstr "_Записати"
 #: app/widgets/gimpdeviceeditor.c:463 app/widgets/gimpdeviceinfoeditor.c:837
 #: app/widgets/gimpdnd-xds.c:228 app/widgets/gimpfiledialog.c:338
 #: app/widgets/gimphelp.c:594 app/widgets/gimpiconpicker.c:484
-#: app/widgets/gimpmodifierseditor.c:690 app/widgets/gimppdbdialog.c:148
+#: app/widgets/gimpmodifierseditor.c:690 app/widgets/gimppdbdialog.c:146
 #: app/widgets/gimpprogressdialog.c:91 app/widgets/gimpsettingsbox.c:705
 msgid "_Cancel"
 msgstr "_Скасувати"
@@ -2566,7 +2566,7 @@ msgstr "Введіть опис позначки"
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2537 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2557 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -2580,7 +2580,7 @@ msgstr ""
 "%s"
 
 #: app/actions/data-commands.c:115 app/actions/tool-options-commands.c:75
-#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2571
+#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2570
 #: app/core/gimppalette.c:647 app/core/gimppalette-import.c:223
 #: app/dialogs/palette-import-dialog.c:776 app/widgets/gimpdnd-xds.c:87
 msgid "Untitled"
@@ -5139,14 +5139,12 @@ msgid "%s..."
 msgstr "%s…"
 
 #: app/actions/filters-actions.c:1422
-#| msgid "This plug-in only works on the following layer types:"
 msgid "This filter only works on color layers, not grayscale items"
 msgstr ""
-"Цей фільтр працює лише для кольорових шарів, а не для елементів у відтінках с"
-"ірого"
+"Цей фільтр працює лише для кольорових шарів, а не для елементів у відтінках "
+"сірого"
 
 #: app/actions/filters-actions.c:1424
-#| msgid "This plug-in only works on the following layer types:"
 msgid "This filter only works on color layers, not channels"
 msgstr "Цей фільтр працює лише для кольорових шарів, а не каналів"
 
@@ -5164,7 +5162,7 @@ msgstr "Цей фільтр працює лише для шарів з проз�
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:335 app/tools/gimppainttool.c:355
-#: app/tools/gimptransformtool.c:739
+#: app/tools/gimptransformtool.c:740
 #: app/widgets/gimpdrawabletreeview-filters.c:824
 msgid "A selected layer is not visible."
 msgstr "Вибраний шар є невидимим."
@@ -10374,7 +10372,7 @@ msgstr "Відкрити дисплей"
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
 #: app/widgets/gimpfiledialog.c:181 app/widgets/gimpmodifierseditor.c:691
-#: app/widgets/gimppdbdialog.c:146
+#: app/widgets/gimppdbdialog.c:148
 msgid "_OK"
 msgstr "_Гаразд"
 
@@ -13919,7 +13917,7 @@ msgid "Error loading '%s'"
 msgstr "Помилка завантаження «%s»: "
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:573
+#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -13982,7 +13980,7 @@ msgstr "Перевпорядкувати фільтр"
 msgid "Rasterize filters"
 msgstr "Растеризувати фільтри"
 
-#: app/core/gimpdrawable-filters.c:357
+#: app/core/gimpdrawable-filters.c:376
 msgid "Merge filter"
 msgstr "Злити фільтр"
 
@@ -14091,7 +14089,7 @@ msgstr "Увімкнути розмазування країв заповнен�
 #: app/core/gimpfilloptions.c:168 app/paint/gimpmybrushoptions.c:108
 #: app/tools/gimpbucketfilloptions.c:200 app/tools/gimpcoloroptions.c:86
 #: app/tools/gimprectangleselectoptions.c:101
-#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:160
+#: app/tools/gimpselectionoptions.c:105 app/widgets/gimpbrusheditor.c:172
 msgid "Radius"
 msgstr "Радіус"
 
@@ -14274,157 +14272,157 @@ msgstr "Перетворити групу шарів"
 msgid "Symmetry"
 msgstr "Симетрія"
 
-#: app/core/gimpimage.c:2207 app/pdb/drawable-filter-cmds.c:667
+#: app/core/gimpimage.c:2206 app/pdb/drawable-filter-cmds.c:667
 #: app/widgets/gimpdrawabletreeview-filters.c:1033
 msgid "Remove filter"
 msgstr "Вилучити фільтр"
 
-#: app/core/gimpimage.c:2816
+#: app/core/gimpimage.c:2815
 msgid " (exported)"
 msgstr " (експортовано)"
 
-#: app/core/gimpimage.c:2820
+#: app/core/gimpimage.c:2819
 msgid " (overwritten)"
 msgstr " (перезаписано)"
 
-#: app/core/gimpimage.c:2829
+#: app/core/gimpimage.c:2828
 msgid " (imported)"
 msgstr " (імпортовано)"
 
-#: app/core/gimpimage.c:3077 app/core/gimpimage.c:3091
-#: app/core/gimpimage.c:3134
+#: app/core/gimpimage.c:3076 app/core/gimpimage.c:3090
+#: app/core/gimpimage.c:3133
 #, c-format
 msgid "Layer mode '%s' was added in %s"
 msgstr "Режим шару «%s» було додано у %s"
 
-#: app/core/gimpimage.c:3159 app/core/gimpimage.c:3299
+#: app/core/gimpimage.c:3158 app/core/gimpimage.c:3298
 #, c-format
 msgid "Channel effects were saved in %s"
 msgstr "Ефекти каналу збережено до %s"
 
-#: app/core/gimpimage.c:3168
+#: app/core/gimpimage.c:3167
 #, c-format
 msgid "Layer groups were added in %s"
 msgstr "Групи шарів було додано у %s"
 
-#: app/core/gimpimage.c:3175
+#: app/core/gimpimage.c:3174
 #, c-format
 msgid "Masks on layer groups were added in %s"
 msgstr "Маски для груп шарів було додано у %s"
 
-#: app/core/gimpimage.c:3182
+#: app/core/gimpimage.c:3181
 #, c-format
 msgid "Position locks on layer groups were added in %s"
 msgstr "Блокування позицій для груп шарів було додано у %s"
 
-#: app/core/gimpimage.c:3189
+#: app/core/gimpimage.c:3188
 #, c-format
 msgid "Alpha channel locks on layer groups were added in %s"
 msgstr "Блокування каналу прозорості для груп шарів було додано у %s"
 
-#: app/core/gimpimage.c:3197 app/core/gimpimage.c:3291
+#: app/core/gimpimage.c:3196 app/core/gimpimage.c:3290
 #, c-format
 msgid "Visibility locks were added in %s"
 msgstr "Блокування видимості було додано у %s"
 
-#: app/core/gimpimage.c:3208
+#: app/core/gimpimage.c:3207
 #, c-format
 msgid "Format of font information in text layer was changed in %s"
 msgstr "Формат даних щодо шрифту у текстовому шарі було змінено у %s"
 
-#: app/core/gimpimage.c:3216
+#: app/core/gimpimage.c:3215
 #, c-format
 msgid "Layer effects were added in %s"
 msgstr "До %s було додано ефекти шарів"
 
-#: app/core/gimpimage.c:3228
+#: app/core/gimpimage.c:3227
 #, c-format
 msgid "A new perceptual blending space was added in %s"
 msgstr "Новий простір відчуттєвого злиття кольорів було додано у %s"
 
-#: app/core/gimpimage.c:3242
+#: app/core/gimpimage.c:3241
 #, c-format
 msgid "Vector layers were added in %s"
 msgstr "У %s було додано векторні шари"
 
-#: app/core/gimpimage.c:3250
+#: app/core/gimpimage.c:3249
 #, c-format
 msgid "Link layers were added in %s"
 msgstr "У %s було додано пов'язані шари"
 
-#: app/core/gimpimage.c:3274
+#: app/core/gimpimage.c:3273
 #, c-format
 msgid "Transformed text layers were added in %s"
 msgstr "У %s було додано перетворені текстові шари"
 
-#: app/core/gimpimage.c:3308
+#: app/core/gimpimage.c:3307
 #, c-format
 msgid "Multiple path selection was added in %s"
 msgstr "Було додано позначення декількох контурів у %s"
 
-#: app/core/gimpimage.c:3320
+#: app/core/gimpimage.c:3319
 #, c-format
 msgid "Storing color tags in path was added in %s"
 msgstr "Зберігання міток кольорів у контурі було додано у %s"
 
-#: app/core/gimpimage.c:3327
+#: app/core/gimpimage.c:3326
 #, c-format
 msgid "Storing locks in path was added in %s"
 msgstr "Зберігання блокувань у контурі було додано у %s"
 
-#: app/core/gimpimage.c:3341
+#: app/core/gimpimage.c:3340
 #, c-format
 msgid "High bit-depth images were added in %s"
 msgstr ""
 "Підтримку зображень із великою бітовою розрядністю кольорів було додано у %s"
 
-#: app/core/gimpimage.c:3349
+#: app/core/gimpimage.c:3348
 #, c-format
 msgid "Encoding of high bit-depth images was fixed in %s"
 msgstr "Кодування зображень із великою глибиною кольорів було виправлено у %s"
 
-#: app/core/gimpimage.c:3357
+#: app/core/gimpimage.c:3356
 #, c-format
 msgid "Internal zlib compression was added in %s"
 msgstr "Додано вбудовані засоби стискання zlib у %s"
 
-#: app/core/gimpimage.c:3374
+#: app/core/gimpimage.c:3373
 #, c-format
 msgid "Support for image files larger than 4GB was added in %s"
 msgstr ""
 "Підтримку файлів зображень, розмір яких перевищує 4 ГБ, було додано у %s"
 
-#: app/core/gimpimage.c:3381
+#: app/core/gimpimage.c:3380
 #, c-format
 msgid "Multiple layer selection was added in %s"
 msgstr "Було додано позначення декількох шарів у %s"
 
-#: app/core/gimpimage.c:3398
+#: app/core/gimpimage.c:3397
 #, c-format
 msgid "Off-canvas guides added in %s"
 msgstr "У %s додано напрямні поза полотном"
 
-#: app/core/gimpimage.c:3409
+#: app/core/gimpimage.c:3408
 #, c-format
 msgid "Item set and pattern search in item's name were added in %s"
 msgstr "Набір записів та пошук за взірцем у назві запису було додано у %s"
 
-#: app/core/gimpimage.c:3415
+#: app/core/gimpimage.c:3414
 #, c-format
 msgid "Multiple channel selection was added in %s"
 msgstr "Було додано позначення декількох каналів у %s"
 
-#: app/core/gimpimage.c:3550
+#: app/core/gimpimage.c:3549
 msgctxt "undo-type"
 msgid "Change Image Resolution"
 msgstr "Змінити роздільність зображення"
 
-#: app/core/gimpimage.c:3602
+#: app/core/gimpimage.c:3601
 msgctxt "undo-type"
 msgid "Change Image Unit"
 msgstr "Змінити одиницю вимірювання"
 
-#: app/core/gimpimage.c:4649
+#: app/core/gimpimage.c:4648
 #, c-format
 msgid ""
 "'gimp-comment' parasite validation failed: comment contains invalid UTF-8"
@@ -14432,47 +14430,47 @@ msgstr ""
 "не вдалося перевірити додаток «gimp-comment»: коментар містить некоректні "
 "символи UTF-8"
 
-#: app/core/gimpimage.c:4711
+#: app/core/gimpimage.c:4710
 msgctxt "undo-type"
 msgid "Attach Parasite to Image"
 msgstr "Додати шум до зображення"
 
-#: app/core/gimpimage.c:4756
+#: app/core/gimpimage.c:4755
 msgctxt "undo-type"
 msgid "Remove Parasite from Image"
 msgstr "Вилучити шум із зображення"
 
-#: app/core/gimpimage.c:5729
+#: app/core/gimpimage.c:5728
 msgctxt "undo-type"
 msgid "Add Layer"
 msgstr "Додати шар"
 
-#: app/core/gimpimage.c:5789 app/core/gimpimage.c:5820
+#: app/core/gimpimage.c:5788 app/core/gimpimage.c:5819
 msgctxt "undo-type"
 msgid "Remove Layer"
 msgstr "Вилучити шар"
 
-#: app/core/gimpimage.c:5814
+#: app/core/gimpimage.c:5813
 msgctxt "undo-type"
 msgid "Remove Floating Selection"
 msgstr "Вилучити рухомий вибір"
 
-#: app/core/gimpimage.c:5977
+#: app/core/gimpimage.c:5976
 msgctxt "undo-type"
 msgid "Add Channel"
 msgstr "Додати канал"
 
-#: app/core/gimpimage.c:6007 app/core/gimpimage.c:6035
+#: app/core/gimpimage.c:6006 app/core/gimpimage.c:6034
 msgctxt "undo-type"
 msgid "Remove Channel"
 msgstr "Вилучити канал"
 
-#: app/core/gimpimage.c:6097
+#: app/core/gimpimage.c:6096
 msgctxt "undo-type"
 msgid "Add Path"
 msgstr "Додати контур"
 
-#: app/core/gimpimage.c:6132 app/core/gimpimage.c:6140
+#: app/core/gimpimage.c:6131 app/core/gimpimage.c:6139
 msgctxt "undo-type"
 msgid "Remove Path"
 msgstr "Вилучити контур"
@@ -14839,7 +14837,7 @@ msgid "Could not open thumbnail '%s': %s"
 msgstr "Не вдалось відкрити файл мініатюри «%s»: %s"
 
 #: app/core/gimpitem.c:2015 app/core/gimpitem.c:2082
-#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
+#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:731
 #: app/widgets/gimpdrawabletreeview-filters.c:831
 msgid "A selected layer's pixels are locked."
 msgstr "Точки растру позначеного шару заблоковані від змін."
@@ -15055,44 +15053,44 @@ msgstr "Маска шару до вибору"
 msgid "Cannot rename layer masks."
 msgstr "Не вдалось перейменувати маски шарів."
 
-#: app/core/gimplineart.c:342 app/core/gimplineart.c:343
+#: app/core/gimplineart.c:345 app/core/gimplineart.c:346
 msgid "Select transparent pixels instead of gray ones"
 msgstr "Вибрати прозорі пікселі замість сірих"
 
-#: app/core/gimplineart.c:349 app/tools/gimpbucketfilloptions.c:236
+#: app/core/gimplineart.c:352 app/tools/gimpbucketfilloptions.c:236
 msgid "Line art detection threshold"
 msgstr "Поріг виявлення контуру"
 
-#: app/core/gimplineart.c:350 app/tools/gimpbucketfilloptions.c:237
+#: app/core/gimplineart.c:353 app/tools/gimpbucketfilloptions.c:237
 msgid "Threshold to detect contour (higher values will include more pixels)"
 msgstr ""
 "Поріг виявлення контуру (за більших значень буде включено більше пікселів )"
 
-#: app/core/gimplineart.c:356 app/tools/gimpbucketfilloptions.c:243
+#: app/core/gimplineart.c:359 app/tools/gimpbucketfilloptions.c:243
 msgid "Maximum growing size"
 msgstr "Максимальний розмір нарощування"
 
-#: app/core/gimplineart.c:357 app/tools/gimpbucketfilloptions.c:244
+#: app/core/gimplineart.c:360 app/tools/gimpbucketfilloptions.c:244
 msgid "Maximum number of pixels grown under the line art"
 msgstr "Максимальна кількість пікселів нарощування під контуром"
 
-#: app/core/gimplineart.c:363 app/core/gimplineart.c:364
+#: app/core/gimplineart.c:366 app/core/gimplineart.c:367
 msgid "Whether or not we should perform the closing step"
 msgstr "Визначає, чи слід виконувати крок із замикання"
 
-#: app/core/gimplineart.c:370
+#: app/core/gimplineart.c:373
 msgid "Maximum curved closing length"
 msgstr "Найдовше з'єднання кривої"
 
-#: app/core/gimplineart.c:371
+#: app/core/gimplineart.c:374
 msgid "Maximum curved length (in pixels) to close the line art"
 msgstr "Найдовший розрив кривої (у пікселях) для з'єднання"
 
-#: app/core/gimplineart.c:377
+#: app/core/gimplineart.c:380
 msgid "Maximum straight closing length"
 msgstr "Найдовше з'єднання прямої"
 
-#: app/core/gimplineart.c:378
+#: app/core/gimplineart.c:381
 msgid "Maximum straight length (in pixels) to close the line art"
 msgstr "Найдовший розрив прямої (у пікселях) для з'єднання"
 
@@ -15926,7 +15924,7 @@ msgstr "Це найсвіжіша версія у розробці"
 msgid "This is a development build"
 msgstr "Це версія у розробці"
 
-#: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:667
+#: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:688
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "Запит щодо об'єднання !%d - внесок %s"
@@ -15940,7 +15938,7 @@ msgstr ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:670
+#: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:691
 #, c-format
 msgid "Commit %s"
 msgstr "Внесок %s"
@@ -15954,65 +15952,65 @@ msgstr ""
 "%s\n"
 "%s"
 
-#: app/dialogs/about-dialog.c:1102
+#: app/dialogs/about-dialog.c:1130
 msgid "built from source"
 msgstr "зібрано з початкового коду"
 
 #. Translators: build id, revision number
-#: app/dialogs/about-dialog.c:1105
+#: app/dialogs/about-dialog.c:1133
 #, c-format
 msgid "%s revision %d"
 msgstr "%s, модифікація %d"
 
-#: app/dialogs/about-dialog.c:1112 app/dialogs/module-dialog.c:366
+#: app/dialogs/about-dialog.c:1140 app/dialogs/module-dialog.c:366
 msgid "Version:"
 msgstr "Версія:"
 
-#: app/dialogs/about-dialog.c:1114
+#: app/dialogs/about-dialog.c:1149
 msgid "OS:"
 msgstr "ОС:"
 
-#: app/dialogs/about-dialog.c:1116 app/dialogs/about-dialog.c:1147
+#: app/dialogs/about-dialog.c:1151 app/dialogs/about-dialog.c:1184
 msgid "unknown"
 msgstr "невідома"
 
 #. Translators: total RAM, then how much of it is free
-#: app/dialogs/about-dialog.c:1133 app/dialogs/about-dialog.c:1140
-#: app/dialogs/about-dialog.c:1147
+#: app/dialogs/about-dialog.c:1168 app/dialogs/about-dialog.c:1175
+#: app/dialogs/about-dialog.c:1183
 msgid "Memory:"
 msgstr "Пам’ять:"
 
-#: app/dialogs/about-dialog.c:1134
+#: app/dialogs/about-dialog.c:1169
 #, c-format
 msgid "%s (%s free)"
 msgstr "%s (%s вільні)"
 
-#: app/dialogs/about-dialog.c:1169
+#: app/dialogs/about-dialog.c:1206
 msgid "Swap:"
 msgstr "Резервна пам'ять:"
 
-#: app/dialogs/about-dialog.c:1170
+#: app/dialogs/about-dialog.c:1207
 #, c-format
 msgid "%s free on partition"
 msgstr "Вільні на розділі %s"
 
-#: app/dialogs/about-dialog.c:1180
+#: app/dialogs/about-dialog.c:1217
 msgid "Library Versions:"
 msgstr "Версії бібліотек:"
 
-#: app/dialogs/about-dialog.c:1254 app/dialogs/about-dialog.c:1312
+#: app/dialogs/about-dialog.c:1295 app/dialogs/about-dialog.c:1357
 msgid "Copy Version Information"
 msgstr "Копіювати дані щодо версії"
 
-#: app/dialogs/about-dialog.c:1309
+#: app/dialogs/about-dialog.c:1354
 msgid "Version Information"
 msgstr "Дані щодо версії"
 
-#: app/dialogs/about-dialog.c:1311
+#: app/dialogs/about-dialog.c:1356
 msgid "_Copy"
 msgstr "_Копіювати"
 
-#: app/dialogs/about-dialog.c:1367
+#: app/dialogs/about-dialog.c:1412
 msgid "Copied Version Information"
 msgstr "Дані щодо версії скопійовано"
 
@@ -16293,7 +16291,7 @@ msgid ""
 msgstr "Вилучити «%s» зі списку зображень на диску?"
 
 #: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
-#: app/gui/gui-message.c:275
+#: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "Повідомлення GIMP"
 
@@ -19447,32 +19445,32 @@ msgstr "В"
 msgid "_Sample Merged"
 msgstr "_Об'єднувати за зразком"
 
-#: app/display/gimpdisplayshell.c:557
+#: app/display/gimpdisplayshell.c:565
 msgid "Access the image menu"
 msgstr "Доступ до меню зображення"
 
-#: app/display/gimpdisplayshell.c:720
+#: app/display/gimpdisplayshell.c:728
 msgid "Zoom image when window size changes"
 msgstr "При зміні розмірів вікна змінювати розміри зображення"
 
-#: app/display/gimpdisplayshell.c:749
+#: app/display/gimpdisplayshell.c:757
 msgid "Toggle Quick Mask"
 msgstr "Перемикнути швидку маску"
 
-#: app/display/gimpdisplayshell.c:764
+#: app/display/gimpdisplayshell.c:772
 msgid "Navigate the image display"
 msgstr "Навігація на зображенні"
 
-#: app/display/gimpdisplayshell.c:818 app/display/gimpdisplayshell.c:1608
+#: app/display/gimpdisplayshell.c:826 app/display/gimpdisplayshell.c:1616
 #: app/widgets/gimptoolbox.c:273
 msgid "Drop image files here to open them"
 msgstr "Перетягніть сюди зображення, які хочете відкрити"
 
-#: app/display/gimpdisplayshell-callbacks.c:660
+#: app/display/gimpdisplayshell-callbacks.c:681
 msgid "Unstable Development Version"
 msgstr "Нестабільна версія у розробці"
 
-#: app/display/gimpdisplayshell-callbacks.c:661
+#: app/display/gimpdisplayshell-callbacks.c:682
 msgid ""
 "Please test bugs against latest git master branch before reporting them."
 msgstr ""
@@ -19694,7 +19692,7 @@ msgid "(clean)"
 msgstr "(не змінено)"
 
 #: app/display/gimpdisplayshell-title.c:410
-#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1205
+#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1219
 #: app/widgets/gimpbuffersourcebox.c:166 app/widgets/gimpbuffersourcebox.c:296
 #: app/widgets/gimpdeviceinfo.c:1150 app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
@@ -20275,18 +20273,22 @@ msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
 msgstr "Файл «mimetype» має бути звичайним файлом у розширенні GIMP «%s»."
 
 #: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:491 app/file-data/file-data-gex.c:509
-#: app/file-data/file-data-gex.c:526 app/file-data/file-data-gex.c:540
+#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
+#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Критична помилка під час спроби розпакувати розширення GIMP «%s»: %s"
 
 #: app/file-data/file-data-gex.c:308
 #, c-format
+#| msgid ""
+#| "The \"mimetype\" file in GIMP extension '%s' does not contain \"image/"
+#| "gimp-x-gex\"."
 msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"image/gimp-x-"
-"gex\"."
-msgstr "Файл «mimetype» у розширенні GIMP «%s» не містить «image/gimp-x-gex»."
+"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
+"gimp-x-gex\"."
+msgstr ""
+"Файл «mimetype» у розширенні GIMP «%s» не містить «application/gimp-x-gex»."
 
 #: app/file-data/file-data-gex.c:373
 #, c-format
@@ -20300,12 +20302,12 @@ msgstr ""
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "Для розширення GIMP «%s» потрібен файл AppStream: %s"
 
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:550
+#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Некоректне розширення GIMP «%s»: %s"
 
-#: app/file-data/file-data-gex.c:518
+#: app/file-data/file-data-gex.c:522
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Попередження під час спроби розпакувати розширення GIMP «%s»: %s\n"
@@ -21476,11 +21478,11 @@ msgstr "Розмір каплі Пера"
 #. angle frame
 #: app/paint/gimpinkoptions.c:81 app/paint/gimpinkoptions.c:120
 #: app/paint/gimppaintoptions.c:227 app/tools/gimptransform3dtool.c:321
-#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:200
+#: app/tools/gimptransform3dtool.c:422 app/widgets/gimpbrusheditor.c:212
 msgid "Angle"
 msgstr "Кут"
 
-#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:164
+#: app/paint/gimpinkoptions.c:100 app/widgets/gimpdynamicseditor.c:172
 #: app/widgets/gimpdynamicsoutputeditor.c:73
 msgid "Tilt"
 msgstr "Нахил"
@@ -21493,7 +21495,7 @@ msgstr "Нахил"
 msgid "Shape"
 msgstr "Форма"
 
-#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:190
+#: app/paint/gimpinkoptions.c:114 app/widgets/gimpbrusheditor.c:202
 msgid "Aspect ratio"
 msgstr "Відношення сторін"
 
@@ -21526,7 +21528,7 @@ msgid "Base Opacity"
 msgstr "Базова непрозорість"
 
 #: app/paint/gimpmybrushoptions.c:122 app/paint/gimppaintoptions.c:241
-#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:180
+#: app/tools/gimpwarpoptions.c:99 app/widgets/gimpbrusheditor.c:192
 msgid "Hardness"
 msgstr "Жорсткість"
 
@@ -21583,7 +21585,7 @@ msgid "Aspect Ratio"
 msgstr "Співвідношення сторін"
 
 #: app/paint/gimppaintoptions.c:234 app/tools/gimpwarpoptions.c:113
-#: app/widgets/gimpbrusheditor.c:210 app/widgets/gimpbrushfactoryview.c:102
+#: app/widgets/gimpbrusheditor.c:222 app/widgets/gimpbrushfactoryview.c:102
 #: app/widgets/gimpgrideditor.c:181
 msgid "Spacing"
 msgstr "Проміжок"
@@ -23786,7 +23788,7 @@ msgstr ""
 "Заповнити початкові позиції\n"
 "клітки простим кольором"
 
-#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1258
+#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "Перетворення кліткою"
 
@@ -23815,11 +23817,11 @@ msgstr "Активний пункт — невидимий."
 msgid "Press ENTER to commit the transform"
 msgstr "Натисніть «ENTER», щоб здійснити перетворення"
 
-#: app/tools/gimpcagetool.c:1172
+#: app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "Обчислення коефіцієнту клітки"
 
-#: app/tools/gimpcagetool.c:1301
+#: app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "Перетворення клітки"
 
@@ -24384,7 +24386,7 @@ msgstr "Імпортувати параметри «%s»"
 msgid "Export '%s' Settings"
 msgstr "Експортувати параметри «%s»"
 
-#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1389
+#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1388
 #, c-format
 msgid "Editing '%s'..."
 msgstr "Редагування «%s»…"
@@ -25072,7 +25074,7 @@ msgstr ""
 "Змінити розмір вікна зображення, щоб умістити новий рівень масштабування "
 
 #: app/tools/gimpmagnifyoptions.c:92 app/tools/gimpshapeoptions.c:689
-#: app/tools/gimptransformoptions.c:97 app/widgets/gimpdynamicseditor.c:163
+#: app/tools/gimptransformoptions.c:97 app/widgets/gimpdynamicseditor.c:171
 #: app/widgets/gimpdynamicsoutputeditor.c:72
 msgid "Direction"
 msgstr "Напрямок"
@@ -26197,7 +26199,7 @@ msgstr "Немає шару."
 msgid "Exactly one path must be selected."
 msgstr "Слід позначити точно один контур."
 
-#: app/tools/gimptexttool-editor.c:1563
+#: app/tools/gimptexttool-editor.c:1565
 msgid "GIMP Text Editor"
 msgstr "Текстовий редактор GIMP"
 
@@ -26555,39 +26557,39 @@ msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr ""
 "Застосування перетворення призведе до збільшення зображення у %g разів."
 
-#: app/tools/gimptransformtool.c:723
+#: app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "Немає шару для перетворення."
 
-#: app/tools/gimptransformtool.c:732
+#: app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "Позиція і розмір позначеного шару заблоковані від змін"
 
-#: app/tools/gimptransformtool.c:746
+#: app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "Позначене не перетинається з позначеним шаром."
 
-#: app/tools/gimptransformtool.c:753
+#: app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "Немає позначеної ділянки для перетворення."
 
-#: app/tools/gimptransformtool.c:768
+#: app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "Немає контуру для перетворення."
 
-#: app/tools/gimptransformtool.c:775
+#: app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "Елементи позначеного контуру заблоковані від змін"
 
-#: app/tools/gimptransformtool.c:777
+#: app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "Позиція позначеного контуру заблокована від змін."
 
-#: app/tools/gimptransformtool.c:779
+#: app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "Позначений контур не містить штрихів."
 
-#: app/tools/gimptransformtool.c:859
+#: app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "Поточне перетворення є некоректним"
 
@@ -26922,7 +26924,7 @@ msgstr "Гладке викривлення"
 msgid "_Search:"
 msgstr "З_найти:"
 
-#: app/widgets/gimpactiongroup.c:1200
+#: app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
@@ -26975,15 +26977,15 @@ msgstr ""
 msgid "Changing shortcut failed."
 msgstr "Не вдалось змінити комбінації клавіші."
 
-#: app/widgets/gimpbrusheditor.c:142
+#: app/widgets/gimpbrusheditor.c:154
 msgid "Shape:"
 msgstr "Форма:"
 
-#: app/widgets/gimpbrusheditor.c:170
+#: app/widgets/gimpbrusheditor.c:182
 msgid "Spikes"
 msgstr "Шипи"
 
-#: app/widgets/gimpbrusheditor.c:215 app/widgets/gimpbrushfactoryview.c:106
+#: app/widgets/gimpbrusheditor.c:227 app/widgets/gimpbrushfactoryview.c:106
 msgid "Percentage of width of brush"
 msgstr "Відсоток ширини пензлів"
 
@@ -28098,7 +28100,7 @@ msgstr ""
 "Наступного разу, коли приєднаєте цей пристрій, буде використано типові "
 "налаштування.  "
 
-#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:161
+#: app/widgets/gimpdeviceinfo.c:58 app/widgets/gimpdynamicseditor.c:169
 #: app/widgets/gimpdynamicsoutputeditor.c:70
 msgid "Pressure"
 msgstr "Натиск"
@@ -28118,7 +28120,7 @@ msgstr "Нахил по Y"
 #. * TODO: this should be actually tested with a device having such
 #. * feature.
 #.
-#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:165
+#: app/widgets/gimpdeviceinfo.c:68 app/widgets/gimpdynamicseditor.c:173
 #: app/widgets/gimpdynamicsoutputeditor.c:74
 msgid "Wheel"
 msgstr "Колесо"
@@ -28127,7 +28129,7 @@ msgstr "Колесо"
 msgid "Distance"
 msgstr "Відстань"
 
-#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:166
+#: app/widgets/gimpdeviceinfo.c:70 app/widgets/gimpdynamicseditor.c:174
 #: app/widgets/gimpdynamicsoutputeditor.c:75
 msgid "Rotation"
 msgstr "Обертання"
@@ -28288,11 +28290,11 @@ msgid "Configure this tab"
 msgstr "Налаштовувати цю вкладку"
 
 #. Auto button
-#: app/widgets/gimpdockwindow.c:410
+#: app/widgets/gimpdockwindow.c:411
 msgid "Auto"
 msgstr "Авто"
 
-#: app/widgets/gimpdockwindow.c:421
+#: app/widgets/gimpdockwindow.c:422
 msgid ""
 "When enabled, the dialog automatically follows the image you are working on."
 msgstr ""
@@ -28351,26 +28353,26 @@ msgstr "Вимкнено, оскільки фільтри на групових 
 msgid "Cannot reorder a filter that is being edited."
 msgstr "Не можна змінювати місце у порядку для фільтра, який редагують."
 
-#: app/widgets/gimpdynamicseditor.c:162
+#: app/widgets/gimpdynamicseditor.c:170
 #: app/widgets/gimpdynamicsoutputeditor.c:71
 msgid "Velocity"
 msgstr "Швидкість"
 
-#: app/widgets/gimpdynamicseditor.c:167
+#: app/widgets/gimpdynamicseditor.c:175
 #: app/widgets/gimpdynamicsoutputeditor.c:76
 msgid "Random"
 msgstr "Випадковість"
 
-#: app/widgets/gimpdynamicseditor.c:168
+#: app/widgets/gimpdynamicseditor.c:176
 #: app/widgets/gimpdynamicsoutputeditor.c:77
 msgid "Fade"
 msgstr "Згасання"
 
-#: app/widgets/gimpdynamicseditor.c:181
+#: app/widgets/gimpdynamicseditor.c:189
 msgid "Mapping matrix"
 msgstr "Матриця прилипання"
 
-#: app/widgets/gimpdynamicseditor.c:314 app/widgets/gimptoolpreseteditor.c:152
+#: app/widgets/gimpdynamicseditor.c:322 app/widgets/gimptoolpreseteditor.c:165
 msgid "Icon:"
 msgstr "Піктограма:"
 
@@ -28927,11 +28929,11 @@ msgstr "Змінити колір палітри"
 msgid "Edit Color Palette Entry"
 msgstr "Змінити запис палітри кольорів"
 
-#: app/widgets/gimppdbdialog.c:317
+#: app/widgets/gimppdbdialog.c:322
 msgid "The corresponding plug-in may have crashed."
 msgstr "Можливо, відповідний додаток завершив роботу аварійно."
 
-#: app/widgets/gimppdbdialog.c:321
+#: app/widgets/gimppdbdialog.c:326
 #, c-format
 msgid ""
 "Unable to run %s callback.\n"
@@ -29456,7 +29458,7 @@ msgstr "Відновити шаблон інструментів…"
 msgid "Delete Tool Preset..."
 msgstr "Вилучити шаблон інструментів…"
 
-#: app/widgets/gimptoolpreseteditor.c:322
+#: app/widgets/gimptoolpreseteditor.c:335
 #, c-format
 msgid "%s Preset"
 msgstr "Шаблон %s"
