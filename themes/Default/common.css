@@ -89,9 +89,14 @@ treeview.view:selected {
 
 /* Define color for drag and drop borders
  * in Layer/Channel/Path dockables */
-GimpDock .view:drop(active) {
+GimpDock .view:drop(active), row:drop(active) {
   border-bottom-color: @dimmed-fg-color;
   border-top-color: @dimmed-fg-color;
+}
+
+/* Drag & drop colors for NDE filter popover */
+list row:drop(active) {
+  box-shadow: 0 0 0 1px @dimmed-fg-color inset;
 }
 
 /* Widget for various previews and icon tabs  */

@@ -50,6 +50,9 @@ gboolean        gimp_drawable_raise_filter          (GimpDrawable *drawable,
                                                      GimpFilter   *filter);
 gboolean        gimp_drawable_lower_filter          (GimpDrawable *drawable,
                                                      GimpFilter   *filter);
+gboolean        gimp_drawable_swap_filters          (GimpDrawable *drawable,
+                                                     GimpFilter   *first_filter,
+                                                     GimpFilter   *second_filter);
 
 void            gimp_drawable_merge_filters         (GimpDrawable *drawable);
 gboolean        gimp_drawable_merge_filter          (GimpDrawable *drawable,
