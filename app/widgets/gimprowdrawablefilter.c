@@ -135,13 +135,31 @@ gimp_row_filter_drawable_drag_begin (GtkWidget      *widget,
                                      GdkDragContext *context,
                                      gpointer        data)
 {
-  GtkWidget *frame;
-  GtkWidget *window;
-  GtkWidget *label;
-  GtkWidget *icon_widget;
+  GtkWidget          *frame;
+  GtkWidget          *window;
+  GtkWidget          *label;
+  GtkWidget          *preview_label;
+  GtkWidget          *icon;
+  GtkWidget          *icon_widget;
+  GimpRow            *row;
+  GimpDrawableFilter *filter;
+  GimpViewable       *viewable;
+  gchar              *icon_name = NULL;
 
-  label       = gtk_bin_get_child (GTK_BIN (widget));
-  icon_widget = gtk_label_new (gtk_label_get_text (GTK_LABEL (label)));
+  row      = GIMP_ROW (gtk_widget_get_ancestor (widget, GTK_TYPE_LIST_BOX_ROW));
+  viewable = gimp_row_get_viewable (row);
+  filter   = GIMP_DRAWABLE_FILTER (viewable);
+
+  g_object_get (filter, "icon-name", &icon_name, NULL);
+
+  label         = gtk_bin_get_child (GTK_BIN (widget));
+  preview_label = gtk_label_new (gtk_label_get_text (GTK_LABEL (label)));
+  icon          = gtk_image_new_from_icon_name (icon_name, GTK_ICON_SIZE_BUTTON);
+  g_free (icon_name);
+
+  icon_widget = gtk_box_new (GTK_ORIENTATION_HORIZONTAL, 6);
+  gtk_box_pack_start (GTK_BOX (icon_widget), icon, FALSE, FALSE, 2);
+  gtk_box_pack_start (GTK_BOX (icon_widget), preview_label, FALSE, FALSE, 2);
 
   window = gtk_window_new (GTK_WINDOW_POPUP);
   gtk_window_set_type_hint (GTK_WINDOW (window), GDK_WINDOW_TYPE_HINT_DND);
@@ -157,6 +175,8 @@ gimp_row_filter_drawable_drag_begin (GtkWidget      *widget,
 
   gtk_container_add (GTK_CONTAINER (frame), icon_widget);
   gtk_widget_set_visible (icon_widget, TRUE);
+  gtk_widget_set_visible (icon, TRUE);
+  gtk_widget_set_visible (preview_label, TRUE);
 
   g_object_set_data_full (G_OBJECT (widget), "gimp-dnd-data-widget",
                           window, (GDestroyNotify) gtk_widget_destroy);
@@ -218,10 +238,13 @@ gimp_row_filter_drawable_drag_data_received (GtkWidget        *widget,
       second_filter = GIMP_DRAWABLE_FILTER (dragged_viewable);
       drawable      = gimp_drawable_filter_get_drawable (first_filter);
 
-      gimp_drawable_swap_filters (drawable, GIMP_FILTER (first_filter),
-                                  GIMP_FILTER (second_filter));
+      if (first_filter != second_filter)
+        {
+          gimp_drawable_swap_filters (drawable, GIMP_FILTER (first_filter),
+                                      GIMP_FILTER (second_filter));
 
-      gimp_image_flush (gimp_item_get_image (GIMP_ITEM (drawable)));
+          gimp_image_flush (gimp_item_get_image (GIMP_ITEM (drawable)));
+        }
     }
 }
 
