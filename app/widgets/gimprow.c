@@ -71,6 +71,7 @@ struct _GimpRowPrivate
   gint          n_toggles;
 
   GtkWidget    *box;
+  GtkWidget    *event_box;
 
   GtkWidget    *icon;
   GtkWidget    *view;
@@ -142,7 +143,6 @@ G_DEFINE_TYPE_WITH_PRIVATE (GimpRow, gimp_row, GTK_TYPE_LIST_BOX_ROW)
 #define parent_class gimp_row_parent_class
 
 static guint row_signals[LAST_SIGNAL] = { 0 };
-
 
 static void
 gimp_row_class_init (GimpRowClass *klass)
@@ -219,7 +219,6 @@ static void
 gimp_row_init (GimpRow *row)
 {
   GimpRowPrivate *priv = GET_PRIVATE (row);
-  GtkWidget      *ebox;
 
   gtk_widget_set_has_tooltip (GTK_WIDGET (row), TRUE);
 
@@ -231,16 +230,16 @@ gimp_row_init (GimpRow *row)
   gtk_box_pack_start (GTK_BOX (priv->box), priv->icon, FALSE, FALSE, 0);
   gtk_widget_set_visible (priv->icon, TRUE);
 
-  ebox = gtk_event_box_new ();
-  gtk_box_pack_end (GTK_BOX (priv->box), ebox, TRUE, TRUE, 0);
-  gtk_widget_set_visible (ebox, TRUE);
+  priv->event_box = gtk_event_box_new ();
+  gtk_box_pack_end (GTK_BOX (priv->box), priv->event_box, TRUE, TRUE, 0);
+  gtk_widget_set_visible (priv->event_box, TRUE);
 
   priv->label = gtk_label_new (NULL);
   gtk_label_set_xalign (GTK_LABEL (priv->label), 0.0);
-  gtk_container_add (GTK_CONTAINER (ebox), priv->label);
+  gtk_container_add (GTK_CONTAINER (priv->event_box), priv->label);
   gtk_widget_set_visible (priv->label, TRUE);
 
-  priv->rename_long_press = gtk_gesture_long_press_new (ebox);
+  priv->rename_long_press = gtk_gesture_long_press_new (priv->event_box);
   gtk_event_controller_set_propagation_phase
     (GTK_EVENT_CONTROLLER (priv->rename_long_press),
      GTK_PHASE_TARGET);
@@ -782,6 +781,16 @@ _gimp_row_get_box (GimpRow *row)
   g_return_val_if_fail (GIMP_IS_ROW (row), NULL);
 
   return priv->box;
+}
+
+GtkWidget *
+_gimp_row_get_event_box (GimpRow *row)
+{
+  GimpRowPrivate *priv = GET_PRIVATE (row);
+
+  g_return_val_if_fail (GIMP_IS_ROW (row), NULL);
+
+  return priv->event_box;
 }
 
 GtkWidget *

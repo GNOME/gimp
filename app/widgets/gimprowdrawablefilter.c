@@ -26,6 +26,7 @@
 #include "widgets-types.h"
 
 #include "core/gimpdrawable.h"
+#include "core/gimpdrawable-filters.h"
 #include "core/gimpdrawablefilter.h"
 #include "core/gimpimage.h"
 #include "core/gimpimage-undo-push.h"
@@ -38,10 +39,27 @@ struct _GimpRowDrawableFilter
   GimpRowFilter  parent_instance;
 };
 
+static GtkTargetEntry targets[] = {
+   { "GTK_LIST_BOX_ROW", GTK_TARGET_SAME_APP, 0 }
+};
 
-static void   gimp_row_filter_drawable_active_toggled (GimpRowFilter *row,
-                                                       gboolean       active);
+static void   gimp_row_filter_drawable_active_toggled      (GimpRowFilter    *row,
+                                                            gboolean          active);
 
+static void   gimp_row_filter_drawable_drag_data_get       (GtkWidget        *widget,
+                                                            GdkDragContext   *context,
+                                                            GtkSelectionData *selection_data,
+                                                            guint             info,
+                                                            guint             time,
+                                                            gpointer          data);
+static void    gimp_row_filter_drawable_drag_data_received (GtkWidget        *widget,
+                                                            GdkDragContext   *context,
+                                                            gint              x,
+                                                            gint              y,
+                                                            GtkSelectionData *selection_data,
+                                                            guint             info,
+                                                            guint             time,
+                                                            gpointer          data);
 
 G_DEFINE_TYPE (GimpRowDrawableFilter,
                gimp_row_drawable_filter,
@@ -61,6 +79,17 @@ gimp_row_drawable_filter_class_init (GimpRowDrawableFilterClass *klass)
 static void
 gimp_row_drawable_filter_init (GimpRowDrawableFilter *row)
 {
+  gtk_drag_source_set (GTK_WIDGET (row), GDK_BUTTON1_MASK,
+                       targets, 1, GDK_ACTION_COPY | GDK_ACTION_MOVE);
+
+  g_signal_connect (GTK_WIDGET (row), "drag-data-get",
+                    G_CALLBACK (gimp_row_filter_drawable_drag_data_get), row);
+
+  gtk_drag_dest_set (GTK_WIDGET (row), GTK_DEST_DEFAULT_ALL, targets, 1,
+                     GDK_ACTION_MOVE);
+
+  g_signal_connect (GTK_WIDGET (row), "drag-data-received",
+                    G_CALLBACK (gimp_row_filter_drawable_drag_data_received), NULL);
 }
 
 static void
@@ -86,6 +115,62 @@ gimp_row_filter_drawable_active_toggled (GimpRowFilter *rowfilter,
       GimpDrawable *drawable = gimp_drawable_filter_get_drawable (filter);
 
       gimp_drawable_update (drawable, 0, 0, -1, -1);
+      gimp_image_flush (gimp_item_get_image (GIMP_ITEM (drawable)));
+    }
+}
+
+static void
+gimp_row_filter_drawable_drag_data_get (GtkWidget        *widget,
+                                        GdkDragContext   *context,
+                                        GtkSelectionData *selection_data,
+                                        guint             info,
+                                        guint             time,
+                                        gpointer          data)
+{
+  gtk_selection_data_set (selection_data,
+                          gdk_atom_intern_static_string ("GTK_LIST_BOX_ROW"),
+                          32,
+                          (const guchar *) &widget,
+                          sizeof (gpointer));
+}
+
+static void
+gimp_row_filter_drawable_drag_data_received (GtkWidget        *widget,
+                                             GdkDragContext   *context,
+                                             gint              x,
+                                             gint              y,
+                                             GtkSelectionData *selection_data,
+                                             guint             info,
+                                             guint             time,
+                                             gpointer          data)
+{
+  GimpRow      *row;
+  GimpRow      *dragged_row;
+  GtkWidget    *source;
+  GimpViewable *viewable;
+  GimpViewable *dragged_viewable;
+
+  row = GIMP_ROW (widget);
+
+  source      = *(gpointer *) gtk_selection_data_get_data (selection_data);
+  dragged_row = GIMP_ROW (gtk_widget_get_ancestor (source, GTK_TYPE_LIST_BOX_ROW));
+
+  viewable         = gimp_row_get_viewable (row);
+  dragged_viewable = gimp_row_get_viewable (dragged_row);
+
+  if (viewable && dragged_viewable)
+    {
+      GimpDrawable       *drawable;
+      GimpDrawableFilter *first_filter;
+      GimpDrawableFilter *second_filter;
+
+      first_filter  = GIMP_DRAWABLE_FILTER (viewable);
+      second_filter = GIMP_DRAWABLE_FILTER (dragged_viewable);
+      drawable      = gimp_drawable_filter_get_drawable (first_filter);
+
+      gimp_drawable_swap_filters (drawable, GIMP_FILTER (first_filter),
+                                  GIMP_FILTER (second_filter));
+
       gimp_image_flush (gimp_item_get_image (GIMP_ITEM (drawable)));
     }
 }

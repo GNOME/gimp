@@ -270,6 +270,62 @@ gimp_drawable_lower_filter (GimpDrawable *drawable,
   return FALSE;
 }
 
+gboolean
+gimp_drawable_swap_filters (GimpDrawable *drawable,
+                            GimpFilter   *first_filter,
+                            GimpFilter   *second_filter)
+{
+  GimpImage              *image;
+  GimpDrawableFilterMask *first_mask;
+  GimpDrawableFilterMask *second_mask;
+  guint                   first_index;
+  guint                   second_index;
+
+  g_return_val_if_fail (GIMP_IS_DRAWABLE (drawable), FALSE);
+  g_return_val_if_fail (GIMP_IS_DRAWABLE_FILTER (first_filter), FALSE);
+  g_return_val_if_fail (GIMP_IS_DRAWABLE_FILTER (second_filter), FALSE);
+  g_return_val_if_fail (gimp_drawable_has_filter (drawable, first_filter),
+                        FALSE);
+  g_return_val_if_fail (gimp_drawable_has_filter (drawable, second_filter),
+                        FALSE);
+
+  image = gimp_item_get_image (GIMP_ITEM (drawable));
+
+  first_mask =
+    gimp_drawable_filter_get_mask (GIMP_DRAWABLE_FILTER (first_filter));
+  second_mask =
+    gimp_drawable_filter_get_mask (GIMP_DRAWABLE_FILTER (second_filter));
+
+  if (first_mask == NULL || second_mask == NULL)
+    return FALSE;
+
+  first_index = gimp_container_get_child_index (drawable->private->filter_stack,
+                                                GIMP_OBJECT (first_filter));
+  second_index = gimp_container_get_child_index (drawable->private->filter_stack,
+                                                 GIMP_OBJECT (second_filter));
+
+  gimp_image_undo_group_start (image,
+                               GIMP_UNDO_GROUP_ITEM_DISPLACE,
+                               _("Reorder filters"));
+
+  gimp_image_undo_push_filter_reorder (image, _("Reorder filter"),
+                                       drawable,
+                                       GIMP_DRAWABLE_FILTER (first_filter));
+  gimp_image_undo_push_filter_reorder (image, _("Reorder filter"),
+                                       drawable,
+                                       GIMP_DRAWABLE_FILTER (second_filter));
+
+  gimp_container_reorder (drawable->private->filter_stack,
+                          GIMP_OBJECT (first_filter), second_index);
+  gimp_container_reorder (drawable->private->filter_stack,
+                          GIMP_OBJECT (second_filter), first_index);
+
+  gimp_drawable_update (drawable, 0, 0, -1, -1);
+  gimp_image_undo_group_end (image);
+
+  return TRUE;
+}
+
 void
 gimp_drawable_merge_filters (GimpDrawable *drawable)
 {
