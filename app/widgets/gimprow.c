@@ -144,6 +144,7 @@ G_DEFINE_TYPE_WITH_PRIVATE (GimpRow, gimp_row, GTK_TYPE_LIST_BOX_ROW)
 
 static guint row_signals[LAST_SIGNAL] = { 0 };
 
+
 static void
 gimp_row_class_init (GimpRowClass *klass)
 {
