@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-05 13:18+0000\n"
-"PO-Revision-Date: 2026-12-06 21:22+0200\n"
+"POT-Creation-Date: 2026-12-06 19:51+0000\n"
+"PO-Revision-Date: 2026-12-08 15:34+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -15792,7 +15792,6 @@ msgstr "зібрано з початкового коду"
 #. Translators: build id, revision number
 #: app/dialogs/about-dialog.c:1132
 #, c-format
-#| msgid "%s (revision %d)"
 msgid "%s revision %d"
 msgstr "%s, модифікація %d"
 
@@ -15801,34 +15800,25 @@ msgid "Version:"
 msgstr "Версія:"
 
 #: app/dialogs/about-dialog.c:1148
-#| msgctxt "HSV color space"
-#| msgid "S:"
 msgid "OS:"
 msgstr "ОС:"
 
 #: app/dialogs/about-dialog.c:1150 app/dialogs/about-dialog.c:1183
-#| msgctxt "matting-draw-mode"
-#| msgid "Draw unknown"
 msgid "unknown"
 msgstr "невідомий"
 
 #. Translators: total RAM, then how much of it is free
 #: app/dialogs/about-dialog.c:1167 app/dialogs/about-dialog.c:1174
 #: app/dialogs/about-dialog.c:1182
-#| msgctxt "dashboard-group"
-#| msgid "Memory"
 msgid "Memory:"
 msgstr "Пам’ять:"
 
 #: app/dialogs/about-dialog.c:1168
 #, c-format
-#| msgid "%s (%s)"
 msgid "%s (%s free)"
 msgstr "%s (%s вільні)"
 
 #: app/dialogs/about-dialog.c:1205
-#| msgctxt "dashboard-group"
-#| msgid "Swap"
 msgid "Swap:"
 msgstr "Резервна пам'ять:"
 
@@ -15838,28 +15828,22 @@ msgid "%s free on partition"
 msgstr "Вільні на розділі %s"
 
 #: app/dialogs/about-dialog.c:1216
-#| msgid "Version:"
 msgid "Library Versions:"
 msgstr "Версії бібліотек:"
 
 #: app/dialogs/about-dialog.c:1294 app/dialogs/about-dialog.c:1356
-#| msgid "Copy Bug Information"
 msgid "Copy Version Information"
 msgstr "Копіювати дані щодо версії"
 
 #: app/dialogs/about-dialog.c:1353
-#| msgid "Pointer Information"
 msgid "Version Information"
 msgstr "Дані щодо версії"
 
 #: app/dialogs/about-dialog.c:1355
-#| msgctxt "edit-action"
-#| msgid "_Copy"
 msgid "_Copy"
 msgstr "_Копіювати"
 
 #: app/dialogs/about-dialog.c:1411
-#| msgid "Pointer Information"
 msgid "Copied Version Information"
 msgstr "Дані щодо версії скопійовано"
 
@@ -21839,6 +21823,10 @@ msgstr "Стиль штриха"
 #: app/pdb/channel-cmds.c:199
 msgid "Combine Masks"
 msgstr "Об'єднати маски"
+
+#: app/pdb/context-cmds.c:2076 app/pdb/fonts-cmds.c:82 app/pdb/fonts-cmds.c:149
+msgid "Failed waiting for the loading of fonts."
+msgstr "Не вдалося дочекатися завантаження шрифтів."
 
 #: app/pdb/drawable-cmds.c:655
 msgid "Add filter"
