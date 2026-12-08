@@ -766,8 +766,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://gitlab.com/graphviz/graphviz/-/archive/16.1.2/graphviz-16.1.2.tar.gz",
-                    "sha256": "807e2ce60392e98c5cc3af160fa2946ac686d399a5baa3b6595137e9207f65ab",
+                    "url": "https://gitlab.com/graphviz/graphviz/-/archive/16.1.3/graphviz-16.1.3.tar.gz",
+                    "sha256": "4e80e21cd5e7a5169b83bfcd27fe1ee6c3967e13faa24735ccbf8131bdd4a07b",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1249,
