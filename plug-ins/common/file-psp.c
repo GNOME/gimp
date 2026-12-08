@@ -2527,8 +2527,8 @@ read_selection_block (FILE      *f,
     }
 
   swab_rect (rect);
-  width  = ABS (rect[2] - rect[0]);
-  height = ABS (rect[3] - rect[1]);
+  width  = ABS ((gint) rect[2] - (gint) rect[0]);
+  height = ABS ((gint) rect[3] - (gint) rect[1]);
 
   total_len  -= sizeof (chunk_size) + sizeof (rect) + sizeof (saved_rect);
   chunk_size -= sizeof (chunk_size) + sizeof (rect) + sizeof (saved_rect);
