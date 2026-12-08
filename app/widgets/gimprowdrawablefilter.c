@@ -46,6 +46,9 @@ static GtkTargetEntry targets[] = {
 static void   gimp_row_filter_drawable_active_toggled      (GimpRowFilter    *row,
                                                             gboolean          active);
 
+static void   gimp_row_filter_drawable_drag_begin          (GtkWidget        *widget,
+                                                            GdkDragContext   *context,
+                                                            gpointer          data);
 static void   gimp_row_filter_drawable_drag_data_get       (GtkWidget        *widget,
                                                             GdkDragContext   *context,
                                                             GtkSelectionData *selection_data,
@@ -60,6 +63,9 @@ static void    gimp_row_filter_drawable_drag_data_received (GtkWidget        *wi
                                                             guint             info,
                                                             guint             time,
                                                             gpointer          data);
+static void   gimp_row_filter_drawable_drag_end            (GtkWidget        *widget,
+                                                            GdkDragContext   *context);
+
 
 G_DEFINE_TYPE (GimpRowDrawableFilter,
                gimp_row_drawable_filter,
@@ -79,11 +85,16 @@ gimp_row_drawable_filter_class_init (GimpRowDrawableFilterClass *klass)
 static void
 gimp_row_drawable_filter_init (GimpRowDrawableFilter *row)
 {
-  gtk_drag_source_set (GTK_WIDGET (row), GDK_BUTTON1_MASK,
-                       targets, 1, GDK_ACTION_COPY | GDK_ACTION_MOVE);
+  gtk_drag_source_set (_gimp_row_get_event_box (GIMP_ROW (row)),
+                       GDK_BUTTON1_MASK, targets, 1,
+                       GDK_ACTION_COPY | GDK_ACTION_MOVE);
 
-  g_signal_connect (GTK_WIDGET (row), "drag-data-get",
+  g_signal_connect (_gimp_row_get_event_box (GIMP_ROW (row)), "drag-begin",
+                    G_CALLBACK (gimp_row_filter_drawable_drag_begin), NULL);
+  g_signal_connect (_gimp_row_get_event_box (GIMP_ROW (row)), "drag-data-get",
                     G_CALLBACK (gimp_row_filter_drawable_drag_data_get), row);
+  g_signal_connect (_gimp_row_get_event_box (GIMP_ROW (row)), "drag-end",
+                    G_CALLBACK (gimp_row_filter_drawable_drag_end), NULL);
 
   gtk_drag_dest_set (GTK_WIDGET (row), GTK_DEST_DEFAULT_ALL, targets, 1,
                      GDK_ACTION_MOVE);
@@ -120,6 +131,46 @@ gimp_row_filter_drawable_active_toggled (GimpRowFilter *rowfilter,
 }
 
 static void
+gimp_row_filter_drawable_drag_begin (GtkWidget      *widget,
+                                     GdkDragContext *context,
+                                     gpointer        data)
+{
+  GtkWidget *frame;
+  GtkWidget *window;
+  GtkWidget *label;
+  GtkWidget *icon_widget;
+
+  label       = gtk_bin_get_child (GTK_BIN (widget));
+  icon_widget = gtk_label_new (gtk_label_get_text (GTK_LABEL (label)));
+
+  window = gtk_window_new (GTK_WINDOW_POPUP);
+  gtk_window_set_type_hint (GTK_WINDOW (window), GDK_WINDOW_TYPE_HINT_DND);
+  gtk_window_set_screen (GTK_WINDOW (window),
+                         gtk_widget_get_screen (widget));
+
+  gtk_widget_realize (window);
+
+  frame = gtk_frame_new (NULL);
+  gtk_frame_set_shadow_type (GTK_FRAME (frame), GTK_SHADOW_OUT);
+  gtk_container_add (GTK_CONTAINER (window), frame);
+  gtk_widget_set_visible (frame, TRUE);
+
+  gtk_container_add (GTK_CONTAINER (frame), icon_widget);
+  gtk_widget_set_visible (icon_widget, TRUE);
+
+  g_object_set_data_full (G_OBJECT (widget), "gimp-dnd-data-widget",
+                          window, (GDestroyNotify) gtk_widget_destroy);
+
+#ifndef PLATFORM_OSX
+  /* Gtk-WARNING: gtk_drag_set_icon_widget is not supported on Mac OS X */
+  gtk_drag_set_icon_widget (context, window, -8, -8);
+#endif
+
+  /*  remember for which drag context the widget was made  */
+  g_object_set_data (G_OBJECT (window), "gimp-gdk-drag-context", context);
+}
+
+static void
 gimp_row_filter_drawable_drag_data_get (GtkWidget        *widget,
                                         GdkDragContext   *context,
                                         GtkSelectionData *selection_data,
@@ -150,8 +201,7 @@ gimp_row_filter_drawable_drag_data_received (GtkWidget        *widget,
   GimpViewable *viewable;
   GimpViewable *dragged_viewable;
 
-  row = GIMP_ROW (widget);
-
+  row         = GIMP_ROW (widget);
   source      = *(gpointer *) gtk_selection_data_get_data (selection_data);
   dragged_row = GIMP_ROW (gtk_widget_get_ancestor (source, GTK_TYPE_LIST_BOX_ROW));
 
@@ -172,5 +222,27 @@ gimp_row_filter_drawable_drag_data_received (GtkWidget        *widget,
                                   GIMP_FILTER (second_filter));
 
       gimp_image_flush (gimp_item_get_image (GIMP_ITEM (drawable)));
+    }
+}
+
+static void
+gimp_row_filter_drawable_drag_end (GtkWidget      *widget,
+                                   GdkDragContext *context)
+{
+  GtkWidget *icon_widget;
+
+  icon_widget = g_object_get_data (G_OBJECT (widget), "gimp-dnd-data-widget");
+
+  if (icon_widget)
+    {
+      /*  destroy the icon_widget only if it was made for this drag
+       *  context. See bug #139337.
+       */
+      if (g_object_get_data (G_OBJECT (icon_widget),
+                             "gimp-gdk-drag-context") ==
+          (gpointer) context)
+        {
+          g_object_set_data (G_OBJECT (widget), "gimp-dnd-data-widget", NULL);
+        }
     }
 }
