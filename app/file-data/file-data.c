@@ -460,9 +460,9 @@ file_data_init (Gimp *gimp)
                                    strlen ("gimp-plugin") + 1,
                                    NULL);
   gimp_plug_in_procedure_set_file_proc (proc, "gex", NULL, "",
-                                        "30,string,mimetypeimage/gimp-x-gex");
+                                        "30,string,mimetypeapplication/gimp-x-gex");
   gimp_plug_in_procedure_set_generic_file_proc (proc, TRUE);
-  gimp_plug_in_procedure_set_mime_types (proc, "image/gimp-x-gex");
+  gimp_plug_in_procedure_set_mime_types (proc, "application/gimp-x-gex");
   gimp_plug_in_procedure_set_handles_remote (proc);
 
   gimp_object_set_static_name (GIMP_OBJECT (procedure), "file-gex-load");
