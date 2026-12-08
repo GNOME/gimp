@@ -1,6 +1,6 @@
-From f9413e553540b4cd3289f21427082acbf1ddf693 Mon Sep 17 00:00:00 2001
+From cb0e7e0f829f5e65b4ffd9a0834b2fde4890968f Mon Sep 17 00:00:00 2001
 From: Bruno Lopes <brunvonlope@outlook.com>
-Date: Mon, 2 Nov 2026 11:16:00 -0300
+Date: Tue, 8 Dec 2026 14:52:37 -0300
 Subject: [PATCH] Disable some things due to lack of packages
 
 ---
@@ -111,7 +111,7 @@ index 518efbbcd6..a1863534a1 100644
    'file-open-location-dialog.c',
    'file-save-dialog.c',
 diff --git a/app/file-data/file-data.c b/app/file-data/file-data.c
-index 21c98773a4..9f35f7cf80 100644
+index 9e04541410..9f35f7cf80 100644
 --- a/app/file-data/file-data.c
 +++ b/app/file-data/file-data.c
 @@ -438,57 +438,6 @@ file_data_init (Gimp *gimp)
@@ -133,9 +133,9 @@ index 21c98773a4..9f35f7cf80 100644
 -                                   strlen ("gimp-plugin") + 1,
 -                                   NULL);
 -  gimp_plug_in_procedure_set_file_proc (proc, "gex", NULL, "",
--                                        "30,string,mimetypeimage/gimp-x-gex");
+-                                        "30,string,mimetypeapplication/gimp-x-gex");
 -  gimp_plug_in_procedure_set_generic_file_proc (proc, TRUE);
--  gimp_plug_in_procedure_set_mime_types (proc, "image/gimp-x-gex");
+-  gimp_plug_in_procedure_set_mime_types (proc, "application/gimp-x-gex");
 -  gimp_plug_in_procedure_set_handles_remote (proc);
 -
 -  gimp_object_set_static_name (GIMP_OBJECT (procedure), "file-gex-load");
@@ -185,10 +185,10 @@ index 9489eda9fb..5fdf498c9b 100644
    'file-data-pat.c',
    'file-data.c',
 diff --git a/app/plug-in/gimppluginmanager-restore.c b/app/plug-in/gimppluginmanager-restore.c
-index 2bbd2beebd..6ebee4bb45 100644
+index 6577422730..6e5f47d333 100644
 --- a/app/plug-in/gimppluginmanager-restore.c
 +++ b/app/plug-in/gimppluginmanager-restore.c
-@@ -187,7 +187,6 @@ gimp_plug_in_manager_search (GimpPlugInManager  *manager,
+@@ -199,7 +199,6 @@ gimp_plug_in_manager_search (GimpPlugInManager  *manager,
  {
    const gchar *path_str;
    GList       *paths;
@@ -196,7 +196,7 @@ index 2bbd2beebd..6ebee4bb45 100644
    GList       *iter;
  
  #ifdef G_OS_WIN32
-@@ -214,40 +213,6 @@ gimp_plug_in_manager_search (GimpPlugInManager  *manager,
+@@ -226,40 +225,6 @@ gimp_plug_in_manager_search (GimpPlugInManager  *manager,
      }
  #endif /* G_OS_WIN32 */
  
@@ -278,10 +278,10 @@ index 011c790216..10d4f2f60c 100644
    gobject_introspection_warning = '\n      '.join(['',
      'GObject Introspection is disabled while cross-compiling because',
 diff --git a/meson.build b/meson.build
-index a79bcaf706..29f9066d51 100644
+index 3693481e26..abc135b9c5 100644
 --- a/meson.build
 +++ b/meson.build
-@@ -292,7 +292,7 @@ warning_cflags_common = [
+@@ -293,7 +293,7 @@ warning_cflags_common = [
    '-fno-common',
  
    '-Wformat',
@@ -290,7 +290,7 @@ index a79bcaf706..29f9066d51 100644
    '-Winit-self',
    '-Wlogical-op',
    '-Wmissing-declarations',
-@@ -705,7 +705,7 @@ endif
+@@ -706,7 +706,7 @@ endif
  # Check for extension support
  
  appstream_minver = '0.16.1'
@@ -299,7 +299,7 @@ index a79bcaf706..29f9066d51 100644
  
  libarchive = dependency('libarchive')
  
-@@ -1193,7 +1193,7 @@ pygobject_found = ''
+@@ -1206,7 +1206,7 @@ pygobject_found = ''
  pygobject_gexiv2_found = false
  foreach py : py_candidates
    #Check if PyGobject installation have pycairo (#13105)
@@ -308,7 +308,7 @@ index a79bcaf706..29f9066d51 100644
    if python_tmp.found() and python_tmp.language_version().version_compare('>=' + python3_minver)
      python = python_tmp
      #Check if PyGObject installation have minimum version
-@@ -1212,9 +1212,7 @@ foreach py : py_candidates
+@@ -1225,9 +1225,7 @@ foreach py : py_candidates
                                          '''except (ImportError):''',
                                          '''    sys.exit(1)''']),
                                          check: false).returncode() == 0
@@ -319,7 +319,7 @@ index a79bcaf706..29f9066d51 100644
    endif
  endforeach
  
-@@ -1223,11 +1221,6 @@ if not python.found() or not python.language_version().version_compare('>=' + py
+@@ -1236,11 +1234,6 @@ if not python.found() or not python.language_version().version_compare('>=' + py
  endif
  message('Found Python @0@'.format(python.language_version()))
  
@@ -331,7 +331,7 @@ index a79bcaf706..29f9066d51 100644
  ## Javascript
  
  gjs = find_program('gjs', required: false)
-@@ -1982,15 +1975,11 @@ subdir('libgimpwidgets')
+@@ -2004,15 +1997,11 @@ subdir('libgimpwidgets')
  subdir('libgimp')
  
  # Executables, plugins
@@ -347,7 +347,7 @@ index a79bcaf706..29f9066d51 100644
  ################################################################################
  # Make GIMP runnable without being installed for unit-testing or as a build
  # tool.
-@@ -2023,13 +2012,13 @@ if get_option('debug-self-in-build')
+@@ -2045,13 +2034,13 @@ if get_option('debug-self-in-build')
  endif
  gimp_run_env.set('GIMP_PYTHON_WITH_GI', python.full_path())
  
@@ -363,7 +363,7 @@ index a79bcaf706..29f9066d51 100644
    gimp_run_env.set('GIMP_SELF_IN_BUILD', gimp_real_exe.full_path())
  
    menu_paths=meson.global_build_root() / 'menus:' + meson.global_source_root() / 'menus'
-@@ -2088,21 +2077,6 @@ if meson.can_run_host_binaries() and have_gobject_introspection
+@@ -2110,21 +2099,6 @@ if meson.can_run_host_binaries() and have_gobject_introspection
      gimp_run_env.prepend('GIMP_TEMP_UPDATE_RPATH', libgimpwidgets.full_path())
    endif
  else
@@ -385,7 +385,7 @@ index a79bcaf706..29f9066d51 100644
  endif
  
  gimp_exe = find_program('tools'/'in-build-gimp.py')
-@@ -2111,7 +2085,7 @@ gimp_exe = find_program('tools'/'in-build-gimp.py')
+@@ -2133,7 +2107,7 @@ gimp_exe = find_program('tools'/'in-build-gimp.py')
  # Subdirs: part 2
  
  # gimp-data submodule part 2
@@ -394,7 +394,7 @@ index a79bcaf706..29f9066d51 100644
  
  # Unit testing
  subdir('app/tests')
-@@ -2302,7 +2276,7 @@ final_message = [
+@@ -2324,7 +2298,7 @@ final_message = [
  '''  UI tests             @0@'''.format(ui_tests_status),
  '',
  '''Documentation:''',
@@ -404,10 +404,10 @@ index a79bcaf706..29f9066d51 100644
  '''Bug report URL: @0@'''.format(bug_report_url),
  ]
 diff --git a/plug-ins/meson.build b/plug-ins/meson.build
-index 3e28f17306..31762f0dd8 100644
+index 23a72c0cb9..2d2b8a6812 100644
 --- a/plug-ins/meson.build
 +++ b/plug-ins/meson.build
-@@ -87,15 +87,6 @@ foreach plugin : complex_plugins_list
+@@ -90,15 +90,6 @@ foreach plugin : complex_plugins_list
  endforeach
  
  
