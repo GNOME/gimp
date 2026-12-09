@@ -33,7 +33,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-05 13:18+0000\n"
+"POT-Creation-Date: 2026-12-09 10:39+0000\n"
 "PO-Revision-Date: 2026-12-06 13:45+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
@@ -213,15 +213,15 @@ msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr ""
 "Als u, in plaats daarvan, direct wilt stoppen, roep GIMP dan aan met --quit."
 
-#: app/gimp-update.c:435
+#: app/gimp-update.c:434
 msgid "Perhaps you are missing GIO backends and need to install GVFS?"
 msgstr "Misschien ontbreken er GIO-backends en moet u GVFS installeren?"
 
-#: app/gimp-update.c:440
+#: app/gimp-update.c:439
 msgid "Perhaps you are missing GIO backends."
 msgstr "Misschien ontbreken er GIO-backends."
 
-#: app/gimp-update.c:477
+#: app/gimp-update.c:476
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -4490,709 +4490,709 @@ msgstr ""
 "\n"
 "%s"
 
-#: app/actions/filters-actions.c:66
+#: app/actions/filters-actions.c:76
 msgctxt "filters-action"
 msgid "_Antialias"
 msgstr "Randen _glad maken"
 
-#: app/actions/filters-actions.c:71
+#: app/actions/filters-actions.c:81
 msgctxt "filters-action"
 msgid "_Color Enhance"
 msgstr "Kle_urverbetering"
 
-#: app/actions/filters-actions.c:76
+#: app/actions/filters-actions.c:86
 msgctxt "filters-action"
 msgid "L_inear Invert"
 msgstr "L_ineair omkeren"
 
-#: app/actions/filters-actions.c:81
+#: app/actions/filters-actions.c:91
 msgctxt "filters-action"
 msgid "In_vert"
 msgstr "_Omkeren"
 
-#: app/actions/filters-actions.c:86
+#: app/actions/filters-actions.c:96
 msgctxt "filters-action"
 msgid "_Value Invert"
 msgstr "Omkeren op _waarde"
 
-#: app/actions/filters-actions.c:91
+#: app/actions/filters-actions.c:101
 msgctxt "filters-action"
 msgid "_Stretch Contrast HSV"
 msgstr "Contra_st uitrekken HSV"
 
-#: app/actions/filters-actions.c:99
+#: app/actions/filters-actions.c:109
 msgctxt "filters-action"
 msgid "_Dilate"
 msgstr "Lichtere _delen lichter maken"
 
-#: app/actions/filters-actions.c:100
+#: app/actions/filters-actions.c:110
 msgctxt "filters-action"
 msgid "Grow lighter areas of the image"
 msgstr "Lichtere delen van het beeld groter maken"
 
-#: app/actions/filters-actions.c:115
+#: app/actions/filters-actions.c:125
 msgctxt "filters-action"
 msgid "_Erode"
 msgstr "Donkere delen donkerder _maken"
 
-#: app/actions/filters-actions.c:116
+#: app/actions/filters-actions.c:126
 msgctxt "filters-action"
 msgid "Grow darker areas of the image"
 msgstr "Donkere delen van het beeld groter maken"
 
-#: app/actions/filters-actions.c:134
+#: app/actions/filters-actions.c:144
 msgctxt "filters-action"
 msgid "_Alien Map..."
 msgstr "Kleurversc_huivingen..."
 
-#: app/actions/filters-actions.c:139
+#: app/actions/filters-actions.c:149
 msgctxt "filters-action"
 msgid "_Apply Canvas..."
 msgstr "C_anvas toepassen..."
 
-#: app/actions/filters-actions.c:144
+#: app/actions/filters-actions.c:154
 msgctxt "filters-action"
 msgid "Apply _Lens..."
 msgstr "_Objectief toepassen..."
 
-#: app/actions/filters-actions.c:149
+#: app/actions/filters-actions.c:159
 msgctxt "filters-action"
 msgid "_Bayer Matrix..."
 msgstr "_Bayermatrix..."
 
-#: app/actions/filters-actions.c:154
+#: app/actions/filters-actions.c:164
 msgctxt "filters-action"
 msgid "_Bloom..."
 msgstr "_Bloeien..."
 
-#: app/actions/filters-actions.c:159
+#: app/actions/filters-actions.c:169
 msgctxt "filters-action"
 msgid "B_rightness-Contrast..."
 msgstr "_Helderheid/contrast..."
 
-#: app/actions/filters-actions.c:164
+#: app/actions/filters-actions.c:174
 msgctxt "filters-action"
 msgid "_Bump Map..."
 msgstr "O_neffenheden aanbrengen..."
 
-#: app/actions/filters-actions.c:169
+#: app/actions/filters-actions.c:179
 msgctxt "filters-action"
 msgid "_Color to Gray..."
 msgstr "Kleur naar _grijs..."
 
-#: app/actions/filters-actions.c:174
+#: app/actions/filters-actions.c:184
 msgctxt "filters-action"
 msgid "Ca_rtoon..."
 msgstr "Ca_rtoon..."
 
-#: app/actions/filters-actions.c:179
+#: app/actions/filters-actions.c:189
 msgctxt "filters-action"
 msgid "_Channel Mixer..."
 msgstr "Kanalen_mixer..."
 
-#: app/actions/filters-actions.c:184
+#: app/actions/filters-actions.c:194
 msgctxt "filters-action"
 msgid "_Checkerboard..."
 msgstr "S_chaakbord..."
 
-#: app/actions/filters-actions.c:189
+#: app/actions/filters-actions.c:199
 msgctxt "filters-action"
 msgid "Color _Balance..."
 msgstr "_Kleurbalans..."
 
-#: app/actions/filters-actions.c:194
+#: app/actions/filters-actions.c:204
 msgctxt "filters-action"
 msgid "_Color Exchange..."
 msgstr "Kleuruit_wisseling..."
 
-#: app/actions/filters-actions.c:199
+#: app/actions/filters-actions.c:209
 msgctxt "filters-action"
 msgid "Colori_ze..."
 msgstr "_Verkleuren..."
 
-#: app/actions/filters-actions.c:204
+#: app/actions/filters-actions.c:214
 msgctxt "filters-action"
 msgid "Dithe_r..."
 msgstr "_Rasteren..."
 
-#: app/actions/filters-actions.c:209
+#: app/actions/filters-actions.c:219
 msgctxt "filters-action"
 msgid "_Rotate Colors..."
 msgstr "Kleuren r_oteren..."
 
-#: app/actions/filters-actions.c:214
+#: app/actions/filters-actions.c:224
 msgctxt "filters-action"
 msgid "Color T_emperature..."
 msgstr "Kleurt_emperatuur..."
 
-#: app/actions/filters-actions.c:219
+#: app/actions/filters-actions.c:229
 msgctxt "filters-action"
 msgid "Color to _Alpha..."
 msgstr "Kleur naar _alfa..."
 
-#: app/actions/filters-actions.c:224
+#: app/actions/filters-actions.c:234
 msgctxt "filters-action"
 msgid "_Extract Component..."
 msgstr "Extr_aheer component..."
 
-#: app/actions/filters-actions.c:229
+#: app/actions/filters-actions.c:239
 msgctxt "filters-action"
 msgid "_Convolution Matrix..."
 msgstr "Convolutiematri_x..."
 
-#: app/actions/filters-actions.c:234
+#: app/actions/filters-actions.c:244
 msgctxt "filters-action"
 msgid "_Cubism..."
 msgstr "_Kubisme..."
 
-#: app/actions/filters-actions.c:239
+#: app/actions/filters-actions.c:249
 msgctxt "filters-action"
 msgid "_Curves..."
 msgstr "_Curves…"
 
-#: app/actions/filters-actions.c:244
+#: app/actions/filters-actions.c:254
 msgctxt "filters-action"
 msgid "_Deinterlace..."
 msgstr "O_ntvlechten..."
 
-#: app/actions/filters-actions.c:249
+#: app/actions/filters-actions.c:259
 msgctxt "filters-action"
 msgid "_Desaturate..."
 msgstr "Naar _grijswaarden..."
 
-#: app/actions/filters-actions.c:254
+#: app/actions/filters-actions.c:264
 msgctxt "filters-action"
 msgid "Difference of _Gaussians..."
 msgstr "Ga_ussiaanse verschillen..."
 
-#: app/actions/filters-actions.c:259
+#: app/actions/filters-actions.c:269
 msgctxt "filters-action"
 msgid "D_iffraction Patterns..."
 msgstr "D_iffractiepatronen..."
 
-#: app/actions/filters-actions.c:264
+#: app/actions/filters-actions.c:274
 msgctxt "filters-action"
 msgid "_Displace..."
 msgstr "Ver_plaatsen..."
 
-#: app/actions/filters-actions.c:269
+#: app/actions/filters-actions.c:279
 msgctxt "filters-action"
 msgid "Distance _Map..."
 msgstr "Afstands_kaart..."
 
-#: app/actions/filters-actions.c:274
+#: app/actions/filters-actions.c:284
 msgctxt "filters-action"
 msgid "_Drop Shadow..."
 msgstr "_Slagschaduw..."
 
-#: app/actions/filters-actions.c:279
+#: app/actions/filters-actions.c:289
 msgctxt "filters-action"
 msgid "_Edge..."
 msgstr "_Rand..."
 
-#: app/actions/filters-actions.c:284
+#: app/actions/filters-actions.c:294
 msgctxt "filters-action"
 msgid "_Laplace..."
 msgstr "_Laplace..."
 
-#: app/actions/filters-actions.c:289
+#: app/actions/filters-actions.c:299
 msgctxt "filters-action"
 msgid "_Neon..."
 msgstr "_Neon..."
 
-#: app/actions/filters-actions.c:294
+#: app/actions/filters-actions.c:304
 msgctxt "filters-action"
 msgid "_Sobel..."
 msgstr "_Sobel..."
 
-#: app/actions/filters-actions.c:299
+#: app/actions/filters-actions.c:309
 msgctxt "filters-action"
 msgid "_Emboss..."
 msgstr "Di_epte..."
 
-#: app/actions/filters-actions.c:304
+#: app/actions/filters-actions.c:314
 msgctxt "filters-action"
 msgid "En_grave..."
 msgstr "_Graveren..."
 
-#: app/actions/filters-actions.c:309
+#: app/actions/filters-actions.c:319
 msgctxt "filters-action"
 msgid "E_xposure..."
 msgstr "_Belichting..."
 
-#: app/actions/filters-actions.c:314
+#: app/actions/filters-actions.c:324
 msgctxt "filters-action"
 msgid "_Fattal et al. 2002..."
 msgstr "_Fattal et al. 2002…"
 
-#: app/actions/filters-actions.c:319
+#: app/actions/filters-actions.c:329
 msgctxt "filters-action"
 msgid "_Focus Blur..."
 msgstr "_Focus vervaging…"
 
-#: app/actions/filters-actions.c:324
+#: app/actions/filters-actions.c:334
 msgctxt "filters-action"
 msgid "_Fractal Trace..."
 msgstr "F_ractalsporen…"
 
-#: app/actions/filters-actions.c:329
+#: app/actions/filters-actions.c:339
 msgctxt "filters-action"
 msgid "_Gaussian Blur..."
 msgstr "_Gaussiaanse vervaging..."
 
-#: app/actions/filters-actions.c:334
+#: app/actions/filters-actions.c:344
 msgctxt "filters-action"
 msgid "_Selective Gaussian Blur..."
 msgstr "_Selectieve Gaussiaanse vervaging..."
 
-#: app/actions/filters-actions.c:339
+#: app/actions/filters-actions.c:349
 msgctxt "filters-action"
 msgid "_GEGL Graph..."
 msgstr "_GEGL-Grafiek..."
 
-#: app/actions/filters-actions.c:344
+#: app/actions/filters-actions.c:354
 msgctxt "filters-action"
 msgid "_Grid..."
 msgstr "_Raster..."
 
-#: app/actions/filters-actions.c:349
+#: app/actions/filters-actions.c:359
 msgctxt "filters-action"
 msgid "_High Pass..."
 msgstr "Hoog_doorlaatfilter..."
 
-#: app/actions/filters-actions.c:354
+#: app/actions/filters-actions.c:364
 msgctxt "filters-action"
 msgid "Hue-_Chroma..."
 msgstr "Tint/_Chroma..."
 
-#: app/actions/filters-actions.c:359
+#: app/actions/filters-actions.c:369
 msgctxt "filters-action"
 msgid "Hue-_Saturation..."
 msgstr "Tint/Ver_zadiging..."
 
-#: app/actions/filters-actions.c:364
+#: app/actions/filters-actions.c:374
 msgctxt "filters-action"
 msgid "_Illusion..."
 msgstr "_Illusie..."
 
-#: app/actions/filters-actions.c:369
+#: app/actions/filters-actions.c:379
 msgctxt "filters-action"
 msgid "_Image Gradient..."
 msgstr "Beeld_verloop..."
 
-#: app/actions/filters-actions.c:374
+#: app/actions/filters-actions.c:384
 msgctxt "filters-action"
 msgid "_Kaleidoscope..."
 msgstr "_Caleidoscoop..."
 
-#: app/actions/filters-actions.c:379
+#: app/actions/filters-actions.c:389
 msgctxt "filters-action"
 msgid "Le_ns Blur..."
 msgstr "Le_nsvervaging..."
 
-#: app/actions/filters-actions.c:384
+#: app/actions/filters-actions.c:394
 msgctxt "filters-action"
 msgid "Le_ns Distortion..."
 msgstr "Le_nsvervorming..."
 
-#: app/actions/filters-actions.c:389
+#: app/actions/filters-actions.c:399
 msgctxt "filters-action"
 msgid "Lens _Flare..."
 msgstr "Lens_schittering..."
 
-#: app/actions/filters-actions.c:394
+#: app/actions/filters-actions.c:404
 msgctxt "filters-action"
 msgid "_Levels..."
 msgstr "_Niveaus..."
 
-#: app/actions/filters-actions.c:399
+#: app/actions/filters-actions.c:409
 msgctxt "filters-action"
 msgid "_Linear Sinusoid..."
 msgstr "_Lineaire sinusoïde..."
 
-#: app/actions/filters-actions.c:404
+#: app/actions/filters-actions.c:414
 msgctxt "filters-action"
 msgid "_Little Planet..."
 msgstr "K_leine Planeet..."
 
-#: app/actions/filters-actions.c:409
+#: app/actions/filters-actions.c:419
 msgctxt "filters-action"
 msgid "_Long Shadow..."
 msgstr "_Lange schaduw..."
 
-#: app/actions/filters-actions.c:414
+#: app/actions/filters-actions.c:424
 msgctxt "filters-action"
 msgid "_Mantiuk 2006..."
 msgstr "_Mantiuk 2006..."
 
-#: app/actions/filters-actions.c:419
+#: app/actions/filters-actions.c:429
 msgctxt "filters-action"
 msgid "_Maze..."
 msgstr "_Doolhof..."
 
-#: app/actions/filters-actions.c:424
+#: app/actions/filters-actions.c:434
 msgctxt "filters-action"
 msgid "Mean C_urvature Blur..."
 msgstr "Ver_vaging gemiddelde kromming..."
 
-#: app/actions/filters-actions.c:429
+#: app/actions/filters-actions.c:439
 msgctxt "filters-action"
 msgid "_Median Blur..."
 msgstr "Me_diaanvervaging..."
 
-#: app/actions/filters-actions.c:434
+#: app/actions/filters-actions.c:444
 msgctxt "filters-action"
 msgid "_Mono Mixer..."
 msgstr "_Monochrome mixer..."
 
-#: app/actions/filters-actions.c:439
+#: app/actions/filters-actions.c:449
 msgctxt "filters-action"
 msgid "_Mosaic..."
 msgstr "Mo_zaïek..."
 
-#: app/actions/filters-actions.c:444
+#: app/actions/filters-actions.c:454
 msgctxt "filters-action"
 msgid "_Circular Motion Blur..."
 msgstr "_Circulaire bewegingsvervaging..."
 
-#: app/actions/filters-actions.c:449
+#: app/actions/filters-actions.c:459
 msgctxt "filters-action"
 msgid "_Linear Motion Blur..."
 msgstr "_Lineaire bewegingsvervaging..."
 
-#: app/actions/filters-actions.c:454
+#: app/actions/filters-actions.c:464
 msgctxt "filters-action"
 msgid "_Zoom Motion Blur..."
 msgstr "_Zoomvervaging..."
 
-#: app/actions/filters-actions.c:459
+#: app/actions/filters-actions.c:469
 msgctxt "filters-action"
 msgid "_Cell Noise..."
 msgstr "_Celruis..."
 
-#: app/actions/filters-actions.c:464
+#: app/actions/filters-actions.c:474
 msgctxt "filters-action"
 msgid "_Newsprint..."
 msgstr "Kra_ntendruk..."
 
-#: app/actions/filters-actions.c:469
+#: app/actions/filters-actions.c:479
 msgctxt "filters-action"
 msgid "_CIE lch Noise..."
 msgstr "_CIE lch-ruis..."
 
-#: app/actions/filters-actions.c:474
+#: app/actions/filters-actions.c:484
 msgctxt "filters-action"
 msgid "HS_V Noise..."
 msgstr "HS_V-ruis..."
 
-#: app/actions/filters-actions.c:479
+#: app/actions/filters-actions.c:489
 msgctxt "filters-action"
 msgid "_Hurl..."
 msgstr "Goo_ien..."
 
-#: app/actions/filters-actions.c:484
+#: app/actions/filters-actions.c:494
 msgctxt "filters-action"
 msgid "Perlin _Noise..."
 msgstr "Perli_nruis..."
 
 # Waar zit die Pick...?
 # pm
-#: app/actions/filters-actions.c:489
+#: app/actions/filters-actions.c:499
 msgctxt "filters-action"
 msgid "_Pick..."
 msgstr "_Pik..."
 
-#: app/actions/filters-actions.c:494
+#: app/actions/filters-actions.c:504
 msgctxt "filters-action"
 msgid "_RGB Noise..."
 msgstr "_RGB-ruis..."
 
-#: app/actions/filters-actions.c:499
+#: app/actions/filters-actions.c:509
 msgctxt "filters-action"
 msgid "Noise R_eduction..."
 msgstr "Ruisv_ermindering..."
 
-#: app/actions/filters-actions.c:504
+#: app/actions/filters-actions.c:514
 msgctxt "filters-action"
 msgid "_Simplex Noise..."
 msgstr "Simple_x ruis..."
 
-#: app/actions/filters-actions.c:509
+#: app/actions/filters-actions.c:519
 msgctxt "filters-action"
 msgid "_Slur..."
 msgstr "Bedoe_zelen..."
 
-#: app/actions/filters-actions.c:514
+#: app/actions/filters-actions.c:524
 msgctxt "filters-action"
 msgid "_Solid Noise..."
 msgstr "_Solide ruis..."
 
-#: app/actions/filters-actions.c:519
+#: app/actions/filters-actions.c:529
 msgctxt "filters-action"
 msgid "Sp_read..."
 msgstr "Ve_rspreiden..."
 
-#: app/actions/filters-actions.c:524
+#: app/actions/filters-actions.c:534
 msgctxt "filters-action"
 msgid "_Normal Map..."
 msgstr "_Normaal Afbeelden..."
 
-#: app/actions/filters-actions.c:529
+#: app/actions/filters-actions.c:539
 msgctxt "filters-action"
 msgid "_Offset..."
 msgstr "Ver_schuiving..."
 
-#: app/actions/filters-actions.c:534
+#: app/actions/filters-actions.c:544
 msgctxt "filters-action"
 msgid "Oili_fy..."
 msgstr "Olie_verven..."
 
-#: app/actions/filters-actions.c:539
+#: app/actions/filters-actions.c:549
 msgctxt "filters-action"
 msgid "_Panorama Projection..."
 msgstr "_Panoramaprojectie..."
 
-#: app/actions/filters-actions.c:544
+#: app/actions/filters-actions.c:554
 msgctxt "filters-action"
 msgid "_Photocopy..."
 msgstr "_Fotokopie..."
 
-#: app/actions/filters-actions.c:549
+#: app/actions/filters-actions.c:559
 msgctxt "filters-action"
 msgid "_Pixelize..."
 msgstr "Verpi_xelen..."
 
-#: app/actions/filters-actions.c:554
+#: app/actions/filters-actions.c:564
 msgctxt "filters-action"
 msgid "_Plasma..."
 msgstr "_Plasma..."
 
-#: app/actions/filters-actions.c:559
+#: app/actions/filters-actions.c:569
 msgctxt "filters-action"
 msgid "P_olar Coordinates..."
 msgstr "P_oolcoördinaten..."
 
-#: app/actions/filters-actions.c:564
+#: app/actions/filters-actions.c:574
 msgctxt "filters-action"
 msgid "_Posterize..."
 msgstr "_Posterkleuren..."
 
-#: app/actions/filters-actions.c:569
+#: app/actions/filters-actions.c:579
 msgctxt "filters-action"
 msgid "_Recursive Transform..."
 msgstr "Omgekee_rde transformatie..."
 
-#: app/actions/filters-actions.c:574
+#: app/actions/filters-actions.c:584
 msgctxt "filters-action"
 msgid "_Red Eye Removal..."
 msgstr "_Rode ogen verwijderen..."
 
-#: app/actions/filters-actions.c:579
+#: app/actions/filters-actions.c:589
 msgctxt "filters-action"
 msgid "_Reinhard 2005..."
 msgstr "_Reinhard 2005..."
 
-#: app/actions/filters-actions.c:584
+#: app/actions/filters-actions.c:594
 msgctxt "filters-action"
 msgid "RGB _Clip..."
 msgstr "RGB _knippen..."
 
-#: app/actions/filters-actions.c:589
+#: app/actions/filters-actions.c:599
 msgctxt "filters-action"
 msgid "_Ripple..."
 msgstr "_Rimpeling..."
 
-#: app/actions/filters-actions.c:594
+#: app/actions/filters-actions.c:604
 msgctxt "filters-action"
 msgid "Sat_uration..."
 msgstr "_Verzadiging..."
 
-#: app/actions/filters-actions.c:599
+#: app/actions/filters-actions.c:609
 msgctxt "filters-action"
 msgid "_Semi-Flatten..."
 msgstr "_Semi-vlak maken..."
 
-#: app/actions/filters-actions.c:604
+#: app/actions/filters-actions.c:614
 msgctxt "filters-action"
 msgid "_Sepia..."
 msgstr "_Sepia..."
 
-#: app/actions/filters-actions.c:609
+#: app/actions/filters-actions.c:619
 msgctxt "filters-action"
 msgid "S_hadows-Highlights..."
 msgstr "Sc_haduwen/hoge lichten..."
 
-#: app/actions/filters-actions.c:614
+#: app/actions/filters-actions.c:624
 msgctxt "filters-action"
 msgid "_Shift..."
 msgstr "Versc_huiving..."
 
-#: app/actions/filters-actions.c:619
+#: app/actions/filters-actions.c:629
 msgctxt "filters-action"
 msgid "_Sinus..."
 msgstr "Sinus_oïde..."
 
-#: app/actions/filters-actions.c:624
+#: app/actions/filters-actions.c:634
 msgctxt "filters-action"
 msgid "_Simple Linear Iterative Clustering..."
 msgstr "Lineair _clusteren..."
 
-#: app/actions/filters-actions.c:629
+#: app/actions/filters-actions.c:639
 msgctxt "filters-action"
 msgid "_Symmetric Nearest Neighbor..."
 msgstr "_Symmetrisch naaste buur..."
 
-#: app/actions/filters-actions.c:634
+#: app/actions/filters-actions.c:644
 msgctxt "filters-action"
 msgid "_Softglow..."
 msgstr "_Zachte gloed..."
 
-#: app/actions/filters-actions.c:639
+#: app/actions/filters-actions.c:649
 msgctxt "filters-action"
 msgid "Spheri_ze..."
 msgstr "_Bolprojectie..."
 
-#: app/actions/filters-actions.c:644
+#: app/actions/filters-actions.c:654
 msgctxt "filters-action"
 msgid "S_piral..."
 msgstr "S_piraal..."
 
-#: app/actions/filters-actions.c:649
+#: app/actions/filters-actions.c:659
 msgctxt "filters-action"
 msgid "_Stretch Contrast..."
 msgstr "Contrast _uitrekken..."
 
-#: app/actions/filters-actions.c:654
+#: app/actions/filters-actions.c:664
 msgctxt "filters-action"
 msgid "_Stress..."
 msgstr "_Stress..."
 
-#: app/actions/filters-actions.c:659
+#: app/actions/filters-actions.c:669
 msgctxt "filters-action"
 msgid "Super_nova..."
 msgstr "Super_nova..."
 
-#: app/actions/filters-actions.c:664
+#: app/actions/filters-actions.c:674
 msgctxt "filters-action"
 msgid "_Threshold..."
 msgstr "_Drempelwaarde..."
 
-#: app/actions/filters-actions.c:669
+#: app/actions/filters-actions.c:679
 msgctxt "filters-action"
 msgid "_Threshold Alpha..."
 msgstr "Alfa_drempel..."
 
-#: app/actions/filters-actions.c:674
+#: app/actions/filters-actions.c:684
 msgctxt "filters-action"
 msgid "_Glass Tile..."
 msgstr "_Glazen tegel..."
 
-#: app/actions/filters-actions.c:679
+#: app/actions/filters-actions.c:689
 msgctxt "filters-action"
 msgid "_Paper Tile..."
 msgstr "_Papieren tegel..."
 
-#: app/actions/filters-actions.c:684
+#: app/actions/filters-actions.c:694
 msgctxt "filters-action"
 msgid "_Tile Seamless..."
 msgstr "_Naadloos tegelen..."
 
-#: app/actions/filters-actions.c:689
+#: app/actions/filters-actions.c:699
 msgctxt "filters-action"
 msgid "Sharpen (_Unsharp Mask)..."
 msgstr "Verscherpen (_Onscherp masker)..."
 
-#: app/actions/filters-actions.c:694
+#: app/actions/filters-actions.c:704
 msgctxt "filters-action"
 msgid "_Value Propagate..."
 msgstr "Waarde_doorgifte..."
 
-#: app/actions/filters-actions.c:699
+#: app/actions/filters-actions.c:709
 msgctxt "filters-action"
 msgid "_Variable Blur..."
 msgstr "_Variabele vervaging..."
 
-#: app/actions/filters-actions.c:704
+#: app/actions/filters-actions.c:714
 msgctxt "filters-action"
 msgid "Vi_deo Degradation..."
 msgstr "V_ideodegradatie..."
 
-#: app/actions/filters-actions.c:709
+#: app/actions/filters-actions.c:719
 msgctxt "filters-action"
 msgid "_Vignette..."
 msgstr "_Vignettering..."
 
-#: app/actions/filters-actions.c:714
+#: app/actions/filters-actions.c:724
 msgctxt "filters-action"
 msgid "_Waterpixels..."
 msgstr "_Waterpixels..."
 
-#: app/actions/filters-actions.c:719
+#: app/actions/filters-actions.c:729
 msgctxt "filters-action"
 msgid "_Waves..."
 msgstr "_Golven..."
 
-#: app/actions/filters-actions.c:724
+#: app/actions/filters-actions.c:734
 msgctxt "filters-action"
 msgid "W_hirl and Pinch..."
 msgstr "Golven en _indrukken..."
 
-#: app/actions/filters-actions.c:729
+#: app/actions/filters-actions.c:739
 msgctxt "filters-action"
 msgid "W_ind..."
 msgstr "W_ind..."
 
-#: app/actions/filters-actions.c:737
+#: app/actions/filters-actions.c:747
 msgctxt "filters-action"
 msgid "Re_peat Last"
 msgstr "Laatste _herhalen"
 
-#: app/actions/filters-actions.c:739
+#: app/actions/filters-actions.c:749
 msgctxt "filters-action"
 msgid "Rerun the last used filter using the same settings"
 msgstr ""
 "De laatst gebruikte plug-in opnieuw uitvoeren met dezelfde instellingen"
 
-#: app/actions/filters-actions.c:744
+#: app/actions/filters-actions.c:754
 msgctxt "filters-action"
 msgid "R_e-Show Last"
 msgstr "Laatste _opnieuw tonen"
 
-#: app/actions/filters-actions.c:745
+#: app/actions/filters-actions.c:755
 msgctxt "filters-action"
 msgid "Show the last used filter dialog again"
 msgstr "Het dialoogvenster van de laatst gebruikte plug-in opnieuw tonen"
+
+#: app/actions/filters-actions.c:1109
+#, c-format
+msgid "Re_peat \"%s\""
+msgstr "\"%s\" herhalen"
+
+#: app/actions/filters-actions.c:1110
+#, c-format
+msgid "R_e-Show \"%s\""
+msgstr "Opni_euw tonen \"%s\""
+
+#: app/actions/filters-actions.c:1148
+msgid "Repeat Last"
+msgstr "Laatste herhalen"
+
+#: app/actions/filters-actions.c:1150
+msgid "Re-Show Last"
+msgstr "Laatste opnieuw tonen"
+
+#: app/actions/filters-actions.c:1153 app/actions/filters-actions.c:1155
+msgid "No last used filters"
+msgstr "Geen laatst gebruikte filters"
 
 #. TRANSLATORS: %s is the title of a GEGL operation (filter), after
 #. * which we append "..." as the standardized labelling to indicate
 #. * that this action raises a dialog.
 #.
-#: app/actions/filters-actions.c:876
+#: app/actions/filters-actions.c:1350
 #, c-format
 msgid "%s..."
 msgstr "%s..."
-
-#: app/actions/filters-actions.c:1213
-#, c-format
-msgid "Re_peat \"%s\""
-msgstr "\"%s\" herhalen"
-
-#: app/actions/filters-actions.c:1214
-#, c-format
-msgid "R_e-Show \"%s\""
-msgstr "Opni_euw tonen \"%s\""
-
-#: app/actions/filters-actions.c:1252
-msgid "Repeat Last"
-msgstr "Laatste herhalen"
-
-#: app/actions/filters-actions.c:1254
-msgid "Re-Show Last"
-msgstr "Laatste opnieuw tonen"
-
-#: app/actions/filters-actions.c:1257 app/actions/filters-actions.c:1259
-msgid "No last used filters"
-msgstr "Geen laatst gebruikte filters"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:341 app/tools/gimppainttool.c:355
@@ -13171,7 +13171,7 @@ msgstr "Geplakte laag"
 msgid "Global Buffer"
 msgstr "Algemene buffer"
 
-#: app/core/gimpextension.c:284
+#: app/core/gimpextension.c:286
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
@@ -13180,39 +13180,39 @@ msgstr ""
 "Ongeldige metadata AppStream: standaard schermafdruk zoeken voor extensie "
 "\"%s\" mislukt"
 
-#: app/core/gimpextension.c:310
+#: app/core/gimpextension.c:312
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr "Ongeldige metadata AppStream: Fout bij laden van afbeelding: \"%s\""
 
-#: app/core/gimpextension.c:437
+#: app/core/gimpextension.c:439
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr ""
 "Extensie AppData moet van het type \"addon\" zijn, \"%s\" daarentegen "
 "gevonden."
 
-#: app/core/gimpextension.c:453
+#: app/core/gimpextension.c:455
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "Extensie AppData moet volgen op \"org.gimp.GIMP\"."
 
-#: app/core/gimpextension.c:467
+#: app/core/gimpextension.c:469
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr "Extensie AppData id (\"%s\") en map (\"%s\") moeten hetzelfde zijn."
 
-#: app/core/gimpextension.c:495
+#: app/core/gimpextension.c:497
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr "Extensie AppData moet een versie tonen in een <release> label."
 
-#: app/core/gimpextension.c:521
+#: app/core/gimpextension.c:523
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "Niet ondersteunde <relation> \"%s\" (type %s)."
 
-#: app/core/gimpextension.c:536
+#: app/core/gimpextension.c:538
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
@@ -13221,37 +13221,37 @@ msgstr ""
 "<requires><id>org.gimp.GIMP</id></requires> voor versievergelijking is "
 "vereist."
 
-#: app/core/gimpextension.c:836
+#: app/core/gimpextension.c:868
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "‘%s’ is geen relatief pad."
 
-#: app/core/gimpextension.c:870
+#: app/core/gimpextension.c:902
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "‘%s’ is geen afstammeling van de extensie."
 
-#: app/core/gimpextension.c:884
+#: app/core/gimpextension.c:916
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "‘%s’ is geen map."
 
-#: app/core/gimpextension.c:898
+#: app/core/gimpextension.c:930
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "‘%s’ is geen geldig bestand."
 
-#: app/core/gimpextensionmanager.c:841
+#: app/core/gimpextensionmanager.c:880
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "Systeemuitbreidingen kunnen niet worden gedeïnstalleerd."
 
-#: app/core/gimpextensionmanager.c:1053
+#: app/core/gimpextensionmanager.c:1132
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "Extensie overgeslagen ‘%s’: %s\n"
 
-#: app/core/gimpextensionmanager.c:1061
+#: app/core/gimpextensionmanager.c:1140
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "Onbekend bestand ‘%s’ in uitbreidingsmap overgeslagen.\n"
@@ -13926,7 +13926,7 @@ msgid "Error loading '%s'"
 msgstr "Fout bij het laden van ‘%s’"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:361 app/file-data/file-data-gex.c:511
+#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:407
 #, c-format
@@ -20339,39 +20339,52 @@ msgstr "Ongeldige tekenreeks in URI"
 msgid "Absolute path are forbidden in GIMP extension '%s': %s"
 msgstr "Absoluut pad verboden in GIMP-uitbreiding ‘%s’:%s"
 
-#: app/file-data/file-data-gex.c:158
+#: app/file-data/file-data-gex.c:162
 #, c-format
 msgid "File not allowed in root of GIMP extension '%s': %s"
 msgstr "Bestand niet toegestaan in root van GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:169
+#: app/file-data/file-data-gex.c:175
 #, c-format
 msgid "File not in GIMP extension '%s' folder id '%s': %s"
 msgstr "Bestand niet in GIMP-uitbreiding ‘%s’ folder id ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:268 app/file-data/file-data-gex.c:429
-#: app/file-data/file-data-gex.c:447 app/file-data/file-data-gex.c:464
-#: app/file-data/file-data-gex.c:478
+#: app/file-data/file-data-gex.c:266 app/file-data/file-data-gex.c:273
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr "Het bestand \"mimetype\" zou een normaal bestand moeten zijn in GIMP-extensie ‘%s’."
+
+#: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
+#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
+#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:312
+#: app/file-data/file-data-gex.c:308
+#, c-format
+msgid ""
+"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
+"gimp-x-gex\"."
+msgstr "Het bestand in GIMP-extensie ‘%s’ bevat geen \"application/"
+"gimp-x-gex\"."
+
+#: app/file-data/file-data-gex.c:373
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr "GIMP-uitbreiding ‘%s’ map (%s) anders dan AppStream id: %s"
 
-#: app/file-data/file-data-gex.c:326
+#: app/file-data/file-data-gex.c:387
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "GIMP-uitbreiding ‘%s’ vereist een AppStream-bestand: %s"
 
-#: app/file-data/file-data-gex.c:341 app/file-data/file-data-gex.c:488
+#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Ongeldige GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:456
+#: app/file-data/file-data-gex.c:522
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s\n"
@@ -20408,7 +20421,7 @@ msgstr "GIMP-uitbreiding"
 #: app/gegl/gimp-babl.c:193 app/gegl/gimp-babl.c:194 app/gegl/gimp-babl.c:195
 #: app/gegl/gimp-babl.c:196 app/gegl/gimp-babl.c:197 app/gegl/gimp-babl.c:198
 #: app/gegl/gimp-babl.c:199 app/gegl/gimp-babl.c:200 app/gegl/gimp-babl.c:201
-#: app/plug-in/gimppluginprocedure.c:1045
+#: app/plug-in/gimppluginprocedure.c:1050
 msgid "RGB"
 msgstr "RGB"
 
@@ -20427,7 +20440,7 @@ msgstr "RGB-alfa"
 #: app/gegl/gimp-babl.c:231 app/gegl/gimp-babl.c:232 app/gegl/gimp-babl.c:233
 #: app/gegl/gimp-babl.c:234 app/gegl/gimp-babl.c:235 app/gegl/gimp-babl.c:236
 #: app/gegl/gimp-babl.c:237 app/gegl/gimp-babl.c:238 app/gegl/gimp-babl.c:239
-#: app/plug-in/gimppluginprocedure.c:1063
+#: app/plug-in/gimppluginprocedure.c:1068
 msgid "Grayscale"
 msgstr "Grijswaarden"
 
@@ -20480,7 +20493,7 @@ msgstr "Alfacomponent"
 msgid "Indexed-alpha"
 msgstr "Geïndexeerd-alfa"
 
-#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1081
+#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1086
 msgid "Indexed"
 msgstr "Geïndexeerd"
 
@@ -22104,6 +22117,10 @@ msgstr "Lijnstijl"
 msgid "Combine Masks"
 msgstr "Maskers combineren"
 
+#: app/pdb/context-cmds.c:2076 app/pdb/fonts-cmds.c:82 app/pdb/fonts-cmds.c:149
+msgid "Failed waiting for the loading of fonts."
+msgstr "Wachten op laden van lettertypen mislukt."
+
 #: app/pdb/drawable-cmds.c:655
 msgid "Add filter"
 msgstr "Filter toevoegen"
@@ -22883,35 +22900,35 @@ msgstr "Plug-ins worden geïnitialiseerd"
 msgid "Starting Extensions"
 msgstr "Uitbreidingen starten"
 
-#: app/plug-in/gimppluginprocedure.c:1049
+#: app/plug-in/gimppluginprocedure.c:1054
 msgid "RGB without alpha"
 msgstr "RGB zonder alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1053
+#: app/plug-in/gimppluginprocedure.c:1058
 msgid "RGB with alpha"
 msgstr "RGB met alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1067
+#: app/plug-in/gimppluginprocedure.c:1072
 msgid "Grayscale without alpha"
 msgstr "Grijswaarden zonder alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1071
+#: app/plug-in/gimppluginprocedure.c:1076
 msgid "Grayscale with alpha"
 msgstr "Grijswaarden met alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1085
+#: app/plug-in/gimppluginprocedure.c:1090
 msgid "Indexed without alpha"
 msgstr "Geïndexeerd zonder alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1089
+#: app/plug-in/gimppluginprocedure.c:1094
 msgid "Indexed with alpha"
 msgstr "Geïndexeerd met alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1100
+#: app/plug-in/gimppluginprocedure.c:1105
 msgid "This plug-in only works on the following layer types:"
 msgstr "Deze plug-in werkt alleen op de volgende laagsoorten:"
 
-#: app/plug-in/gimppluginprocedure.c:1465
+#: app/plug-in/gimppluginprocedure.c:1470
 #, c-format
 msgid ""
 "Calling error for '%s':\n"
@@ -22920,7 +22937,7 @@ msgstr ""
 "Aanroepfout voor ‘%s’:\n"
 "%s"
 
-#: app/plug-in/gimppluginprocedure.c:1477
+#: app/plug-in/gimppluginprocedure.c:1482
 #, c-format
 msgid ""
 "Execution error for '%s':\n"
