@@ -300,12 +300,15 @@ load_gimp_brush (const gchar *fn, ppm_t *p)
 }
 
 void
-ppm_load (const char *fn, ppm_t *p)
+ppm_load (const char *fn,
+          ppm_t      *p)
 {
-  char  line[200];
-  int   y, pgm = 0;
-  FILE *f;
-  gsize alloc;
+  char   line[200];
+  int    y   = 0;
+  int    pgm = 0;
+  FILE  *f;
+  gchar *c;
+  gsize  alloc;
 
   if (!strcmp (&fn[strlen (fn)-4], ".gbr"))
     {
@@ -340,7 +343,18 @@ ppm_load (const char *fn, ppm_t *p)
   }
   readline (f, line, 200);
   p->width = atoi (line);
-  p->height = atoi (strchr (line, ' ')+1);
+
+  c = strchr (line, ' ');
+  if (! c)
+    {
+      fclose (f);
+      g_printerr ("ppm_load: File \"%s\" not valid PPM/PGM? (line=\"%s\")%c\n",
+                  gimp_filename_to_utf8 (fn), line, 7);
+      ppm_new (p, 10, 10);
+      return;
+    }
+  p->height = atoi (c + 1);
+
   readline (f, line, 200);
   if (strcmp (line, "255"))
     {
@@ -361,21 +375,35 @@ ppm_load (const char *fn, ppm_t *p)
       return;
     }
 
-  if (!pgm)
+  if (! pgm)
     {
-      fread (p->col, p->height * 3 * p->width, 1, f);
+      if (! fread (p->col, alloc, 1, f))
+        {
+          fclose (f);
+          g_printerr ("Unexpected EOF.\n");
+          ppm_new (p, 10, 10);
+          return;
+        }
     }
   else
-  {
-    guchar *tmpcol = g_malloc0 (alloc / 3);
+    {
+      guchar *tmpcol = g_malloc0 (alloc / 3);
 
-    fread (tmpcol, p->height * p->width, 1, f);
-    for (y = 0; y < p->width * p->height * 3; y++) {
-      p->col[y] = tmpcol[y / 3];
+      if (! fread (tmpcol, p->height * p->width, 1, f))
+        {
+          fclose (f);
+          g_printerr ("Unexpected EOF.\n");
+          g_free (tmpcol);
+          ppm_new (p, 10, 10);
+          return;
+        }
+
+      for (y = 0; y < p->width * p->height * 3; y++) {
+        p->col[y] = tmpcol[y / 3];
+      }
+
+      g_free (tmpcol);
     }
-
-    g_free (tmpcol);
-  }
   fclose (f);
 }
 

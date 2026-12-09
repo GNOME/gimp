@@ -111,7 +111,7 @@ d_draw_spiral (GfigObject *obj,
 
   offset_angle = atan2 (shift_y, shift_x);
 
-  clock_wise = obj->type_data / abs (obj->type_data);
+  clock_wise = obj->type_data / MAX (abs (obj->type_data), 1);
 
   if (offset_angle < 0)
     offset_angle += 2.0 * G_PI;
@@ -189,7 +189,7 @@ d_paint_spiral (GfigObject *obj)
 
   radius = sqrt ((shift_x * shift_x) + (shift_y * shift_y));
 
-  clock_wise = obj->type_data / abs (obj->type_data);
+  clock_wise = obj->type_data / MAX (abs (obj->type_data), 1);
 
   offset_angle = atan2 (shift_y, shift_x);
 

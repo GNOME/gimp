@@ -921,8 +921,12 @@ gimp_plug_in_procedure_add_menu_path (GimpPlugInProcedure  *proc,
       gchar *prefix = g_strdup (menu_path);
       gchar *c;
 
-      c = strchr (prefix, '>') + 1;
-      *c = '\0';
+      c = strchr (prefix, '>');
+      if (c)
+        {
+          c++;
+          *c = '\0';
+        }
 
       basename = g_path_get_basename (gimp_file_get_utf8_name (proc->file));
 
