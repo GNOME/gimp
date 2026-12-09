@@ -343,9 +343,11 @@ gimp_backtrace_read_thread_state (pthread_t tid)
       gint n = read (fd, buffer, sizeof (buffer));
 
       if (n > 0)
-        buffer[n - 1] = '\0';
+        {
+          buffer[n - 1] = '\0';
 
-      sscanf (buffer, "%*d %*s %c", &state);
+          sscanf (buffer, "%*d %*s %c", &state);
+        }
 
       close (fd);
     }

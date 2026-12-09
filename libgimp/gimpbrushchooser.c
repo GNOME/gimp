@@ -387,7 +387,8 @@ gimp_brush_select_preview_draw (GimpBrushChooser *chooser,
       type       = GIMP_GRAY_IMAGE;
     }
 
-  src = g_try_malloc (sizeof (guchar) * rowstride * chooser->height);
+  if (! (src = g_try_malloc0 (sizeof (guchar) * rowstride * chooser->height)))
+    return;
 
   gegl_buffer_get (src_buffer, NULL, 1.0, format, src, GEGL_AUTO_ROWSTRIDE, GEGL_ABYSS_NONE);
   gimp_preview_area_draw (area, x, y, chooser->width, chooser->height, type, src, rowstride);
