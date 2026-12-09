@@ -1681,7 +1681,7 @@ save_rgb (FILE         *ofp,
   int              height, width, tile_height, linepad;
   int              i, j, bpp;
   guchar          *data = NULL;
-  gchar           *src;
+  guchar          *src;
   L_SUNFILEHEADER  sunhdr;
   GeglBuffer      *buffer;
   const Babl      *format;

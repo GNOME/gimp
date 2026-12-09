@@ -1113,7 +1113,7 @@ load_image (GFile                *file,
   gchar        *pages;
   guint         page_count;
   FILE         *ifp;
-  gchar        *temp;
+  guchar       *temp;
   gint          llx, lly, urx, ury;
   gint          k, n_images, max_images, max_pagenum;
   gboolean      is_epsf;
