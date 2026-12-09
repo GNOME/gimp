@@ -1368,12 +1368,14 @@ load_xwd_f2_d1_b1 (GFile           *file,
   gint             i, j, ncols;
   gchar           *temp;
   guchar           bit2byte[256 * 8];
-  guchar          *data, *scanline;
+  guchar          *data     = NULL;
+  guchar          *scanline = NULL;
   gsize            allocation;
   gint             err = 0;
   GimpImage       *image;
   GimpLayer       *layer;
   GeglBuffer      *buffer;
+  gsize            alloc;
 
 #ifdef XWD_DEBUG
   g_printf ("load_xwd_f2_d1_b1 (%s)\n", gimp_file_get_utf8_name (file));
@@ -1383,11 +1385,18 @@ load_xwd_f2_d1_b1 (GFile           *file,
   height = xwdhdr->l_pixmap_height;
   bpp    = xwdhdr->l_bits_per_pixel;
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
+                   _("There was not enough memory to complete the "
+                     "operation."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height, GIMP_INDEXED,
                             GIMP_INDEXED_IMAGE, &layer, &buffer);
-
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * width);
 
   allocation = xwdhdr->l_bytes_per_line + 8;
   if (ceil (width * (bpp / 8.0f)) > allocation)
@@ -1534,6 +1543,7 @@ load_xwd_f2_d8_b8 (GFile           *file,
   GimpImage  *image;
   GimpLayer  *layer;
   GeglBuffer *buffer;
+  gsize       alloc;
 
 #ifdef XWD_DEBUG
   g_printf ("load_xwd_f2_d8_b8 (%s)\n", gimp_file_get_utf8_name (file));
@@ -1558,15 +1568,22 @@ load_xwd_f2_d8_b8 (GFile           *file,
       grayscale = (j == 256);
     }
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
+                   _("There was not enough memory to complete the "
+                     "operation."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height,
                             grayscale ? GIMP_GRAY : GIMP_INDEXED,
                             grayscale ? GIMP_GRAY_IMAGE : GIMP_INDEXED_IMAGE,
                             &layer, &buffer);
 
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * width);
-
-  if (!grayscale)
+  if (! grayscale)
     {
       ncols = xwdhdr->l_colormap_entries;
       if (xwdhdr->l_ncolors < ncols) ncols = xwdhdr->l_ncolors;
@@ -1653,6 +1670,7 @@ load_xwd_f2_d16_b16 (GFile           *file,
   GimpImage       *image;
   GimpLayer       *layer;
   GeglBuffer      *buffer;
+  gsize            alloc;
 
 #ifdef XWD_DEBUG
   g_printf ("load_xwd_f2_d16_b16 (%s)\n", gimp_file_get_utf8_name (file));
@@ -1661,11 +1679,19 @@ load_xwd_f2_d16_b16 (GFile           *file,
   width  = xwdhdr->l_pixmap_width;
   height = xwdhdr->l_pixmap_height;
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! g_size_checked_mul (&alloc, alloc, 3)           ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
+                   _("There was not enough memory to complete the "
+                     "operation."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height, GIMP_RGB,
                             GIMP_RGB_IMAGE, &layer, &buffer);
-
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * width * 3);
 
   /* Get memory for mapping 16 bit XWD-pixel to GIMP-RGB */
   maxval = 0x10000 * 3;
@@ -1845,6 +1871,7 @@ load_xwd_f2_d24_b32 (GFile            *file,
   GimpImage       *image;
   GimpLayer       *layer;
   GeglBuffer      *buffer;
+  gsize            alloc;
 
 #ifdef XWD_DEBUG
   g_printf ("load_xwd_f2_d24_b32 (%s)\n", gimp_file_get_utf8_name (file));
@@ -1900,11 +1927,19 @@ load_xwd_f2_d24_b32 (GFile            *file,
       return NULL;
     }
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! g_size_checked_mul (&alloc, alloc, 3)           ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
+                   _("There was not enough memory to complete the "
+                     "operation."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height, GIMP_RGB,
                             GIMP_RGB_IMAGE, &layer, &buffer);
-
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * width * 3);
 
   /* Set map-arrays for red, green, blue */
   for (red = 0; red <= maxred; red++)
@@ -2086,6 +2121,7 @@ load_xwd_f2_d32_b32 (GFile           *file,
   GimpImage       *image;
   GimpLayer       *layer;
   GeglBuffer      *buffer;
+  gsize            alloc;
 
 #ifdef XWD_DEBUG
   g_printf ("load_xwd_f2_d32_b32 (%s)\n", gimp_file_get_utf8_name (file));
@@ -2102,11 +2138,19 @@ load_xwd_f2_d32_b32 (GFile           *file,
   width  = xwdhdr->l_pixmap_width;
   height = xwdhdr->l_pixmap_height;
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! g_size_checked_mul (&alloc, alloc, 4)           ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
+                   _("There was not enough memory to complete the "
+                     "operation."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height, GIMP_RGB,
                             GIMP_RGBA_IMAGE, &layer, &buffer);
-
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * width * 4);
 
   redmask   = xwdhdr->l_red_mask;
   greenmask = xwdhdr->l_green_mask;
@@ -2271,7 +2315,7 @@ load_xwd_f1_d24_b1 (GFile            *file,
   guint32          redmask, greenmask, bluemask;
   guint            redshift, greenshift, blueshift;
   guint32          g;
-  guint32          maxval;
+  gsize            maxval;
   guchar           redmap[256], greenmap[256], bluemap[256];
   guchar           bit_reverse[256];
   guchar          *xwddata, *xwdin, *data;
@@ -2299,7 +2343,7 @@ load_xwd_f1_d24_b1 (GFile            *file,
       g_warning ("XWD: Mismatch between width and bytes per line");
       allocation = ceil (width * (bpp / 8.0f));
     }
-  xwddata = g_try_malloc (allocation);
+  xwddata = g_try_malloc0 (allocation);
   if (xwddata == NULL)
     return NULL;
 
@@ -2365,14 +2409,21 @@ load_xwd_f1_d24_b1 (GFile            *file,
         bluemap[blue] = (blue * 255) / maxblue;
     }
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&maxval, tile_height, width)      ||
+      ! g_size_checked_mul (&maxval, maxval, bytes_per_pixel) ||
+      ! (data = g_try_malloc0 (maxval)))
+    {
+      g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
+                   _("There was not enough memory to complete the "
+                     "operation."));
+      return NULL;
+    }
+
   image = create_new_image (file, width, height,
                             indexed ? GIMP_INDEXED : GIMP_RGB,
                             indexed ? GIMP_INDEXED_IMAGE : GIMP_RGB_IMAGE,
                             &layer, &buffer);
-
-  tile_height = gimp_tile_height ();
-  data        = g_malloc (tile_height * width * bytes_per_pixel);
-  maxval      = tile_height * width * bytes_per_pixel;
 
   ncols = xwdhdr->l_colormap_entries;
   if (xwdhdr->l_ncolors < ncols)

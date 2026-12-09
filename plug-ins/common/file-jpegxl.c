@@ -1110,8 +1110,12 @@ load_image (GFile                 *file,
                             {
                               if (! gexiv2_metadata_open_buf (GEXIV2_METADATA (metadata), tiffheader, new_exif_size, error))
                                 {
-                                  g_printerr ("%s: Failed to set EXIF metadata: %s\n", G_STRFUNC, (*error)->message);
-                                  g_clear_error (error);
+                                  if (error && *error)
+                                    {
+                                      g_printerr ("%s: Failed to set EXIF metadata: %s\n",
+                                                  G_STRFUNC, (*error)->message);
+                                      g_clear_error (error);
+                                    }
                                 }
                             }
                           else

@@ -1871,7 +1871,11 @@ ps_read_header (GFile               *file,
     {
       gchar hdr[512];
 
-      fread (hdr, 1, sizeof(hdr), eps_file);
+      if (! fread (hdr, 1, sizeof (hdr), eps_file))
+        {
+          fclose (eps_file);
+          return FALSE;
+        }
       *is_pdf = (strncmp (hdr, "%PDF", 4) == 0);
 
       if (!*is_pdf)  /* Check for EPSF */
@@ -2291,19 +2295,24 @@ load_ps (GFile *file,
          gint   urx,
          gint   ury)
 {
-  guchar *dest;
-  guchar *data, *bitline = NULL, *byteline = NULL, *byteptr, *temp;
-  guchar  bit2byte[256*8];
-  int     width, height, tile_height, scan_lines, total_scan_lines;
-  int     image_width, image_height;
-  int     skip_left, skip_bottom;
-  int     i, j, pnmtype, maxval, bpp, nread;
-  GimpImageBaseType imagetype;
-  GimpImage  *image;
-  GimpLayer  *layer;
-  GeglBuffer *buffer = NULL;
-  int         err = 0;
-  int         e;
+  guchar            *dest;
+  guchar            *data     = NULL;
+  guchar            *bitline  = NULL;
+  guchar            *byteline = NULL;
+  guchar            *byteptr;
+  guchar            *temp;
+  guchar             bit2byte[256*8];
+  int                width, height, tile_height, scan_lines, total_scan_lines;
+  int                image_width, image_height;
+  int                skip_left, skip_bottom;
+  int                i, j, pnmtype, maxval, bpp, nread;
+  GimpImageBaseType  imagetype;
+  GimpImage         *image;
+  GimpLayer         *layer;
+  GeglBuffer        *buffer = NULL;
+  int                err = 0;
+  int                e;
+  gsize              alloc;
 
   pnmtype = read_pnmraw_type (ifp, &width, &height, &maxval);
 
@@ -2350,13 +2359,20 @@ load_ps (GFile *file,
   else
     return NULL;
 
+  tile_height = gimp_tile_height ();
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! g_size_checked_mul (&alloc, alloc, bpp)         ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      g_free (data);
+      return FALSE;
+    }
+
   image = create_new_image (file, pagenum,
                             image_width, image_height, imagetype,
                             &layer);
   buffer = gimp_drawable_get_buffer (GIMP_DRAWABLE (layer));
-
-  tile_height = gimp_tile_height ();
-  data = g_malloc (tile_height * image_width * bpp);
 
   dest = data;
   total_scan_lines = scan_lines = 0;
@@ -2998,9 +3014,10 @@ save_gray (GOutputStream  *output,
   gint        bpp;
   gint        height, width, i, j;
   gint        tile_height;
-  guchar     *data;
-  guchar     *src;
+  guchar     *data  = NULL;
+  guchar     *src   = NULL;
   guchar     *packb = NULL;
+  gsize       alloc;
 
   g_object_get (config,
                 "level", &level2,
@@ -3015,7 +3032,15 @@ save_gray (GOutputStream  *output,
   tile_height = gimp_tile_height ();
 
   /* allocate a buffer for retrieving information from the pixel region  */
-  src = data = (guchar *) g_malloc (tile_height * width * bpp);
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! g_size_checked_mul (&alloc, alloc, bpp)         ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      g_object_unref (buffer);
+      return FALSE;
+    }
+  src = data;
 
   /* Set up transformation in PostScript */
   if (! save_ps_setup (output, drawable, width, height, config, 1 * 8, error))
@@ -3145,10 +3170,12 @@ save_bw (GOutputStream  *output,
   gint        ncols, nbsl, nwrite;
   gint        tile_height;
   guchar     *cmap, *ct;
-  guchar     *data, *src;
+  guchar     *data  = NULL;
+  guchar     *src   = NULL;
   guchar     *packb = NULL;
   guchar     *scanline, *dst, mask;
   guchar     *hex_scanline;
+  gsize       alloc;
 
   g_object_get (config,
                 "level", &level2,
@@ -3165,7 +3192,15 @@ save_bw (GOutputStream  *output,
   tile_height = gimp_tile_height ();
 
   /* allocate a buffer for retrieving information from the pixel region  */
-  src = data = g_new (guchar, tile_height * width * bpp);
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! g_size_checked_mul (&alloc, alloc, bpp)         ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      g_object_unref (buffer);
+      return FALSE;
+    }
+  src = data;
 
   nbsl = (width + 7) / 8;
 
@@ -3334,10 +3369,12 @@ save_index (GOutputStream  *output,
   gint        ncols, bw;
   gint        tile_height;
   guchar     *cmap, *cmap_start;
-  guchar     *data, *src;
+  guchar     *data  = NULL;
+  guchar     *src   = NULL;
   guchar     *packb = NULL;
   guchar     *plane = NULL;
   gchar       coltab[256 * 6], *ct;
+  gsize       alloc;
 
   g_object_get (config,
                 "level", &level2,
@@ -3380,7 +3417,15 @@ save_index (GOutputStream  *output,
   tile_height = gimp_tile_height ();
 
   /* allocate a buffer for retrieving information from the pixel region  */
-  src = data = (guchar *) g_malloc (tile_height * width * bpp);
+  if (! g_size_checked_mul (&alloc, tile_height, width) ||
+      ! g_size_checked_mul (&alloc, alloc, bpp)         ||
+      ! (data = g_try_malloc0 (alloc)))
+    {
+      g_message (_("Memory could not be allocated."));
+      g_object_unref (buffer);
+      return FALSE;
+    }
+  src = data;
 
   /* Set up transformation in PostScript */
   if (! save_ps_setup (output, drawable, width, height, config, 3 * 8, error))
