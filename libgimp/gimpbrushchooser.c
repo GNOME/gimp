@@ -351,7 +351,6 @@ gimp_brush_select_preview_draw (GimpBrushChooser *chooser,
   GtkAllocation    allocation;
   gint             x = 0;
   gint             y = 0;
-  gsize            pixel_alloc;
 
   gtk_widget_get_allocation (GTK_WIDGET (preview), &allocation);
 
