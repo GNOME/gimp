@@ -474,10 +474,8 @@ load_image (GFile        *file,
 #if LIBJPEG_TURBO_VERSION_NUMBER >= 3000000
       else
         {
-          gint shift = 16 - cinfo.data_precision;
-
-          if (shift < 0)
-            shift = 0;
+          guint maxval      = (1UL << cinfo.data_precision) - 1U;
+          guint half_maxval = maxval / 2;
 
           if (cinfo.data_precision <= 12)
             {
@@ -498,7 +496,7 @@ load_image (GFile        *file,
               for (gint j = 0;
                    j < cinfo.output_width * cinfo.output_components;
                    j++)
-                rowbuf_16[i][j] = rowbuf_16[i][j] << shift;
+                rowbuf_16[i][j] = (rowbuf_16[i][j] * G_MAXUINT16 + half_maxval) / maxval;
             }
         }
 #endif
