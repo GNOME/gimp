@@ -127,14 +127,19 @@ def main():
       add_artifact('macOS DMG (x86_64/Intel)', url)
 
   comment = ''
+  issue_comment = ''
   missing_artifact = False
   for artifact in artifacts:
     comment += f'\n* [{artifact}]({artifacts[artifact]['url']})'
     if 'reason' in artifacts[artifact]:
-      comment += f" (error: {artifacts[artifact]['reason']})"
+      comment += f" (**error: {artifacts[artifact]['reason']}**)"
       missing_artifact = True
-    if 'more' in artifacts[artifact]:
-      comment += f'\n  {artifacts[artifact]['more']}'
+    else:
+      # Alternative comment for release issue, with only found artifacts.
+      issue_comment += f'\n* [{artifact}]({artifacts[artifact]['url']})'
+      if 'more' in artifacts[artifact]:
+        comment += f'<br/>\n  {artifacts[artifact]['more']}'
+        issue_comment += f'<br/>\n  {artifacts[artifact]['more']}'
 
   is_release_mr = 'Release' in mr.labels
 
@@ -154,6 +159,25 @@ The following distribution jobs are missing from this ~Release MR:
 * {"\n* ".join(expected_release_jobs)}
 '''
     mr.notes.create({"body": comment.strip()})
+    if is_release_mr and issue_comment != '':
+      issue_comment = f'Dear testers, here are the latest test binaries:\n{issue_comment}\n\n'
+      # For release MRs, we also comment to the corresponding issue,
+      # with the following differences:
+      # * While the MR comment shows all artifacts (with failure
+      #   reasons), the issue comment shows only existing artifacts.
+      # * We only mention missing jobs on the MR comment.
+      issue_pattern = re.compile(r"#(\d+)\b")
+      match = issue_pattern.search(mr.title)
+      if match is None:
+        print(f"[ERROR] The associated release issue is missing from the MR title.")
+        sys.exit(1)
+      issue_iid = int(match.group(1))
+      try:
+        issue = project.issues.get(issue_iid)
+      except gitlab.exceptions.GitlabGetError as error:
+        print(f"[ERROR] Associated issue #{issue_iid} not found: {error}")
+        sys.exit(1)
+      issue.notes.create({'body': issue_comment.strip()})
 
   if missing_artifact or (is_release_mr and len(expected_release_jobs) > 0):
     sys.exit(1)
