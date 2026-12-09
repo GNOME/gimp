@@ -1113,7 +1113,7 @@ load_image (GFile                *file,
   gchar        *pages;
   guint         page_count;
   FILE         *ifp;
-  guchar       *temp;
+  gchar        *temp;
   gint          llx, lly, urx, ury;
   gint          k, n_images, max_images, max_pagenum;
   gboolean      is_epsf;
@@ -2297,7 +2297,7 @@ load_ps (GFile *file,
   guchar            *bitline  = NULL;
   guchar            *byteline = NULL;
   guchar            *byteptr;
-  gchar             *temp;
+  guchar            *temp;
   guchar             bit2byte[256*8];
   int                width, height, tile_height, scan_lines, total_scan_lines;
   int                image_width, image_height;
