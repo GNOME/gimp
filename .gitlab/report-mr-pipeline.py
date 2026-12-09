@@ -44,7 +44,13 @@ def main():
 
   artifacts = { }
   base_path = 'artifacts/browse/'
+  expected_release_jobs = [ 'sources-debian', 'dev-docs',
+                            'dist-appimage-weekly', 'dist-snap-weekly',
+                            'dist-mac-weekly',
+                            'dist-installer-weekly', 'dist-store-weekly' ]
   for job in pipeline.jobs.list(iterator=True):
+    if job.name in expected_release_jobs:
+      expected_release_jobs.remove(job.name)
     if job.stage != 'distribution' or job.status != 'success':
       continue
     if job.name == 'dist-appimage-weekly':
@@ -70,7 +76,9 @@ def main():
   for artifact in artifacts:
     comment += f'* [{artifact}]({artifacts[artifact]})\n'
 
-  if comment != '':
+  is_release_mr  = 'Release' in mr.labels
+
+  if comment != '' or is_release_mr:
     comment = f'[Pipeline #{pipeline.id}]({pipeline.web_url}) created the following test binaries:\n\n{comment}\n'
     comment += '''
 ⚠  We remind that these are unstable builds and even for packages
@@ -78,6 +86,12 @@ which usually come with auto-updates (such as Windows MSIX, Linux
 Flatpak or Linux Snap), it isn't the case here. Therefore after thorough testing
 and commenting, we highly recommend not to forget to uninstall the
 test package. ⚠
+'''
+    if is_release_mr and len(expected_release_jobs) > 0:
+      comment += f'''
+-------------------------
+The following distribution jobs are missing from this ~Release MR:
+* {"\n* ".join(expected_release_jobs)}
 '''
     mr.notes.create({"body": comment.strip()})
 
