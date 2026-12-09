@@ -711,6 +711,7 @@ load_image (GFile   *file,
   gint        c, i, j, k;
   gint        tileheight, rowoffset;
   gchar      *comment;
+  gsize       alloc;
 
   const guchar cmap[] =
   {
@@ -899,7 +900,16 @@ load_image (GFile   *file,
 
   /* Allocate the data. */
   tileheight = gimp_tile_height ();
-  data = (guchar *) g_malloc (width * tileheight);
+  if (! g_size_checked_mul (&alloc, tileheight, width) ||
+      ! (data = (guchar *) g_try_malloc0 (alloc)))
+    {
+      fclose (fp);
+      g_set_error (error, G_FILE_ERROR, g_file_error_from_errno (errno),
+                   _("Memory could not be allocated."));
+      g_object_unref (buffer);
+      gimp_image_delete (image);
+      return NULL;
+    }
 
   for (i = 0; i < height; i += tileheight)
     {
@@ -969,6 +979,7 @@ export_image (GFile         *file,
   gint           config_use_hot;
   gint           config_x_hot;
   gint           config_y_hot;
+  gsize          alloc;
 
   g_object_get (config,
                 "include-comment", &config_save_comment,
@@ -1092,7 +1103,12 @@ export_image (GFile         *file,
 
   /* Allocate a new set of pixels. */
   tileheight = gimp_tile_height ();
-  data = (guchar *) g_malloc (width * tileheight * bpp);
+  if (! g_size_checked_mul (&alloc, tileheight, width) ||
+      ! g_size_checked_mul (&alloc, tileheight, bpp)   ||
+      ! (data = (guchar *) g_try_malloc0 (alloc)))
+    {
+      goto fail;
+    }
 
   /* Write out the integers. */
   need_comma = 0;

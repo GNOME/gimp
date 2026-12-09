@@ -368,7 +368,15 @@ load_image (GFile   *file,
   dicominfo = g_new0 (DicomInfo, 1);
 
   /* Parse the file */
-  fread (buf, 1, 128, dicom); /* skip past buffer */
+  if (fread (buf, 1, 128, dicom) < 128) /* skip past buffer */
+    {
+      g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
+                   _("'%s' is not a DICOM file."),
+                   gimp_file_get_utf8_name (file));
+      g_free (dicominfo);
+      fclose (dicom);
+      return NULL;
+    }
 
   /* Check for unsupported formats */
   if (g_ascii_strncasecmp (buf, "PAPYRUS", 7) == 0)
@@ -381,8 +389,9 @@ load_image (GFile   *file,
       return NULL;
     }
 
-  fread (buf, 1, 4, dicom); /* This should be dicom */
-  if (g_ascii_strncasecmp (buf,"DICM",4) != 0)
+  /* This should be dicom */
+  if (fread (buf, 1, 4, dicom) < 4 ||
+      g_ascii_strncasecmp (buf, "DICM", 4) != 0)
     {
       g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
                    _("'%s' is not a DICOM file."),
@@ -403,11 +412,12 @@ load_image (GFile   *file,
       guint32  tag;
       size_t   actual_read;
 
-      if (fread (&group_word, 1, 2, dicom) == 0)
+      if (fread (&group_word, 1, 2, dicom) < 1)
         break;
       group_word = g_ntohs (GUINT16_SWAP_LE_BE (group_word));
 
-      fread (&element_word, 1, 2, dicom);
+      if (fread (&element_word, 1, 2, dicom) < 1)
+        break;
       element_word = g_ntohs (GUINT16_SWAP_LE_BE (element_word));
 
       if (group_word != 0x0002 && big_endian)
@@ -417,7 +427,8 @@ load_image (GFile   *file,
         }
 
       tag = (group_word << 16) | element_word;
-      fread (value_rep, 2, 1, dicom);
+      if (fread (value_rep, 2, 1, dicom) < 1)
+        break;
       value_rep[2] = 0;
 
       /* Check if the value rep looks valid. There probably is a
@@ -449,7 +460,8 @@ load_image (GFile   *file,
 
           /* For implicit value_values the length is always four bytes,
              so we need to read another two. */
-          fread (&element_length_chars[2], 1, 2, dicom);
+          if (fread (&element_length_chars[2], 1, 2, dicom) < 2)
+            break;
 
           /* Now cast to integer and insert into element_length */
           if (big_endian && group_word != 0x0002)
@@ -460,13 +472,15 @@ load_image (GFile   *file,
               g_ntohl (GUINT32_SWAP_LE_BE (*((gint *) element_length_chars)));
       }
       /* Binary value reps are OB, OW, SQ or UN */
-      else if (strncmp (value_rep, "OB", 2) == 0
-          || strncmp (value_rep, "OW", 2) == 0
-          || strncmp (value_rep, "SQ", 2) == 0
-          || strncmp (value_rep, "UN", 2) == 0)
+      else if (strncmp (value_rep, "OB", 2) == 0 ||
+               strncmp (value_rep, "OW", 2) == 0 ||
+               strncmp (value_rep, "SQ", 2) == 0 ||
+               strncmp (value_rep, "UN", 2) == 0)
         {
-          fread (&element_length, 1, 2, dicom); /* skip two bytes */
-          fread (&element_length, 1, 4, dicom);
+          if (fread (&element_length, 1, 2, dicom) < 2 || /* skip two bytes */
+              fread (&element_length, 1, 4, dicom) < 4)
+            break;
+
           if (big_endian && group_word != 0x0002)
             element_length = g_ntohl (element_length);
           else
@@ -477,7 +491,9 @@ load_image (GFile   *file,
         {
           guint16 el16;
 
-          fread (&el16, 1, 2, dicom);
+          if (fread (&el16, 1, 2, dicom) < 2)
+            break;
+
           if (big_endian && group_word != 0x0002)
             element_length = g_ntohs (el16);
           else

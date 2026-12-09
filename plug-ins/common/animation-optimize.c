@@ -451,10 +451,8 @@ compose_row (gint          frame_num,
     }
 
   if (! g_size_checked_mul (&alloc, rawwidth, rawbpp) ||
-      ! (line_buf = g_malloc (alloc)))
-    {
-      return;
-    }
+      ! (line_buf = g_try_malloc0 (alloc)))
+    return;
 
   /* Initialise and fetch the raw new frame row */
 
@@ -648,8 +646,6 @@ do_optimizations (GimpRunMode   run_mode,
                              "operation."));
               return NULL;
             }
-
-          these_rows[this_frame_num] = g_malloc (width * pixelstep);
 
           red[this_frame_num]   = g_new (guchar, width);
           green[this_frame_num] = g_new (guchar, width);

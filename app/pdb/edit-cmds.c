@@ -262,21 +262,23 @@ edit_paste_invoker (GimpProcedure         *procedure,
           gimp_pdb_item_is_not_group (GIMP_ITEM (drawable), error))
         {
           GList *drawables = NULL;
-          GList *list;
+          GList *list      = NULL;
           gint   num_drawables;
           gint   i;
 
           if (drawable != NULL)
-            drawables = g_list_prepend (drawables, drawable);
+            {
+              drawables = g_list_prepend (drawables, drawable);
 
-          list = gimp_edit_paste (gimp_item_get_image (GIMP_ITEM (drawable)),
-                                  drawables, paste,
-                                  paste_into ?
-                                  GIMP_PASTE_TYPE_FLOATING_INTO :
-                                  GIMP_PASTE_TYPE_FLOATING,
-                                  context, FALSE,
-                                  -1, -1, -1, -1);
-          g_list_free (drawables);
+              list = gimp_edit_paste (gimp_item_get_image (GIMP_ITEM (drawable)),
+                                      drawables, paste,
+                                      paste_into ?
+                                      GIMP_PASTE_TYPE_FLOATING_INTO :
+                                      GIMP_PASTE_TYPE_FLOATING,
+                                      context, FALSE,
+                                      -1, -1, -1, -1);
+              g_list_free (drawables);
+            }
 
           if (! list)
             success = FALSE;
@@ -575,19 +577,21 @@ edit_named_paste_invoker (GimpProcedure         *procedure,
           gimp_pdb_item_is_not_group (GIMP_ITEM (drawable), error))
         {
           GList *drawables = NULL;
-          GList *layers;
+          GList *layers    = NULL;
 
           if (drawable != NULL)
-            drawables = g_list_prepend (drawables, drawable);
+            {
+              drawables = g_list_prepend (drawables, drawable);
 
-          layers = gimp_edit_paste (gimp_item_get_image (GIMP_ITEM (drawable)),
-                                    drawables, GIMP_OBJECT (buffer),
-                                    paste_into ?
-                                    GIMP_PASTE_TYPE_FLOATING_INTO :
-                                    GIMP_PASTE_TYPE_FLOATING,
-                                    context, FALSE,
-                                    -1, -1, -1, -1);
-          g_list_free (drawables);
+              layers = gimp_edit_paste (gimp_item_get_image (GIMP_ITEM (drawable)),
+                                        drawables, GIMP_OBJECT (buffer),
+                                        paste_into ?
+                                        GIMP_PASTE_TYPE_FLOATING_INTO :
+                                        GIMP_PASTE_TYPE_FLOATING,
+                                        context, FALSE,
+                                        -1, -1, -1, -1);
+              g_list_free (drawables);
+            }
 
           if (! layers)
             success = FALSE;

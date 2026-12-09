@@ -311,7 +311,8 @@ gimp_pattern_select_preview_fill_draw (GimpPatternChooser *chooser,
      */
     g_return_if_reached ();
 
-  src = g_try_malloc (sizeof (guchar) * rowstride * chooser->height);
+  if (! (src = g_try_malloc0 (sizeof (guchar) * rowstride * chooser->height)))
+    return;
 
   gegl_buffer_get (chooser->buffer, NULL, 1.0, format, src, GEGL_AUTO_ROWSTRIDE, GEGL_ABYSS_NONE);
   gimp_preview_area_draw (area, x, y, chooser->width, chooser->height, type, src, rowstride);

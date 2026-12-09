@@ -535,13 +535,17 @@ load_multi (GimpProcedure  *procedure,
       return NULL;
     }
 
-  /* Skip header */
-  fread (&offset, 1, 4, fd);
+  /* Skip header and read the first offset */
+  if (fread (&offset, 1, 4, fd) < 4 ||
+      fread (&offset, 1, 4, fd) < 4)
+    {
+      fclose (fd);
+      g_prefix_error (error,
+                      _("Could not load DCX image: "));
+      return NULL;
+    }
 
-  /* Read the first offset */
-  fread (&offset, 1, 4, fd);
   valid_offset = fseek (fd, offset, SEEK_SET);
-
   if (valid_offset != 0)
     {
       fclose (fd);
@@ -579,9 +583,13 @@ load_multi (GimpProcedure  *procedure,
       if (valid_offset != 0)
         {
           fclose (fd);
-          g_message (_("%s: DCX image offset exceeds the file size: %s\n"),
-                     G_STRFUNC, (*error)->message);
-          g_clear_error (error);
+
+          if (error && *error)
+            {
+              g_message (_("%s: DCX image offset exceeds the file size: %s\n"),
+                         G_STRFUNC, (*error)->message);
+              g_clear_error (error);
+            }
           return image;
         }
 
@@ -607,9 +615,13 @@ load_multi (GimpProcedure  *procedure,
       else
         {
           fclose (fd);
-          g_message (_("%s: Could not load all DCX images: %s\n"),
-                     G_STRFUNC, (*error)->message);
-          g_clear_error (error);
+
+          if (error && *error)
+            {
+              g_message (_("%s: Could not load all DCX images: %s\n"),
+                         G_STRFUNC, (*error)->message);
+              g_clear_error (error);
+            }
           return image;
         }
 
@@ -642,7 +654,7 @@ load_image (GimpProcedure  *procedure,
   guint16       resolution_x, resolution_y;
   GimpImage    *image;
   GimpLayer    *layer;
-  guchar       *dest, cmap[768];
+  guchar       *dest, cmap[768]  = { 0 };
   gsize         allocation       = 0;
   guint8        header_buf[128];
   gboolean      override_palette = FALSE;
@@ -850,10 +862,11 @@ load_image (GimpProcedure  *procedure,
       dest = g_new0 (guchar, allocation);
       load_8 (fd, width, height, dest, bytesperline);
       fseek (fd, -768L, SEEK_END);
-      fread (cmap, 768, 1, fd);
-      gimp_palette_set_colormap (gimp_image_get_palette (image),
-                                 babl_format ("R'G'B' u8"),
-                                 cmap, 256 * 3);
+
+      if (fread (cmap, 768, 1, fd) == 1)
+        gimp_palette_set_colormap (gimp_image_get_palette (image),
+                                   babl_format ("R'G'B' u8"),
+                                   cmap, 256 * 3);
     }
   else if (pcx_header.bpp == 8 && (pcx_header.planes == 3 || pcx_header.planes == 4))
     {
