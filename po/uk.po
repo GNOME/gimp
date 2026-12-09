@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-06 19:51+0000\n"
-"PO-Revision-Date: 2026-12-08 15:34+0200\n"
+"POT-Creation-Date: 2026-12-09 10:39+0000\n"
+"PO-Revision-Date: 2026-12-09 21:03+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -190,15 +190,15 @@ msgstr ""
 "Якщо ви хочете негайно завершити роботу програми, запустіть GIMP з "
 "параметром --quit."
 
-#: app/gimp-update.c:435
+#: app/gimp-update.c:434
 msgid "Perhaps you are missing GIO backends and need to install GVFS?"
 msgstr "Можливо, не вистачає механізму GIO, і треба встановити GVFS?"
 
-#: app/gimp-update.c:440
+#: app/gimp-update.c:439
 msgid "Perhaps you are missing GIO backends."
 msgstr "Можливо, у вас не вистачає модулів обробки GIO."
 
-#: app/gimp-update.c:477
+#: app/gimp-update.c:476
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -4426,707 +4426,707 @@ msgstr ""
 "Не вдалось відновитись до «%s».\n"
 "%s"
 
-#: app/actions/filters-actions.c:66
+#: app/actions/filters-actions.c:76
 msgctxt "filters-action"
 msgid "_Antialias"
 msgstr "_Згладжування"
 
-#: app/actions/filters-actions.c:71
+#: app/actions/filters-actions.c:81
 msgctxt "filters-action"
 msgid "_Color Enhance"
 msgstr "_Удосконалити кольори"
 
-#: app/actions/filters-actions.c:76
+#: app/actions/filters-actions.c:86
 msgctxt "filters-action"
 msgid "L_inear Invert"
 msgstr "_Лінійне інвертування"
 
-#: app/actions/filters-actions.c:81
+#: app/actions/filters-actions.c:91
 msgctxt "filters-action"
 msgid "In_vert"
 msgstr "_Інвертування"
 
-#: app/actions/filters-actions.c:86
+#: app/actions/filters-actions.c:96
 msgctxt "filters-action"
 msgid "_Value Invert"
 msgstr "І_нвертування значення V"
 
-#: app/actions/filters-actions.c:91
+#: app/actions/filters-actions.c:101
 msgctxt "filters-action"
 msgid "_Stretch Contrast HSV"
 msgstr "_Розтягнути контрастність HSV"
 
-#: app/actions/filters-actions.c:99
+#: app/actions/filters-actions.c:109
 msgctxt "filters-action"
 msgid "_Dilate"
 msgstr "_Дилатація"
 
-#: app/actions/filters-actions.c:100
+#: app/actions/filters-actions.c:110
 msgctxt "filters-action"
 msgid "Grow lighter areas of the image"
 msgstr "Розширити світліші ділянки зображення"
 
-#: app/actions/filters-actions.c:115
+#: app/actions/filters-actions.c:125
 msgctxt "filters-action"
 msgid "_Erode"
 msgstr "Ер_озія"
 
-#: app/actions/filters-actions.c:116
+#: app/actions/filters-actions.c:126
 msgctxt "filters-action"
 msgid "Grow darker areas of the image"
 msgstr "Розширити темніші ділянки зображення"
 
-#: app/actions/filters-actions.c:134
+#: app/actions/filters-actions.c:144
 msgctxt "filters-action"
 msgid "_Alien Map..."
 msgstr "_Чужа мапа…"
 
-#: app/actions/filters-actions.c:139
+#: app/actions/filters-actions.c:149
 msgctxt "filters-action"
 msgid "_Apply Canvas..."
 msgstr "Застосувати _полотно…"
 
-#: app/actions/filters-actions.c:144
+#: app/actions/filters-actions.c:154
 msgctxt "filters-action"
 msgid "Apply _Lens..."
 msgstr "Застосувати _лінзу…"
 
-#: app/actions/filters-actions.c:149
+#: app/actions/filters-actions.c:159
 msgctxt "filters-action"
 msgid "_Bayer Matrix..."
 msgstr "_Матриця Баєра…"
 
-#: app/actions/filters-actions.c:154
+#: app/actions/filters-actions.c:164
 msgctxt "filters-action"
 msgid "_Bloom..."
 msgstr "_Флуоресценція…"
 
-#: app/actions/filters-actions.c:159
+#: app/actions/filters-actions.c:169
 msgctxt "filters-action"
 msgid "B_rightness-Contrast..."
 msgstr "Яс_кравість-контрастність…"
 
-#: app/actions/filters-actions.c:164
+#: app/actions/filters-actions.c:174
 msgctxt "filters-action"
 msgid "_Bump Map..."
 msgstr "_Мапа рельєфу…"
 
-#: app/actions/filters-actions.c:169
+#: app/actions/filters-actions.c:179
 msgctxt "filters-action"
 msgid "_Color to Gray..."
 msgstr "_Колір у відтінки у сірого…"
 
-#: app/actions/filters-actions.c:174
+#: app/actions/filters-actions.c:184
 msgctxt "filters-action"
 msgid "Ca_rtoon..."
 msgstr "Ескіз…"
 
-#: app/actions/filters-actions.c:179
+#: app/actions/filters-actions.c:189
 msgctxt "filters-action"
 msgid "_Channel Mixer..."
 msgstr "_Змішувач каналів…."
 
-#: app/actions/filters-actions.c:184
+#: app/actions/filters-actions.c:194
 msgctxt "filters-action"
 msgid "_Checkerboard..."
 msgstr "_Шахова дошка…"
 
-#: app/actions/filters-actions.c:189
+#: app/actions/filters-actions.c:199
 msgctxt "filters-action"
 msgid "Color _Balance..."
 msgstr "_Баланс кольорів…"
 
-#: app/actions/filters-actions.c:194
+#: app/actions/filters-actions.c:204
 msgctxt "filters-action"
 msgid "_Color Exchange..."
 msgstr "З_амінити колір…"
 
-#: app/actions/filters-actions.c:199
+#: app/actions/filters-actions.c:209
 msgctxt "filters-action"
 msgid "Colori_ze..."
 msgstr "_Тонування…"
 
-#: app/actions/filters-actions.c:204
+#: app/actions/filters-actions.c:214
 msgctxt "filters-action"
 msgid "Dithe_r..."
 msgstr "З_мішати…"
 
-#: app/actions/filters-actions.c:209
+#: app/actions/filters-actions.c:219
 msgctxt "filters-action"
 msgid "_Rotate Colors..."
 msgstr "_Повернути кольори…"
 
-#: app/actions/filters-actions.c:214
+#: app/actions/filters-actions.c:224
 msgctxt "filters-action"
 msgid "Color T_emperature..."
 msgstr "Колірна тем_пература…"
 
-#: app/actions/filters-actions.c:219
+#: app/actions/filters-actions.c:229
 msgctxt "filters-action"
 msgid "Color to _Alpha..."
 msgstr "Колір у _альфу…"
 
-#: app/actions/filters-actions.c:224
+#: app/actions/filters-actions.c:234
 msgctxt "filters-action"
 msgid "_Extract Component..."
 msgstr "_Видобути компонент..."
 
-#: app/actions/filters-actions.c:229
+#: app/actions/filters-actions.c:239
 msgctxt "filters-action"
 msgid "_Convolution Matrix..."
 msgstr "_Матриця згортання…"
 
-#: app/actions/filters-actions.c:234
+#: app/actions/filters-actions.c:244
 msgctxt "filters-action"
 msgid "_Cubism..."
 msgstr "_Кубізм…"
 
-#: app/actions/filters-actions.c:239
+#: app/actions/filters-actions.c:249
 msgctxt "filters-action"
 msgid "_Curves..."
 msgstr "_Криві…"
 
-#: app/actions/filters-actions.c:244
+#: app/actions/filters-actions.c:254
 msgctxt "filters-action"
 msgid "_Deinterlace..."
 msgstr "_Усунення черезрядковості…"
 
-#: app/actions/filters-actions.c:249
+#: app/actions/filters-actions.c:259
 msgctxt "filters-action"
 msgid "_Desaturate..."
 msgstr "_Знебарвити…"
 
-#: app/actions/filters-actions.c:254
+#: app/actions/filters-actions.c:264
 msgctxt "filters-action"
 msgid "Difference of _Gaussians..."
 msgstr "Різниця _гаусіанів…"
 
-#: app/actions/filters-actions.c:259
+#: app/actions/filters-actions.c:269
 msgctxt "filters-action"
 msgid "D_iffraction Patterns..."
 msgstr "_Дифракційні візерунки…"
 
-#: app/actions/filters-actions.c:264
+#: app/actions/filters-actions.c:274
 msgctxt "filters-action"
 msgid "_Displace..."
 msgstr "З_міщення…"
 
-#: app/actions/filters-actions.c:269
+#: app/actions/filters-actions.c:279
 msgctxt "filters-action"
 msgid "Distance _Map..."
 msgstr "Мапа ві_дстані…"
 
-#: app/actions/filters-actions.c:274
+#: app/actions/filters-actions.c:284
 msgctxt "filters-action"
 msgid "_Drop Shadow..."
 msgstr "_Опустити тінь…"
 
-#: app/actions/filters-actions.c:279
+#: app/actions/filters-actions.c:289
 msgctxt "filters-action"
 msgid "_Edge..."
 msgstr "_Межа…"
 
-#: app/actions/filters-actions.c:284
+#: app/actions/filters-actions.c:294
 msgctxt "filters-action"
 msgid "_Laplace..."
 msgstr "_Лаплас…"
 
-#: app/actions/filters-actions.c:289
+#: app/actions/filters-actions.c:299
 msgctxt "filters-action"
 msgid "_Neon..."
 msgstr "_Неон…"
 
-#: app/actions/filters-actions.c:294
+#: app/actions/filters-actions.c:304
 msgctxt "filters-action"
 msgid "_Sobel..."
 msgstr "_Собель…"
 
-#: app/actions/filters-actions.c:299
+#: app/actions/filters-actions.c:309
 msgctxt "filters-action"
 msgid "_Emboss..."
 msgstr "_Карбування…"
 
-#: app/actions/filters-actions.c:304
+#: app/actions/filters-actions.c:314
 msgctxt "filters-action"
 msgid "En_grave..."
 msgstr "_Гравірування…"
 
-#: app/actions/filters-actions.c:309
+#: app/actions/filters-actions.c:319
 msgctxt "filters-action"
 msgid "E_xposure..."
 msgstr "_Експозиція…"
 
-#: app/actions/filters-actions.c:314
+#: app/actions/filters-actions.c:324
 msgctxt "filters-action"
 msgid "_Fattal et al. 2002..."
 msgstr "_Фаттал та ін. 2002…"
 
-#: app/actions/filters-actions.c:319
+#: app/actions/filters-actions.c:329
 msgctxt "filters-action"
 msgid "_Focus Blur..."
 msgstr "_Фокусне розмиття…"
 
-#: app/actions/filters-actions.c:324
+#: app/actions/filters-actions.c:334
 msgctxt "filters-action"
 msgid "_Fractal Trace..."
 msgstr "_Фрактальний слід…"
 
-#: app/actions/filters-actions.c:329
+#: app/actions/filters-actions.c:339
 msgctxt "filters-action"
 msgid "_Gaussian Blur..."
 msgstr "_Розмиття за Гаусом…"
 
-#: app/actions/filters-actions.c:334
+#: app/actions/filters-actions.c:344
 msgctxt "filters-action"
 msgid "_Selective Gaussian Blur..."
 msgstr "_Вибіркове розмиття за Гаусом…"
 
-#: app/actions/filters-actions.c:339
+#: app/actions/filters-actions.c:349
 msgctxt "filters-action"
 msgid "_GEGL Graph..."
 msgstr "_Граф GEGL…"
 
-#: app/actions/filters-actions.c:344
+#: app/actions/filters-actions.c:354
 msgctxt "filters-action"
 msgid "_Grid..."
 msgstr "_Сітка…"
 
-#: app/actions/filters-actions.c:349
+#: app/actions/filters-actions.c:359
 msgctxt "filters-action"
 msgid "_High Pass..."
 msgstr "В_исокі частоти…"
 
-#: app/actions/filters-actions.c:354
+#: app/actions/filters-actions.c:364
 msgctxt "filters-action"
 msgid "Hue-_Chroma..."
 msgstr "Відтінок та _колірність…"
 
-#: app/actions/filters-actions.c:359
+#: app/actions/filters-actions.c:369
 msgctxt "filters-action"
 msgid "Hue-_Saturation..."
 msgstr "Відтінок та _насиченість…"
 
-#: app/actions/filters-actions.c:364
+#: app/actions/filters-actions.c:374
 msgctxt "filters-action"
 msgid "_Illusion..."
 msgstr "_Ілюзія"
 
-#: app/actions/filters-actions.c:369
+#: app/actions/filters-actions.c:379
 msgctxt "filters-action"
 msgid "_Image Gradient..."
 msgstr "Г_радієнт зображення…"
 
-#: app/actions/filters-actions.c:374
+#: app/actions/filters-actions.c:384
 msgctxt "filters-action"
 msgid "_Kaleidoscope..."
 msgstr "_Калейдоскоп…"
 
-#: app/actions/filters-actions.c:379
+#: app/actions/filters-actions.c:389
 msgctxt "filters-action"
 msgid "Le_ns Blur..."
 msgstr "Розмиття _об'єктивом…"
 
-#: app/actions/filters-actions.c:384
+#: app/actions/filters-actions.c:394
 msgctxt "filters-action"
 msgid "Le_ns Distortion..."
 msgstr "Ви_кривлення об'єктивом…"
 
-#: app/actions/filters-actions.c:389
+#: app/actions/filters-actions.c:399
 msgctxt "filters-action"
 msgid "Lens _Flare..."
 msgstr "Від_блиск об'єктива…"
 
-#: app/actions/filters-actions.c:394
+#: app/actions/filters-actions.c:404
 msgctxt "filters-action"
 msgid "_Levels..."
 msgstr "_Рівні…"
 
-#: app/actions/filters-actions.c:399
+#: app/actions/filters-actions.c:409
 msgctxt "filters-action"
 msgid "_Linear Sinusoid..."
 msgstr "_Лінійний синусоїдальний…"
 
-#: app/actions/filters-actions.c:404
+#: app/actions/filters-actions.c:414
 msgctxt "filters-action"
 msgid "_Little Planet..."
 msgstr "_Мала планета..."
 
-#: app/actions/filters-actions.c:409
+#: app/actions/filters-actions.c:419
 msgctxt "filters-action"
 msgid "_Long Shadow..."
 msgstr "_Довга тінь…"
 
-#: app/actions/filters-actions.c:414
+#: app/actions/filters-actions.c:424
 msgctxt "filters-action"
 msgid "_Mantiuk 2006..."
 msgstr "_Мантюк 2006…"
 
-#: app/actions/filters-actions.c:419
+#: app/actions/filters-actions.c:429
 msgctxt "filters-action"
 msgid "_Maze..."
 msgstr "_Лабіринт…"
 
-#: app/actions/filters-actions.c:424
+#: app/actions/filters-actions.c:434
 msgctxt "filters-action"
 msgid "Mean C_urvature Blur..."
 msgstr "Розмиття за медіанною _кривиною…"
 
-#: app/actions/filters-actions.c:429
+#: app/actions/filters-actions.c:439
 msgctxt "filters-action"
 msgid "_Median Blur..."
 msgstr "М_едіанне розмиття…"
 
-#: app/actions/filters-actions.c:434
+#: app/actions/filters-actions.c:444
 msgctxt "filters-action"
 msgid "_Mono Mixer..."
 msgstr "Мо_номікшер…"
 
-#: app/actions/filters-actions.c:439
+#: app/actions/filters-actions.c:449
 msgctxt "filters-action"
 msgid "_Mosaic..."
 msgstr "_Мозаїка"
 
-#: app/actions/filters-actions.c:444
+#: app/actions/filters-actions.c:454
 msgctxt "filters-action"
 msgid "_Circular Motion Blur..."
 msgstr "_Кругове розмиття рухом…"
 
-#: app/actions/filters-actions.c:449
+#: app/actions/filters-actions.c:459
 msgctxt "filters-action"
 msgid "_Linear Motion Blur..."
 msgstr "_Лінійне розмиття рухом…"
 
-#: app/actions/filters-actions.c:454
+#: app/actions/filters-actions.c:464
 msgctxt "filters-action"
 msgid "_Zoom Motion Blur..."
 msgstr "_Масштабоване розмиття рухом"
 
-#: app/actions/filters-actions.c:459
+#: app/actions/filters-actions.c:469
 msgctxt "filters-action"
 msgid "_Cell Noise..."
 msgstr "_Клітинковий шум…"
 
-#: app/actions/filters-actions.c:464
+#: app/actions/filters-actions.c:474
 msgctxt "filters-action"
 msgid "_Newsprint..."
 msgstr "_Газетний папір…"
 
-#: app/actions/filters-actions.c:469
+#: app/actions/filters-actions.c:479
 msgctxt "filters-action"
 msgid "_CIE lch Noise..."
 msgstr "Ш_ум CIE lch…"
 
-#: app/actions/filters-actions.c:474
+#: app/actions/filters-actions.c:484
 msgctxt "filters-action"
 msgid "HS_V Noise..."
 msgstr "_Шум HSV…"
 
-#: app/actions/filters-actions.c:479
+#: app/actions/filters-actions.c:489
 msgctxt "filters-action"
 msgid "_Hurl..."
 msgstr "_Жбурляння…"
 
-#: app/actions/filters-actions.c:484
+#: app/actions/filters-actions.c:494
 msgctxt "filters-action"
 msgid "Perlin _Noise..."
 msgstr "Шу_м Перліна…"
 
-#: app/actions/filters-actions.c:489
+#: app/actions/filters-actions.c:499
 msgctxt "filters-action"
 msgid "_Pick..."
 msgstr "_Відібрати…"
 
-#: app/actions/filters-actions.c:494
+#: app/actions/filters-actions.c:504
 msgctxt "filters-action"
 msgid "_RGB Noise..."
 msgstr "_RGB Шум…"
 
-#: app/actions/filters-actions.c:499
+#: app/actions/filters-actions.c:509
 msgctxt "filters-action"
 msgid "Noise R_eduction..."
 msgstr "Зменшення _шуму…"
 
-#: app/actions/filters-actions.c:504
+#: app/actions/filters-actions.c:514
 msgctxt "filters-action"
 msgid "_Simplex Noise..."
 msgstr "_Симплексний шум…"
 
-#: app/actions/filters-actions.c:509
+#: app/actions/filters-actions.c:519
 msgctxt "filters-action"
 msgid "_Slur..."
 msgstr "_Пляма…"
 
-#: app/actions/filters-actions.c:514
+#: app/actions/filters-actions.c:524
 msgctxt "filters-action"
 msgid "_Solid Noise..."
 msgstr "_Суцільний шум…"
 
-#: app/actions/filters-actions.c:519
+#: app/actions/filters-actions.c:529
 msgctxt "filters-action"
 msgid "Sp_read..."
 msgstr "Роз_сіювання…"
 
-#: app/actions/filters-actions.c:524
+#: app/actions/filters-actions.c:534
 msgctxt "filters-action"
 msgid "_Normal Map..."
 msgstr "_Мапа нормалей…"
 
-#: app/actions/filters-actions.c:529
+#: app/actions/filters-actions.c:539
 msgctxt "filters-action"
 msgid "_Offset..."
 msgstr "З_сув…"
 
-#: app/actions/filters-actions.c:534
+#: app/actions/filters-actions.c:544
 msgctxt "filters-action"
 msgid "Oili_fy..."
 msgstr "_Олійна фарба…"
 
-#: app/actions/filters-actions.c:539
+#: app/actions/filters-actions.c:549
 msgctxt "filters-action"
 msgid "_Panorama Projection..."
 msgstr "_Панорамна проекція…"
 
-#: app/actions/filters-actions.c:544
+#: app/actions/filters-actions.c:554
 msgctxt "filters-action"
 msgid "_Photocopy..."
 msgstr "_Фотокопія…"
 
-#: app/actions/filters-actions.c:549
+#: app/actions/filters-actions.c:559
 msgctxt "filters-action"
 msgid "_Pixelize..."
 msgstr "_Пікселізація…"
 
-#: app/actions/filters-actions.c:554
+#: app/actions/filters-actions.c:564
 msgctxt "filters-action"
 msgid "_Plasma..."
 msgstr "_Плазма…"
 
-#: app/actions/filters-actions.c:559
+#: app/actions/filters-actions.c:569
 msgctxt "filters-action"
 msgid "P_olar Coordinates..."
 msgstr "П_олярні координати…"
 
-#: app/actions/filters-actions.c:564
+#: app/actions/filters-actions.c:574
 msgctxt "filters-action"
 msgid "_Posterize..."
 msgstr "По_стеризація…"
 
-#: app/actions/filters-actions.c:569
+#: app/actions/filters-actions.c:579
 msgctxt "filters-action"
 msgid "_Recursive Transform..."
 msgstr "_Рекурсивне перетворення…"
 
-#: app/actions/filters-actions.c:574
+#: app/actions/filters-actions.c:584
 msgctxt "filters-action"
 msgid "_Red Eye Removal..."
 msgstr "_Усунення червоних очей…"
 
-#: app/actions/filters-actions.c:579
+#: app/actions/filters-actions.c:589
 msgctxt "filters-action"
 msgid "_Reinhard 2005..."
 msgstr "_Райнгард 2005…"
 
-#: app/actions/filters-actions.c:584
+#: app/actions/filters-actions.c:594
 msgctxt "filters-action"
 msgid "RGB _Clip..."
 msgstr "_Обрізання RGB…"
 
-#: app/actions/filters-actions.c:589
+#: app/actions/filters-actions.c:599
 msgctxt "filters-action"
 msgid "_Ripple..."
 msgstr "_Брижі…"
 
-#: app/actions/filters-actions.c:594
+#: app/actions/filters-actions.c:604
 msgctxt "filters-action"
 msgid "Sat_uration..."
 msgstr "_Насиченість…"
 
-#: app/actions/filters-actions.c:599
+#: app/actions/filters-actions.c:609
 msgctxt "filters-action"
 msgid "_Semi-Flatten..."
 msgstr "_Напівсплющення…"
 
-#: app/actions/filters-actions.c:604
+#: app/actions/filters-actions.c:614
 msgctxt "filters-action"
 msgid "_Sepia..."
 msgstr "_Сепія..."
 
-#: app/actions/filters-actions.c:609
+#: app/actions/filters-actions.c:619
 msgctxt "filters-action"
 msgid "S_hadows-Highlights..."
 msgstr "_Тіні-виблиски…"
 
-#: app/actions/filters-actions.c:614
+#: app/actions/filters-actions.c:624
 msgctxt "filters-action"
 msgid "_Shift..."
 msgstr "_Зсув..."
 
-#: app/actions/filters-actions.c:619
+#: app/actions/filters-actions.c:629
 msgctxt "filters-action"
 msgid "_Sinus..."
 msgstr "_Синус…"
 
-#: app/actions/filters-actions.c:624
+#: app/actions/filters-actions.c:634
 msgctxt "filters-action"
 msgid "_Simple Linear Iterative Clustering..."
 msgstr "_Проста лінійна ітеративна кластеризація…"
 
-#: app/actions/filters-actions.c:629
+#: app/actions/filters-actions.c:639
 msgctxt "filters-action"
 msgid "_Symmetric Nearest Neighbor..."
 msgstr "_Найближча сусідня симетрія…"
 
-#: app/actions/filters-actions.c:634
+#: app/actions/filters-actions.c:644
 msgctxt "filters-action"
 msgid "_Softglow..."
 msgstr "_М'яке світло…"
 
-#: app/actions/filters-actions.c:639
+#: app/actions/filters-actions.c:649
 msgctxt "filters-action"
 msgid "Spheri_ze..."
 msgstr "С_феричність…"
 
-#: app/actions/filters-actions.c:644
+#: app/actions/filters-actions.c:654
 msgctxt "filters-action"
 msgid "S_piral..."
 msgstr "С_піраль…"
 
-#: app/actions/filters-actions.c:649
+#: app/actions/filters-actions.c:659
 msgctxt "filters-action"
 msgid "_Stretch Contrast..."
 msgstr "_Розтягнути контрастність…"
 
-#: app/actions/filters-actions.c:654
+#: app/actions/filters-actions.c:664
 msgctxt "filters-action"
 msgid "_Stress..."
 msgstr "_Напруження…"
 
-#: app/actions/filters-actions.c:659
+#: app/actions/filters-actions.c:669
 msgctxt "filters-action"
 msgid "Super_nova..."
 msgstr "_Наднова..."
 
-#: app/actions/filters-actions.c:664
+#: app/actions/filters-actions.c:674
 msgctxt "filters-action"
 msgid "_Threshold..."
 msgstr "_Поріг…"
 
-#: app/actions/filters-actions.c:669
+#: app/actions/filters-actions.c:679
 msgctxt "filters-action"
 msgid "_Threshold Alpha..."
 msgstr "_Порогова альфа…"
 
-#: app/actions/filters-actions.c:674
+#: app/actions/filters-actions.c:684
 msgctxt "filters-action"
 msgid "_Glass Tile..."
 msgstr "_Скляна плитка…"
 
-#: app/actions/filters-actions.c:679
+#: app/actions/filters-actions.c:689
 msgctxt "filters-action"
 msgid "_Paper Tile..."
 msgstr "_Паперова плитка…"
 
-#: app/actions/filters-actions.c:684
+#: app/actions/filters-actions.c:694
 msgctxt "filters-action"
 msgid "_Tile Seamless..."
 msgstr "_Плитка без швів…"
 
-#: app/actions/filters-actions.c:689
+#: app/actions/filters-actions.c:699
 msgctxt "filters-action"
 msgid "Sharpen (_Unsharp Mask)..."
 msgstr "Чіткість (_нечітка маска)..."
 
-#: app/actions/filters-actions.c:694
+#: app/actions/filters-actions.c:704
 msgctxt "filters-action"
 msgid "_Value Propagate..."
 msgstr "По_ширення значення…"
 
-#: app/actions/filters-actions.c:699
+#: app/actions/filters-actions.c:709
 msgctxt "filters-action"
 msgid "_Variable Blur..."
 msgstr "З_мінне розмиття…"
 
-#: app/actions/filters-actions.c:704
+#: app/actions/filters-actions.c:714
 msgctxt "filters-action"
 msgid "Vi_deo Degradation..."
 msgstr "_Деградація відео…"
 
-#: app/actions/filters-actions.c:709
+#: app/actions/filters-actions.c:719
 msgctxt "filters-action"
 msgid "_Vignette..."
 msgstr "_Віньєтка…"
 
-#: app/actions/filters-actions.c:714
+#: app/actions/filters-actions.c:724
 msgctxt "filters-action"
 msgid "_Waterpixels..."
 msgstr "Во_дяні пікселі…"
 
-#: app/actions/filters-actions.c:719
+#: app/actions/filters-actions.c:729
 msgctxt "filters-action"
 msgid "_Waves..."
 msgstr "_Хвилі…"
 
-#: app/actions/filters-actions.c:724
+#: app/actions/filters-actions.c:734
 msgctxt "filters-action"
 msgid "W_hirl and Pinch..."
 msgstr "_Вихор та щипок..."
 
-#: app/actions/filters-actions.c:729
+#: app/actions/filters-actions.c:739
 msgctxt "filters-action"
 msgid "W_ind..."
 msgstr "_Вітер…"
 
-#: app/actions/filters-actions.c:737
+#: app/actions/filters-actions.c:747
 msgctxt "filters-action"
 msgid "Re_peat Last"
 msgstr "_Повторити останній"
 
-#: app/actions/filters-actions.c:739
+#: app/actions/filters-actions.c:749
 msgctxt "filters-action"
 msgid "Rerun the last used filter using the same settings"
 msgstr ""
 "Повторно застосувати останній використаний фільтр із тими самими параметрами"
 
-#: app/actions/filters-actions.c:744
+#: app/actions/filters-actions.c:754
 msgctxt "filters-action"
 msgid "R_e-Show Last"
 msgstr "П_овторити зі змінами"
 
-#: app/actions/filters-actions.c:745
+#: app/actions/filters-actions.c:755
 msgctxt "filters-action"
 msgid "Show the last used filter dialog again"
 msgstr "Знову відкрити діалог останнього використаного фільтру"
+
+#: app/actions/filters-actions.c:1109
+#, c-format
+msgid "Re_peat \"%s\""
+msgstr "Пов_торити \"%s\""
+
+#: app/actions/filters-actions.c:1110
+#, c-format
+msgid "R_e-Show \"%s\""
+msgstr "П_овторити з налаштуванням «%s»"
+
+#: app/actions/filters-actions.c:1148
+msgid "Repeat Last"
+msgstr "Повторити останній"
+
+#: app/actions/filters-actions.c:1150
+msgid "Re-Show Last"
+msgstr "Показати останній ще раз"
+
+#: app/actions/filters-actions.c:1153 app/actions/filters-actions.c:1155
+msgid "No last used filters"
+msgstr "Немає останніх використаних фільтрів"
 
 #. TRANSLATORS: %s is the title of a GEGL operation (filter), after
 #. * which we append "..." as the standardized labelling to indicate
 #. * that this action raises a dialog.
 #.
-#: app/actions/filters-actions.c:876
+#: app/actions/filters-actions.c:1350
 #, c-format
 msgid "%s..."
 msgstr "%s…"
-
-#: app/actions/filters-actions.c:1213
-#, c-format
-msgid "Re_peat \"%s\""
-msgstr "Пов_торити \"%s\""
-
-#: app/actions/filters-actions.c:1214
-#, c-format
-msgid "R_e-Show \"%s\""
-msgstr "П_овторити з налаштуванням «%s»"
-
-#: app/actions/filters-actions.c:1252
-msgid "Repeat Last"
-msgstr "Повторити останній"
-
-#: app/actions/filters-actions.c:1254
-msgid "Re-Show Last"
-msgstr "Показати останній ще раз"
-
-#: app/actions/filters-actions.c:1257 app/actions/filters-actions.c:1259
-msgid "No last used filters"
-msgstr "Немає останніх використаних фільтрів"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:341 app/tools/gimppainttool.c:355
@@ -13013,7 +13013,7 @@ msgstr "Вставлений шар"
 msgid "Global Buffer"
 msgstr "Глобальний буфер"
 
-#: app/core/gimpextension.c:284
+#: app/core/gimpextension.c:286
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
@@ -13022,39 +13022,39 @@ msgstr ""
 "Некоректні метадані AppStream: не вдалося знайти типовий знімок вікна для "
 "розширення «%s»"
 
-#: app/core/gimpextension.c:310
+#: app/core/gimpextension.c:312
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr ""
 "Некоректні метадані AppStream: помилка під час спроби завантаження "
 "зображення: «%s»"
 
-#: app/core/gimpextension.c:437
+#: app/core/gimpextension.c:439
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr "Додаток AppData повинен мати тип \"addon\", натомість знайдено «%s»."
 
-#: app/core/gimpextension.c:453
+#: app/core/gimpextension.c:455
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "Додаток AppData повинен розширювати \"org.gimp.GIMP\"."
 
-#: app/core/gimpextension.c:467
+#: app/core/gimpextension.c:469
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr "У додатка AppData ідентифікатор («%s») і тека («%s») мають збігатись."
 
-#: app/core/gimpextension.c:495
+#: app/core/gimpextension.c:497
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr "Додаток AppData повинен вказувати версію в тегові <release>."
 
-#: app/core/gimpextension.c:521
+#: app/core/gimpextension.c:523
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "Непідтримуване <relation> «%s» (тип %s)."
 
-#: app/core/gimpextension.c:536
+#: app/core/gimpextension.c:538
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
@@ -13063,37 +13063,37 @@ msgstr ""
 "<requires><id>org.gimp.GIMP</id></requires> є обов'язковим для порівняння "
 "версій."
 
-#: app/core/gimpextension.c:836
+#: app/core/gimpextension.c:868
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "«%s» не є відносним шляхом."
 
-#: app/core/gimpextension.c:870
+#: app/core/gimpextension.c:902
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "«%s» не є нащадком додатка."
 
-#: app/core/gimpextension.c:884
+#: app/core/gimpextension.c:916
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "«%s» не є текою."
 
-#: app/core/gimpextension.c:898
+#: app/core/gimpextension.c:930
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "«%s» не є правильним файлом."
 
-#: app/core/gimpextensionmanager.c:841
+#: app/core/gimpextensionmanager.c:880
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "Загальносистемні розширення не може бути вилучено."
 
-#: app/core/gimpextensionmanager.c:1053
+#: app/core/gimpextensionmanager.c:1132
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "Пропуск додатків «%s»: %s\n"
 
-#: app/core/gimpextensionmanager.c:1061
+#: app/core/gimpextensionmanager.c:1140
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "Пропускаємо невідомий файл «%s» у каталозі додатків.\n"
@@ -13775,7 +13775,7 @@ msgid "Error loading '%s'"
 msgstr "Помилка завантаження «%s»: "
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:361 app/file-data/file-data-gex.c:511
+#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:407
 #, c-format
@@ -20083,42 +20083,55 @@ msgstr "Неправильна послідовність символів у UR
 msgid "Absolute path are forbidden in GIMP extension '%s': %s"
 msgstr "Не можна використовувати абсолютні шляхи у розширенні GIMP «%s»: %s"
 
-#: app/file-data/file-data-gex.c:158
+#: app/file-data/file-data-gex.c:162
 #, c-format
 msgid "File not allowed in root of GIMP extension '%s': %s"
 msgstr ""
 "Не можна використовувати такий файл у кореневій теці розширення GIMP «%s»: %s"
 
-#: app/file-data/file-data-gex.c:169
+#: app/file-data/file-data-gex.c:175
 #, c-format
 msgid "File not in GIMP extension '%s' folder id '%s': %s"
 msgstr "Немає файла у розширенні GIMP «%s», ідентифікатор теки «%s»: %s"
 
-#: app/file-data/file-data-gex.c:268 app/file-data/file-data-gex.c:429
-#: app/file-data/file-data-gex.c:447 app/file-data/file-data-gex.c:464
-#: app/file-data/file-data-gex.c:478
+#: app/file-data/file-data-gex.c:266 app/file-data/file-data-gex.c:273
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr "Файл «mimetype» має бути звичайним файлом у розширенні GIMP «%s»."
+
+#: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
+#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
+#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Критична помилка під час спроби розпакувати розширення GIMP «%s»: %s"
 
-#: app/file-data/file-data-gex.c:312
+#: app/file-data/file-data-gex.c:308
+#, c-format
+msgid ""
+"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
+"gimp-x-gex\"."
+msgstr ""
+"Файл «mimetype» у розширенні GIMP «%s» не містить «application/gimp-x-gex»."
+
+#: app/file-data/file-data-gex.c:373
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr ""
 "Каталог розширень GIMP «%s» (%s) відрізняється від значення ідентифікатора "
 "AppStream: %s"
 
-#: app/file-data/file-data-gex.c:326
+#: app/file-data/file-data-gex.c:387
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "Для розширення GIMP «%s» потрібен файл AppStream: %s"
 
-#: app/file-data/file-data-gex.c:341 app/file-data/file-data-gex.c:488
+#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Некоректне розширення GIMP «%s»: %s"
 
-#: app/file-data/file-data-gex.c:456
+#: app/file-data/file-data-gex.c:522
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Попередження під час спроби розпакувати розширення GIMP «%s»: %s\n"
@@ -20155,7 +20168,7 @@ msgstr "Розширення GIMP"
 #: app/gegl/gimp-babl.c:193 app/gegl/gimp-babl.c:194 app/gegl/gimp-babl.c:195
 #: app/gegl/gimp-babl.c:196 app/gegl/gimp-babl.c:197 app/gegl/gimp-babl.c:198
 #: app/gegl/gimp-babl.c:199 app/gegl/gimp-babl.c:200 app/gegl/gimp-babl.c:201
-#: app/plug-in/gimppluginprocedure.c:1045
+#: app/plug-in/gimppluginprocedure.c:1050
 msgid "RGB"
 msgstr "RGB"
 
@@ -20174,7 +20187,7 @@ msgstr "RGB-альфа"
 #: app/gegl/gimp-babl.c:231 app/gegl/gimp-babl.c:232 app/gegl/gimp-babl.c:233
 #: app/gegl/gimp-babl.c:234 app/gegl/gimp-babl.c:235 app/gegl/gimp-babl.c:236
 #: app/gegl/gimp-babl.c:237 app/gegl/gimp-babl.c:238 app/gegl/gimp-babl.c:239
-#: app/plug-in/gimppluginprocedure.c:1063
+#: app/plug-in/gimppluginprocedure.c:1068
 msgid "Grayscale"
 msgstr "Відтінки сірого"
 
@@ -20223,7 +20236,7 @@ msgstr "Складова альфи"
 msgid "Indexed-alpha"
 msgstr "Індексована альфа"
 
-#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1081
+#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1086
 msgid "Indexed"
 msgstr "Індексований"
 
@@ -22589,35 +22602,35 @@ msgstr "Ініціалізація доповнень"
 msgid "Starting Extensions"
 msgstr "Запуск розширень"
 
-#: app/plug-in/gimppluginprocedure.c:1049
+#: app/plug-in/gimppluginprocedure.c:1054
 msgid "RGB without alpha"
 msgstr "RGB без прозорості"
 
-#: app/plug-in/gimppluginprocedure.c:1053
+#: app/plug-in/gimppluginprocedure.c:1058
 msgid "RGB with alpha"
 msgstr "RGB із прозорістю"
 
-#: app/plug-in/gimppluginprocedure.c:1067
+#: app/plug-in/gimppluginprocedure.c:1072
 msgid "Grayscale without alpha"
 msgstr "Відтінки сірого без прозорості"
 
-#: app/plug-in/gimppluginprocedure.c:1071
+#: app/plug-in/gimppluginprocedure.c:1076
 msgid "Grayscale with alpha"
 msgstr "Відтінки сірого із прозорістю"
 
-#: app/plug-in/gimppluginprocedure.c:1085
+#: app/plug-in/gimppluginprocedure.c:1090
 msgid "Indexed without alpha"
 msgstr "Індексовані без прозорості"
 
-#: app/plug-in/gimppluginprocedure.c:1089
+#: app/plug-in/gimppluginprocedure.c:1094
 msgid "Indexed with alpha"
 msgstr "Індексовані із прозорістю"
 
-#: app/plug-in/gimppluginprocedure.c:1100
+#: app/plug-in/gimppluginprocedure.c:1105
 msgid "This plug-in only works on the following layer types:"
 msgstr "Цей додаток працює лише з такими типами шарів:"
 
-#: app/plug-in/gimppluginprocedure.c:1465
+#: app/plug-in/gimppluginprocedure.c:1470
 #, c-format
 msgid ""
 "Calling error for '%s':\n"
@@ -22626,7 +22639,7 @@ msgstr ""
 "Помилка виклику «%s»:\n"
 "%s"
 
-#: app/plug-in/gimppluginprocedure.c:1477
+#: app/plug-in/gimppluginprocedure.c:1482
 #, c-format
 msgid ""
 "Execution error for '%s':\n"
