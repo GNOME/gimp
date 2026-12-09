@@ -95,8 +95,9 @@ GimpDock .view:drop(active), row:drop(active) {
 }
 
 /* Drag & drop colors for NDE filter popover */
-list row:drop(active) {
-  box-shadow: 0 0 0 1px @dimmed-fg-color inset;
+list row *:drop(active) {
+  box-shadow:    none;
+  border-bottom: 1px solid @dimmed-fg-color;
 }
 
 /* Widget for various previews and icon tabs  */
