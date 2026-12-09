@@ -411,6 +411,7 @@ compose_row (gint          frame_num,
   gint           rawx, rawy, rawbpp, rawwidth, rawheight;
   gint           i;
   gboolean       has_alpha;
+  gsize          alloc;
 
   if (cleanup)
     {
@@ -448,7 +449,12 @@ compose_row (gint          frame_num,
       g_free (line_buf);
       line_buf = NULL;
     }
-  line_buf = g_malloc (rawwidth * rawbpp);
+
+  if (! g_size_checked_mul (&alloc, rawwidth, rawbpp) ||
+      ! (line_buf = g_malloc (alloc)))
+    {
+      return;
+    }
 
   /* Initialise and fetch the raw new frame row */
 
@@ -600,6 +606,7 @@ do_optimizations (GimpRunMode   run_mode,
       guchar **blue;
       guint  **count;
       guint   *num_colors;
+      gsize    row_alloc;
 
       these_rows = g_new (guchar *, total_frames);
       red =        g_new (guchar *, total_frames);
@@ -609,8 +616,39 @@ do_optimizations (GimpRunMode   run_mode,
 
       num_colors = g_new (guint, width);
 
-      for (this_frame_num=0; this_frame_num<total_frames; this_frame_num++)
+      for (this_frame_num = 0; this_frame_num < total_frames; this_frame_num++)
         {
+          /* If we can't allocate memory, then clear prior memory and return */
+          if (! g_size_checked_mul (&row_alloc, width, pixelstep) ||
+              ! (these_rows[this_frame_num] = g_try_malloc0 (row_alloc)))
+            {
+              /* Free prior memory */
+              for (gint i = 0; i < this_frame_num; i++)
+                {
+                  g_free (these_rows[this_frame_num]);
+                  g_free (red[this_frame_num]);
+                  g_free (green[this_frame_num]);
+                  g_free (blue[this_frame_num]);
+                  g_free (count[this_frame_num]);
+                }
+
+              g_free (these_rows);
+              g_free (red);
+              g_free (green);
+              g_free (blue);
+              g_free (count);
+              g_free (num_colors);
+
+              g_free (last_frame);
+              g_free (this_frame);
+              g_free (opti_frame);
+              gimp_image_delete (new_image);
+              g_set_error (error, GIMP_PLUG_IN_ERROR, 0,
+                           _("There was not enough memory to complete the "
+                             "operation."));
+              return NULL;
+            }
+
           these_rows[this_frame_num] = g_malloc (width * pixelstep);
 
           red[this_frame_num]   = g_new (guchar, width);

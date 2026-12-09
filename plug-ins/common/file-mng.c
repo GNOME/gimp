@@ -1829,16 +1829,16 @@ mng_export_image (GFile         *file,
       while (!feof (infile))
         {
           guchar  chunksize_chars[4];
-          gulong  chunksize;
+          gulong  chunksize        = 0;
           gchar   chunkname[5];
-          guchar *chunkbuffer;
-          glong   chunkwidth;
-          glong   chunkheight;
-          gchar   chunkbitdepth;
-          gchar   chunkcolortype;
-          gchar   chunkcompression;
-          gchar   chunkfilter;
-          gchar   chunkinterlaced;
+          guchar *chunkbuffer      = NULL;
+          glong   chunkwidth       = 0;
+          glong   chunkheight      = 0;
+          gchar   chunkbitdepth    = 0;
+          gchar   chunkcolortype   = 0;
+          gchar   chunkcompression = 0;
+          gchar   chunkfilter      = 0;
+          gchar   chunkinterlaced  = 0;
 
 
           if (fread (chunksize_chars, 1, 4, infile) != 4)
@@ -1857,29 +1857,35 @@ mng_export_image (GFile         *file,
           chunkbuffer = NULL;
           if (chunksize > 0)
             {
-              chunkbuffer = g_new (guchar, chunksize);
+              chunkbuffer = g_new0 (guchar, chunksize);
 
               if (fread (chunkbuffer, 1, chunksize, infile) != chunksize)
-                break;
+                {
+                  g_free (chunkbuffer);
+                  break;
+                }
             }
 
           if (strncmp (chunkname, "IHDR", 4) == 0)
             {
-              chunkwidth = ((chunkbuffer[0] << 24) |
-                            (chunkbuffer[1] << 16) |
-                            (chunkbuffer[2] << 8) |
-                            (chunkbuffer[3]));
+              if (chunksize >= 13)
+                {
+                  chunkwidth = ((chunkbuffer[0] << 24) |
+                                (chunkbuffer[1] << 16) |
+                                (chunkbuffer[2] << 8) |
+                                (chunkbuffer[3]));
 
-              chunkheight = ((chunkbuffer[4] << 24) |
-                             (chunkbuffer[5] << 16) |
-                             (chunkbuffer[6] << 8) |
-                             (chunkbuffer[7]));
+                  chunkheight = ((chunkbuffer[4] << 24) |
+                                 (chunkbuffer[5] << 16) |
+                                 (chunkbuffer[6] << 8) |
+                                 (chunkbuffer[7]));
 
-              chunkbitdepth    = chunkbuffer[8];
-              chunkcolortype   = chunkbuffer[9];
-              chunkcompression = chunkbuffer[10];
-              chunkfilter      = chunkbuffer[11];
-              chunkinterlaced  = chunkbuffer[12];
+                  chunkbitdepth    = chunkbuffer[8];
+                  chunkcolortype   = chunkbuffer[9];
+                  chunkcompression = chunkbuffer[10];
+                  chunkfilter      = chunkbuffer[11];
+                  chunkinterlaced  = chunkbuffer[12];
+                }
 
               if (mng_putchunk_ihdr (handle, chunkwidth, chunkheight,
                                      chunkbitdepth, chunkcolortype,

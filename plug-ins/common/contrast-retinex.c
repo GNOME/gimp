@@ -567,18 +567,27 @@ gausssmooth (gfloat       *in,
    *          9b        backward filter
    *          fig7      algorithm
    */
-  gint i,n, bufsize;
-  gfloat *w1,*w2;
+  gint    i;
+  gint    n;
+  gint    bufsize;
+  gfloat *w1 = NULL;
+  gfloat *w2 = NULL;;
 
   /* forward pass */
-  bufsize = size+3;
-  size -= 1;
-  w1 = (gfloat *) g_try_malloc (bufsize * sizeof (gfloat));
-  w2 = (gfloat *) g_try_malloc (bufsize * sizeof (gfloat));
+  bufsize = size + 3;
+  size   -= 1;
+
+  if (! (w1 = (gfloat *) g_try_malloc0 (bufsize * sizeof (gfloat))) ||
+      ! (w2 = (gfloat *) g_try_malloc0 (bufsize * sizeof (gfloat))))
+    {
+      g_free (w1);
+      g_free (w2);
+      return;
+    }
   w1[0] = in[0];
   w1[1] = in[0];
   w1[2] = in[0];
-  for ( i = 0 , n=3; i <= size ; i++, n++)
+  for (i = 0, n = 3; i <= size; i++, n++)
     {
       w1[n] = (gfloat)(c->B*in[i*rowstride] +
                        ((c->b[1]*w1[n-1] +
@@ -662,8 +671,8 @@ MSRCR (GObject *config,
     }
   memset (dst, 0, size * sizeof (gfloat));
 
-  channelsize  = (width * height);
-  in  = (gfloat *) g_try_malloc (channelsize * sizeof (gfloat));
+  channelsize = (width * height);
+  in = (gfloat *) g_try_malloc0 (channelsize * sizeof (gfloat));
   if (in == NULL)
     {
       g_free (dst);
@@ -671,7 +680,7 @@ MSRCR (GObject *config,
       return; /* do some clever stuff */
     }
 
-  out  = (gfloat *) g_try_malloc (channelsize * sizeof (gfloat));
+  out = (gfloat *) g_try_malloc0 (channelsize * sizeof (gfloat));
   if (out == NULL)
     {
       g_free (in);

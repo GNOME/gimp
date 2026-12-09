@@ -399,9 +399,13 @@ gimp_eek (const gchar *reason,
            * and is waiting for us in a text file.
            */
           fd = g_fopen (backtrace_file, "w");
-          has_backtrace = gimp_stack_trace_print ((const gchar *) full_prog_name,
-                                                  fd, NULL);
-          fclose (fd);
+          if (fd)
+            {
+              has_backtrace =
+                gimp_stack_trace_print ((const gchar *) full_prog_name, fd,
+                                        NULL);
+              fclose (fd);
+            }
 #endif
 
           /* We don't care about any return value. If it fails, too
