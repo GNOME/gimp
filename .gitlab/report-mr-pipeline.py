@@ -71,8 +71,15 @@ def main():
     comment += f'* [{artifact}]({artifacts[artifact]})\n'
 
   if comment != '':
-    comment = f'[Pipeline #{pipeline.id}]({pipeline.web_url}) created the following test binaries:\n\n{comment}'
-    mr.notes.create({"body": comment})
+    comment = f'[Pipeline #{pipeline.id}]({pipeline.web_url}) created the following test binaries:\n\n{comment}\n'
+    comment += '''
+⚠  We remind that these are unstable builds and even for packages
+which usually come with auto-updates (such as Windows MSIX, Linux
+Flatpak or Linux Snap), it isn't the case here. Therefore after thorough testing
+and commenting, we highly recommend not to forget to uninstall the
+test package. ⚠
+'''
+    mr.notes.create({"body": comment.strip()})
 
 if __name__ == "__main__":
   main()
