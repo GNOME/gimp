@@ -43,28 +43,31 @@ static GtkTargetEntry targets[] = {
    { "GTK_LIST_BOX_ROW", GTK_TARGET_SAME_APP, 0 }
 };
 
-static void   gimp_row_filter_drawable_active_toggled      (GimpRowFilter    *row,
-                                                            gboolean          active);
+static void        gimp_row_filter_drawable_active_toggled      (GimpRowFilter    *row,
+                                                                 gboolean          active);
 
-static void   gimp_row_filter_drawable_drag_begin          (GtkWidget        *widget,
-                                                            GdkDragContext   *context,
-                                                            gpointer          data);
-static void   gimp_row_filter_drawable_drag_data_get       (GtkWidget        *widget,
-                                                            GdkDragContext   *context,
-                                                            GtkSelectionData *selection_data,
-                                                            guint             info,
-                                                            guint             time,
-                                                            gpointer          data);
-static void    gimp_row_filter_drawable_drag_data_received (GtkWidget        *widget,
-                                                            GdkDragContext   *context,
-                                                            gint              x,
-                                                            gint              y,
-                                                            GtkSelectionData *selection_data,
-                                                            guint             info,
-                                                            guint             time,
-                                                            gpointer          data);
-static void   gimp_row_filter_drawable_drag_end            (GtkWidget        *widget,
-                                                            GdkDragContext   *context);
+static void        gimp_row_filter_drawable_drag_begin          (GtkWidget        *widget,
+                                                                 GdkDragContext   *context,
+                                                                 gpointer          data);
+static void        gimp_row_filter_drawable_drag_data_get       (GtkWidget        *widget,
+                                                                 GdkDragContext   *context,
+                                                                 GtkSelectionData *selection_data,
+                                                                 guint             info,
+                                                                 guint             time,
+                                                                 gpointer          data);
+static void         gimp_row_filter_drawable_drag_data_received (GtkWidget        *widget,
+                                                                 GdkDragContext   *context,
+                                                                 gint              x,
+                                                                 gint              y,
+                                                                 GtkSelectionData *selection_data,
+                                                                 guint             info,
+                                                                 guint             time,
+                                                                 gpointer          data);
+static void        gimp_row_filter_drawable_drag_end            (GtkWidget        *widget,
+                                                                 GdkDragContext   *context);
+
+static GtkWidget * gimp_row_filter_drawable_create_preview      (GimpRow          *row,
+                                                                 GtkWidget        *widget);
 
 
 G_DEFINE_TYPE (GimpRowDrawableFilter,
@@ -96,11 +99,13 @@ gimp_row_drawable_filter_init (GimpRowDrawableFilter *row)
   g_signal_connect (_gimp_row_get_event_box (GIMP_ROW (row)), "drag-end",
                     G_CALLBACK (gimp_row_filter_drawable_drag_end), NULL);
 
-  gtk_drag_dest_set (GTK_WIDGET (row), GTK_DEST_DEFAULT_ALL, targets, 1,
-                     GDK_ACTION_MOVE);
+  gtk_drag_dest_set (_gimp_row_get_event_box (GIMP_ROW (row)),
+                     GTK_DEST_DEFAULT_ALL, targets, 1, GDK_ACTION_COPY);
 
-  g_signal_connect (GTK_WIDGET (row), "drag-data-received",
-                    G_CALLBACK (gimp_row_filter_drawable_drag_data_received), NULL);
+  g_signal_connect (_gimp_row_get_event_box (GIMP_ROW (row)),
+                    "drag-data-received",
+                    G_CALLBACK (gimp_row_filter_drawable_drag_data_received),
+                    NULL);
 }
 
 static void
@@ -135,31 +140,14 @@ gimp_row_filter_drawable_drag_begin (GtkWidget      *widget,
                                      GdkDragContext *context,
                                      gpointer        data)
 {
-  GtkWidget          *frame;
-  GtkWidget          *window;
-  GtkWidget          *label;
-  GtkWidget          *preview_label;
-  GtkWidget          *icon;
-  GtkWidget          *icon_widget;
-  GimpRow            *row;
-  GimpDrawableFilter *filter;
-  GimpViewable       *viewable;
-  gchar              *icon_name = NULL;
+  GtkWidget *frame;
+  GtkWidget *window;
+  GtkWidget *icon_widget;
+  GimpRow   *row;
 
-  row      = GIMP_ROW (gtk_widget_get_ancestor (widget, GTK_TYPE_LIST_BOX_ROW));
-  viewable = gimp_row_get_viewable (row);
-  filter   = GIMP_DRAWABLE_FILTER (viewable);
+  row = GIMP_ROW (gtk_widget_get_ancestor (widget, GTK_TYPE_LIST_BOX_ROW));
 
-  g_object_get (filter, "icon-name", &icon_name, NULL);
-
-  label         = gtk_bin_get_child (GTK_BIN (widget));
-  preview_label = gtk_label_new (gtk_label_get_text (GTK_LABEL (label)));
-  icon          = gtk_image_new_from_icon_name (icon_name, GTK_ICON_SIZE_BUTTON);
-  g_free (icon_name);
-
-  icon_widget = gtk_box_new (GTK_ORIENTATION_HORIZONTAL, 6);
-  gtk_box_pack_start (GTK_BOX (icon_widget), icon, FALSE, FALSE, 2);
-  gtk_box_pack_start (GTK_BOX (icon_widget), preview_label, FALSE, FALSE, 2);
+  icon_widget = gimp_row_filter_drawable_create_preview (row, widget);
 
   window = gtk_window_new (GTK_WINDOW_POPUP);
   gtk_window_set_type_hint (GTK_WINDOW (window), GDK_WINDOW_TYPE_HINT_DND);
@@ -175,8 +163,6 @@ gimp_row_filter_drawable_drag_begin (GtkWidget      *widget,
 
   gtk_container_add (GTK_CONTAINER (frame), icon_widget);
   gtk_widget_set_visible (icon_widget, TRUE);
-  gtk_widget_set_visible (icon, TRUE);
-  gtk_widget_set_visible (preview_label, TRUE);
 
   g_object_set_data_full (G_OBJECT (widget), "gimp-dnd-data-widget",
                           window, (GDestroyNotify) gtk_widget_destroy);
@@ -221,7 +207,7 @@ gimp_row_filter_drawable_drag_data_received (GtkWidget        *widget,
   GimpViewable *viewable;
   GimpViewable *dragged_viewable;
 
-  row         = GIMP_ROW (widget);
+  row         = GIMP_ROW (gtk_widget_get_ancestor (widget, GTK_TYPE_LIST_BOX_ROW));
   source      = *(gpointer *) gtk_selection_data_get_data (selection_data);
   dragged_row = GIMP_ROW (gtk_widget_get_ancestor (source, GTK_TYPE_LIST_BOX_ROW));
 
@@ -245,7 +231,13 @@ gimp_row_filter_drawable_drag_data_received (GtkWidget        *widget,
 
           gimp_image_flush (gimp_item_get_image (GIMP_ITEM (drawable)));
         }
+      else
+        {
+          gtk_drag_finish (context, FALSE, FALSE, time);
+          return;
+        }
     }
+  gtk_drag_finish (context, TRUE, FALSE, time);
 }
 
 static void
@@ -268,4 +260,36 @@ gimp_row_filter_drawable_drag_end (GtkWidget      *widget,
           g_object_set_data (G_OBJECT (widget), "gimp-dnd-data-widget", NULL);
         }
     }
+}
+
+static GtkWidget *
+gimp_row_filter_drawable_create_preview (GimpRow   *row,
+                                         GtkWidget *widget)
+{
+  GimpDrawableFilter *filter;
+  GimpViewable       *viewable;
+  GtkWidget          *icon_widget = NULL;
+  GtkWidget          *label;
+  GtkWidget          *preview_label;
+  GtkWidget          *icon;
+  gchar              *icon_name = NULL;
+
+  viewable = gimp_row_get_viewable (row);
+  filter   = GIMP_DRAWABLE_FILTER (viewable);
+
+  g_object_get (filter, "icon-name", &icon_name, NULL);
+
+  label         = gtk_bin_get_child (GTK_BIN (widget));
+  preview_label = gtk_label_new (gtk_label_get_text (GTK_LABEL (label)));
+  icon          = gtk_image_new_from_icon_name (icon_name, GTK_ICON_SIZE_BUTTON);
+  g_free (icon_name);
+
+  icon_widget = gtk_box_new (GTK_ORIENTATION_HORIZONTAL, 6);
+  gtk_box_pack_start (GTK_BOX (icon_widget), icon, FALSE, FALSE, 2);
+  gtk_box_pack_start (GTK_BOX (icon_widget), preview_label, FALSE, FALSE, 2);
+
+  gtk_widget_set_visible (icon, TRUE);
+  gtk_widget_set_visible (preview_label, TRUE);
+
+  return icon_widget;
 }
