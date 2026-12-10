@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
 "POT-Creation-Date: 2026-12-09 14:18+0000\n"
-"PO-Revision-Date: 2026-12-10 08:31+0800\n"
+"PO-Revision-Date: 2026-12-10 16:17+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -3150,7 +3150,7 @@ msgstr "关于(_A)"
 #: app/actions/dialogs-actions.c:371
 msgctxt "dialogs-action"
 msgid "_Search and Run a Command"
-msgstr "搜索并运行一个命令(_S)"
+msgstr "搜索并运行命令(_S)"
 
 #: app/actions/dialogs-actions.c:373
 msgctxt "dialogs-action"
