@@ -23,8 +23,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-30 18:17+0000\n"
-"PO-Revision-Date: 2026-12-01 08:40+0800\n"
+"POT-Creation-Date: 2026-12-09 14:18+0000\n"
+"PO-Revision-Date: 2026-12-10 08:31+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -188,15 +188,15 @@ msgstr "GIMP 现在作为后台进程运行。您可以随时按 Ctrl-C（SIGINT
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "如果您想要立即退出，可以带 --quit 命令选项调用 GIMP。"
 
-#: app/gimp-update.c:435
+#: app/gimp-update.c:434
 msgid "Perhaps you are missing GIO backends and need to install GVFS?"
 msgstr "可能您缺少 GIO 后端而需要安装 GVFS？"
 
-#: app/gimp-update.c:440
+#: app/gimp-update.c:439
 msgid "Perhaps you are missing GIO backends."
 msgstr "可能您缺少 GIO 后端。"
 
-#: app/gimp-update.c:477
+#: app/gimp-update.c:476
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -2548,7 +2548,7 @@ msgstr "为该标记添加描述"
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2537 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2557 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -2562,7 +2562,7 @@ msgstr ""
 "%s"
 
 #: app/actions/data-commands.c:115 app/actions/tool-options-commands.c:75
-#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2571
+#: app/core/gimpbrushgenerated-load.c:121 app/core/gimpimage.c:2570
 #: app/core/gimppalette.c:647 app/core/gimppalette-import.c:223
 #: app/dialogs/palette-import-dialog.c:776 app/widgets/gimpdnd-xds.c:87
 msgid "Untitled"
@@ -5129,7 +5129,7 @@ msgstr "此滤镜仅对带透明度图层有效"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:335 app/tools/gimppainttool.c:355
-#: app/tools/gimptransformtool.c:739
+#: app/tools/gimptransformtool.c:740
 #: app/widgets/gimpdrawabletreeview-filters.c:824
 msgid "A selected layer is not visible."
 msgstr "一个选中图层不可见。"
@@ -13592,7 +13592,7 @@ msgid "Error loading '%s'"
 msgstr "载入“%s”时出错"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:573
+#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -13655,7 +13655,7 @@ msgstr "重新排列滤镜"
 msgid "Rasterize filters"
 msgstr "栅格化滤镜"
 
-#: app/core/gimpdrawable-filters.c:357
+#: app/core/gimpdrawable-filters.c:376
 msgid "Merge filter"
 msgstr "合并滤镜"
 
@@ -13942,201 +13942,201 @@ msgstr "变换图层组"
 msgid "Symmetry"
 msgstr "对称"
 
-#: app/core/gimpimage.c:2207 app/pdb/drawable-filter-cmds.c:667
+#: app/core/gimpimage.c:2206 app/pdb/drawable-filter-cmds.c:667
 #: app/widgets/gimpdrawabletreeview-filters.c:1033
 msgid "Remove filter"
 msgstr "移除滤镜"
 
-#: app/core/gimpimage.c:2816
+#: app/core/gimpimage.c:2815
 msgid " (exported)"
 msgstr "（已导出）"
 
-#: app/core/gimpimage.c:2820
+#: app/core/gimpimage.c:2819
 msgid " (overwritten)"
 msgstr "（已覆盖）"
 
-#: app/core/gimpimage.c:2829
+#: app/core/gimpimage.c:2828
 msgid " (imported)"
 msgstr "（已导入）"
 
-#: app/core/gimpimage.c:3077 app/core/gimpimage.c:3091
-#: app/core/gimpimage.c:3134
+#: app/core/gimpimage.c:3076 app/core/gimpimage.c:3090
+#: app/core/gimpimage.c:3133
 #, c-format
 msgid "Layer mode '%s' was added in %s"
 msgstr "图层模式“%s”已添加到 %s"
 
-#: app/core/gimpimage.c:3159 app/core/gimpimage.c:3299
+#: app/core/gimpimage.c:3158 app/core/gimpimage.c:3298
 #, c-format
 msgid "Channel effects were saved in %s"
 msgstr "通道特效已保存到 %s"
 
-#: app/core/gimpimage.c:3168
+#: app/core/gimpimage.c:3167
 #, c-format
 msgid "Layer groups were added in %s"
 msgstr "图层组已添加到 %s"
 
-#: app/core/gimpimage.c:3175
+#: app/core/gimpimage.c:3174
 #, c-format
 msgid "Masks on layer groups were added in %s"
 msgstr "图层组蒙板已添加到 %s"
 
-#: app/core/gimpimage.c:3182
+#: app/core/gimpimage.c:3181
 #, c-format
 msgid "Position locks on layer groups were added in %s"
 msgstr "图层组位置锁定已添加到 %s"
 
-#: app/core/gimpimage.c:3189
+#: app/core/gimpimage.c:3188
 #, c-format
 msgid "Alpha channel locks on layer groups were added in %s"
 msgstr "图层组透明通道锁定已添加到 %s"
 
-#: app/core/gimpimage.c:3197 app/core/gimpimage.c:3291
+#: app/core/gimpimage.c:3196 app/core/gimpimage.c:3290
 #, c-format
 msgid "Visibility locks were added in %s"
 msgstr "可见性锁定已添加到 %s"
 
-#: app/core/gimpimage.c:3208
+#: app/core/gimpimage.c:3207
 #, c-format
 msgid "Format of font information in text layer was changed in %s"
 msgstr "文本图层中字体信息的格式已在 %s 中更改"
 
-#: app/core/gimpimage.c:3216
+#: app/core/gimpimage.c:3215
 #, c-format
 msgid "Layer effects were added in %s"
 msgstr "图层特效已添加到 %s"
 
-#: app/core/gimpimage.c:3228
+#: app/core/gimpimage.c:3227
 #, c-format
 msgid "A new perceptual blending space was added in %s"
 msgstr "在 %s 中添加了新的感知混合空间"
 
-#: app/core/gimpimage.c:3242
+#: app/core/gimpimage.c:3241
 #, c-format
 msgid "Vector layers were added in %s"
 msgstr "矢量图层已添加到 %s"
 
-#: app/core/gimpimage.c:3250
+#: app/core/gimpimage.c:3249
 #, c-format
 msgid "Link layers were added in %s"
 msgstr "链接图层已添加到 %s"
 
-#: app/core/gimpimage.c:3274
+#: app/core/gimpimage.c:3273
 #, c-format
 msgid "Transformed text layers were added in %s"
 msgstr "变换的文本图层已添加到 %s"
 
-#: app/core/gimpimage.c:3308
+#: app/core/gimpimage.c:3307
 #, c-format
 msgid "Multiple path selection was added in %s"
 msgstr "多个路径选区已添加到 %s"
 
-#: app/core/gimpimage.c:3320
+#: app/core/gimpimage.c:3319
 #, c-format
 msgid "Storing color tags in path was added in %s"
 msgstr "路径中存储的颜色标签已添加到 %s"
 
-#: app/core/gimpimage.c:3327
+#: app/core/gimpimage.c:3326
 #, c-format
 msgid "Storing locks in path was added in %s"
 msgstr "路径中存储的锁定已添加到 %s"
 
-#: app/core/gimpimage.c:3341
+#: app/core/gimpimage.c:3340
 #, c-format
 msgid "High bit-depth images were added in %s"
 msgstr "高位深图像已添加到 %s"
 
-#: app/core/gimpimage.c:3349
+#: app/core/gimpimage.c:3348
 #, c-format
 msgid "Encoding of high bit-depth images was fixed in %s"
 msgstr "高位深图像编码已固定到 %s"
 
-#: app/core/gimpimage.c:3357
+#: app/core/gimpimage.c:3356
 #, c-format
 msgid "Internal zlib compression was added in %s"
 msgstr "内置 zlib 压缩已添加到 %s"
 
-#: app/core/gimpimage.c:3374
+#: app/core/gimpimage.c:3373
 #, c-format
 msgid "Support for image files larger than 4GB was added in %s"
 msgstr "对大于 4GB 图像文件的支持已添加到 %s"
 
-#: app/core/gimpimage.c:3381
+#: app/core/gimpimage.c:3380
 #, c-format
 msgid "Multiple layer selection was added in %s"
 msgstr "多个图层选区被添加进 %s"
 
-#: app/core/gimpimage.c:3398
+#: app/core/gimpimage.c:3397
 #, c-format
 msgid "Off-canvas guides added in %s"
 msgstr "画布外参考线添加至 %s"
 
-#: app/core/gimpimage.c:3409
+#: app/core/gimpimage.c:3408
 #, c-format
 msgid "Item set and pattern search in item's name were added in %s"
 msgstr "项目设置和项目名称中的模式搜索已添加进 %s"
 
-#: app/core/gimpimage.c:3415
+#: app/core/gimpimage.c:3414
 #, c-format
 msgid "Multiple channel selection was added in %s"
 msgstr "多个通道选择已添加进 %s"
 
-#: app/core/gimpimage.c:3550
+#: app/core/gimpimage.c:3549
 msgctxt "undo-type"
 msgid "Change Image Resolution"
 msgstr "改变图像分辨率"
 
-#: app/core/gimpimage.c:3602
+#: app/core/gimpimage.c:3601
 msgctxt "undo-type"
 msgid "Change Image Unit"
 msgstr "改变图像单位"
 
-#: app/core/gimpimage.c:4649
+#: app/core/gimpimage.c:4648
 #, c-format
 msgid ""
 "'gimp-comment' parasite validation failed: comment contains invalid UTF-8"
 msgstr "“GIMP 注释”内嵌信息校验失败：注释包含无效的 UTF-8"
 
-#: app/core/gimpimage.c:4711
+#: app/core/gimpimage.c:4710
 msgctxt "undo-type"
 msgid "Attach Parasite to Image"
 msgstr "添加内嵌信息到图像"
 
-#: app/core/gimpimage.c:4756
+#: app/core/gimpimage.c:4755
 msgctxt "undo-type"
 msgid "Remove Parasite from Image"
 msgstr "从图像移除内嵌信息"
 
-#: app/core/gimpimage.c:5729
+#: app/core/gimpimage.c:5728
 msgctxt "undo-type"
 msgid "Add Layer"
 msgstr "添加图层"
 
-#: app/core/gimpimage.c:5789 app/core/gimpimage.c:5820
+#: app/core/gimpimage.c:5788 app/core/gimpimage.c:5819
 msgctxt "undo-type"
 msgid "Remove Layer"
 msgstr "移除图层"
 
-#: app/core/gimpimage.c:5814
+#: app/core/gimpimage.c:5813
 msgctxt "undo-type"
 msgid "Remove Floating Selection"
 msgstr "移除浮动选区"
 
-#: app/core/gimpimage.c:5977
+#: app/core/gimpimage.c:5976
 msgctxt "undo-type"
 msgid "Add Channel"
 msgstr "添加通道"
 
-#: app/core/gimpimage.c:6007 app/core/gimpimage.c:6035
+#: app/core/gimpimage.c:6006 app/core/gimpimage.c:6034
 msgctxt "undo-type"
 msgid "Remove Channel"
 msgstr "移除通道"
 
-#: app/core/gimpimage.c:6097
+#: app/core/gimpimage.c:6096
 msgctxt "undo-type"
 msgid "Add Path"
 msgstr "添加路径"
 
-#: app/core/gimpimage.c:6132 app/core/gimpimage.c:6140
+#: app/core/gimpimage.c:6131 app/core/gimpimage.c:6139
 msgctxt "undo-type"
 msgid "Remove Path"
 msgstr "移除路径"
@@ -14489,7 +14489,7 @@ msgid "Could not open thumbnail '%s': %s"
 msgstr "无法打开缩略图“%s”：%s"
 
 #: app/core/gimpitem.c:2015 app/core/gimpitem.c:2082
-#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
+#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:731
 #: app/widgets/gimpdrawabletreeview-filters.c:831
 msgid "A selected layer's pixels are locked."
 msgstr "一个选中图层的像素已被锁定。"
@@ -14702,43 +14702,43 @@ msgstr "图层蒙板到选区"
 msgid "Cannot rename layer masks."
 msgstr "无法重命名图层蒙板。"
 
-#: app/core/gimplineart.c:342 app/core/gimplineart.c:343
+#: app/core/gimplineart.c:345 app/core/gimplineart.c:346
 msgid "Select transparent pixels instead of gray ones"
 msgstr "选择透明像素而不是灰色像素"
 
-#: app/core/gimplineart.c:349 app/tools/gimpbucketfilloptions.c:236
+#: app/core/gimplineart.c:352 app/tools/gimpbucketfilloptions.c:236
 msgid "Line art detection threshold"
 msgstr "线条艺术检测阈值"
 
-#: app/core/gimplineart.c:350 app/tools/gimpbucketfilloptions.c:237
+#: app/core/gimplineart.c:353 app/tools/gimpbucketfilloptions.c:237
 msgid "Threshold to detect contour (higher values will include more pixels)"
 msgstr "检测轮廓的阈值（更高数值将包含更多像素）"
 
-#: app/core/gimplineart.c:356 app/tools/gimpbucketfilloptions.c:243
+#: app/core/gimplineart.c:359 app/tools/gimpbucketfilloptions.c:243
 msgid "Maximum growing size"
 msgstr "最大增长大小"
 
-#: app/core/gimplineart.c:357 app/tools/gimpbucketfilloptions.c:244
+#: app/core/gimplineart.c:360 app/tools/gimpbucketfilloptions.c:244
 msgid "Maximum number of pixels grown under the line art"
 msgstr "线条艺术下像素增长的最大数量"
 
-#: app/core/gimplineart.c:363 app/core/gimplineart.c:364
+#: app/core/gimplineart.c:366 app/core/gimplineart.c:367
 msgid "Whether or not we should perform the closing step"
 msgstr "我们是否应该执行闭合步骤"
 
-#: app/core/gimplineart.c:370
+#: app/core/gimplineart.c:373
 msgid "Maximum curved closing length"
 msgstr "最大弯曲结束长度"
 
-#: app/core/gimplineart.c:371
+#: app/core/gimplineart.c:374
 msgid "Maximum curved length (in pixels) to close the line art"
 msgstr "结束线条艺术的最大弯曲长度（像素）"
 
-#: app/core/gimplineart.c:377
+#: app/core/gimplineart.c:380
 msgid "Maximum straight closing length"
 msgstr "最大直线结束长度"
 
-#: app/core/gimplineart.c:378
+#: app/core/gimplineart.c:381
 msgid "Maximum straight length (in pixels) to close the line art"
 msgstr "结束线条艺术的最大直线长度（像素）"
 
@@ -15569,7 +15569,7 @@ msgstr "这是一个测试发布构建"
 msgid "This is a development build"
 msgstr "这是一个开发版本构建"
 
-#: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:667
+#: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:688
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "合并请求 !%d - 提交 %s"
@@ -15583,7 +15583,7 @@ msgstr ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:670
+#: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:691
 #, c-format
 msgid "Commit %s"
 msgstr "提交 %s"
@@ -15597,65 +15597,65 @@ msgstr ""
 "%s\n"
 "%s"
 
-#: app/dialogs/about-dialog.c:1102
+#: app/dialogs/about-dialog.c:1130
 msgid "built from source"
 msgstr "从源代码构建"
 
 #. Translators: build id, revision number
-#: app/dialogs/about-dialog.c:1105
+#: app/dialogs/about-dialog.c:1133
 #, c-format
 msgid "%s revision %d"
 msgstr "%s 修订版本 %d"
 
-#: app/dialogs/about-dialog.c:1112 app/dialogs/module-dialog.c:366
+#: app/dialogs/about-dialog.c:1140 app/dialogs/module-dialog.c:366
 msgid "Version:"
 msgstr "版本："
 
-#: app/dialogs/about-dialog.c:1114
+#: app/dialogs/about-dialog.c:1149
 msgid "OS:"
 msgstr "OS："
 
-#: app/dialogs/about-dialog.c:1116 app/dialogs/about-dialog.c:1147
+#: app/dialogs/about-dialog.c:1151 app/dialogs/about-dialog.c:1184
 msgid "unknown"
 msgstr "未知"
 
 #. Translators: total RAM, then how much of it is free
-#: app/dialogs/about-dialog.c:1133 app/dialogs/about-dialog.c:1140
-#: app/dialogs/about-dialog.c:1147
+#: app/dialogs/about-dialog.c:1168 app/dialogs/about-dialog.c:1175
+#: app/dialogs/about-dialog.c:1183
 msgid "Memory:"
 msgstr "内存："
 
-#: app/dialogs/about-dialog.c:1134
+#: app/dialogs/about-dialog.c:1169
 #, c-format
 msgid "%s (%s free)"
 msgstr "%s（%s 空闲）"
 
-#: app/dialogs/about-dialog.c:1169
+#: app/dialogs/about-dialog.c:1206
 msgid "Swap:"
 msgstr "交换空间："
 
-#: app/dialogs/about-dialog.c:1170
+#: app/dialogs/about-dialog.c:1207
 #, c-format
 msgid "%s free on partition"
 msgstr "分区上 %s 空闲"
 
-#: app/dialogs/about-dialog.c:1180
+#: app/dialogs/about-dialog.c:1217
 msgid "Library Versions:"
 msgstr "共享库版本："
 
-#: app/dialogs/about-dialog.c:1254 app/dialogs/about-dialog.c:1312
+#: app/dialogs/about-dialog.c:1295 app/dialogs/about-dialog.c:1357
 msgid "Copy Version Information"
 msgstr "复制版本信息"
 
-#: app/dialogs/about-dialog.c:1309
+#: app/dialogs/about-dialog.c:1354
 msgid "Version Information"
 msgstr "版本信息"
 
-#: app/dialogs/about-dialog.c:1311
+#: app/dialogs/about-dialog.c:1356
 msgid "_Copy"
 msgstr "复制(_C)"
 
-#: app/dialogs/about-dialog.c:1367
+#: app/dialogs/about-dialog.c:1412
 msgid "Copied Version Information"
 msgstr "已复制版本信息"
 
@@ -19035,32 +19035,32 @@ msgstr "高"
 msgid "_Sample Merged"
 msgstr "位样合并(_S)"
 
-#: app/display/gimpdisplayshell.c:557
+#: app/display/gimpdisplayshell.c:565
 msgid "Access the image menu"
 msgstr "获取图像菜单"
 
-#: app/display/gimpdisplayshell.c:720
+#: app/display/gimpdisplayshell.c:728
 msgid "Zoom image when window size changes"
 msgstr "当窗口大小改变时缩放图像"
 
-#: app/display/gimpdisplayshell.c:749
+#: app/display/gimpdisplayshell.c:757
 msgid "Toggle Quick Mask"
 msgstr "切换快速蒙板"
 
-#: app/display/gimpdisplayshell.c:764
+#: app/display/gimpdisplayshell.c:772
 msgid "Navigate the image display"
 msgstr "导航图像显示"
 
-#: app/display/gimpdisplayshell.c:818 app/display/gimpdisplayshell.c:1608
+#: app/display/gimpdisplayshell.c:826 app/display/gimpdisplayshell.c:1616
 #: app/widgets/gimptoolbox.c:273
 msgid "Drop image files here to open them"
 msgstr "拖动图像到此处以打开"
 
-#: app/display/gimpdisplayshell-callbacks.c:660
+#: app/display/gimpdisplayshell-callbacks.c:681
 msgid "Unstable Development Version"
 msgstr "不稳定的开发版本"
 
-#: app/display/gimpdisplayshell-callbacks.c:661
+#: app/display/gimpdisplayshell-callbacks.c:682
 msgid ""
 "Please test bugs against latest git master branch before reporting them."
 msgstr "请在报告问题前使用最新的 git master 分支进行测试。"
@@ -19254,7 +19254,7 @@ msgid "(clean)"
 msgstr "（干净）"
 
 #: app/display/gimpdisplayshell-title.c:410
-#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1205
+#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1219
 #: app/widgets/gimpbuffersourcebox.c:166 app/widgets/gimpbuffersourcebox.c:296
 #: app/widgets/gimpdeviceinfo.c:1150 app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
@@ -19824,8 +19824,8 @@ msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
 msgstr "文件“mimetype”应为 GIMP 扩展“%s”中的常规文件。"
 
 #: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:491 app/file-data/file-data-gex.c:509
-#: app/file-data/file-data-gex.c:526 app/file-data/file-data-gex.c:540
+#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
+#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "解压 GIMP 扩展“%s”时发生严重错误：%s"
@@ -19833,9 +19833,9 @@ msgstr "解压 GIMP 扩展“%s”时发生严重错误：%s"
 #: app/file-data/file-data-gex.c:308
 #, c-format
 msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"image/gimp-x-"
-"gex\"."
-msgstr "GIMP 扩展“%s”中的“mimetype”文件不包含“image/gimp-x-gex”。"
+"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
+"gimp-x-gex\"."
+msgstr "GIMP 扩展“%s”中的“mimetype”文件不包含“application/gimp-x-gex”。"
 
 #: app/file-data/file-data-gex.c:373
 #, c-format
@@ -19847,12 +19847,12 @@ msgstr "GIMP 扩展“%s”目录（%s）与 AppStream 标识不同：%s"
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "GIMP 扩展“%s”需要 AppStream 文件：%s"
 
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:550
+#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "无效的 GIMP 扩展“%s”：%s"
 
-#: app/file-data/file-data-gex.c:518
+#: app/file-data/file-data-gex.c:522
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "解压 GIMP 扩展“%s”时警告：%s\n"
@@ -19889,7 +19889,7 @@ msgstr "GIMP 扩展"
 #: app/gegl/gimp-babl.c:193 app/gegl/gimp-babl.c:194 app/gegl/gimp-babl.c:195
 #: app/gegl/gimp-babl.c:196 app/gegl/gimp-babl.c:197 app/gegl/gimp-babl.c:198
 #: app/gegl/gimp-babl.c:199 app/gegl/gimp-babl.c:200 app/gegl/gimp-babl.c:201
-#: app/plug-in/gimppluginprocedure.c:1166
+#: app/plug-in/gimppluginprocedure.c:1170
 msgid "RGB"
 msgstr "RGB"
 
@@ -19908,7 +19908,7 @@ msgstr "RGB-透明"
 #: app/gegl/gimp-babl.c:231 app/gegl/gimp-babl.c:232 app/gegl/gimp-babl.c:233
 #: app/gegl/gimp-babl.c:234 app/gegl/gimp-babl.c:235 app/gegl/gimp-babl.c:236
 #: app/gegl/gimp-babl.c:237 app/gegl/gimp-babl.c:238 app/gegl/gimp-babl.c:239
-#: app/plug-in/gimppluginprocedure.c:1184
+#: app/plug-in/gimppluginprocedure.c:1188
 msgid "Grayscale"
 msgstr "灰度"
 
@@ -19957,7 +19957,7 @@ msgstr "透明度分量"
 msgid "Indexed-alpha"
 msgstr "索引色-透明"
 
-#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1202
+#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1206
 msgid "Indexed"
 msgstr "索引"
 
@@ -21632,7 +21632,7 @@ msgctxt "undo-type"
 msgid "Threshold"
 msgstr "阀值"
 
-#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:378 app/pdb/edit-cmds.c:461
+#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:380 app/pdb/edit-cmds.c:463
 msgid "All specified drawables must belong to the same image."
 msgstr "所有指定的可绘区必须属于相同图像。"
 
@@ -22298,35 +22298,35 @@ msgstr "正在初始化插件"
 msgid "Starting Extensions"
 msgstr "正在启动扩展"
 
-#: app/plug-in/gimppluginprocedure.c:1170
+#: app/plug-in/gimppluginprocedure.c:1174
 msgid "RGB without alpha"
 msgstr "RGB 无透明"
 
-#: app/plug-in/gimppluginprocedure.c:1174
+#: app/plug-in/gimppluginprocedure.c:1178
 msgid "RGB with alpha"
 msgstr "RGB 带透明"
 
-#: app/plug-in/gimppluginprocedure.c:1188
+#: app/plug-in/gimppluginprocedure.c:1192
 msgid "Grayscale without alpha"
 msgstr "灰度无透明"
 
-#: app/plug-in/gimppluginprocedure.c:1192
+#: app/plug-in/gimppluginprocedure.c:1196
 msgid "Grayscale with alpha"
 msgstr "灰度带透明"
 
-#: app/plug-in/gimppluginprocedure.c:1206
+#: app/plug-in/gimppluginprocedure.c:1210
 msgid "Indexed without alpha"
 msgstr "索引色无透明"
 
-#: app/plug-in/gimppluginprocedure.c:1210
+#: app/plug-in/gimppluginprocedure.c:1214
 msgid "Indexed with alpha"
 msgstr "索引色带透明"
 
-#: app/plug-in/gimppluginprocedure.c:1221
+#: app/plug-in/gimppluginprocedure.c:1225
 msgid "This plug-in only works on the following layer types:"
 msgstr "该插件仅适用于以下图层类型："
 
-#: app/plug-in/gimppluginprocedure.c:1586
+#: app/plug-in/gimppluginprocedure.c:1590
 #, c-format
 msgid ""
 "Calling error for '%s':\n"
@@ -22335,7 +22335,7 @@ msgstr ""
 "“%s”调用错误：\n"
 "%s"
 
-#: app/plug-in/gimppluginprocedure.c:1598
+#: app/plug-in/gimppluginprocedure.c:1602
 #, c-format
 msgid ""
 "Execution error for '%s':\n"
@@ -23260,7 +23260,7 @@ msgstr ""
 "用一种颜色填充\n"
 "框架的原始位置"
 
-#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1258
+#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "框架变换"
 
@@ -23289,11 +23289,11 @@ msgstr "激活项目不可见。"
 msgid "Press ENTER to commit the transform"
 msgstr "按回车键确认变换"
 
-#: app/tools/gimpcagetool.c:1172
+#: app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "计算框架系数"
 
-#: app/tools/gimpcagetool.c:1301
+#: app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "框架变换"
 
@@ -23831,7 +23831,7 @@ msgstr "导入“%s”设置"
 msgid "Export '%s' Settings"
 msgstr "导出“%s”设置"
 
-#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1389
+#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1388
 #, c-format
 msgid "Editing '%s'..."
 msgstr "正在编辑“%s”…"
@@ -25608,7 +25608,7 @@ msgstr "无图层。"
 msgid "Exactly one path must be selected."
 msgstr "必须选择一个路径。"
 
-#: app/tools/gimptexttool-editor.c:1563
+#: app/tools/gimptexttool-editor.c:1565
 msgid "GIMP Text Editor"
 msgstr "GIMP 文本编辑器"
 
@@ -25958,39 +25958,39 @@ msgstr "变换创建了一个非常巨大的图像。"
 msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr "应用该变换将按系数 %g 扩大图像。"
 
-#: app/tools/gimptransformtool.c:723
+#: app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "没有图层可以变换。"
 
-#: app/tools/gimptransformtool.c:732
+#: app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "一个选中图层的位置和大小已被锁定。"
 
-#: app/tools/gimptransformtool.c:746
+#: app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "选区没有与选中图层相交。"
 
-#: app/tools/gimptransformtool.c:753
+#: app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "没有选区可以变换。"
 
-#: app/tools/gimptransformtool.c:768
+#: app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "没有路径可以变换。"
 
-#: app/tools/gimptransformtool.c:775
+#: app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "选中路径的笔触已被锁定。"
 
-#: app/tools/gimptransformtool.c:777
+#: app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "选中路径的位置已被锁定。"
 
-#: app/tools/gimptransformtool.c:779
+#: app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "选中路径没有笔触。"
 
-#: app/tools/gimptransformtool.c:859
+#: app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "当前变换是无效的"
 
@@ -26325,7 +26325,7 @@ msgstr "平滑扭曲"
 msgid "_Search:"
 msgstr "搜索(_S)"
 
-#: app/widgets/gimpactiongroup.c:1200
+#: app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
@@ -27673,11 +27673,11 @@ msgid "Configure this tab"
 msgstr "配置此标签页"
 
 #. Auto button
-#: app/widgets/gimpdockwindow.c:410
+#: app/widgets/gimpdockwindow.c:411
 msgid "Auto"
 msgstr "自动"
 
-#: app/widgets/gimpdockwindow.c:421
+#: app/widgets/gimpdockwindow.c:422
 msgid ""
 "When enabled, the dialog automatically follows the image you are working on."
 msgstr "当启用时，对话框将自动跟随你正在编辑的图片。"
