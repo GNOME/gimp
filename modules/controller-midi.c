@@ -322,7 +322,7 @@ static const gchar *
 midi_get_event_name (GimpController *controller,
                      gint            event_id)
 {
-  if (event_id < (128 + 128 + 128))
+  if (event_id >= 0 && event_id < (128 + 128 + 128))
     {
       if (! midi_events[event_id].name)
         {
@@ -347,7 +347,7 @@ static const gchar *
 midi_get_event_blurb (GimpController *controller,
                       gint            event_id)
 {
-  if (event_id <= 383)
+  if (event_id >= 0 && event_id <= 383)
     {
       if (! midi_events[event_id].blurb)
         {

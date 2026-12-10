@@ -73,33 +73,38 @@ ani_load_image (GFile    *file,
     {
       if (memcmp (id, "RIFF", 4) == 0)
         {
-          fread (&size, sizeof (size), 1, fp);
+          if (! fread (&size, sizeof (size), 1, fp))
+            break;
         }
       else if (memcmp (id, "anih", 4) == 0)
         {
-          fread (&size, sizeof (size), 1, fp);
-          fread (&header, sizeof (header), 1, fp);
+          if (! fread (&size, sizeof (size), 1, fp) ||
+              ! fread (&header, sizeof (header), 1, fp))
+            break;
         }
       else if (memcmp (id, "rate", 4) == 0)
         {
-          fread (&size, sizeof (size), 1, fp);
-          fseek (fp, size, SEEK_CUR);
+          if (! fread (&size, sizeof (size), 1, fp) ||
+              fseek (fp, size, SEEK_CUR) != 0)
+            break;
         }
       else if (memcmp (id, "seq ", 4) == 0)
         {
-          fread (&size, sizeof (size), 1, fp);
-          fseek (fp, size, SEEK_CUR);
+          if (! fread (&size, sizeof (size), 1, fp) ||
+              fseek (fp, size, SEEK_CUR) != 0)
+            break;
         }
       else if (memcmp (id, "LIST", 4) == 0)
         {
-          fread (&size, sizeof (size), 1, fp);
+          if (! fread (&size, sizeof (size), 1, fp))
+            break;
         }
       else if (memcmp (id, "INAM", 4) == 0)
         {
           gint n_read = -1;
 
-          fread (&size, sizeof (size), 1, fp);
-          if (size > 0)
+          if (fread (&size, sizeof (size), 1, fp) &&
+              size > 0)
             {
               if (inam)
                 g_free (inam);
@@ -154,8 +159,8 @@ ani_load_image (GFile    *file,
         {
           gint n_read = -1;
 
-          fread (&size, sizeof (size), 1, fp);
-          if (size > 0)
+          if (fread (&size, sizeof (size), 1, fp) &&
+              size > 0)
             {
               if (iart)
                 g_free (iart);
@@ -203,7 +208,9 @@ ani_load_image (GFile    *file,
         }
       else if (memcmp (id, "icon", 4) == 0)
         {
-          fread (&size, sizeof (size), 1, fp);
+          if (! fread (&size, sizeof (size), 1, fp))
+            break;
+
           file_offset = ftell (fp);
           if (load_thumb)
             {
@@ -248,6 +255,13 @@ ani_load_image (GFile    *file,
         }
     }
   fclose (fp);
+
+  if (! image)
+    {
+      g_set_error (error, G_FILE_ERROR, g_file_error_from_errno (errno),
+                   _("Image may be corrupt!"));
+      return NULL;
+    }
 
   /* A zero rate is unplayable in Windows and we write no separate
    * 'rate' chunk, so fall back to the default delay.

@@ -240,12 +240,10 @@ load_image (GFile        *file,
 
   gimp_image_insert_layer (image, layer, NULL, 0);
 
-  max_pixels = (gint) header.Width * header.Height;
-  pixels     = g_try_malloc0 (max_pixels);
-  /* We don't know the size of a compressed line in advance. Assume 3 times width */
-  line_data  = g_try_malloc0 (3 * header.Width);
-
-  if (! pixels || ! line_data)
+  if (! g_uint_checked_mul (&max_pixels, header.Width, header.Height) ||
+      ! (pixels = g_try_malloc0 (max_pixels))                         ||
+      /* We don't know the size of a compressed line in advance. Assume 3 times width */
+      ! (line_data = g_try_malloc0 (3 * header.Width)))
     {
       g_set_error (error, GIMP_PLUG_IN_ERROR, 0,
                    _("There was not enough memory to complete the "

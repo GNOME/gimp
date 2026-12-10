@@ -3805,7 +3805,8 @@ count_ps_pages (GFile *file)
 
   while (num_pages == 0 && !feof (psfile))
     {
-      fgets (buf, sizeof (buf), psfile);
+      if (! fgets (buf, sizeof (buf), psfile))
+        break;
 
       if (strncmp (buf + 2, "Pages:", 6) == 0)
 #ifndef _UCRT

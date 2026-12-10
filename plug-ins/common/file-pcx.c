@@ -571,9 +571,8 @@ load_multi (GimpProcedure  *procedure,
       GimpLayer **layers;
       GimpLayer  *new_layer;
 
-      fread (&offset, 1, 4, fd);
-
-      if (offset == 0)
+      if (fread (&offset, 1, 4, fd) < 4 ||
+          offset == 0)
         break;
 
       valid_offset = fseek (fd, offset, SEEK_SET);

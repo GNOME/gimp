@@ -135,18 +135,25 @@ pointer scm_load_ext(scheme *sc, pointer args)
   return(retval);
 }
 
-static void make_filename(const char *name, char *filename) {
- strcpy(filename,name);
- strcat(filename,SUFFIX);
+static void
+make_filename (const char *name,
+               char       *filename)
+{
+  g_strlcpy (filename, name, MAXPATHLEN);
+  g_strlcat (filename, SUFFIX, MAXPATHLEN);
 }
 
-static void make_init_fn(const char *name, char *init_fn) {
- const char *p=strrchr(name,'/');
- if(p==0) {
-     p=name;
- } else {
-     p++;
- }
- strcpy(init_fn,"init_");
- strcat(init_fn,p);
+static void
+make_init_fn (const char *name,
+              char       *init_fn)
+{
+  const char *p = strrchr (name,'/');
+
+  if (p == 0)
+    p = name;
+  else
+    p++;
+
+  g_strlcpy (init_fn, "init_", (MAXPATHLEN + 6));
+  g_strlcat (init_fn, p, (MAXPATHLEN + 6));
 }
