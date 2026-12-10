@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp-python\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-08-21 01:44+0000\n"
-"PO-Revision-Date: 2026-05-31 21:19+0200\n"
+"POT-Creation-Date: 2026-12-06 05:54+0000\n"
+"PO-Revision-Date: 2026-12-06 09:12+0100\n"
 "Last-Translator: Mateusz Jastrząb <matti161@gmail.com>\n"
 "Language-Team: Polish <https://l10n.gnome.org/teams/pl/>\n"
 "Language: pl\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: plug-ins/python/colorxhtml.py:77
 msgid "Export as colored HTML text..."
@@ -102,6 +102,26 @@ msgstr "wczytaj plik OpenRaster (.ora)"
 #: plug-ins/python/file-openraster.py:530
 msgid "loads a thumbnail from an OpenRaster (.ora) file"
 msgstr "wczytuje miniaturę z pliku OpenRaster (.ora)"
+
+#: plug-ins/python/file-krita.py:853
+msgid "Krita"
+msgstr "Krita"
+
+#: plug-ins/python/file-krita.py:854
+msgid "Loads a Krita (.kra) file"
+msgstr "Wczytuje plik Krity (.kra)"
+
+#: plug-ins/python/file-krita.py:864
+msgid "Krita (merged)"
+msgstr "Krita (scalony)"
+
+#: plug-ins/python/file-krita.py:865
+msgid "Loads the merged image from a Krita (.kra) file"
+msgstr "Wczytuje scalony obraz z pliku Krity (.kra)"
+
+#: plug-ins/python/file-krita.py:876
+msgid "Loads a thumbnail from a Krita (.kra) file"
+msgstr "Wczytuje miniaturę z pliku Krity (.kra)"
 
 #: plug-ins/python/foggify.py:120
 msgid "Add a layer of fog"
@@ -593,7 +613,7 @@ msgid "Save Python-Fu Console Output"
 msgstr "Zapis wyjścia konsoli Python-Fu"
 
 #: plug-ins/python/python-console/python-console.py:280
-#: plug-ins/python/spyro-plus.py:1748
+#: plug-ins/python/spyro-plus.py:1744
 msgid "_Cancel"
 msgstr "_Anuluj"
 
@@ -609,102 +629,102 @@ msgstr "Interaktywny interpreter języka Python dla GIMP-a"
 msgid "Type in commands and see results"
 msgstr "Wprowadź komendy i zobacz wyniki"
 
-#: plug-ins/python/spyro-plus.py:49
+#: plug-ins/python/spyro-plus.py:45
 msgid "Spyro Layer"
 msgstr "Warstwa Spyro"
 
-#: plug-ins/python/spyro-plus.py:50
+#: plug-ins/python/spyro-plus.py:46
 msgid "Spyro Path"
 msgstr "Ścieżka Spyro"
 
-#: plug-ins/python/spyro-plus.py:60
+#: plug-ins/python/spyro-plus.py:56
 msgid "As New Layer"
 msgstr "Jako nowa warstwa"
 
-#: plug-ins/python/spyro-plus.py:61
+#: plug-ins/python/spyro-plus.py:57
 msgid "Redraw on last active layer"
 msgstr "Ponownie narysuj na ostatnio aktywnej warstwie"
 
-#: plug-ins/python/spyro-plus.py:62
+#: plug-ins/python/spyro-plus.py:58
 msgid "As Path"
 msgstr "Jako ścieżka"
 
-#: plug-ins/python/spyro-plus.py:110 plug-ins/python/spyro-plus.py:2269
+#: plug-ins/python/spyro-plus.py:106 plug-ins/python/spyro-plus.py:2265
 msgid "Circle"
 msgstr "Okrąg"
 
-#: plug-ins/python/spyro-plus.py:146 plug-ins/python/spyro-plus.py:2273
+#: plug-ins/python/spyro-plus.py:142 plug-ins/python/spyro-plus.py:2269
 msgid "Polygon-Star"
 msgstr "Wielokąt — gwiazda"
 
 #. Sine wave on a circle ring.
-#: plug-ins/python/spyro-plus.py:162 plug-ins/python/spyro-plus.py:1009
-#: plug-ins/python/spyro-plus.py:2264 plug-ins/python/spyro-plus.py:2274
+#: plug-ins/python/spyro-plus.py:158 plug-ins/python/spyro-plus.py:1005
+#: plug-ins/python/spyro-plus.py:2260 plug-ins/python/spyro-plus.py:2270
 msgid "Sine"
 msgstr "Sinus"
 
 #. Semi-circles, based on a polygon
-#: plug-ins/python/spyro-plus.py:172 plug-ins/python/spyro-plus.py:2275
+#: plug-ins/python/spyro-plus.py:168 plug-ins/python/spyro-plus.py:2271
 msgid "Bumps"
 msgstr "Wypukłości"
 
-#: plug-ins/python/spyro-plus.py:277
+#: plug-ins/python/spyro-plus.py:273
 msgid "Rack"
 msgstr "Stojak"
 
-#: plug-ins/python/spyro-plus.py:321
+#: plug-ins/python/spyro-plus.py:317
 msgid "Frame"
 msgstr "Ramka"
 
-#: plug-ins/python/spyro-plus.py:434 plug-ins/python/spyro-plus.py:2272
+#: plug-ins/python/spyro-plus.py:430 plug-ins/python/spyro-plus.py:2268
 msgid "Selection"
 msgstr "Zaznaczenie"
 
-#: plug-ins/python/spyro-plus.py:539 plug-ins/python/spyro-plus.py:2309
+#: plug-ins/python/spyro-plus.py:535 plug-ins/python/spyro-plus.py:2305
 msgid "Pencil"
 msgstr "Ołówek"
 
-#: plug-ins/python/spyro-plus.py:555 plug-ins/python/spyro-plus.py:2310
+#: plug-ins/python/spyro-plus.py:551 plug-ins/python/spyro-plus.py:2306
 msgid "AirBrush"
 msgstr "Aerograf"
 
-#: plug-ins/python/spyro-plus.py:622 plug-ins/python/spyro-plus.py:2307
+#: plug-ins/python/spyro-plus.py:618 plug-ins/python/spyro-plus.py:2303
 msgid "Preview"
 msgstr "Podgląd"
 
-#: plug-ins/python/spyro-plus.py:627 plug-ins/python/spyro-plus.py:2311
+#: plug-ins/python/spyro-plus.py:623 plug-ins/python/spyro-plus.py:2307
 msgid "Stroke"
 msgstr "Kreska"
 
-#: plug-ins/python/spyro-plus.py:674 plug-ins/python/spyro-plus.py:2308
+#: plug-ins/python/spyro-plus.py:670 plug-ins/python/spyro-plus.py:2304
 msgid "PaintBrush"
 msgstr "Pędzel"
 
-#: plug-ins/python/spyro-plus.py:678 plug-ins/python/spyro-plus.py:2312
+#: plug-ins/python/spyro-plus.py:674 plug-ins/python/spyro-plus.py:2308
 msgid "Ink"
 msgstr "Stalówka"
 
-#: plug-ins/python/spyro-plus.py:679 plug-ins/python/spyro-plus.py:2313
+#: plug-ins/python/spyro-plus.py:675 plug-ins/python/spyro-plus.py:2309
 msgid "MyPaintBrush"
 msgstr "Pędzel MyPaint"
 
-#: plug-ins/python/spyro-plus.py:995 plug-ins/python/spyro-plus.py:2262
+#: plug-ins/python/spyro-plus.py:991 plug-ins/python/spyro-plus.py:2258
 msgid "Spyrograph"
 msgstr "Spirograf"
 
-#: plug-ins/python/spyro-plus.py:1002 plug-ins/python/spyro-plus.py:2263
+#: plug-ins/python/spyro-plus.py:998 plug-ins/python/spyro-plus.py:2259
 msgid "Epitrochoid"
 msgstr "Epitrochoida"
 
-#: plug-ins/python/spyro-plus.py:1029 plug-ins/python/spyro-plus.py:2265
+#: plug-ins/python/spyro-plus.py:1025 plug-ins/python/spyro-plus.py:2261
 msgid "Lissajous"
 msgstr "Lissajous"
 
-#: plug-ins/python/spyro-plus.py:1485
+#: plug-ins/python/spyro-plus.py:1481
 msgid "Curve type"
 msgstr "Typ krzywej"
 
-#: plug-ins/python/spyro-plus.py:1486
+#: plug-ins/python/spyro-plus.py:1482
 msgid ""
 "An Epitrochoid pattern is when the moving gear is on the outside of the "
 "fixed gear."
@@ -712,22 +732,22 @@ msgstr ""
 "Wzór epitrochoidy powstaje, kiedy ruchoma zębatka jest poza stałą zębatką."
 
 #. TODO: Add Clone option once it's fixed
-#: plug-ins/python/spyro-plus.py:1491 plug-ins/python/spyro-plus.py:2315
+#: plug-ins/python/spyro-plus.py:1487 plug-ins/python/spyro-plus.py:2311
 msgid "Tool"
 msgstr "Narzędzie"
 
-#: plug-ins/python/spyro-plus.py:1492
+#: plug-ins/python/spyro-plus.py:1488
 msgid ""
 "The tool with which to draw the pattern. The Preview tool just draws quickly."
 msgstr ""
 "Narzędzie, za pomocą którego rysować wzór. Narzędzie „Podgląd” po prostu "
 "rysuje szybko."
 
-#: plug-ins/python/spyro-plus.py:1497
+#: plug-ins/python/spyro-plus.py:1493
 msgid "Long Gradient"
 msgstr "Długi gradient"
 
-#: plug-ins/python/spyro-plus.py:1499
+#: plug-ins/python/spyro-plus.py:1495
 msgid ""
 "When unchecked, the current tool settings will be used. When checked, will "
 "use a long gradient to match the length of the pattern, based on current "
@@ -737,11 +757,11 @@ msgstr ""
 "spowoduje użycie długiego gradientu, aby dopasować do długości wzoru na "
 "podstawie obecnego gradientu i trybu powtarzania z ustawień gradientu."
 
-#: plug-ins/python/spyro-plus.py:1519
+#: plug-ins/python/spyro-plus.py:1515
 msgid "Specify pattern using one of the following tabs:"
 msgstr "Określenie wzoru za pomocą jednej z tych kart:"
 
-#: plug-ins/python/spyro-plus.py:1521
+#: plug-ins/python/spyro-plus.py:1517
 msgid ""
 "The pattern is specified only by the active tab. Toy Kit is similar to "
 "Gears, but it uses gears and hole numbers which are found in toy kits. If "
@@ -753,7 +773,7 @@ msgstr ""
 "w zabawkach. Jeśli używane są instrukcje z podręczników zabawek, to wyniki "
 "powinny być podobne."
 
-#: plug-ins/python/spyro-plus.py:1545
+#: plug-ins/python/spyro-plus.py:1541
 msgid ""
 "Number of teeth of fixed gear. The size of the fixed gear is proportional to "
 "the number of teeth."
@@ -761,11 +781,11 @@ msgstr ""
 "Liczba zębów stałej zębatki. Rozmiar stałej zębatki jest proporcjonalny do "
 "liczby zębów."
 
-#: plug-ins/python/spyro-plus.py:1548 plug-ins/python/spyro-plus.py:1576
+#: plug-ins/python/spyro-plus.py:1544 plug-ins/python/spyro-plus.py:1572
 msgid "Fixed gear teeth"
 msgstr "Zęby stałej zębatki"
 
-#: plug-ins/python/spyro-plus.py:1556
+#: plug-ins/python/spyro-plus.py:1552
 msgid ""
 "Number of teeth of moving gear. The size of the moving gear is proportional "
 "to the number of teeth."
@@ -773,15 +793,15 @@ msgstr ""
 "Liczba zębów ruchomej zębatki. Rozmiar ruchomej zębatki jest proporcjonalny "
 "do liczby zębów."
 
-#: plug-ins/python/spyro-plus.py:1559 plug-ins/python/spyro-plus.py:1581
+#: plug-ins/python/spyro-plus.py:1555 plug-ins/python/spyro-plus.py:1577
 msgid "Moving gear teeth"
 msgstr "Zęby ruchomej zębatki"
 
-#: plug-ins/python/spyro-plus.py:1564
+#: plug-ins/python/spyro-plus.py:1560
 msgid "Hole percent"
 msgstr "Procent otworu"
 
-#: plug-ins/python/spyro-plus.py:1565
+#: plug-ins/python/spyro-plus.py:1561
 msgid ""
 "How far is the hole from the center of the moving gear. 100% means that the "
 "hole is at the gear's edge."
@@ -789,11 +809,11 @@ msgstr ""
 "Jak daleko otwór jest od środka ruchomej zębatki. 100% oznacza, że otwór "
 "jest na krawędzi zębatki."
 
-#: plug-ins/python/spyro-plus.py:1586
+#: plug-ins/python/spyro-plus.py:1582
 msgid "Hole number"
 msgstr "Numer otworu"
 
-#: plug-ins/python/spyro-plus.py:1587
+#: plug-ins/python/spyro-plus.py:1583
 msgid ""
 "Hole #1 is at the edge of the gear. The maximum hole number is near the "
 "center. The maximum hole number is different for each gear."
@@ -801,27 +821,27 @@ msgstr ""
 "Otwór o numerze 1 jest na krawędzi zębatki. Maksymalny numer otworu jest "
 "blisko środka. Maksymalny numer otworu jest różny dla każdej zębatki."
 
-#: plug-ins/python/spyro-plus.py:1598
+#: plug-ins/python/spyro-plus.py:1594
 msgid "Flower petals"
 msgstr "Płatki kwiatu"
 
-#: plug-ins/python/spyro-plus.py:1599
+#: plug-ins/python/spyro-plus.py:1595
 msgid "The number of petals in the pattern."
 msgstr "Liczba płatków na wzorze."
 
-#: plug-ins/python/spyro-plus.py:1604
+#: plug-ins/python/spyro-plus.py:1600
 msgid "Petal skip"
 msgstr "Pominięcie płatka"
 
-#: plug-ins/python/spyro-plus.py:1605
+#: plug-ins/python/spyro-plus.py:1601
 msgid "The number of petals to advance for drawing the next petal."
 msgstr "O ile płatków przesunąć do narysowania następnego."
 
-#: plug-ins/python/spyro-plus.py:1610
+#: plug-ins/python/spyro-plus.py:1606
 msgid "Hole radius(%)"
 msgstr "Promień otworu (%)"
 
-#: plug-ins/python/spyro-plus.py:1611
+#: plug-ins/python/spyro-plus.py:1607
 msgid ""
 "The radius of the hole in the center of the pattern where nothing will be "
 "drawn. Given as a percentage of the size of the pattern. A value of 0 will "
@@ -831,11 +851,11 @@ msgstr ""
 "procent wymiarów wzoru. Wartość 0 spowoduje brak otworu. Wartość 99 "
 "spowoduje narysowanie cienkiej linii na krawędzi."
 
-#: plug-ins/python/spyro-plus.py:1632
+#: plug-ins/python/spyro-plus.py:1628
 msgid "Width(%)"
 msgstr "Szerokość (%)"
 
-#: plug-ins/python/spyro-plus.py:1633
+#: plug-ins/python/spyro-plus.py:1629
 msgid ""
 "The width of the pattern as a percentage of the size of the pattern. A Value "
 "of 1 will just draw a thin pattern. A Value of 100 will fill the entire "
@@ -844,23 +864,23 @@ msgstr ""
 "Szerokość wzoru jako procent jego wymiarów. Wartość 1 spowoduje narysowanie "
 "cienkiego wzoru. Wartość 100 wypełni całą stałą zębatkę."
 
-#: plug-ins/python/spyro-plus.py:1644
+#: plug-ins/python/spyro-plus.py:1640
 msgid "Visual"
 msgstr "Wizualne"
 
-#: plug-ins/python/spyro-plus.py:1650
+#: plug-ins/python/spyro-plus.py:1646
 msgid "Toy Kit"
 msgstr "Toy Kit"
 
-#: plug-ins/python/spyro-plus.py:1656
+#: plug-ins/python/spyro-plus.py:1652
 msgid "Gears"
 msgstr "Zębatki"
 
-#: plug-ins/python/spyro-plus.py:1669 plug-ins/python/spyro-plus.py:1713
+#: plug-ins/python/spyro-plus.py:1665 plug-ins/python/spyro-plus.py:1709
 msgid "Rotation"
 msgstr "Obrót"
 
-#: plug-ins/python/spyro-plus.py:1670
+#: plug-ins/python/spyro-plus.py:1666
 msgid ""
 "Rotation of the pattern, in degrees. The starting position of the moving "
 "gear in the fixed gear."
@@ -868,11 +888,11 @@ msgstr ""
 "Obrót wzoru w stopniach. Pozycja początkowa ruchomej zębatki w stałej "
 "zębatce."
 
-#: plug-ins/python/spyro-plus.py:1693 plug-ins/python/spyro-plus.py:2276
+#: plug-ins/python/spyro-plus.py:1689 plug-ins/python/spyro-plus.py:2272
 msgid "Shape"
 msgstr "Kształt"
 
-#: plug-ins/python/spyro-plus.py:1694
+#: plug-ins/python/spyro-plus.py:1690
 msgid ""
 "The shape of the fixed gear to be used inside current selection. Rack is a "
 "long round-edged shape provided in the toy kits. Frame hugs the boundaries "
@@ -886,41 +906,41 @@ msgstr ""
 "granicy. Zaznaczenie przytuli granice obecnego zaznaczenia — można spróbować "
 "coś nieprostokątnego."
 
-#: plug-ins/python/spyro-plus.py:1703
+#: plug-ins/python/spyro-plus.py:1699
 msgid "Sides"
 msgstr "Boki"
 
-#: plug-ins/python/spyro-plus.py:1703
+#: plug-ins/python/spyro-plus.py:1699
 msgid "Number of sides of the shape."
 msgstr "Liczba boków kształtu."
 
-#: plug-ins/python/spyro-plus.py:1708
+#: plug-ins/python/spyro-plus.py:1704
 msgid "Morph"
 msgstr "Przekształcenie"
 
-#: plug-ins/python/spyro-plus.py:1708
+#: plug-ins/python/spyro-plus.py:1704
 msgid "Morph fixed gear shape. Only affects some of the shapes."
 msgstr ""
 "Przekształcenie kształtu stałej zębatki. Ma wpływ tylko na część kształtów."
 
-#: plug-ins/python/spyro-plus.py:1713
+#: plug-ins/python/spyro-plus.py:1709
 msgid "Rotation of the fixed gear, in degrees"
 msgstr "Obrót stałej zębatki w stopniach"
 
-#: plug-ins/python/spyro-plus.py:1728
+#: plug-ins/python/spyro-plus.py:1724
 msgid "Margin (px)"
 msgstr "Margines (piksele)"
 
-#: plug-ins/python/spyro-plus.py:1728
+#: plug-ins/python/spyro-plus.py:1724
 msgid "Margin from edge of selection."
 msgstr "Margines od krawędzi zaznaczenia."
 
-#: plug-ins/python/spyro-plus.py:1733 plug-ins/python/spyro-plus.py:2297
-#: plug-ins/python/spyro-plus.py:2298
+#: plug-ins/python/spyro-plus.py:1729 plug-ins/python/spyro-plus.py:2293
+#: plug-ins/python/spyro-plus.py:2294
 msgid "Make width and height equal"
 msgstr "Równa szerokość i wysokość"
 
-#: plug-ins/python/spyro-plus.py:1735
+#: plug-ins/python/spyro-plus.py:1731
 msgid ""
 "When unchecked, the pattern will fill the current image or selection. When "
 "checked, the pattern will have same width and height, and will be centered."
@@ -929,15 +949,15 @@ msgstr ""
 "Zaznaczenie spowoduje, że wzór będzie miał tę samą szerokość i wysokość "
 "i będzie wyśrodkowany."
 
-#: plug-ins/python/spyro-plus.py:1749
+#: plug-ins/python/spyro-plus.py:1745
 msgid "_OK"
 msgstr "_OK"
 
-#: plug-ins/python/spyro-plus.py:1750
+#: plug-ins/python/spyro-plus.py:1746
 msgid "Re_draw"
 msgstr "P_onowne rysowanie"
 
-#: plug-ins/python/spyro-plus.py:1752
+#: plug-ins/python/spyro-plus.py:1748
 msgid ""
 "If you change the settings of a tool, change color, or change the selection, "
 "press this to preview how the pattern looks."
@@ -945,15 +965,15 @@ msgstr ""
 "Jeśli zmieniono ustawienia narzędzia, kolor lub zaznaczenie, to kliknięcie "
 "tego wyświetli podgląd, jak wzór będzie wyglądał."
 
-#: plug-ins/python/spyro-plus.py:1755
+#: plug-ins/python/spyro-plus.py:1751
 msgid "_Reset"
 msgstr "_Przywróć"
 
-#: plug-ins/python/spyro-plus.py:1763
+#: plug-ins/python/spyro-plus.py:1759
 msgid "Save"
 msgstr "Zapisz"
 
-#: plug-ins/python/spyro-plus.py:1764
+#: plug-ins/python/spyro-plus.py:1760
 msgid ""
 "Choose whether to save as new layer, redraw on last active layer, or save to "
 "path"
@@ -961,36 +981,36 @@ msgstr ""
 "Wybiera, czy zapisać jako nową warstwę, ponownie narysować na ostatniej "
 "aktywnej warstwie lub zapisać do ścieżki"
 
-#: plug-ins/python/spyro-plus.py:1778
+#: plug-ins/python/spyro-plus.py:1774
 msgid "Spyrogimp"
 msgstr "Spirogimp"
 
-#: plug-ins/python/spyro-plus.py:1788 plug-ins/python/spyro-plus.py:2251
+#: plug-ins/python/spyro-plus.py:1784 plug-ins/python/spyro-plus.py:2247
 msgid "Draw spyrographs using current tool settings and selection."
 msgstr ""
 "Rysowanie spirografów za pomocą obecnych ustawień narzędzia i zaznaczenia."
 
-#: plug-ins/python/spyro-plus.py:1801
+#: plug-ins/python/spyro-plus.py:1797
 msgid "Curve Pattern"
 msgstr "Wzór krzywej"
 
-#: plug-ins/python/spyro-plus.py:1804
+#: plug-ins/python/spyro-plus.py:1800
 msgid "Fixed Gear"
 msgstr "Stała zębatka"
 
-#: plug-ins/python/spyro-plus.py:1807
+#: plug-ins/python/spyro-plus.py:1803
 msgid "Size"
 msgstr "Rozmiar"
 
-#: plug-ins/python/spyro-plus.py:2163
+#: plug-ins/python/spyro-plus.py:2159
 msgid "Rendering Pattern"
 msgstr "Rysowanie wzoru"
 
-#: plug-ins/python/spyro-plus.py:2175
+#: plug-ins/python/spyro-plus.py:2171
 msgid "Please wait : Rendering Pattern"
 msgstr "Proszę czekać: rysowanie wzoru"
 
-#: plug-ins/python/spyro-plus.py:2252
+#: plug-ins/python/spyro-plus.py:2248
 msgid ""
 "Uses current tool settings to draw Spyrograph patterns. The size and "
 "location of the pattern is based on the current selection."
@@ -998,59 +1018,59 @@ msgstr ""
 "Używa bieżących ustawień narzędzia do rysowania deseni spirografu. Rozmiar i "
 "położenie desenia bazują na bieżącym zaznaczeniu."
 
-#: plug-ins/python/spyro-plus.py:2255
+#: plug-ins/python/spyro-plus.py:2251
 msgid "Spyrogimp..."
 msgstr "Spyrogimp…"
 
-#: plug-ins/python/spyro-plus.py:2266
+#: plug-ins/python/spyro-plus.py:2262
 msgid "Curve Type"
 msgstr "Typ krzywej"
 
-#: plug-ins/python/spyro-plus.py:2270
+#: plug-ins/python/spyro-plus.py:2266
 msgid "rack"
 msgstr "stojak"
 
-#: plug-ins/python/spyro-plus.py:2271
+#: plug-ins/python/spyro-plus.py:2267
 msgid "frame"
 msgstr "ramka"
 
-#: plug-ins/python/spyro-plus.py:2278
+#: plug-ins/python/spyro-plus.py:2274
 msgid "Si_des"
 msgstr "_Boki"
 
-#: plug-ins/python/spyro-plus.py:2279
+#: plug-ins/python/spyro-plus.py:2275
 msgid "Number of sides of fixed gear (3 or greater). Only used by some shapes."
 msgstr ""
 "Liczba boków stałej zębatki (3 lub więcej). Ma wpływ tylko na część "
 "kształtów."
 
-#: plug-ins/python/spyro-plus.py:2281
+#: plug-ins/python/spyro-plus.py:2277
 msgid "_Morph"
 msgstr "_Przekształcenie"
 
-#: plug-ins/python/spyro-plus.py:2282
+#: plug-ins/python/spyro-plus.py:2278
 msgid "Morph shape of fixed gear, between 0 and 1. Only used by some shapes."
 msgstr ""
 "Przekształcenie kształtu stałej zębatki między 0 a 1. Ma wpływ tylko na "
 "część kształtów."
 
-#: plug-ins/python/spyro-plus.py:2284
+#: plug-ins/python/spyro-plus.py:2280
 msgid "Fi_xed gear teeth"
 msgstr "_Zęby stałej zębatki"
 
-#: plug-ins/python/spyro-plus.py:2285 plug-ins/python/spyro-plus.py:2288
+#: plug-ins/python/spyro-plus.py:2281 plug-ins/python/spyro-plus.py:2284
 msgid "Number of teeth for fixed gear."
 msgstr "Liczba zębów stałej zębatki."
 
-#: plug-ins/python/spyro-plus.py:2287
+#: plug-ins/python/spyro-plus.py:2283
 msgid "Mo_ving gear teeth"
 msgstr "Z_ęby ruchomej zębatki"
 
-#: plug-ins/python/spyro-plus.py:2290
+#: plug-ins/python/spyro-plus.py:2286
 msgid "_Hole radius (%)"
 msgstr "_Promień otworu (%)"
 
-#: plug-ins/python/spyro-plus.py:2291
+#: plug-ins/python/spyro-plus.py:2287
 msgid ""
 "Location of hole in moving gear in percent, where 100 means that the hole is "
 "at the edge of the gear, and 0 means the hole is at the center"
@@ -1058,31 +1078,31 @@ msgstr ""
 "Położenie otworu w ruchomej zębatce w procentach, gdzie 100 oznacza otwór na "
 "krawędzi zębatki, a 0 oznacza otwór pośrodku"
 
-#: plug-ins/python/spyro-plus.py:2294
+#: plug-ins/python/spyro-plus.py:2290
 msgid "Margin (_px)"
 msgstr "Margines (_piksele)"
 
-#: plug-ins/python/spyro-plus.py:2295
+#: plug-ins/python/spyro-plus.py:2291
 msgid "Margin from selection, in pixels"
 msgstr "Margines od zaznaczenia, w pikselach"
 
-#: plug-ins/python/spyro-plus.py:2300 plug-ins/python/spyro-plus.py:2303
+#: plug-ins/python/spyro-plus.py:2296 plug-ins/python/spyro-plus.py:2299
 msgid "_Rotation"
 msgstr "_Obrót"
 
-#: plug-ins/python/spyro-plus.py:2301
+#: plug-ins/python/spyro-plus.py:2297
 msgid "Pattern rotation, in degrees"
 msgstr "Rotacja desenia, w stopniach"
 
-#: plug-ins/python/spyro-plus.py:2304
+#: plug-ins/python/spyro-plus.py:2300
 msgid "Shape rotation of fixed gear, in degrees"
 msgstr "Obrót kształtu stałej zębatki w stopniach"
 
-#: plug-ins/python/spyro-plus.py:2318
+#: plug-ins/python/spyro-plus.py:2314
 msgid "Long _Gradient"
 msgstr "Długi _gradient"
 
-#: plug-ins/python/spyro-plus.py:2319
+#: plug-ins/python/spyro-plus.py:2315
 msgid ""
 "Whether to apply a long gradient to match the length of the pattern. Only "
 "applicable to some of the tools."
