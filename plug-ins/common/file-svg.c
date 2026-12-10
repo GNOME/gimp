@@ -2130,11 +2130,23 @@ svg_export_raster (GimpDrawable  *layer,
       if (! error)
         g_set_error (error, G_FILE_ERROR, 0,
                      "SVG: Unable to export raster layer.");
+      g_file_delete (temp_file, NULL, NULL);
+      g_object_unref (temp_file);
 
       return;
     }
 
   temp_fp = g_fopen (g_file_peek_path (temp_file), "rb");
+  if (! temp_fp)
+    {
+      g_set_error (error, G_FILE_ERROR, g_file_error_from_errno (errno),
+                   _("Could not open '%s' for reading: %s"),
+                   gimp_file_get_utf8_name (temp_file), g_strerror (errno));
+      g_file_delete (temp_file, NULL, NULL);
+      g_object_unref (temp_file);
+      return;
+    }
+
   fseek (temp_fp, 0L, SEEK_END);
   temp_size = ftell (temp_fp);
   fseek (temp_fp, 0L, SEEK_SET);

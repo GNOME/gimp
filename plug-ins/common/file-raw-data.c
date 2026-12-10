@@ -951,11 +951,13 @@ raw_load_standard (RawGimpData *data,
   GeglBufferIterator *iter;
   guchar             *in = NULL;
 
-  gint                input_stride;
+  guint               input_stride;
   gint                n_components;
   gint                bpc;
 
-  input_stride = width * bpp;
+  if (! g_uint_checked_mul (&input_stride, width, bpp))
+    return FALSE;
+
   n_components = babl_format_get_n_components (gegl_buffer_get_format (data->buffer));
   bpc          = bpp / n_components;
 
@@ -2118,7 +2120,7 @@ preview_update (GimpPreviewArea *preview,
   gint                 height;
   guint                offset;
 
-  GFile               *palette_file;
+  GFile               *palette_file = NULL;
   guint                palette_offset;
   RawPaletteType       palette_type;
 
@@ -2229,15 +2231,20 @@ preview_update (GimpPreviewArea *preview,
 
       if (planar_configuration == RAW_PLANAR_CONTIGUOUS)
         {
-          guchar *in;
-          guchar *row;
-          gint    input_stride;
+          guchar *in  = NULL;
+          guchar *row = NULL;
+          guint   input_stride;
           guint   input_offset;
 
-          input_stride = width * bpp;
-
-          in  = g_new (guchar, input_stride);
-          row = g_malloc (width * n_components);
+          if (! g_uint_checked_mul (&input_stride, width, bpp) ||
+              ! (in  = g_try_new0 (guchar, input_stride))      ||
+              ! (row = g_malloc (width * n_components)))
+            {
+              g_free (in);
+              g_free (row);
+              g_clear_object (&palette_file);
+              return;
+            }
 
           for (y = 0; y < height; y++)
             {

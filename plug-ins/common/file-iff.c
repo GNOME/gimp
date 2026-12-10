@@ -355,7 +355,7 @@ load_image (GFile        *file,
       gchar   chunk_type[5];
       guint32 chunk_size = 0;
 
-      if (fread (chunk_type, 1, 4, fp) < 1 ||
+      if (fread (chunk_type, 1, 4, fp) < 4 ||
           fread (&chunk_size, 4, 1, fp) < 1)
         break;
 
@@ -403,7 +403,10 @@ load_image (GFile        *file,
           if (pixels != NULL                          || /* Prior allocation */
               ! (pixels = g_try_malloc0 (chunk_size)) ||
               fread (pixels, body_size, 1, fp) == 0)
-            break;
+            {
+              g_free (pixels);
+              break;
+            }
         }
       else
         {
