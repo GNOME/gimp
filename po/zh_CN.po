@@ -23,8 +23,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-05 13:18+0000\n"
-"PO-Revision-Date: 2026-12-06 08:41+0800\n"
+"POT-Creation-Date: 2026-12-09 10:39+0000\n"
+"PO-Revision-Date: 2026-12-10 08:34+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -188,15 +188,15 @@ msgstr "GIMP 现在作为后台进程运行。您可以随时按 Ctrl-C（SIGINT
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "如果您想要立即退出，可以带 --quit 命令选项调用 GIMP。"
 
-#: app/gimp-update.c:435
+#: app/gimp-update.c:434
 msgid "Perhaps you are missing GIO backends and need to install GVFS?"
 msgstr "可能您缺少 GIO 后端而需要安装 GVFS？"
 
-#: app/gimp-update.c:440
+#: app/gimp-update.c:439
 msgid "Perhaps you are missing GIO backends."
 msgstr "可能您缺少 GIO 后端。"
 
-#: app/gimp-update.c:477
+#: app/gimp-update.c:476
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -4396,706 +4396,706 @@ msgstr ""
 "\n"
 "%s"
 
-#: app/actions/filters-actions.c:66
+#: app/actions/filters-actions.c:76
 msgctxt "filters-action"
 msgid "_Antialias"
 msgstr "抗锯齿(_A)"
 
-#: app/actions/filters-actions.c:71
+#: app/actions/filters-actions.c:81
 msgctxt "filters-action"
 msgid "_Color Enhance"
 msgstr "色彩增强(_C)"
 
-#: app/actions/filters-actions.c:76
+#: app/actions/filters-actions.c:86
 msgctxt "filters-action"
 msgid "L_inear Invert"
 msgstr "线性反转(_I)"
 
-#: app/actions/filters-actions.c:81
+#: app/actions/filters-actions.c:91
 msgctxt "filters-action"
 msgid "In_vert"
 msgstr "反相(_V)"
 
-#: app/actions/filters-actions.c:86
+#: app/actions/filters-actions.c:96
 msgctxt "filters-action"
 msgid "_Value Invert"
 msgstr "明度反转(_V)"
 
-#: app/actions/filters-actions.c:91
+#: app/actions/filters-actions.c:101
 msgctxt "filters-action"
 msgid "_Stretch Contrast HSV"
 msgstr "拉伸对比度 HSV (_S)"
 
-#: app/actions/filters-actions.c:99
+#: app/actions/filters-actions.c:109
 msgctxt "filters-action"
 msgid "_Dilate"
 msgstr "膨胀(_D)"
 
-#: app/actions/filters-actions.c:100
+#: app/actions/filters-actions.c:110
 msgctxt "filters-action"
 msgid "Grow lighter areas of the image"
 msgstr "增长图像的较亮区域"
 
-#: app/actions/filters-actions.c:115
+#: app/actions/filters-actions.c:125
 msgctxt "filters-action"
 msgid "_Erode"
 msgstr "腐蚀(_E)"
 
-#: app/actions/filters-actions.c:116
+#: app/actions/filters-actions.c:126
 msgctxt "filters-action"
 msgid "Grow darker areas of the image"
 msgstr "增长图像的较暗区域"
 
-#: app/actions/filters-actions.c:134
+#: app/actions/filters-actions.c:144
 msgctxt "filters-action"
 msgid "_Alien Map..."
 msgstr "奇异映射(_A)…"
 
-#: app/actions/filters-actions.c:139
+#: app/actions/filters-actions.c:149
 msgctxt "filters-action"
 msgid "_Apply Canvas..."
 msgstr "应用画布(_A)…"
 
-#: app/actions/filters-actions.c:144
+#: app/actions/filters-actions.c:154
 msgctxt "filters-action"
 msgid "Apply _Lens..."
 msgstr "应用镜头(_L)…"
 
-#: app/actions/filters-actions.c:149
+#: app/actions/filters-actions.c:159
 msgctxt "filters-action"
 msgid "_Bayer Matrix..."
 msgstr "拜耳矩阵(_B)…"
 
-#: app/actions/filters-actions.c:154
+#: app/actions/filters-actions.c:164
 msgctxt "filters-action"
 msgid "_Bloom..."
 msgstr "光晕(_B)…"
 
-#: app/actions/filters-actions.c:159
+#: app/actions/filters-actions.c:169
 msgctxt "filters-action"
 msgid "B_rightness-Contrast..."
 msgstr "亮度-对比度(_R)…"
 
-#: app/actions/filters-actions.c:164
+#: app/actions/filters-actions.c:174
 msgctxt "filters-action"
 msgid "_Bump Map..."
 msgstr "凹凸映射(_B)…"
 
-#: app/actions/filters-actions.c:169
+#: app/actions/filters-actions.c:179
 msgctxt "filters-action"
 msgid "_Color to Gray..."
 msgstr "彩色到灰度(_C)…"
 
-#: app/actions/filters-actions.c:174
+#: app/actions/filters-actions.c:184
 msgctxt "filters-action"
 msgid "Ca_rtoon..."
 msgstr "卡通(_R)…"
 
-#: app/actions/filters-actions.c:179
+#: app/actions/filters-actions.c:189
 msgctxt "filters-action"
 msgid "_Channel Mixer..."
 msgstr "通道混合器(_C)…"
 
-#: app/actions/filters-actions.c:184
+#: app/actions/filters-actions.c:194
 msgctxt "filters-action"
 msgid "_Checkerboard..."
 msgstr "棋盘(_C)…"
 
-#: app/actions/filters-actions.c:189
+#: app/actions/filters-actions.c:199
 msgctxt "filters-action"
 msgid "Color _Balance..."
 msgstr "色彩平衡(_B)…"
 
-#: app/actions/filters-actions.c:194
+#: app/actions/filters-actions.c:204
 msgctxt "filters-action"
 msgid "_Color Exchange..."
 msgstr "颜色交换(_C)…"
 
-#: app/actions/filters-actions.c:199
+#: app/actions/filters-actions.c:209
 msgctxt "filters-action"
 msgid "Colori_ze..."
 msgstr "单色化(_Z)…"
 
-#: app/actions/filters-actions.c:204
+#: app/actions/filters-actions.c:214
 msgctxt "filters-action"
 msgid "Dithe_r..."
 msgstr "抖动(_R)…"
 
-#: app/actions/filters-actions.c:209
+#: app/actions/filters-actions.c:219
 msgctxt "filters-action"
 msgid "_Rotate Colors..."
 msgstr "旋转颜色(_R)…"
 
-#: app/actions/filters-actions.c:214
+#: app/actions/filters-actions.c:224
 msgctxt "filters-action"
 msgid "Color T_emperature..."
 msgstr "色温(_E)…"
 
-#: app/actions/filters-actions.c:219
+#: app/actions/filters-actions.c:229
 msgctxt "filters-action"
 msgid "Color to _Alpha..."
 msgstr "颜色到透明(_A)…"
 
-#: app/actions/filters-actions.c:224
+#: app/actions/filters-actions.c:234
 msgctxt "filters-action"
 msgid "_Extract Component..."
 msgstr "提取分量(_E)…"
 
-#: app/actions/filters-actions.c:229
+#: app/actions/filters-actions.c:239
 msgctxt "filters-action"
 msgid "_Convolution Matrix..."
 msgstr "卷积矩阵(_C)…"
 
-#: app/actions/filters-actions.c:234
+#: app/actions/filters-actions.c:244
 msgctxt "filters-action"
 msgid "_Cubism..."
 msgstr "立体主义(_C)…"
 
-#: app/actions/filters-actions.c:239
+#: app/actions/filters-actions.c:249
 msgctxt "filters-action"
 msgid "_Curves..."
 msgstr "曲线(_C)…"
 
-#: app/actions/filters-actions.c:244
+#: app/actions/filters-actions.c:254
 msgctxt "filters-action"
 msgid "_Deinterlace..."
 msgstr "反交错(_D)…"
 
-#: app/actions/filters-actions.c:249
+#: app/actions/filters-actions.c:259
 msgctxt "filters-action"
 msgid "_Desaturate..."
 msgstr "去色(_D)…"
 
-#: app/actions/filters-actions.c:254
+#: app/actions/filters-actions.c:264
 msgctxt "filters-action"
 msgid "Difference of _Gaussians..."
 msgstr "高斯差分(_G)…"
 
-#: app/actions/filters-actions.c:259
+#: app/actions/filters-actions.c:269
 msgctxt "filters-action"
 msgid "D_iffraction Patterns..."
 msgstr "衍射图案(_I)…"
 
-#: app/actions/filters-actions.c:264
+#: app/actions/filters-actions.c:274
 msgctxt "filters-action"
 msgid "_Displace..."
 msgstr "置换(_D)…"
 
-#: app/actions/filters-actions.c:269
+#: app/actions/filters-actions.c:279
 msgctxt "filters-action"
 msgid "Distance _Map..."
 msgstr "距离映射(_M)…"
 
-#: app/actions/filters-actions.c:274
+#: app/actions/filters-actions.c:284
 msgctxt "filters-action"
 msgid "_Drop Shadow..."
 msgstr "投影(_D)…"
 
-#: app/actions/filters-actions.c:279
+#: app/actions/filters-actions.c:289
 msgctxt "filters-action"
 msgid "_Edge..."
 msgstr "边缘(_E)…"
 
-#: app/actions/filters-actions.c:284
+#: app/actions/filters-actions.c:294
 msgctxt "filters-action"
 msgid "_Laplace..."
 msgstr "拉普拉斯(_L)…"
 
-#: app/actions/filters-actions.c:289
+#: app/actions/filters-actions.c:299
 msgctxt "filters-action"
 msgid "_Neon..."
 msgstr "霓虹(_N)…"
 
-#: app/actions/filters-actions.c:294
+#: app/actions/filters-actions.c:304
 msgctxt "filters-action"
 msgid "_Sobel..."
 msgstr "索贝尔(_S)…"
 
-#: app/actions/filters-actions.c:299
+#: app/actions/filters-actions.c:309
 msgctxt "filters-action"
 msgid "_Emboss..."
 msgstr "浮雕(_E)…"
 
-#: app/actions/filters-actions.c:304
+#: app/actions/filters-actions.c:314
 msgctxt "filters-action"
 msgid "En_grave..."
 msgstr "雕刻(_G)…"
 
-#: app/actions/filters-actions.c:309
+#: app/actions/filters-actions.c:319
 msgctxt "filters-action"
 msgid "E_xposure..."
 msgstr "曝光(_X)…"
 
-#: app/actions/filters-actions.c:314
+#: app/actions/filters-actions.c:324
 msgctxt "filters-action"
 msgid "_Fattal et al. 2002..."
 msgstr "_Fattal et al. 2002..."
 
-#: app/actions/filters-actions.c:319
+#: app/actions/filters-actions.c:329
 msgctxt "filters-action"
 msgid "_Focus Blur..."
 msgstr "对焦模糊(_F)…"
 
-#: app/actions/filters-actions.c:324
+#: app/actions/filters-actions.c:334
 msgctxt "filters-action"
 msgid "_Fractal Trace..."
 msgstr "分形追踪(_F)…"
 
-#: app/actions/filters-actions.c:329
+#: app/actions/filters-actions.c:339
 msgctxt "filters-action"
 msgid "_Gaussian Blur..."
 msgstr "高斯模糊(_G)…"
 
-#: app/actions/filters-actions.c:334
+#: app/actions/filters-actions.c:344
 msgctxt "filters-action"
 msgid "_Selective Gaussian Blur..."
 msgstr "选择性高斯模糊(_S)…"
 
-#: app/actions/filters-actions.c:339
+#: app/actions/filters-actions.c:349
 msgctxt "filters-action"
 msgid "_GEGL Graph..."
 msgstr "_GEGL 图表…"
 
-#: app/actions/filters-actions.c:344
+#: app/actions/filters-actions.c:354
 msgctxt "filters-action"
 msgid "_Grid..."
 msgstr "网格(_G)…"
 
-#: app/actions/filters-actions.c:349
+#: app/actions/filters-actions.c:359
 msgctxt "filters-action"
 msgid "_High Pass..."
 msgstr "高通滤波(_H)…"
 
-#: app/actions/filters-actions.c:354
+#: app/actions/filters-actions.c:364
 msgctxt "filters-action"
 msgid "Hue-_Chroma..."
 msgstr "色相-彩度(_C)…"
 
-#: app/actions/filters-actions.c:359
+#: app/actions/filters-actions.c:369
 msgctxt "filters-action"
 msgid "Hue-_Saturation..."
 msgstr "色相-饱和度(_S)…"
 
-#: app/actions/filters-actions.c:364
+#: app/actions/filters-actions.c:374
 msgctxt "filters-action"
 msgid "_Illusion..."
 msgstr "幻象(_I)…"
 
-#: app/actions/filters-actions.c:369
+#: app/actions/filters-actions.c:379
 msgctxt "filters-action"
 msgid "_Image Gradient..."
 msgstr "图像渐变(_I)…"
 
-#: app/actions/filters-actions.c:374
+#: app/actions/filters-actions.c:384
 msgctxt "filters-action"
 msgid "_Kaleidoscope..."
 msgstr "万花筒(_K)…"
 
-#: app/actions/filters-actions.c:379
+#: app/actions/filters-actions.c:389
 msgctxt "filters-action"
 msgid "Le_ns Blur..."
 msgstr "镜头模糊(_N)…"
 
-#: app/actions/filters-actions.c:384
+#: app/actions/filters-actions.c:394
 msgctxt "filters-action"
 msgid "Le_ns Distortion..."
 msgstr "镜头畸变(_N)…"
 
-#: app/actions/filters-actions.c:389
+#: app/actions/filters-actions.c:399
 msgctxt "filters-action"
 msgid "Lens _Flare..."
 msgstr "镜头光晕(_F)…"
 
-#: app/actions/filters-actions.c:394
+#: app/actions/filters-actions.c:404
 msgctxt "filters-action"
 msgid "_Levels..."
 msgstr "色阶(_L)…"
 
-#: app/actions/filters-actions.c:399
+#: app/actions/filters-actions.c:409
 msgctxt "filters-action"
 msgid "_Linear Sinusoid..."
 msgstr "线性正弦曲线(_L)…"
 
-#: app/actions/filters-actions.c:404
+#: app/actions/filters-actions.c:414
 msgctxt "filters-action"
 msgid "_Little Planet..."
 msgstr "小行星(_L)…"
 
-#: app/actions/filters-actions.c:409
+#: app/actions/filters-actions.c:419
 msgctxt "filters-action"
 msgid "_Long Shadow..."
 msgstr "长阴影(_L)…"
 
-#: app/actions/filters-actions.c:414
+#: app/actions/filters-actions.c:424
 msgctxt "filters-action"
 msgid "_Mantiuk 2006..."
 msgstr "_Mantiuk 2006..."
 
-#: app/actions/filters-actions.c:419
+#: app/actions/filters-actions.c:429
 msgctxt "filters-action"
 msgid "_Maze..."
 msgstr "迷宫(_M)…"
 
-#: app/actions/filters-actions.c:424
+#: app/actions/filters-actions.c:434
 msgctxt "filters-action"
 msgid "Mean C_urvature Blur..."
 msgstr "均值曲率模糊(_U)…"
 
-#: app/actions/filters-actions.c:429
+#: app/actions/filters-actions.c:439
 msgctxt "filters-action"
 msgid "_Median Blur..."
 msgstr "中值模糊(_M)…"
 
-#: app/actions/filters-actions.c:434
+#: app/actions/filters-actions.c:444
 msgctxt "filters-action"
 msgid "_Mono Mixer..."
 msgstr "单色混合器(_M)…"
 
-#: app/actions/filters-actions.c:439
+#: app/actions/filters-actions.c:449
 msgctxt "filters-action"
 msgid "_Mosaic..."
 msgstr "马赛克(_M)…"
 
-#: app/actions/filters-actions.c:444
+#: app/actions/filters-actions.c:454
 msgctxt "filters-action"
 msgid "_Circular Motion Blur..."
 msgstr "圆周运动模糊(_C)…"
 
-#: app/actions/filters-actions.c:449
+#: app/actions/filters-actions.c:459
 msgctxt "filters-action"
 msgid "_Linear Motion Blur..."
 msgstr "线性运动模糊(_L)…"
 
-#: app/actions/filters-actions.c:454
+#: app/actions/filters-actions.c:464
 msgctxt "filters-action"
 msgid "_Zoom Motion Blur..."
 msgstr "缩放运动模糊(_Z)…"
 
-#: app/actions/filters-actions.c:459
+#: app/actions/filters-actions.c:469
 msgctxt "filters-action"
 msgid "_Cell Noise..."
 msgstr "单元噪点(_C)…"
 
-#: app/actions/filters-actions.c:464
+#: app/actions/filters-actions.c:474
 msgctxt "filters-action"
 msgid "_Newsprint..."
 msgstr "报纸(_N)…"
 
-#: app/actions/filters-actions.c:469
+#: app/actions/filters-actions.c:479
 msgctxt "filters-action"
 msgid "_CIE lch Noise..."
 msgstr "CIE lch 噪点(_C)…"
 
-#: app/actions/filters-actions.c:474
+#: app/actions/filters-actions.c:484
 msgctxt "filters-action"
 msgid "HS_V Noise..."
 msgstr "HSV 噪点(_V)…"
 
-#: app/actions/filters-actions.c:479
+#: app/actions/filters-actions.c:489
 msgctxt "filters-action"
 msgid "_Hurl..."
 msgstr "投掷(_H)…"
 
-#: app/actions/filters-actions.c:484
+#: app/actions/filters-actions.c:494
 msgctxt "filters-action"
 msgid "Perlin _Noise..."
 msgstr "柏林噪点(_N)…"
 
-#: app/actions/filters-actions.c:489
+#: app/actions/filters-actions.c:499
 msgctxt "filters-action"
 msgid "_Pick..."
 msgstr "拾取(_P)…"
 
-#: app/actions/filters-actions.c:494
+#: app/actions/filters-actions.c:504
 msgctxt "filters-action"
 msgid "_RGB Noise..."
 msgstr "_RGB 噪点…"
 
-#: app/actions/filters-actions.c:499
+#: app/actions/filters-actions.c:509
 msgctxt "filters-action"
 msgid "Noise R_eduction..."
 msgstr "降噪(_E)…"
 
-#: app/actions/filters-actions.c:504
+#: app/actions/filters-actions.c:514
 msgctxt "filters-action"
 msgid "_Simplex Noise..."
 msgstr "单一噪点(_S)…"
 
-#: app/actions/filters-actions.c:509
+#: app/actions/filters-actions.c:519
 msgctxt "filters-action"
 msgid "_Slur..."
 msgstr "模糊(_S)…"
 
-#: app/actions/filters-actions.c:514
+#: app/actions/filters-actions.c:524
 msgctxt "filters-action"
 msgid "_Solid Noise..."
 msgstr "固态噪点(_S)…"
 
-#: app/actions/filters-actions.c:519
+#: app/actions/filters-actions.c:529
 msgctxt "filters-action"
 msgid "Sp_read..."
 msgstr "散布(_R)…"
 
-#: app/actions/filters-actions.c:524
+#: app/actions/filters-actions.c:534
 msgctxt "filters-action"
 msgid "_Normal Map..."
 msgstr "法线映射(_N)…"
 
-#: app/actions/filters-actions.c:529
+#: app/actions/filters-actions.c:539
 msgctxt "filters-action"
 msgid "_Offset..."
 msgstr "偏移(_O)…"
 
-#: app/actions/filters-actions.c:534
+#: app/actions/filters-actions.c:544
 msgctxt "filters-action"
 msgid "Oili_fy..."
 msgstr "油画(_F)…"
 
-#: app/actions/filters-actions.c:539
+#: app/actions/filters-actions.c:549
 msgctxt "filters-action"
 msgid "_Panorama Projection..."
 msgstr "全景投影(_P)…"
 
-#: app/actions/filters-actions.c:544
+#: app/actions/filters-actions.c:554
 msgctxt "filters-action"
 msgid "_Photocopy..."
 msgstr "影印(_P)…"
 
-#: app/actions/filters-actions.c:549
+#: app/actions/filters-actions.c:559
 msgctxt "filters-action"
 msgid "_Pixelize..."
 msgstr "像素化(_P)…"
 
-#: app/actions/filters-actions.c:554
+#: app/actions/filters-actions.c:564
 msgctxt "filters-action"
 msgid "_Plasma..."
 msgstr "等离子(_P)…"
 
-#: app/actions/filters-actions.c:559
+#: app/actions/filters-actions.c:569
 msgctxt "filters-action"
 msgid "P_olar Coordinates..."
 msgstr "极坐标(_O)…"
 
-#: app/actions/filters-actions.c:564
+#: app/actions/filters-actions.c:574
 msgctxt "filters-action"
 msgid "_Posterize..."
 msgstr "色相分离(_P)…"
 
-#: app/actions/filters-actions.c:569
+#: app/actions/filters-actions.c:579
 msgctxt "filters-action"
 msgid "_Recursive Transform..."
 msgstr "递归变换(_R)…"
 
-#: app/actions/filters-actions.c:574
+#: app/actions/filters-actions.c:584
 msgctxt "filters-action"
 msgid "_Red Eye Removal..."
 msgstr "去除红眼(_R)…"
 
-#: app/actions/filters-actions.c:579
+#: app/actions/filters-actions.c:589
 msgctxt "filters-action"
 msgid "_Reinhard 2005..."
 msgstr "_Reinhard 2005..."
 
-#: app/actions/filters-actions.c:584
+#: app/actions/filters-actions.c:594
 msgctxt "filters-action"
 msgid "RGB _Clip..."
 msgstr "RGB 片段(_C)…"
 
-#: app/actions/filters-actions.c:589
+#: app/actions/filters-actions.c:599
 msgctxt "filters-action"
 msgid "_Ripple..."
 msgstr "波纹(_R)…"
 
-#: app/actions/filters-actions.c:594
+#: app/actions/filters-actions.c:604
 msgctxt "filters-action"
 msgid "Sat_uration..."
 msgstr "饱和度(_U)…"
 
-#: app/actions/filters-actions.c:599
+#: app/actions/filters-actions.c:609
 msgctxt "filters-action"
 msgid "_Semi-Flatten..."
 msgstr "半平整(_S)…"
 
-#: app/actions/filters-actions.c:604
+#: app/actions/filters-actions.c:614
 msgctxt "filters-action"
 msgid "_Sepia..."
 msgstr "深褐色(_S)…"
 
-#: app/actions/filters-actions.c:609
+#: app/actions/filters-actions.c:619
 msgctxt "filters-action"
 msgid "S_hadows-Highlights..."
 msgstr "阴影-高光(_H)…"
 
-#: app/actions/filters-actions.c:614
+#: app/actions/filters-actions.c:624
 msgctxt "filters-action"
 msgid "_Shift..."
 msgstr "偏移(_S)…"
 
-#: app/actions/filters-actions.c:619
+#: app/actions/filters-actions.c:629
 msgctxt "filters-action"
 msgid "_Sinus..."
 msgstr "弯曲(_S)…"
 
-#: app/actions/filters-actions.c:624
+#: app/actions/filters-actions.c:634
 msgctxt "filters-action"
 msgid "_Simple Linear Iterative Clustering..."
 msgstr "简单线性迭代聚类(_S)…"
 
-#: app/actions/filters-actions.c:629
+#: app/actions/filters-actions.c:639
 msgctxt "filters-action"
 msgid "_Symmetric Nearest Neighbor..."
 msgstr "对称的最近相邻(_S)…"
 
-#: app/actions/filters-actions.c:634
+#: app/actions/filters-actions.c:644
 msgctxt "filters-action"
 msgid "_Softglow..."
 msgstr "柔光(_S)…"
 
-#: app/actions/filters-actions.c:639
+#: app/actions/filters-actions.c:649
 msgctxt "filters-action"
 msgid "Spheri_ze..."
 msgstr "球面化(_Z)…"
 
-#: app/actions/filters-actions.c:644
+#: app/actions/filters-actions.c:654
 msgctxt "filters-action"
 msgid "S_piral..."
 msgstr "螺旋(_P)…"
 
-#: app/actions/filters-actions.c:649
+#: app/actions/filters-actions.c:659
 msgctxt "filters-action"
 msgid "_Stretch Contrast..."
 msgstr "拉伸对比度(_S)…"
 
-#: app/actions/filters-actions.c:654
+#: app/actions/filters-actions.c:664
 msgctxt "filters-action"
 msgid "_Stress..."
 msgstr "Stress(_S)…"
 
-#: app/actions/filters-actions.c:659
+#: app/actions/filters-actions.c:669
 msgctxt "filters-action"
 msgid "Super_nova..."
 msgstr "超新星(_N)…"
 
-#: app/actions/filters-actions.c:664
+#: app/actions/filters-actions.c:674
 msgctxt "filters-action"
 msgid "_Threshold..."
 msgstr "阈值(_T)…"
 
-#: app/actions/filters-actions.c:669
+#: app/actions/filters-actions.c:679
 msgctxt "filters-action"
 msgid "_Threshold Alpha..."
 msgstr "临界透明(_T)…"
 
-#: app/actions/filters-actions.c:674
+#: app/actions/filters-actions.c:684
 msgctxt "filters-action"
 msgid "_Glass Tile..."
 msgstr "玻璃平铺(_G)…"
 
-#: app/actions/filters-actions.c:679
+#: app/actions/filters-actions.c:689
 msgctxt "filters-action"
 msgid "_Paper Tile..."
 msgstr "纸片平铺(_P)…"
 
-#: app/actions/filters-actions.c:684
+#: app/actions/filters-actions.c:694
 msgctxt "filters-action"
 msgid "_Tile Seamless..."
 msgstr "无缝平铺(_T)…"
 
-#: app/actions/filters-actions.c:689
+#: app/actions/filters-actions.c:699
 msgctxt "filters-action"
 msgid "Sharpen (_Unsharp Mask)..."
 msgstr "锐化(虚光蒙板)(_U)…"
 
-#: app/actions/filters-actions.c:694
+#: app/actions/filters-actions.c:704
 msgctxt "filters-action"
 msgid "_Value Propagate..."
 msgstr "明度增殖(_V)…"
 
-#: app/actions/filters-actions.c:699
+#: app/actions/filters-actions.c:709
 msgctxt "filters-action"
 msgid "_Variable Blur..."
 msgstr "变量模糊(_V)…"
 
-#: app/actions/filters-actions.c:704
+#: app/actions/filters-actions.c:714
 msgctxt "filters-action"
 msgid "Vi_deo Degradation..."
 msgstr "视频劣化(_D)…"
 
-#: app/actions/filters-actions.c:709
+#: app/actions/filters-actions.c:719
 msgctxt "filters-action"
 msgid "_Vignette..."
 msgstr "晕影(_V)…"
 
-#: app/actions/filters-actions.c:714
+#: app/actions/filters-actions.c:724
 msgctxt "filters-action"
 msgid "_Waterpixels..."
 msgstr "水像素(_W)…"
 
-#: app/actions/filters-actions.c:719
+#: app/actions/filters-actions.c:729
 msgctxt "filters-action"
 msgid "_Waves..."
 msgstr "水波(_W)…"
 
-#: app/actions/filters-actions.c:724
+#: app/actions/filters-actions.c:734
 msgctxt "filters-action"
 msgid "W_hirl and Pinch..."
 msgstr "旋转和挤压(_H)…"
 
-#: app/actions/filters-actions.c:729
+#: app/actions/filters-actions.c:739
 msgctxt "filters-action"
 msgid "W_ind..."
 msgstr "风(_I)…"
 
-#: app/actions/filters-actions.c:737
+#: app/actions/filters-actions.c:747
 msgctxt "filters-action"
 msgid "Re_peat Last"
 msgstr "重复上次操作(_P)"
 
-#: app/actions/filters-actions.c:739
+#: app/actions/filters-actions.c:749
 msgctxt "filters-action"
 msgid "Rerun the last used filter using the same settings"
 msgstr "用同样的设置重新运行上次使用的滤镜"
 
-#: app/actions/filters-actions.c:744
+#: app/actions/filters-actions.c:754
 msgctxt "filters-action"
 msgid "R_e-Show Last"
 msgstr "显示上次操作(_E)"
 
-#: app/actions/filters-actions.c:745
+#: app/actions/filters-actions.c:755
 msgctxt "filters-action"
 msgid "Show the last used filter dialog again"
 msgstr "再次显示上次使用的滤镜对话框"
+
+#: app/actions/filters-actions.c:1109
+#, c-format
+msgid "Re_peat \"%s\""
+msgstr "重复“%s”(_P)"
+
+#: app/actions/filters-actions.c:1110
+#, c-format
+msgid "R_e-Show \"%s\""
+msgstr "重新显示“%s”(_E)"
+
+#: app/actions/filters-actions.c:1148
+msgid "Repeat Last"
+msgstr "重复上次操作"
+
+#: app/actions/filters-actions.c:1150
+msgid "Re-Show Last"
+msgstr "显示上次操作"
+
+#: app/actions/filters-actions.c:1153 app/actions/filters-actions.c:1155
+msgid "No last used filters"
+msgstr "无上次使用滤镜"
 
 #. TRANSLATORS: %s is the title of a GEGL operation (filter), after
 #. * which we append "..." as the standardized labelling to indicate
 #. * that this action raises a dialog.
 #.
-#: app/actions/filters-actions.c:876
+#: app/actions/filters-actions.c:1350
 #, c-format
 msgid "%s..."
 msgstr "%s…"
-
-#: app/actions/filters-actions.c:1213
-#, c-format
-msgid "Re_peat \"%s\""
-msgstr "重复“%s”(_P)"
-
-#: app/actions/filters-actions.c:1214
-#, c-format
-msgid "R_e-Show \"%s\""
-msgstr "重新显示“%s”(_E)"
-
-#: app/actions/filters-actions.c:1252
-msgid "Repeat Last"
-msgstr "重复上次操作"
-
-#: app/actions/filters-actions.c:1254
-msgid "Re-Show Last"
-msgstr "显示上次操作"
-
-#: app/actions/filters-actions.c:1257 app/actions/filters-actions.c:1259
-msgid "No last used filters"
-msgstr "无上次使用滤镜"
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:341 app/tools/gimppainttool.c:355
@@ -12715,81 +12715,81 @@ msgstr "被粘贴的图层"
 msgid "Global Buffer"
 msgstr "全局缓冲区"
 
-#: app/core/gimpextension.c:284
+#: app/core/gimpextension.c:286
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
 "\"%s\""
 msgstr "无效的 AppStream 元数据：查找扩展“%s”的默认截图失败"
 
-#: app/core/gimpextension.c:310
+#: app/core/gimpextension.c:312
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr "无效的 AppStream 元数据：加载图像时出错：“%s”"
 
-#: app/core/gimpextension.c:437
+#: app/core/gimpextension.c:439
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr "扩展应用数据必须为“组件”类型，但发现了“%s”。"
 
-#: app/core/gimpextension.c:453
+#: app/core/gimpextension.c:455
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "扩展应用数据必须扩展“org.gimp.GIMP”。"
 
-#: app/core/gimpextension.c:467
+#: app/core/gimpextension.c:469
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr "扩展应用数据 ID（“%s”）和目录（“%s”）必须相同。"
 
-#: app/core/gimpextension.c:495
+#: app/core/gimpextension.c:497
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr "扩展的应用数据必须在 <release> 标签中标明版本。"
 
-#: app/core/gimpextension.c:521
+#: app/core/gimpextension.c:523
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "不支持的 <relation> “%s”（%s 类型）。"
 
-#: app/core/gimpextension.c:536
+#: app/core/gimpextension.c:538
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
 "mandatory."
 msgstr "<requires><id>org.gimp.GIMP</id></requires> 为了版本对比是强制性的。"
 
-#: app/core/gimpextension.c:836
+#: app/core/gimpextension.c:868
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "“%s”不是一个相关路径。"
 
-#: app/core/gimpextension.c:870
+#: app/core/gimpextension.c:902
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "“%s”不是该扩展的子项。"
 
-#: app/core/gimpextension.c:884
+#: app/core/gimpextension.c:916
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "“%s”不是目录。"
 
-#: app/core/gimpextension.c:898
+#: app/core/gimpextension.c:930
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "“%s”不是有效文件。"
 
-#: app/core/gimpextensionmanager.c:841
+#: app/core/gimpextensionmanager.c:880
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "系统扩展不能被卸载。"
 
-#: app/core/gimpextensionmanager.c:1053
+#: app/core/gimpextensionmanager.c:1132
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "跳过扩展“%s”：%s\n"
 
-#: app/core/gimpextensionmanager.c:1061
+#: app/core/gimpextensionmanager.c:1140
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "跳过扩展目录中的未知文件“%s”。\n"
@@ -13449,7 +13449,7 @@ msgid "Error loading '%s'"
 msgstr "载入“%s”时出错"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:361 app/file-data/file-data-gex.c:511
+#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:407
 #, c-format
@@ -19635,39 +19635,51 @@ msgstr "URI 中有无效的字符序列"
 msgid "Absolute path are forbidden in GIMP extension '%s': %s"
 msgstr "GIMP 扩展 %s 中不允许使用绝对路径：%s"
 
-#: app/file-data/file-data-gex.c:158
+#: app/file-data/file-data-gex.c:162
 #, c-format
 msgid "File not allowed in root of GIMP extension '%s': %s"
 msgstr "不允许存在于 GIMP 扩展“%s”根目录的文件：%s"
 
-#: app/file-data/file-data-gex.c:169
+#: app/file-data/file-data-gex.c:175
 #, c-format
 msgid "File not in GIMP extension '%s' folder id '%s': %s"
 msgstr "文件不在 GIMP 扩展“%s”的文件夹目录“%s”中：%s"
 
-#: app/file-data/file-data-gex.c:268 app/file-data/file-data-gex.c:429
-#: app/file-data/file-data-gex.c:447 app/file-data/file-data-gex.c:464
-#: app/file-data/file-data-gex.c:478
+#: app/file-data/file-data-gex.c:266 app/file-data/file-data-gex.c:273
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr "文件“mimetype”应为 GIMP 扩展“%s”中的常规文件。"
+
+#: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
+#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
+#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "解压 GIMP 扩展 %s 是发生严重错误：%s"
 
-#: app/file-data/file-data-gex.c:312
+#: app/file-data/file-data-gex.c:308
+#, c-format
+msgid ""
+"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
+"gimp-x-gex\"."
+msgstr "GIMP 扩展“%s”中的“mimetype”文件不包含“application/gimp-x-gex”。"
+
+#: app/file-data/file-data-gex.c:373
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr "GIMP 扩展“%s”目录（%s）与 AppStream 标识不同：%s"
 
-#: app/file-data/file-data-gex.c:326
+#: app/file-data/file-data-gex.c:387
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "GIMP 扩展 %s 需要 AppStream 文件：%s"
 
-#: app/file-data/file-data-gex.c:341 app/file-data/file-data-gex.c:488
+#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "无效的 GIMP 扩展“%s”：%s"
 
-#: app/file-data/file-data-gex.c:456
+#: app/file-data/file-data-gex.c:522
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "解压 GIMP 扩展“%s”时警告：%s\n"
@@ -19704,7 +19716,7 @@ msgstr "GIMP 扩展"
 #: app/gegl/gimp-babl.c:193 app/gegl/gimp-babl.c:194 app/gegl/gimp-babl.c:195
 #: app/gegl/gimp-babl.c:196 app/gegl/gimp-babl.c:197 app/gegl/gimp-babl.c:198
 #: app/gegl/gimp-babl.c:199 app/gegl/gimp-babl.c:200 app/gegl/gimp-babl.c:201
-#: app/plug-in/gimppluginprocedure.c:1045
+#: app/plug-in/gimppluginprocedure.c:1050
 msgid "RGB"
 msgstr "RGB"
 
@@ -19723,7 +19735,7 @@ msgstr "RGB-透明"
 #: app/gegl/gimp-babl.c:231 app/gegl/gimp-babl.c:232 app/gegl/gimp-babl.c:233
 #: app/gegl/gimp-babl.c:234 app/gegl/gimp-babl.c:235 app/gegl/gimp-babl.c:236
 #: app/gegl/gimp-babl.c:237 app/gegl/gimp-babl.c:238 app/gegl/gimp-babl.c:239
-#: app/plug-in/gimppluginprocedure.c:1063
+#: app/plug-in/gimppluginprocedure.c:1068
 msgid "Grayscale"
 msgstr "灰度"
 
@@ -19772,7 +19784,7 @@ msgstr "透明度分量"
 msgid "Indexed-alpha"
 msgstr "索引色-透明"
 
-#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1081
+#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1086
 msgid "Indexed"
 msgstr "索引"
 
@@ -21354,6 +21366,10 @@ msgstr "描边样式"
 msgid "Combine Masks"
 msgstr "组合蒙板"
 
+#: app/pdb/context-cmds.c:2076 app/pdb/fonts-cmds.c:82 app/pdb/fonts-cmds.c:149
+msgid "Failed waiting for the loading of fonts."
+msgstr "等待加载字体已失败。"
+
 #: app/pdb/drawable-cmds.c:655
 msgid "Add filter"
 msgstr "添加滤镜"
@@ -22084,35 +22100,35 @@ msgstr "正在初始化插件"
 msgid "Starting Extensions"
 msgstr "正在启动扩展"
 
-#: app/plug-in/gimppluginprocedure.c:1049
+#: app/plug-in/gimppluginprocedure.c:1054
 msgid "RGB without alpha"
 msgstr "RGB 无透明"
 
-#: app/plug-in/gimppluginprocedure.c:1053
+#: app/plug-in/gimppluginprocedure.c:1058
 msgid "RGB with alpha"
 msgstr "RGB 带透明"
 
-#: app/plug-in/gimppluginprocedure.c:1067
+#: app/plug-in/gimppluginprocedure.c:1072
 msgid "Grayscale without alpha"
 msgstr "灰度无透明"
 
-#: app/plug-in/gimppluginprocedure.c:1071
+#: app/plug-in/gimppluginprocedure.c:1076
 msgid "Grayscale with alpha"
 msgstr "灰度带透明"
 
-#: app/plug-in/gimppluginprocedure.c:1085
+#: app/plug-in/gimppluginprocedure.c:1090
 msgid "Indexed without alpha"
 msgstr "索引色无透明"
 
-#: app/plug-in/gimppluginprocedure.c:1089
+#: app/plug-in/gimppluginprocedure.c:1094
 msgid "Indexed with alpha"
 msgstr "索引色带透明"
 
-#: app/plug-in/gimppluginprocedure.c:1100
+#: app/plug-in/gimppluginprocedure.c:1105
 msgid "This plug-in only works on the following layer types:"
 msgstr "该插件仅适用于以下图层类型："
 
-#: app/plug-in/gimppluginprocedure.c:1465
+#: app/plug-in/gimppluginprocedure.c:1470
 #, c-format
 msgid ""
 "Calling error for '%s':\n"
@@ -22121,7 +22137,7 @@ msgstr ""
 "“%s”调用错误：\n"
 "%s"
 
-#: app/plug-in/gimppluginprocedure.c:1477
+#: app/plug-in/gimppluginprocedure.c:1482
 #, c-format
 msgid ""
 "Execution error for '%s':\n"
