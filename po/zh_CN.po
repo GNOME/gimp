@@ -23,8 +23,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-09 10:39+0000\n"
-"PO-Revision-Date: 2026-12-10 08:34+0800\n"
+"POT-Creation-Date: 2026-12-09 21:41+0000\n"
+"PO-Revision-Date: 2026-12-10 16:19+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -3177,7 +3177,7 @@ msgstr "关于(_A)"
 #: app/actions/dialogs-actions.c:371
 msgctxt "dialogs-action"
 msgid "_Search and Run a Command"
-msgstr "搜索并运行一个命令(_S)"
+msgstr "搜索并运行命令(_S)"
 
 #: app/actions/dialogs-actions.c:373
 msgctxt "dialogs-action"
@@ -21443,7 +21443,7 @@ msgctxt "undo-type"
 msgid "Threshold"
 msgstr "阀值"
 
-#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:378 app/pdb/edit-cmds.c:461
+#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:380 app/pdb/edit-cmds.c:463
 msgid "All specified drawables must belong to the same image."
 msgstr "所有指定的可绘区必须属于相同图像。"
 
