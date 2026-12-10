@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
 "POT-Creation-Date: 2026-12-09 21:41+0000\n"
-"PO-Revision-Date: 2026-12-10 16:19+0800\n"
+"PO-Revision-Date: 2026-12-10 17:48+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -408,7 +408,7 @@ msgstr "颜色表"
 
 #: app/actions/actions.c:129
 msgid "Context"
-msgstr "环境"
+msgstr "上下文"
 
 #: app/actions/actions.c:132 app/dialogs/dialogs.c:328
 msgid "Pointer Information"
@@ -5587,7 +5587,7 @@ msgstr "打开 GIMP 用户手册"
 #: app/actions/help-actions.c:45
 msgctxt "help-action"
 msgid "_Context Help"
-msgstr "环境帮助(_C)"
+msgstr "上下文帮助(_C)"
 
 #: app/actions/help-actions.c:46
 msgctxt "help-action"
@@ -10595,8 +10595,8 @@ msgid ""
 "Context-dependent mouse pointers are helpful.  They are enabled by default.  "
 "However, they require overhead that you may want to do without."
 msgstr ""
-"环境相关的鼠标指针很有用。它们默认是启用的。但是它们也需要一定的系统负荷，这"
-"点可能您并不想要。"
+"上下文相关的鼠标指针很有用。它们默认是启用的。但是它们也需要一定的系统负荷，"
+"这点可能您并不想要。"
 
 #: app/config/gimprc-blurbs.h:88
 msgid "Merge menu and title bar (client-side decoration)"
