@@ -5608,13 +5608,14 @@ add_merged_image (GimpImage     *image,
           alpha_visible = FALSE;
           /* Quick mask channel*/
           if (img_a->quick_mask_id)
-            if (i == img_a->quick_mask_id - base_channels + offset)
+            if ((i == img_a->quick_mask_id - base_channels + offset) &&
+                (i + offset) < img_a->alpha_names->len)
               {
                 /* Free "Quick Mask" channel name */
                 alpha_name = g_ptr_array_index (img_a->alpha_names, i + offset);
                 if (alpha_name)
                   g_free (alpha_name);
-                alpha_name = g_strdup (GIMP_IMAGE_QUICK_MASK_NAME);
+                alpha_name    = g_strdup (GIMP_IMAGE_QUICK_MASK_NAME);
                 alpha_visible = TRUE;
               }
           if (! alpha_name && img_a->alpha_names)
