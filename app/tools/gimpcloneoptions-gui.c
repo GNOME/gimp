@@ -129,10 +129,7 @@ gimp_clone_options_gui_context_image_changed (GimpContext       *context,
                                               options);
       if (image)
         {
-          g_signal_connect_object (image, "selected-channels-changed",
-                                   G_CALLBACK (gimp_clone_options_gui_drawables_changed),
-                                   options, 0);
-          g_signal_connect_object (image, "selected-layers-changed",
+          g_signal_connect_object (image, "selected-drawables-changed",
                                    G_CALLBACK (gimp_clone_options_gui_drawables_changed),
                                    options, 0);
           gimp_clone_options_gui_drawables_changed (image, options);
