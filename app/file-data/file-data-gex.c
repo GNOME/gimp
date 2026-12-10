@@ -267,11 +267,12 @@ file_gex_validate (GFile        *file,
                                                 gimp_file_get_utf8_name (file));
                           break;
                         }
-                      else if (archive_entry_size (entry) != 16)
+                      else if (archive_entry_size (entry) != strlen (GIMP_GEX_MIMETYPE))
                         {
                           *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
-                                                _("The file \"mimetype\" should be a regular file in GIMP extension '%s'."),
-                                                gimp_file_get_utf8_name (file));
+                                                _("The file \"mimetype\" in GIMP extension '%s' contains %ld bytes (expected file size: %ld bytes)."),
+                                                gimp_file_get_utf8_name (file),
+                                                archive_entry_size (entry), strlen (GIMP_GEX_MIMETYPE));
                           break;
                         }
                       mimestring = g_string_new ("");
@@ -301,12 +302,12 @@ file_gex_validate (GFile        *file,
                           mimestring = g_string_append_len (mimestring, (const gchar *) buffer, size);
                         }
 
-                      if (g_strcmp0 (mimetype, "application/gimp-x-gex") != 0)
+                      if (g_strcmp0 (mimetype, GIMP_GEX_MIMETYPE) != 0)
                         {
                           if (*error == NULL)
                             *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
-                                                  _("The \"mimetype\" file in GIMP extension '%s' does not contain \"application/gimp-x-gex\"."),
-                                                  gimp_file_get_utf8_name (file));
+                                                  _("The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."),
+                                                  gimp_file_get_utf8_name (file), GIMP_GEX_MIMETYPE);
                           break;
                         }
                       continue;
