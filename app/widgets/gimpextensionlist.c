@@ -149,12 +149,12 @@ gimp_extension_list_new (GimpExtensionManager *manager)
   list = g_object_new (GIMP_TYPE_EXTENSION_LIST, NULL);
   list->p->manager  = manager;
 
-  g_signal_connect (manager, "extension-installed",
-                    G_CALLBACK (gimp_extension_list_ext_installed),
-                    list);
-  g_signal_connect (manager, "extension-removed",
-                    G_CALLBACK (gimp_extension_list_ext_removed),
-                    list);
+  g_signal_connect_object (manager, "extension-installed",
+                           G_CALLBACK (gimp_extension_list_ext_installed),
+                           list, 0);
+  g_signal_connect_object (manager, "extension-removed",
+                           G_CALLBACK (gimp_extension_list_ext_removed),
+                           list, 0);
 
   return GTK_WIDGET (list);
 }
