@@ -117,14 +117,25 @@ gimp_extension_list_disable (GtkWidget *row,
 
   if (g_strcmp0 (gimp_object_get_name (extension), extension_id) == 0)
     {
-      GtkWidget *button = gtk_frame_get_label_widget (GTK_FRAME (outframe));
-      GtkWidget *image  = gtk_bin_get_child (GTK_BIN (button));
+      GtkWidget *grid     = gtk_bin_get_child (GTK_BIN (outframe));
+      GList     *children = gtk_container_get_children (GTK_CONTAINER (grid));
 
-      gtk_widget_set_sensitive (gtk_bin_get_child (GTK_BIN (outframe)), FALSE);
+      for (GList *iter = children; iter; iter = iter->next)
+        {
+          if (GTK_IS_BUTTON (iter->data))
+            {
+              GtkWidget *image  = gtk_bin_get_child (GTK_BIN (iter->data));
 
-      gtk_image_set_from_icon_name (GTK_IMAGE (image), GIMP_ICON_EDIT_UNDO,
-                                    GTK_ICON_SIZE_MENU);
-      gtk_image_set_pixel_size (GTK_IMAGE (image), 12);
+              gtk_image_set_from_icon_name (GTK_IMAGE (image), GIMP_ICON_EDIT_UNDO, GTK_ICON_SIZE_MENU);
+              gtk_image_set_pixel_size (GTK_IMAGE (image), 12);
+            }
+          else
+            {
+              gtk_widget_set_sensitive (iter->data, FALSE);
+            }
+        }
+
+      g_list_free (children);
     }
 }
 
@@ -231,15 +242,24 @@ gimp_extension_list_ext_installed (GimpExtensionManager *manager,
 
       if (extension == row_ext)
         {
-          GtkWidget *button = gtk_frame_get_label_widget (GTK_FRAME (outframe));
+          GtkWidget *grid     = gtk_bin_get_child (GTK_BIN (outframe));
+          GList     *children = gtk_container_get_children (GTK_CONTAINER (grid));
 
-          image  = gtk_bin_get_child (GTK_BIN (button));
-          gtk_widget_set_sensitive (gtk_bin_get_child (GTK_BIN (outframe)), TRUE);
+          for (GList *iter = children; iter; iter = iter->next)
+            {
+              if (GTK_IS_BUTTON (iter->data))
+                {
+                  image  = gtk_bin_get_child (GTK_BIN (iter->data));
+                  gtk_image_set_from_icon_name (GTK_IMAGE (image), GIMP_ICON_EDIT_DELETE, GTK_ICON_SIZE_MENU);
+                  gtk_image_set_pixel_size (GTK_IMAGE (image), 12);
+                }
+              else
+                {
+                  gtk_widget_set_sensitive (iter->data, TRUE);
+                }
+            }
 
-          gtk_image_set_from_icon_name (GTK_IMAGE (image), GIMP_ICON_EDIT_DELETE,
-                                        GTK_ICON_SIZE_MENU);
-          gtk_image_set_pixel_size (GTK_IMAGE (image), 12);
-
+          g_list_free (children);
           g_list_free (rows);
           return;
         }
