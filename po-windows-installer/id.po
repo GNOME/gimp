@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP Windows Installer\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2022-08-22 21:28+0200\n"
-"PO-Revision-Date: 2021-09-28 11:27+0700\n"
-"Last-Translator: Rofiquzzaki <babisayabundar@gmail.com>\n"
+"POT-Creation-Date: 2026-03-17 12:56+0000\n"
+"PO-Revision-Date: 2026-06-03 15:49+0700\n"
+"Last-Translator: Arvi Pratama <zycresth@gmail.com>\n"
 "Language-Team: Indonesian <gnome-l10n-id@googlegroups.com>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0\n"
-"X-Generator: Gtranslator 40.0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.9\n"
 "X-DL-Team: id\n"
 "X-DL-Module: gimp\n"
 "X-DL-Branch: master\n"
@@ -28,20 +28,22 @@ msgid "License Agreement"
 msgstr "Perjanjian Lisensi"
 
 #: build/windows/installer/lang/setup.isl.xml.in:10
-msgid "Setup built by Jernej Simonèiè, jernej-gimp@ena.si"
-msgstr "Setup yang dibuat oleh Jernej Simonèiè, jernej-gimp@ena.si"
+msgid "Setup built by GIMP team, gimp.org"
+msgstr "Pemasang dibuat oleh tim GIMP, gimp.org"
 
-#: build/windows/installer/lang/setup.isl.xml.in:13
-#: build/windows/installer/lang/setup.isl.xml.in:16
-msgid "This version of GIMP requires Windows 7, or a newer version of Windows."
+#: build/windows/installer/lang/setup.isl.xml.in:17
+msgid ""
+"You are trying to directly downgrade from GIMP %1 to %2.%n%nPlease remove "
+"GIMP yourself before installing this version."
 msgstr ""
-"Versi GIMP ini memerlukan Windows 7, atau versi Windows yang lebih baru."
+"Anda mencoba melakukan penurunan versi secara langsung dari GIMP %1 ke "
+"%2.%n%nSilakan hapus sendiri GIMP sebelum memasang versi ini."
 
-#: build/windows/installer/lang/setup.isl.xml.in:23
+#: build/windows/installer/lang/setup.isl.xml.in:22
 msgid "Development version"
 msgstr "Versi pengembangan"
 
-#: build/windows/installer/lang/setup.isl.xml.in:28
+#: build/windows/installer/lang/setup.isl.xml.in:27
 msgid ""
 "This is a development version of GIMP where some features may not be "
 "finished, or it may be unstable.%nThis version of GIMP is not intended for "
@@ -56,28 +58,23 @@ msgstr ""
 "pekerjaan sehari-hari karena mungkin tidak stabil, dan Anda bisa kehilangan "
 "pekerjaan Anda.%nJika Anda mengalami masalah, pertama verifikasi bahwa "
 "mereka belum selesai di GIT sebelum menghubungi pengembang atau "
-"melaporkannya di bugzilla GIMP:%n_https://gitlab.gnome.org/GNOME/gimp/issues"
-"%n%nApakah Anda ingin melanjutkan pemasangan?"
+"melaporkannya di bugzilla GIMP:%n_https://gitlab.gnome.org/GNOME/gimp/"
+"issues%n%nApakah Anda ingin melanjutkan pemasangan?"
 
-#: build/windows/installer/lang/setup.isl.xml.in:31
-#: build/windows/installer/lang/setup.isl.xml.in:54
+#: build/windows/installer/lang/setup.isl.xml.in:30
+#: build/windows/installer/lang/setup.isl.xml.in:43
 msgid "&Continue"
 msgstr "&Lanjutkan"
 
-#: build/windows/installer/lang/setup.isl.xml.in:34
+#: build/windows/installer/lang/setup.isl.xml.in:33
 msgid "Exit"
 msgstr "Keluar"
 
-#: build/windows/installer/lang/setup.isl.xml.in:44
-msgid ""
-"This version of GIMP requires a processor that supports SSE instructions."
-msgstr "Versi GIMP ini membutuhkan prosesor yang mendukung instruksi SSE."
-
-#: build/windows/installer/lang/setup.isl.xml.in:48
+#: build/windows/installer/lang/setup.isl.xml.in:37
 msgid "Display settings problem"
 msgstr "Tampilkan pengaturan masalah"
 
-#: build/windows/installer/lang/setup.isl.xml.in:51
+#: build/windows/installer/lang/setup.isl.xml.in:40
 msgid ""
 "Setup has detected that your Windows is not running in 32 bits-per-pixel "
 "display mode. This has been known to cause stability problems with GIMP, so "
@@ -89,157 +86,133 @@ msgstr ""
 "dengan GIMP, jadi disarankan untuk mengubah tampilan kedalaman warna menjadi "
 "32BPP sebelum melanjutkan."
 
-#: build/windows/installer/lang/setup.isl.xml.in:57
+#: build/windows/installer/lang/setup.isl.xml.in:46
 msgid "E&xit"
 msgstr "&Keluar"
 
-#: build/windows/installer/lang/setup.isl.xml.in:61
-msgid ""
-"GIMP is now ready to be installed. Click the Install now button to install "
-"using the default settings, or click the Customize button if you'd like to "
-"have more control over what gets installed."
-msgstr ""
-"GIMP sekarang siap untuk dipasang. Klik tombol pasang sekarang untuk "
-"memasang menggunakan pengaturan bawaan, atau klik tombol Sesuaikan jika Anda "
-"ingin memiliki kontrol lebih terhadap apa yang terpasang."
+#: build/windows/installer/lang/setup.isl.xml.in:50
+msgid "&Repair"
+msgstr "P&erbaiki"
 
-#: build/windows/installer/lang/setup.isl.xml.in:64
+#: build/windows/installer/lang/setup.isl.xml.in:53
 msgid "&Install"
 msgstr "&Pasang"
 
-#: build/windows/installer/lang/setup.isl.xml.in:67
+#: build/windows/installer/lang/setup.isl.xml.in:56
+msgid "&Reinstall"
+msgstr "Pasang &Ulang"
+
+#: build/windows/installer/lang/setup.isl.xml.in:59
+msgid "&Update"
+msgstr "&Perbarui"
+
+#: build/windows/installer/lang/setup.isl.xml.in:62
 msgid "&Customize"
 msgstr "&Sesuaikan"
 
-#: build/windows/installer/lang/setup.isl.xml.in:72
+#: build/windows/installer/lang/setup.isl.xml.in:67
 msgid "Compact installation"
 msgstr "Pemasangan yang kompak"
 
-#: build/windows/installer/lang/setup.isl.xml.in:76
+#: build/windows/installer/lang/setup.isl.xml.in:71
 msgid "Custom installation"
 msgstr "Pemasangan tersuai"
 
-#: build/windows/installer/lang/setup.isl.xml.in:80
+#: build/windows/installer/lang/setup.isl.xml.in:75
 msgid "Full installation"
 msgstr "Pemasangan penuh"
 
-#: build/windows/installer/lang/setup.isl.xml.in:85
+#: build/windows/installer/lang/setup.isl.xml.in:80
 msgid "Description"
 msgstr "Deskripsi"
 
-#: build/windows/installer/lang/setup.isl.xml.in:89
+#: build/windows/installer/lang/setup.isl.xml.in:84
 msgid "GIMP"
 msgstr "GIMP"
 
-#: build/windows/installer/lang/setup.isl.xml.in:93
+#: build/windows/installer/lang/setup.isl.xml.in:88
 msgid "GIMP and all default plug-ins"
 msgstr "GIMP dan semua pengaya bawaan"
 
-#: build/windows/installer/lang/setup.isl.xml.in:97
+#: build/windows/installer/lang/setup.isl.xml.in:92
 msgid "Run-time libraries"
 msgstr "Pustaka run-time"
 
-#: build/windows/installer/lang/setup.isl.xml.in:101
-#, fuzzy
+#: build/windows/installer/lang/setup.isl.xml.in:96
 msgid "Run-time libraries used by GIMP, including GTK Run-time Environment"
 msgstr ""
-"Pustaka run-time yang digunakan oleh GIMP, termasuk lingkungan GTK+ Run-time"
+"Pustaka run-time yang digunakan oleh GIMP, termasuk Lingkungan Run-time GTK"
 
-#: build/windows/installer/lang/setup.isl.xml.in:105
+#: build/windows/installer/lang/setup.isl.xml.in:100
 msgid "Debug symbols"
 msgstr "Simbol awakutu"
 
-#: build/windows/installer/lang/setup.isl.xml.in:109
+#: build/windows/installer/lang/setup.isl.xml.in:104
 msgid "Include information to help with debugging GIMP"
 msgstr "Masukkan informasi untuk membantu mengawakutu GIMP"
 
-#: build/windows/installer/lang/setup.isl.xml.in:113
-#, fuzzy
-msgid "MS-Windows engine for GTK"
-msgstr "mesin MS-Windows untuk GTK+"
+#: build/windows/installer/lang/setup.isl.xml.in:108
+msgid "Resource development files"
+msgstr "Berkas pengembangan sumber daya"
 
-#: build/windows/installer/lang/setup.isl.xml.in:117
-msgid "Native Windows look for GIMP"
-msgstr "Windows Asli mencari GIMP"
+#: build/windows/installer/lang/setup.isl.xml.in:112
+msgid ""
+"Include some files to help with building GEGL filters and GIMP plug-ins in "
+"MSYS2"
+msgstr ""
+"Sertakan beberapa berkas untuk membantu membangun filter GEGL dan plug-in "
+"GIMP di MSYS2"
 
-#: build/windows/installer/lang/setup.isl.xml.in:121
-msgid "Support for old plug-ins"
-msgstr "Dukungan untuk pengaya lama"
-
-#: build/windows/installer/lang/setup.isl.xml.in:125
-msgid "Install libraries needed by old third-party plug-ins"
-msgstr "Instal perpustakaan yang dibutuhkan oleh plug-in pihak ketiga yang tua"
-
-#: build/windows/installer/lang/setup.isl.xml.in:129
-#: build/windows/installer/lang/setup.isl.xml.in:133
+#: build/windows/installer/lang/setup.isl.xml.in:116
+#: build/windows/installer/lang/setup.isl.xml.in:120
 msgid "Translations"
 msgstr "Terjemahan"
 
-#: build/windows/installer/lang/setup.isl.xml.in:137
+#: build/windows/installer/lang/setup.isl.xml.in:124
 msgid "Python scripting"
 msgstr "scripting Python"
 
-#: build/windows/installer/lang/setup.isl.xml.in:141
+#: build/windows/installer/lang/setup.isl.xml.in:128
 msgid "Allows you to use GIMP plugins written in Python scripting language."
 msgstr ""
 "Memungkinkan Anda untuk menggunakan pengaya GIMP yang ditulis dengan bahasa "
 "scripting Python."
 
-#: build/windows/installer/lang/setup.isl.xml.in:145
+#: build/windows/installer/lang/setup.isl.xml.in:132
 msgid "Lua scripting"
 msgstr "scripting Lua"
 
-#: build/windows/installer/lang/setup.isl.xml.in:149
+#: build/windows/installer/lang/setup.isl.xml.in:136
 msgid "Allows you to use GIMP plugins written in Lua scripting language."
 msgstr ""
 "Memungkinkan Anda untuk menggunakan pengaya GIMP yang ditulis dengan bahasa "
 "scripting Lua."
 
-#: build/windows/installer/lang/setup.isl.xml.in:153
+#: build/windows/installer/lang/setup.isl.xml.in:140
 msgid "MyPaint brushes"
 msgstr "sikat MyPaint"
 
-#: build/windows/installer/lang/setup.isl.xml.in:157
+#: build/windows/installer/lang/setup.isl.xml.in:144
 msgid "Install the default set of MyPaint brushes"
 msgstr "Pasang set bawaan sikat MyPaint"
 
-#: build/windows/installer/lang/setup.isl.xml.in:161
+#: build/windows/installer/lang/setup.isl.xml.in:148
 msgid "PostScript support"
 msgstr "Dukungan PostScript"
 
-#: build/windows/installer/lang/setup.isl.xml.in:165
+#: build/windows/installer/lang/setup.isl.xml.in:152
 msgid "Allow GIMP to load PostScript files"
 msgstr "Izinkan GIMP memuat berkas PostScript"
 
-#: build/windows/installer/lang/setup.isl.xml.in:169
-msgid "Support for 32-bit plug-ins"
-msgstr "Dukungan untuk pengaya 32-bit"
-
-#: build/windows/installer/lang/setup.isl.xml.in:173
-msgid ""
-"Include files necessary for using 32-bit plug-ins.%nRequired for Python "
-"support."
-msgstr ""
-"Sertakan berkas yang diperlukan untuk menggunakan pengaya 32-bit."
-"%nDiperlukan untuk dukungan Python."
-
-#: build/windows/installer/lang/setup.isl.xml.in:178
+#: build/windows/installer/lang/setup.isl.xml.in:157
 msgid "Additional icons:"
 msgstr "Ikon tambahan:"
 
-#: build/windows/installer/lang/setup.isl.xml.in:182
+#: build/windows/installer/lang/setup.isl.xml.in:161
 msgid "Create a &desktop icon"
-msgstr "Buat ikon &destop"
+msgstr "Buat ikon &desktop"
 
-#: build/windows/installer/lang/setup.isl.xml.in:186
-msgid "Create a &Quick Launch icon"
-msgstr "Buat ikon &Peluncuran Cepat"
-
-#: build/windows/installer/lang/setup.isl.xml.in:190
-msgid "Remove previous GIMP version"
-msgstr "Hapus versi GIMP sebelumnya"
-
-#: build/windows/installer/lang/setup.isl.xml.in:195
+#: build/windows/installer/lang/setup.isl.xml.in:166
 msgid ""
 "There was a problem updating GIMP's environment in %1. If you get any errors "
 "loading the plug-ins, try uninstalling and re-installing GIMP."
@@ -247,158 +220,202 @@ msgstr ""
 "Terjadi masalah saat memperbarui lingkungan GIMP di %1. Jika Anda mengalami "
 "kesalahan saat memuat pengaya, coba copot pemasangan dan pasang ulang GIMP."
 
-#: build/windows/installer/lang/setup.isl.xml.in:199
+#: build/windows/installer/lang/setup.isl.xml.in:170
 msgid "Error extracting temporary data."
 msgstr "Kesalahan mengekstrak data sementara."
 
-#: build/windows/installer/lang/setup.isl.xml.in:203
+#: build/windows/installer/lang/setup.isl.xml.in:174
 msgid "Error updating Python interpreter info."
 msgstr "Kesalahan memperbarui informasi juru bahasa Python."
 
-#: build/windows/installer/lang/setup.isl.xml.in:207
-msgid "Error updating MyPaint brushes info."
-msgstr "Kesalahan memperbarui sikat MyPaint info."
+#: build/windows/installer/lang/setup.isl.xml.in:178
+msgid "Trying to create Restore Point..."
+msgstr "Mencoba membuat Titik Pemulihan..."
 
-#: build/windows/installer/lang/setup.isl.xml.in:211
-msgid "There was an error updating %1."
-msgstr "Terjadi kesalahan saat memutakhirkan %1."
-
-#: build/windows/installer/lang/setup.isl.xml.in:215
-msgid "There was an error updating GIMP's configuration file %1."
-msgstr "Ada kesalahan saat memutakhirkan berkas konfigurasi GIMP %1."
-
-#: build/windows/installer/lang/setup.isl.xml.in:220
-msgid "Edit with GIMP"
-msgstr "Sunting dengan GIMP"
-
-#: build/windows/installer/lang/setup.isl.xml.in:225
-msgid "Select file associations"
-msgstr "Pilih asosiasi berkas"
-
-#: build/windows/installer/lang/setup.isl.xml.in:229
-msgid "Extensions:"
-msgstr "Ekstensi:"
-
-#: build/windows/installer/lang/setup.isl.xml.in:233
-msgid "Select the file types you wish to associate with GIMP"
-msgstr "Pilih jenis berkas yang ingin Anda kaitkan dengan GIMP"
-
-#: build/windows/installer/lang/setup.isl.xml.in:237
-msgid ""
-"This will make selected files open in GIMP when you double-click them in "
-"Explorer."
-msgstr ""
-"Ini akan membuat berkas terpilih terbuka di GIMP saat Anda mengklik dua kali "
-"di Explorer."
-
-#: build/windows/installer/lang/setup.isl.xml.in:241
-msgid "Select &All"
-msgstr "Pilih &Semua"
-
-#: build/windows/installer/lang/setup.isl.xml.in:245
-msgid "Unselect &All"
-msgstr "Batalkan pilihan &semua"
-
-#: build/windows/installer/lang/setup.isl.xml.in:249
-msgid "Select &Unused"
-msgstr "Pilih &Tidak Digunakan"
-
-#: build/windows/installer/lang/setup.isl.xml.in:254
-msgid "File types to associate with GIMP:"
-msgstr "Jenis berkas untuk diasosiasikan dengan GIMP:"
-
-#: build/windows/installer/lang/setup.isl.xml.in:258
-msgid "Removing previous version of GIMP:"
-msgstr "Melepaskan versi GIMP sebelumnya:"
-
-#: build/windows/installer/lang/setup.isl.xml.in:262
-msgid ""
-"GIMP %1 cannot be installed over your currently installed GIMP version, and "
-"the automatic uninstall of old version has failed.%n%nPlease remove the "
-"previous version of GIMP yourself before installing this version in %2, or "
-"choose a Custom install, and select a different installation folder.%n%nThe "
-"Setup will now exit."
-msgstr ""
-"GIMP %1 tidak dapat dipasang di atas versi GIMP yang Anda pasang saat ini, "
-"dan penghapusan otomatis versi lama telah gagal.%n%nHapus versi GIMP "
-"sebelumnya sebelum memasang versi ini di %2, atau pilih pemasangan Khusus, "
-"dan pilih folder instalasi yang berbeda.%n%nThe Setup sekarang akan keluar."
-
-#: build/windows/installer/lang/setup.isl.xml.in:266
-msgid ""
-"GIMP %1 cannot be installed over your currently installed GIMP version, and "
-"Setup couldn't determine how to remove the old version automatically.%n"
-"%nPlease remove the previous version of GIMP and any add-ons yourself before "
-"installing this version in %2, or choose a Custom install, and select a "
-"different installation folder.%n%nThe Setup will now exit."
-msgstr ""
-"GIMP %1 tidak dapat dipasang di atas versi GIMP yang Anda pasang saat ini, "
-"dan Setup tidak dapat menentukan cara menghapus versi lama secara otomatis.%n"
-"%nHapus versi GIMP sebelumnya dan add-on sendiri sebelum memasang versi ini "
-"di %2, atau pilih Pemasangan kustom, dan pilih folder instalasi yang berbeda."
-"%n%nThe Setup sekarang akan keluar."
-
-#: build/windows/installer/lang/setup.isl.xml.in:270
-msgid ""
-"Previous GIMP version was removed successfully, but Windows has to be "
-"restarted before the Setup can continue.%n%nAfter restarting your computer, "
-"Setup will continue next time an administrator logs in."
-msgstr ""
-"Versi GIMP sebelumnya telah berhasil dihapus, namun Windows harus dinyalakan "
-"ulang sebelum Setup dapat dilanjutkan.%n%nSetelah menyalakan ulang komputer "
-"Anda, Setup akan berlanjut saat administrator masuk."
-
-#: build/windows/installer/lang/setup.isl.xml.in:275
-msgid "There was an error restarting the Setup. (%1)"
-msgstr "Terjadi kesalahan saat memulai ulang Setup. (%1)"
-
-#: build/windows/installer/lang/setup.isl.xml.in:279
+#: build/windows/installer/lang/setup.isl.xml.in:182
 msgid "Cleaning up old files..."
 msgstr "Membersihkan berkas lama..."
 
-#: build/windows/installer/lang/setup.isl.xml.in:284
+#: build/windows/installer/lang/setup.isl.xml.in:187
 msgid "Remember: GIMP is Free Software.%n%nPlease visit"
 msgstr "Ingat: GIMP adalah Perangkat Lunak Bebas.%n%nHarap kunjungi"
 
-#: build/windows/installer/lang/setup.isl.xml.in:288
+#: build/windows/installer/lang/setup.isl.xml.in:191
 msgid "for free updates."
 msgstr "untuk pemutakhiran gratis."
 
-#: build/windows/installer/lang/setup.isl.xml.in:292
-msgid "Setting up file associations..."
-msgstr "Menyiapkan kumpulan berkas..."
-
-#: build/windows/installer/lang/setup.isl.xml.in:295
+#: build/windows/installer/lang/setup.isl.xml.in:195
 msgid "Setting up environment for GIMP Python extension..."
-msgstr "Menyiapkan lingkungan untuk ekstensi Python GIMP ..."
+msgstr "Menyiapkan lingkungan untuk ekstensi Python GIMP..."
 
-#: build/windows/installer/lang/setup.isl.xml.in:298
-msgid "Setting up MyPaint brushes..."
-msgstr "Menyiapkan sikat MyPaint ..."
-
-#: build/windows/installer/lang/setup.isl.xml.in:301
+#: build/windows/installer/lang/setup.isl.xml.in:198
 msgid "Setting up GIMP environment..."
-msgstr "Menyiapkan lingkungan GIMP ..."
+msgstr "Menyiapkan lingkungan GIMP..."
 
-#: build/windows/installer/lang/setup.isl.xml.in:304
-msgid "Setting up GIMP configuration for 32-bit plug-in support..."
-msgstr "Menyiapkan konfigurasi GIMP untuk dukungan plug-in 32-bit ..."
-
-#: build/windows/installer/lang/setup.isl.xml.in:309
+#: build/windows/installer/lang/setup.isl.xml.in:203
 msgid "Launch GIMP"
 msgstr "Luncurkan GIMP"
 
-#: build/windows/installer/lang/setup.isl.xml.in:314
+#: build/windows/installer/lang/setup.isl.xml.in:208
 msgid "Removing add-on"
 msgstr "Melepaskan add-on"
 
-#: build/windows/installer/lang/setup.isl.xml.in:318
+#: build/windows/installer/lang/setup.isl.xml.in:213
+msgid ""
+"Do you want to delete your personal GIMP files (e.g. settings, tool presets, "
+"custom brushes)?%n%nA copy will be made on Desktop."
+msgstr ""
+"Apakah Anda ingin menghapus berkas GIMP pribadi Anda (misal: pengaturan, "
+"prasetel perkakas, kuas ubah suai)?%n%nSalinan akan dibuat di Desktop."
+
+#: build/windows/installer/lang/setup.isl.xml.in:217
 msgid "Internal error (%1)."
 msgstr "Kesalahan internal (%1)."
 
-#: build/windows/installer/lang/setup.isl.xml.in:323
-msgid ""
-"GIMP does not appear to be installed in the selected directory. Continue "
-"anyway?"
-msgstr ""
-"GIMP tidak muncul untuk dipasang di direktori yang dipilih. Lanjutkan saja?"
+#~ msgid "Setup built by Jernej Simonèiè, jernej-gimp@ena.si"
+#~ msgstr "Setup yang dibuat oleh Jernej Simonèiè, jernej-gimp@ena.si"
+
+#~ msgid ""
+#~ "This version of GIMP requires Windows 7, or a newer version of Windows."
+#~ msgstr ""
+#~ "Versi GIMP ini memerlukan Windows 7, atau versi Windows yang lebih baru."
+
+#~ msgid ""
+#~ "This version of GIMP requires a processor that supports SSE instructions."
+#~ msgstr "Versi GIMP ini membutuhkan prosesor yang mendukung instruksi SSE."
+
+#~ msgid ""
+#~ "GIMP is now ready to be installed. Click the Install now button to "
+#~ "install using the default settings, or click the Customize button if "
+#~ "you'd like to have more control over what gets installed."
+#~ msgstr ""
+#~ "GIMP sekarang siap untuk dipasang. Klik tombol pasang sekarang untuk "
+#~ "memasang menggunakan pengaturan bawaan, atau klik tombol Sesuaikan jika "
+#~ "Anda ingin memiliki kontrol lebih terhadap apa yang terpasang."
+
+#, fuzzy
+#~ msgid "MS-Windows engine for GTK"
+#~ msgstr "mesin MS-Windows untuk GTK+"
+
+#~ msgid "Native Windows look for GIMP"
+#~ msgstr "Windows Asli mencari GIMP"
+
+#~ msgid "Support for old plug-ins"
+#~ msgstr "Dukungan untuk pengaya lama"
+
+#~ msgid "Install libraries needed by old third-party plug-ins"
+#~ msgstr ""
+#~ "Instal perpustakaan yang dibutuhkan oleh plug-in pihak ketiga yang tua"
+
+#~ msgid "Support for 32-bit plug-ins"
+#~ msgstr "Dukungan untuk pengaya 32-bit"
+
+#~ msgid ""
+#~ "Include files necessary for using 32-bit plug-ins.%nRequired for Python "
+#~ "support."
+#~ msgstr ""
+#~ "Sertakan berkas yang diperlukan untuk menggunakan pengaya 32-bit."
+#~ "%nDiperlukan untuk dukungan Python."
+
+#~ msgid "Create a &Quick Launch icon"
+#~ msgstr "Buat ikon &Peluncuran Cepat"
+
+#~ msgid "Remove previous GIMP version"
+#~ msgstr "Hapus versi GIMP sebelumnya"
+
+#~ msgid "Error updating MyPaint brushes info."
+#~ msgstr "Kesalahan memperbarui sikat MyPaint info."
+
+#~ msgid "There was an error updating %1."
+#~ msgstr "Terjadi kesalahan saat memutakhirkan %1."
+
+#~ msgid "There was an error updating GIMP's configuration file %1."
+#~ msgstr "Ada kesalahan saat memutakhirkan berkas konfigurasi GIMP %1."
+
+#~ msgid "Edit with GIMP"
+#~ msgstr "Sunting dengan GIMP"
+
+#~ msgid "Select file associations"
+#~ msgstr "Pilih asosiasi berkas"
+
+#~ msgid "Extensions:"
+#~ msgstr "Ekstensi:"
+
+#~ msgid "Select the file types you wish to associate with GIMP"
+#~ msgstr "Pilih jenis berkas yang ingin Anda kaitkan dengan GIMP"
+
+#~ msgid ""
+#~ "This will make selected files open in GIMP when you double-click them in "
+#~ "Explorer."
+#~ msgstr ""
+#~ "Ini akan membuat berkas terpilih terbuka di GIMP saat Anda mengklik dua "
+#~ "kali di Explorer."
+
+#~ msgid "Select &All"
+#~ msgstr "Pilih &Semua"
+
+#~ msgid "Unselect &All"
+#~ msgstr "Batalkan pilihan &semua"
+
+#~ msgid "Select &Unused"
+#~ msgstr "Pilih &Tidak Digunakan"
+
+#~ msgid "File types to associate with GIMP:"
+#~ msgstr "Jenis berkas untuk diasosiasikan dengan GIMP:"
+
+#~ msgid "Removing previous version of GIMP:"
+#~ msgstr "Melepaskan versi GIMP sebelumnya:"
+
+#~ msgid ""
+#~ "GIMP %1 cannot be installed over your currently installed GIMP version, "
+#~ "and the automatic uninstall of old version has failed.%n%nPlease remove "
+#~ "the previous version of GIMP yourself before installing this version in "
+#~ "%2, or choose a Custom install, and select a different installation "
+#~ "folder.%n%nThe Setup will now exit."
+#~ msgstr ""
+#~ "GIMP %1 tidak dapat dipasang di atas versi GIMP yang Anda pasang saat "
+#~ "ini, dan penghapusan otomatis versi lama telah gagal.%n%nHapus versi GIMP "
+#~ "sebelumnya sebelum memasang versi ini di %2, atau pilih pemasangan "
+#~ "Khusus, dan pilih folder instalasi yang berbeda.%n%nThe Setup sekarang "
+#~ "akan keluar."
+
+#~ msgid ""
+#~ "GIMP %1 cannot be installed over your currently installed GIMP version, "
+#~ "and Setup couldn't determine how to remove the old version automatically."
+#~ "%n%nPlease remove the previous version of GIMP and any add-ons yourself "
+#~ "before installing this version in %2, or choose a Custom install, and "
+#~ "select a different installation folder.%n%nThe Setup will now exit."
+#~ msgstr ""
+#~ "GIMP %1 tidak dapat dipasang di atas versi GIMP yang Anda pasang saat "
+#~ "ini, dan Setup tidak dapat menentukan cara menghapus versi lama secara "
+#~ "otomatis.%n%nHapus versi GIMP sebelumnya dan add-on sendiri sebelum "
+#~ "memasang versi ini di %2, atau pilih Pemasangan kustom, dan pilih folder "
+#~ "instalasi yang berbeda.%n%nThe Setup sekarang akan keluar."
+
+#~ msgid ""
+#~ "Previous GIMP version was removed successfully, but Windows has to be "
+#~ "restarted before the Setup can continue.%n%nAfter restarting your "
+#~ "computer, Setup will continue next time an administrator logs in."
+#~ msgstr ""
+#~ "Versi GIMP sebelumnya telah berhasil dihapus, namun Windows harus "
+#~ "dinyalakan ulang sebelum Setup dapat dilanjutkan.%n%nSetelah menyalakan "
+#~ "ulang komputer Anda, Setup akan berlanjut saat administrator masuk."
+
+#~ msgid "There was an error restarting the Setup. (%1)"
+#~ msgstr "Terjadi kesalahan saat memulai ulang Setup. (%1)"
+
+#~ msgid "Setting up file associations..."
+#~ msgstr "Menyiapkan kumpulan berkas..."
+
+#~ msgid "Setting up MyPaint brushes..."
+#~ msgstr "Menyiapkan sikat MyPaint ..."
+
+#~ msgid "Setting up GIMP configuration for 32-bit plug-in support..."
+#~ msgstr "Menyiapkan konfigurasi GIMP untuk dukungan plug-in 32-bit ..."
+
+#~ msgid ""
+#~ "GIMP does not appear to be installed in the selected directory. Continue "
+#~ "anyway?"
+#~ msgstr ""
+#~ "GIMP tidak muncul untuk dipasang di direktori yang dipilih. Lanjutkan "
+#~ "saja?"
