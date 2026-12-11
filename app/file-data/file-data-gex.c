@@ -69,6 +69,10 @@ static la_ssize_t file_gex_read_callback  (struct archive  *a,
                                            const void     **buffer);
 static int        file_gex_close_callback (struct archive  *a,
                                            void            *client_data);
+static la_int64_t  file_gex_seek_callback (struct archive  *a,
+                                           void            *client_data,
+                                           la_int64_t       offset,
+                                           int              whence);
 
 static gboolean   file_gex_validate_path  (const gchar     *path,
                                            const gchar     *file_name,
@@ -129,6 +133,46 @@ file_gex_close_callback (struct archive  *a,
   g_free (data->buffer);
 
   return ARCHIVE_OK;
+}
+
+static la_int64_t
+file_gex_seek_callback (struct archive *a,
+                        void           *client_data,
+                        la_int64_t      offset,
+                        int             whence)
+{
+  GexReadData *data  = client_data;
+  GError      *error = NULL;
+  GSeekType    seek_type;
+
+  switch (whence)
+    {
+    case SEEK_SET:
+      seek_type = G_SEEK_SET;
+      break;
+    case SEEK_CUR:
+      seek_type = G_SEEK_CUR;
+      break;
+    case SEEK_END:
+      seek_type = G_SEEK_END;
+      break;
+    default:
+      g_return_val_if_reached (ARCHIVE_FATAL);
+    }
+  if (! g_seekable_seek (G_SEEKABLE (data->input), (goffset) offset, seek_type, NULL, NULL))
+    {
+      if (error != NULL)
+        {
+          g_clear_error (&error);
+          return ARCHIVE_FAILED;
+        }
+      else
+        {
+          return ARCHIVE_FATAL;
+        }
+    }
+
+  return g_seekable_tell (G_SEEKABLE (data->input));
 }
 
 static gboolean
@@ -219,14 +263,12 @@ file_gex_validate (GFile        *file,
                    GError      **error)
 {
   GInputStream *input;
-  gboolean      success = FALSE;
 
   g_return_val_if_fail (error != NULL && *error == NULL, FALSE);
   g_return_val_if_fail (metadata != NULL && *metadata == NULL, FALSE);
   g_return_val_if_fail (component != NULL && *component == NULL, FALSE);
 
   input = G_INPUT_STREAM (g_file_read (file, NULL, error));
-
   if (input)
     {
       struct archive        *a;
@@ -238,6 +280,7 @@ file_gex_validate (GFile        *file,
       if ((a = archive_read_new ()))
         {
           archive_read_support_format_zip (a);
+          archive_read_set_seek_callback (a, file_gex_seek_callback);
 
           r = archive_read_open (a, &user_data, file_gex_open_callback,
                                  file_gex_read_callback, file_gex_close_callback);
@@ -352,9 +395,7 @@ file_gex_validate (GFile        *file,
                   if (appdata)
                     {
                       *metadata = as_metadata_new ();
-                      success   = as_metadata_parse_bytes (*metadata, appdata, AS_FORMAT_KIND_XML, error);
-
-                      if (success)
+                      if (as_metadata_parse_bytes (*metadata, appdata, AS_FORMAT_KIND_XML, error))
                         {
 #if AS_CHECK_VERSION(1, 0, 0)
                           AsComponentBox *components;
@@ -420,8 +461,7 @@ file_gex_validate (GFile        *file,
                       gimp_file_get_utf8_name (file));
     }
 
-  success = (*error == NULL);
-  return success;
+  return (*error == NULL);
 }
 
 static gchar *
@@ -438,7 +478,6 @@ file_gex_decompress (GFile   *file,
   g_return_val_if_fail (plugin_id != NULL, FALSE);
 
   input = G_INPUT_STREAM (g_file_read (file, NULL, error));
-
   if (input)
     {
       struct archive       *a;
@@ -452,6 +491,7 @@ file_gex_decompress (GFile   *file,
       if ((a = archive_read_new ()))
         {
           archive_read_support_format_zip (a);
+          archive_read_set_seek_callback (a, file_gex_seek_callback);
 
           ext = archive_write_disk_new ();
           archive_write_disk_set_options (ext,
@@ -559,8 +599,8 @@ file_gex_decompress (GFile   *file,
 
           archive_read_close (a);
           archive_read_free (a);
-          archive_write_close(ext);
-          archive_write_free(ext);
+          archive_write_close (ext);
+          archive_write_free (ext);
 
           if (! *error)
             success = TRUE;
