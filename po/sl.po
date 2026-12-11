@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-08 12:39+0000\n"
-"PO-Revision-Date: 2026-12-08 14:13+0100\n"
+"POT-Creation-Date: 2026-12-11 21:05+0000\n"
+"PO-Revision-Date: 2026-12-11 22:21+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language: sl\n"
@@ -13870,7 +13870,7 @@ msgid "Error loading '%s'"
 msgstr "Napaka pri nalaganju »%s«"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
+#: app/file-data/file-data-gex.c:460 app/file-data/file-data-gex.c:618
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -20173,59 +20173,64 @@ msgstr "»%s:« ni veljaven zapis URI"
 msgid "Invalid character sequence in URI"
 msgstr "Neveljavno zaporedje znakov v naslovu URI"
 
-#: app/file-data/file-data-gex.c:147
+#: app/file-data/file-data-gex.c:191
 #, c-format
 msgid "Absolute path are forbidden in GIMP extension '%s': %s"
 msgstr "Absolutne poti so v razširitvi GIMP »%s« prepovedane: %s"
 
-#: app/file-data/file-data-gex.c:162
+#: app/file-data/file-data-gex.c:206
 #, c-format
 msgid "File not allowed in root of GIMP extension '%s': %s"
 msgstr "Datoteka ne sme biti v korenski mapi razširitve GIMP »%s«: %s"
 
-#: app/file-data/file-data-gex.c:175
+#: app/file-data/file-data-gex.c:219
 #, c-format
 msgid "File not in GIMP extension '%s' folder id '%s': %s"
 msgstr "Datoteka ni v mapi razširitve GIMP »%s« z id. »%s«: %s"
 
-#: app/file-data/file-data-gex.c:266 app/file-data/file-data-gex.c:273
+#: app/file-data/file-data-gex.c:309
 #, c-format
 msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
 msgstr ""
 "Datoteka »mimetype« mora biti običajna datoteka v razširitvi GIMP-a »%s«."
 
-#: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
-#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
+#: app/file-data/file-data-gex.c:316
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %ld bytes (expected "
+"file size: %ld bytes)."
+msgstr ""
+"Datoteka »mimetype« v razširitvi GIMP »%s« vsebuje %ld bajtov (pričakovana "
+"velikost datoteke: %ld bajtov)."
+
+#: app/file-data/file-data-gex.c:333 app/file-data/file-data-gex.c:374
+#: app/file-data/file-data-gex.c:536 app/file-data/file-data-gex.c:554
+#: app/file-data/file-data-gex.c:571 app/file-data/file-data-gex.c:585
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Usodna napaka pri razširjanju razširitve GIMP »%s«: %s"
 
-#: app/file-data/file-data-gex.c:308
+#: app/file-data/file-data-gex.c:352
 #, c-format
-msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
-"gimp-x-gex\"."
-msgstr ""
-"Datoteka »mimetype« v razširitvi GIMP-a »%s« ne vsebuje »application/gimp-x-"
-"gex«."
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr "Datoteka »mimetype« v razširitvi GIMP-a »%s« ne vsebuje »%s«."
 
-#: app/file-data/file-data-gex.c:373
+#: app/file-data/file-data-gex.c:415
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr "Mapa razširitve GIMP »%s« (%s) se razlikuje od id-ja AppStream: %s"
 
-#: app/file-data/file-data-gex.c:387
+#: app/file-data/file-data-gex.c:429
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "Razširitev GIMP »%s« zahteva datoteko AppStream: %s"
 
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
+#: app/file-data/file-data-gex.c:442 app/file-data/file-data-gex.c:595
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Neveljavna razširitev GIMP »%s«: %s"
 
-#: app/file-data/file-data-gex.c:522
+#: app/file-data/file-data-gex.c:563
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Opozorilo pri razširjanju razširitve GIMP »%s«: %s\n"
@@ -20262,7 +20267,7 @@ msgstr "Razširitev GIMP"
 #: app/gegl/gimp-babl.c:193 app/gegl/gimp-babl.c:194 app/gegl/gimp-babl.c:195
 #: app/gegl/gimp-babl.c:196 app/gegl/gimp-babl.c:197 app/gegl/gimp-babl.c:198
 #: app/gegl/gimp-babl.c:199 app/gegl/gimp-babl.c:200 app/gegl/gimp-babl.c:201
-#: app/plug-in/gimppluginprocedure.c:1166
+#: app/plug-in/gimppluginprocedure.c:1170
 msgid "RGB"
 msgstr "RGB"
 
@@ -20281,7 +20286,7 @@ msgstr "RGB-alfa"
 #: app/gegl/gimp-babl.c:231 app/gegl/gimp-babl.c:232 app/gegl/gimp-babl.c:233
 #: app/gegl/gimp-babl.c:234 app/gegl/gimp-babl.c:235 app/gegl/gimp-babl.c:236
 #: app/gegl/gimp-babl.c:237 app/gegl/gimp-babl.c:238 app/gegl/gimp-babl.c:239
-#: app/plug-in/gimppluginprocedure.c:1184
+#: app/plug-in/gimppluginprocedure.c:1188
 msgid "Grayscale"
 msgstr "Sivinsko"
 
@@ -20330,7 +20335,7 @@ msgstr "Alfa komponenta"
 msgid "Indexed-alpha"
 msgstr "Indeksirana-alfa"
 
-#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1202
+#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1206
 msgid "Indexed"
 msgstr "Indeksirana"
 
@@ -21332,7 +21337,7 @@ msgid "No patterns available for use with this tool."
 msgstr "Za to orodje vzorci niso na voljo."
 
 #: app/paint/gimpcloneoptions.c:67 app/tools/gimpbucketfilloptions.c:214
-#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:246
+#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:243
 msgid "Source"
 msgstr "Vir"
 
@@ -21729,7 +21734,7 @@ msgstr "Najprej nastavite izvorno sliko."
 msgid "\"Registered\" alignment cannot paint on multiple drawables."
 msgstr "»Registrirana« poravnava ne more slikati na več risanih predmetov."
 
-#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:301
+#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:298
 #: app/tools/gimphealtool.c:106
 msgid "Alignment"
 msgstr "Poravnava"
@@ -22019,7 +22024,7 @@ msgctxt "undo-type"
 msgid "Threshold"
 msgstr "Prag"
 
-#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:378 app/pdb/edit-cmds.c:461
+#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:380 app/pdb/edit-cmds.c:463
 msgid "All specified drawables must belong to the same image."
 msgstr "Vsi navedeni risani predmeti morajo pripadati isti sliki."
 
@@ -22710,35 +22715,35 @@ msgstr "Inicializacija vtičnikov"
 msgid "Starting Extensions"
 msgstr "Zaganjanje razširitev"
 
-#: app/plug-in/gimppluginprocedure.c:1170
+#: app/plug-in/gimppluginprocedure.c:1174
 msgid "RGB without alpha"
 msgstr "RGB brez alfe"
 
-#: app/plug-in/gimppluginprocedure.c:1174
+#: app/plug-in/gimppluginprocedure.c:1178
 msgid "RGB with alpha"
 msgstr "RGB z alfo"
 
-#: app/plug-in/gimppluginprocedure.c:1188
+#: app/plug-in/gimppluginprocedure.c:1192
 msgid "Grayscale without alpha"
 msgstr "Sivinsko brez alfe"
 
-#: app/plug-in/gimppluginprocedure.c:1192
+#: app/plug-in/gimppluginprocedure.c:1196
 msgid "Grayscale with alpha"
 msgstr "Sivinsko z alfo"
 
-#: app/plug-in/gimppluginprocedure.c:1206
+#: app/plug-in/gimppluginprocedure.c:1210
 msgid "Indexed without alpha"
 msgstr "Indeksirano brez alfe"
 
-#: app/plug-in/gimppluginprocedure.c:1210
+#: app/plug-in/gimppluginprocedure.c:1214
 msgid "Indexed with alpha"
 msgstr "Indeksirano z alfo"
 
-#: app/plug-in/gimppluginprocedure.c:1221
+#: app/plug-in/gimppluginprocedure.c:1225
 msgid "This plug-in only works on the following layer types:"
 msgstr "Ta vstavek deluje le na naslednjih vrstah plasti:"
 
-#: app/plug-in/gimppluginprocedure.c:1586
+#: app/plug-in/gimppluginprocedure.c:1590
 #, c-format
 msgid ""
 "Calling error for '%s':\n"
@@ -22747,7 +22752,7 @@ msgstr ""
 "Napaka klica pri »%s«:\n"
 "%s"
 
-#: app/plug-in/gimppluginprocedure.c:1598
+#: app/plug-in/gimppluginprocedure.c:1602
 #, c-format
 msgid ""
 "Execution error for '%s':\n"
@@ -23729,11 +23734,11 @@ msgstr "Računanje koeficientov kletke"
 msgid "Cage transform"
 msgstr "Preoblikovanje kletke"
 
-#: app/tools/gimpcloneoptions-gui.c:159 app/tools/gimpcloneoptions-gui.c:267
+#: app/tools/gimpcloneoptions-gui.c:156 app/tools/gimpcloneoptions-gui.c:264
 msgid "No source selected"
 msgstr "Ni izbranega vira"
 
-#: app/tools/gimpcloneoptions-gui.c:175
+#: app/tools/gimpcloneoptions-gui.c:172
 #, c-format
 msgid "Source: %d item to itself"
 msgid_plural "Source: %d items to themselves"
@@ -23742,16 +23747,16 @@ msgstr[1] "Vir: %d element nase"
 msgstr[2] "Vir: %d elementa nase"
 msgstr[3] "Vir: %d elementi nase"
 
-#: app/tools/gimpcloneoptions-gui.c:189
+#: app/tools/gimpcloneoptions-gui.c:186
 msgid "All composited visible layers"
 msgstr "Vse sestavljene vidne plasti"
 
-#: app/tools/gimpcloneoptions-gui.c:191
+#: app/tools/gimpcloneoptions-gui.c:188
 #, c-format
 msgid "All composited visible layers from '%s'"
 msgstr "Vse sestavljene vidne plasti iz »%s«"
 
-#: app/tools/gimpcloneoptions-gui.c:197
+#: app/tools/gimpcloneoptions-gui.c:194
 #, c-format
 msgid "Source: %d item"
 msgid_plural "Source: %d items"
@@ -23760,7 +23765,7 @@ msgstr[1] "Vir: %d element"
 msgstr[2] "Vir: %d elementa"
 msgstr[3] "Vir: %d elementi"
 
-#: app/tools/gimpcloneoptions-gui.c:202
+#: app/tools/gimpcloneoptions-gui.c:199
 #, c-format
 msgid "Source: %d item from '%s'"
 msgid_plural "Source: %d items from '%s'"
