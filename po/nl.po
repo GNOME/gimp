@@ -32,8 +32,8 @@
 msgid ""
 msgstr "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-09 06:17+0000\n"
-"PO-Revision-Date: 2026-12-09 13:39+0100\n"
+"POT-Creation-Date: 2026-12-11 22:16+0000\n"
+"PO-Revision-Date: 2026-12-12 12:04+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -3173,30 +3173,30 @@ msgctxt "dialogs-action"
 msgid "Search commands by keyword, and run them"
 msgstr "Functies zoeken op steekwoorden en deze uitvoeren"
 
-#: app/actions/dialogs-actions.c:379
+#: app/actions/dialogs-actions.c:378
 msgctxt "dialogs-action"
 msgid "Manage _Extensions"
 msgstr "Uitbr_eidingen beheren"
 
-#: app/actions/dialogs-actions.c:381
+#: app/actions/dialogs-actions.c:380
 msgctxt "dialogs-action"
 msgid "Manage Extensions: search, install, uninstall, update."
 msgstr "Uitbreidingen beheren: zoeken, installeren, verwijderen, updaten."
 
 # werkbalk
-#: app/actions/dialogs-actions.c:445
+#: app/actions/dialogs-actions.c:443
 msgid "Tool_box"
 msgstr "_Gereedschapskist"
 
-#: app/actions/dialogs-actions.c:446
+#: app/actions/dialogs-actions.c:444
 msgid "Raise the toolbox"
 msgstr "Gereedschapskist bovenaan zetten"
 
-#: app/actions/dialogs-actions.c:450
+#: app/actions/dialogs-actions.c:448
 msgid "New Tool_box"
 msgstr "Nieuwe _gereedschapskist"
 
-#: app/actions/dialogs-actions.c:451
+#: app/actions/dialogs-actions.c:449
 msgid "Create a new toolbox"
 msgstr "Nieuwe gereedschapskist aanmaken"
 
@@ -5641,7 +5641,7 @@ msgstr "Dit kleurverloop bewerken"
 msgid "Save '%s' as POV-Ray"
 msgstr "‘%s’ opslaan als POV-Ray"
 
-#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:903
+#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:901
 msgctxt "help-action"
 msgid "_Help"
 msgstr "_Hulp"
@@ -10424,7 +10424,7 @@ msgctxt "windows-action"
 msgid "Switch to the previous image"
 msgstr "Wisselen naar vorige afbeelding"
 
-#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:892
+#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:890
 msgctxt "windows-action"
 msgid "_Tabs Position"
 msgstr "Positie van _tabbladen"
@@ -13695,7 +13695,7 @@ msgid "Error loading '%s'"
 msgstr "Fout bij het laden van ‘%s’"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
+#: app/file-data/file-data-gex.c:460 app/file-data/file-data-gex.c:618
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -20005,56 +20005,61 @@ msgstr "'%s:' is geen geldig URI-schema"
 msgid "Invalid character sequence in URI"
 msgstr "Ongeldige tekenreeks in URI"
 
-#: app/file-data/file-data-gex.c:147
+#: app/file-data/file-data-gex.c:191
 #, c-format
 msgid "Absolute path are forbidden in GIMP extension '%s': %s"
 msgstr "Absoluut pad verboden in GIMP-uitbreiding ‘%s’:%s"
 
-#: app/file-data/file-data-gex.c:162
+#: app/file-data/file-data-gex.c:206
 #, c-format
 msgid "File not allowed in root of GIMP extension '%s': %s"
 msgstr "Bestand niet toegestaan in root van GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:175
+#: app/file-data/file-data-gex.c:219
 #, c-format
 msgid "File not in GIMP extension '%s' folder id '%s': %s"
 msgstr "Bestand niet in GIMP-uitbreiding ‘%s’ folder id ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:266 app/file-data/file-data-gex.c:273
+#: app/file-data/file-data-gex.c:309
 #, c-format
 msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
 msgstr "Het bestand \"mimetype\" zou een normaal bestand moeten zijn in GIMP-uitbreiding ‘%s’."
 
-#: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
-#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
+#: app/file-data/file-data-gex.c:316
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %ld bytes (expected "
+"file size: %ld bytes)."
+msgstr "Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat %ld bytes (verwachtte bestandsgrootte: %ld bytes)."
+
+#: app/file-data/file-data-gex.c:333 app/file-data/file-data-gex.c:374
+#: app/file-data/file-data-gex.c:536 app/file-data/file-data-gex.c:554
+#: app/file-data/file-data-gex.c:571 app/file-data/file-data-gex.c:585
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:308
+#: app/file-data/file-data-gex.c:352
 #, c-format
-msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
-"gimp-x-gex\"."
-msgstr "Het bestand \"mimetype\"  in GIMP-extensie ‘%s’ bevat geen \"application/gimp-x-gex\"."
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr "Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat geen \"%s\"."
 
-#: app/file-data/file-data-gex.c:373
+#: app/file-data/file-data-gex.c:415
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr "GIMP-uitbreiding ‘%s’ map (%s) anders dan AppStream id: %s"
 
-#: app/file-data/file-data-gex.c:387
+#: app/file-data/file-data-gex.c:429
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "GIMP-uitbreiding ‘%s’ vereist een AppStream-bestand: %s"
 
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
+#: app/file-data/file-data-gex.c:442 app/file-data/file-data-gex.c:595
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Ongeldige GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:522
+#: app/file-data/file-data-gex.c:563
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s\n"
@@ -21163,7 +21168,7 @@ msgid "No patterns available for use with this tool."
 msgstr "Er zijn geen patronen beschikbaar voor dit gereedschap."
 
 #: app/paint/gimpcloneoptions.c:67 app/tools/gimpbucketfilloptions.c:214
-#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:246
+#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:243
 msgid "Source"
 msgstr "Bron"
 
@@ -21565,7 +21570,7 @@ msgstr "Stel eerst een bronbestand in."
 msgid "\"Registered\" alignment cannot paint on multiple drawables."
 msgstr "Geregistreerd uitlijnen kan niet op meer dan één tekengebied. Selecteer een enkele."
 
-#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:301
+#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:298
 #: app/tools/gimphealtool.c:106
 msgid "Alignment"
 msgstr "Uitlijning"
@@ -21857,7 +21862,7 @@ msgctxt "undo-type"
 msgid "Threshold"
 msgstr "Drempelwaarde"
 
-#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:378 app/pdb/edit-cmds.c:461
+#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:380 app/pdb/edit-cmds.c:463
 msgid "All specified drawables must belong to the same image."
 msgstr "Alle gespecificeerde tekengebieden moeten tot dezelfde afbeelding behoren."
 
@@ -23507,34 +23512,34 @@ msgstr "Kooicoëfficiënten berekenen"
 msgid "Cage transform"
 msgstr "Kooitransformatie"
 
-#: app/tools/gimpcloneoptions-gui.c:159 app/tools/gimpcloneoptions-gui.c:267
+#: app/tools/gimpcloneoptions-gui.c:156 app/tools/gimpcloneoptions-gui.c:264
 msgid "No source selected"
 msgstr "Geen bron geselecteerd"
 
-#: app/tools/gimpcloneoptions-gui.c:175
+#: app/tools/gimpcloneoptions-gui.c:172
 #, c-format
 msgid "Source: %d item to itself"
 msgid_plural "Source: %d items to themselves"
 msgstr[0] "Bron: %d item naar zichzelf"
 msgstr[1] "Bron: %d items naar zichzelf"
 
-#: app/tools/gimpcloneoptions-gui.c:189
+#: app/tools/gimpcloneoptions-gui.c:186
 msgid "All composited visible layers"
 msgstr "Alle samengestelde zichtbare lagen"
 
-#: app/tools/gimpcloneoptions-gui.c:191
+#: app/tools/gimpcloneoptions-gui.c:188
 #, c-format
 msgid "All composited visible layers from '%s'"
 msgstr "Alle samengestelde zichtbare lagen van ‘%s’"
 
-#: app/tools/gimpcloneoptions-gui.c:197
+#: app/tools/gimpcloneoptions-gui.c:194
 #, c-format
 msgid "Source: %d item"
 msgid_plural "Source: %d items"
 msgstr[0] "Bron: %d object"
 msgstr[1] "Bron: %d objecten"
 
-#: app/tools/gimpcloneoptions-gui.c:202
+#: app/tools/gimpcloneoptions-gui.c:199
 #, c-format
 msgid "Source: %d item from '%s'"
 msgid_plural "Source: %d items from '%s'"
@@ -29590,38 +29595,38 @@ msgctxt "edit-action"
 msgid "_Buffer"
 msgstr "_Buffers"
 
-#: menus/image-menu.ui.in.in:153
+#: menus/image-menu.ui.in.in:151
 msgctxt "select-action"
 msgid "_Select"
 msgstr "_Selecteren"
 
-#: menus/image-menu.ui.in.in:159
+#: menus/image-menu.ui.in.in:157
 msgctxt "view-action"
 msgid "_Float"
 msgstr "_Zwevend"
 
 # view-actions = menu: Beeld
-#: menus/image-menu.ui.in.in:186
+#: menus/image-menu.ui.in.in:184
 msgctxt "view-action"
 msgid "_View"
 msgstr "Beel_d"
 
-#: menus/image-menu.ui.in.in:191
+#: menus/image-menu.ui.in.in:189
 msgctxt "view-action"
 msgid "_Zoom"
 msgstr "_Zoomen"
 
-#: menus/image-menu.ui.in.in:216
+#: menus/image-menu.ui.in.in:214
 msgctxt "view-action"
 msgid "_Flip & Rotate"
 msgstr "_Spiegelen en draaien"
 
-#: menus/image-menu.ui.in.in:240
+#: menus/image-menu.ui.in.in:238
 msgctxt "view-action"
 msgid "Move to Screen"
 msgstr "Verplaatsen naar scherm"
 
-#: menus/image-menu.ui.in.in:249
+#: menus/image-menu.ui.in.in:247
 msgctxt "view-action"
 msgid "_Color Management"
 msgstr "_Kleurbeheer"
@@ -29630,32 +29635,32 @@ msgstr "_Kleurbeheer"
 # opties: gevoelsmatig, relative colorimetric, Verzadiging,
 #  absolute colorimetric
 # 03/02/08: bij Adobeprogramma’s is dit de "renderintentie"
-#: menus/image-menu.ui.in.in:256
+#: menus/image-menu.ui.in.in:254
 msgctxt "view-action"
 msgid "Display _Rendering Intent"
 msgstr "_Renderintentie beeldscherm"
 
-#: menus/image-menu.ui.in.in:288
+#: menus/image-menu.ui.in.in:286
 msgctxt "view-action"
 msgid "_Padding Color"
 msgstr "_Opvulkleur"
 
-#: menus/image-menu.ui.in.in:312
+#: menus/image-menu.ui.in.in:310
 msgctxt "image-action"
 msgid "_Image"
 msgstr "_Afbeelding"
 
-#: menus/image-menu.ui.in.in:319
+#: menus/image-menu.ui.in.in:317
 msgctxt "image-action"
 msgid "_Mode"
 msgstr "_Modus"
 
-#: menus/image-menu.ui.in.in:325
+#: menus/image-menu.ui.in.in:323
 msgctxt "image-action"
 msgid "_Encoding"
 msgstr "_Codering"
 
-#: menus/image-menu.ui.in.in:341
+#: menus/image-menu.ui.in.in:339
 msgctxt "image-action"
 msgid "Color Ma_nagement"
 msgstr "_Kleurbeheer"
@@ -29663,98 +29668,98 @@ msgstr "_Kleurbeheer"
 # Tooltip: sets how colors are converted from workspace to the print
 # simulation device.
 # afdrukvoorbeeld/softproof/
-#: menus/image-menu.ui.in.in:358
+#: menus/image-menu.ui.in.in:356
 msgctxt "image-action"
 msgid "Soft-Proofing Re_ndering Intent"
 msgstr "_Renderintentie afdrukvoorbeeld"
 
-#: menus/image-menu.ui.in.in:372
+#: menus/image-menu.ui.in.in:370
 msgctxt "image-action"
 msgid "_Transform"
 msgstr "_Transformeren"
 
-#: menus/image-menu.ui.in.in:405
+#: menus/image-menu.ui.in.in:403
 msgctxt "image-action"
 msgid "_Guides"
 msgstr "_Hulplijnen"
 
-#: menus/image-menu.ui.in.in:413
+#: menus/image-menu.ui.in.in:411
 msgctxt "image-action"
 msgid "Meta_data"
 msgstr "M_etadata"
 
 # BUG: meervoud is hier beter: Lagen ipv Laag
-#: menus/image-menu.ui.in.in:421
+#: menus/image-menu.ui.in.in:419
 msgctxt "layers-action"
 msgid "_Layer"
 msgstr "_Laag"
 
-#: menus/image-menu.ui.in.in:447
+#: menus/image-menu.ui.in.in:445
 msgctxt "layers-action"
 msgid "Stac_k"
 msgstr "_Stapel"
 
 # maskeren
-#: menus/image-menu.ui.in.in:464
+#: menus/image-menu.ui.in.in:462
 msgctxt "layers-action"
 msgid "_Mask"
 msgstr "_Masker"
 
-#: menus/image-menu.ui.in.in:486
+#: menus/image-menu.ui.in.in:484
 msgctxt "layers-action"
 msgid "Tr_ansparency"
 msgstr "T_ransparantie"
 
-#: menus/image-menu.ui.in.in:504
+#: menus/image-menu.ui.in.in:502
 msgctxt "layers-action"
 msgid "_Transform"
 msgstr "_Transformeren"
 
-#: menus/image-menu.ui.in.in:534
+#: menus/image-menu.ui.in.in:532
 msgctxt "image-action"
 msgid "_Colors"
 msgstr "_Kleuren"
 
-#: menus/image-menu.ui.in.in:555
+#: menus/image-menu.ui.in.in:553
 msgctxt "image-action"
 msgid "_Auto"
 msgstr "_Auto"
 
 # frame for Comment
-#: menus/image-menu.ui.in.in:563
+#: menus/image-menu.ui.in.in:561
 msgctxt "image-action"
 msgid "C_omponents"
 msgstr "_Componenten"
 
-#: menus/image-menu.ui.in.in:569
+#: menus/image-menu.ui.in.in:567
 msgctxt "image-action"
 msgid "D_esaturate"
 msgstr "_Grijswaarden"
 
-#: menus/image-menu.ui.in.in:576
+#: menus/image-menu.ui.in.in:574
 msgctxt "image-action"
 msgid "_Map"
 msgstr "_Projecteren"
 
-#: menus/image-menu.ui.in.in:587
+#: menus/image-menu.ui.in.in:585
 msgctxt "image-action"
 msgid "_Tone Mapping"
 msgstr "_Toonmappen"
 
-#: menus/image-menu.ui.in.in:594
+#: menus/image-menu.ui.in.in:592
 msgctxt "image-action"
 msgid "I_nfo"
 msgstr "I_nfo"
 
 # Attention! Singular in Dutch!
-#: menus/image-menu.ui.in.in:612
+#: menus/image-menu.ui.in.in:610
 msgctxt "tools-action"
 msgid "_Tools"
 msgstr "_Gereedschap"
 
 # Selectiegereedschap
 # het is hier duidelijker om ’tools’ niet mee te vertalen
-#: menus/image-menu.ui.in.in:615
+#: menus/image-menu.ui.in.in:613
 msgctxt "tools-action"
 msgid "_Selection Tools"
 msgstr "_Selectie"
@@ -29762,7 +29767,7 @@ msgstr "_Selectie"
 # het zijn penselen en potloden/stiften.
 # schilderen en tekenen kan dus allebei.
 # tekenen vond ik net iets duidelijker
-#: menus/image-menu.ui.in.in:628
+#: menus/image-menu.ui.in.in:626
 msgctxt "tools-action"
 msgid "_Paint Tools"
 msgstr "T_ekenen"
@@ -29770,151 +29775,151 @@ msgstr "T_ekenen"
 # Transformatie/transformeren
 # is niet consequent met ‘tekenen’ of ‘schilderen’
 # maar het is hier mooier dan Transformeren
-#: menus/image-menu.ui.in.in:646
+#: menus/image-menu.ui.in.in:644
 msgctxt "tools-action"
 msgid "_Transform Tools"
 msgstr "_Transformeren"
 
 # de F was nog ongebruikt
-#: menus/image-menu.ui.in.in:685
+#: menus/image-menu.ui.in.in:683
 msgctxt "filters-action"
 msgid "Filte_rs"
 msgstr "_Filters"
 
-#: menus/image-menu.ui.in.in:690
+#: menus/image-menu.ui.in.in:688
 msgctxt "filters-action"
 msgid "Recently Used"
 msgstr "Onlangs gebr_uikt"
 
-#: menus/image-menu.ui.in.in:699
+#: menus/image-menu.ui.in.in:697
 msgctxt "filters-action"
 msgid "_Blur"
 msgstr "_Vervagen"
 
 # verbeteren/versterken/verscherpen
-#: menus/image-menu.ui.in.in:714
+#: menus/image-menu.ui.in.in:712
 msgctxt "filters-action"
 msgid "En_hance"
 msgstr "Ver_beteren"
 
-#: menus/image-menu.ui.in.in:724
+#: menus/image-menu.ui.in.in:722
 msgctxt "filters-action"
 msgid "_Distorts"
 msgstr "Vervor_men"
 
-#: menus/image-menu.ui.in.in:743
+#: menus/image-menu.ui.in.in:741
 msgctxt "filters-action"
 msgid "_Light and Shadow"
 msgstr "_Licht en schaduw"
 
-#: menus/image-menu.ui.in.in:758
+#: menus/image-menu.ui.in.in:756
 msgctxt "filters-action"
 msgid "_Noise"
 msgstr "_Ruis"
 
-#: menus/image-menu.ui.in.in:768
+#: menus/image-menu.ui.in.in:766
 msgctxt "filters-action"
 msgid "Edge-De_tect"
 msgstr "R_anden"
 
-#: menus/image-menu.ui.in.in:777
+#: menus/image-menu.ui.in.in:775
 msgctxt "filters-action"
 msgid "_Generic"
 msgstr "_Generiek"
 
-#: menus/image-menu.ui.in.in:788
+#: menus/image-menu.ui.in.in:786
 msgctxt "filters-action"
 msgid "C_ombine"
 msgstr "C_ombineren"
 
-#: menus/image-menu.ui.in.in:791
+#: menus/image-menu.ui.in.in:789
 msgctxt "filters-action"
 msgid "_Artistic"
 msgstr "_Artistiek"
 
-#: menus/image-menu.ui.in.in:803
+#: menus/image-menu.ui.in.in:801
 msgctxt "filters-action"
 msgid "_Decor"
 msgstr "_Decoreren"
 
-#: menus/image-menu.ui.in.in:806
+#: menus/image-menu.ui.in.in:804
 msgctxt "filters-action"
 msgid "_Map"
 msgstr "_Projecteren"
 
 # betere vertaling?
-#: menus/image-menu.ui.in.in:818
+#: menus/image-menu.ui.in.in:816
 msgctxt "filters-action"
 msgid "_Render"
 msgstr "Gene_reren"
 
-#: menus/image-menu.ui.in.in:821
+#: menus/image-menu.ui.in.in:819
 msgctxt "filters-action"
 msgid "_Fractals"
 msgstr "_Fractalen"
 
-#: menus/image-menu.ui.in.in:824
+#: menus/image-menu.ui.in.in:822
 msgctxt "filters-action"
 msgid "N_oise"
 msgstr "_Ruis"
 
-#: menus/image-menu.ui.in.in:832
+#: menus/image-menu.ui.in.in:830
 msgctxt "filters-action"
 msgid "_Pattern"
 msgstr "_Patroon"
 
-#: menus/image-menu.ui.in.in:845
+#: menus/image-menu.ui.in.in:843
 msgctxt "filters-action"
 msgid "_Web"
 msgstr "We_b"
 
-#: menus/image-menu.ui.in.in:851
+#: menus/image-menu.ui.in.in:849
 msgctxt "filters-action"
 msgid "An_imation"
 msgstr "Ani_meren"
 
-#: menus/image-menu.ui.in.in:854
+#: menus/image-menu.ui.in.in:852
 msgctxt "filters-action"
 msgid "De_velopment"
 msgstr "Ontwikkeling"
 
-#: menus/image-menu.ui.in.in:856
+#: menus/image-menu.ui.in.in:854
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
 msgstr "Plug-in _voorbeelden"
 
-#: menus/image-menu.ui.in.in:859
+#: menus/image-menu.ui.in.in:857
 msgctxt "filters-action"
 msgid "_Python-Fu"
 msgstr "_Python-Fu"
 
-#: menus/image-menu.ui.in.in:862
+#: menus/image-menu.ui.in.in:860
 msgctxt "filters-action"
 msgid "_Script-Fu"
 msgstr "_Script-Fu"
 
-#: menus/image-menu.ui.in.in:869
+#: menus/image-menu.ui.in.in:867
 msgctxt "windows-action"
 msgid "_Windows"
 msgstr "_Vensters"
 
-#: menus/image-menu.ui.in.in:872
+#: menus/image-menu.ui.in.in:870
 msgctxt "windows-action"
 msgid "_Recently Closed Docks"
 msgstr "_Onlangs gesloten dokken"
 
 # Dokbaar/aanlegbaar/aankoppelbaar
-#: menus/image-menu.ui.in.in:876
+#: menus/image-menu.ui.in.in:874
 msgctxt "windows-action"
 msgid "_Dockable Dialogs"
 msgstr "_Dokbare vensters"
 
-#: menus/image-menu.ui.in.in:908
+#: menus/image-menu.ui.in.in:906
 msgctxt "help-action"
 msgid "_User Manual"
 msgstr "Gebruikers_handleiding"
 
-#: menus/image-menu.ui.in.in:927
+#: menus/image-menu.ui.in.in:925
 msgctxt "help-action"
 msgid "_GIMP Online"
 msgstr "_GIMP online"
