@@ -251,7 +251,7 @@ fread_pascal_string (gint32        *bytes_read,
   guchar        len = 0;
   gint32        padded_len;
 
-  *bytes_read = 0;
+  *bytes_read    = 0;
   *bytes_written = -1;
 
   if (psd_read (input, &len, 1, error) < 1)
@@ -402,15 +402,16 @@ fread_unicode_string (gint32        *bytes_read,
 
   gchar     *utf8_str;
   gunichar2 *utf16_str;
-  gint32     len = 0;
+  guint32    len = 0;
+  guint32    len_16;
   gint32     i;
   gint32     padded_len;
   glong      utf8_str_len;
 
-  *bytes_read = 0;
+  *bytes_read    = 0;
   *bytes_written = -1;
 
-  if (psd_read (input, &len, 4, error) < 4)
+  if (! psd_read (input, &len, ibm_pc_format, error))
     {
       psd_set_error (error);
       return NULL;
@@ -436,8 +437,8 @@ fread_unicode_string (gint32        *bytes_read,
       return NULL;
     }
 
-  utf16_str = g_try_malloc (len * 2);
-  if (! utf16_str)
+  if (! g_uint_checked_mul (&len_16, len, 2) ||
+      ! (utf16_str = g_try_malloc0 (len_16)))
     {
       psd_set_error (error);
       return NULL;
@@ -496,7 +497,7 @@ fwrite_unicode_string (const gchar    *src,
    */
 
   gunichar2 *utf16_str;
-  gchar      null_str = 0x0;
+  gchar      null_str  = 0x0;
   gint32     utf16_len = 0;
   gsize      bytes_written = 0;
   gint       i;

@@ -457,6 +457,8 @@ load_image (GFile   *file,
             }
           else
             {
+              gboolean expanded = FALSE;
+
               if (col > hcol && col <= MAX_COLS)
                 hcol = col;
               row++;
@@ -473,13 +475,17 @@ load_image (GFile   *file,
                     }
                   else
                     {
+                      expanded = TRUE;
+
                       bitmap = p;
-                      memset (&bitmap[ row * MAX_COLS / 8 ], 0,
+                      memset (&bitmap[row * MAX_COLS / 8 ], 0,
                               (max_rows - row) * MAX_COLS / 8);
                     }
                 }
+              col = 0;
 
-              col=0; bp = &bitmap[row * MAX_COLS / 8];
+              bp = (expanded) ? &bitmap[row * MAX_COLS / 8] :
+                                &bitmap[(max_rows * MAX_COLS / 8) - 1];
               cons_eol = 0;
             }
         }

@@ -1374,19 +1374,17 @@ gimp_image_window_set_aux_info (GimpSessionManaged *session_managed,
           maximized = TRUE;
 
       if (width)
-#ifndef _UCRT
-        sscanf (aux->value, "%d", width);
-#else
-        sscanf_s (aux->value, "%d", width);
-#endif
-
-      /* compat handling for right docks */
-      if (! strcmp (aux->name, GIMP_IMAGE_WINDOW_RIGHT_DOCKS_POS))
         {
-          /* negate the value because negative docks pos means docks width,
-           * also use the negativenes of a real docks pos as condition below.
-           */
-          *width = - *width;
+          *width = g_ascii_strtoll (aux->value, NULL, 10);
+
+          /* compat handling for right docks */
+          if (! strcmp (aux->name, GIMP_IMAGE_WINDOW_RIGHT_DOCKS_POS))
+            {
+              /* negate the value because negative docks pos means docks width,
+               * also use the negativenes of a real docks pos as condition below.
+               */
+              *width = - *width;
+            }
         }
     }
 

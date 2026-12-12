@@ -1887,13 +1887,8 @@ get_filevalues (void)
   if (fp != NULL)
     {
       if (fgets (buf, 999, fp) != NULL)
-        {
-#ifndef _UCRT
-          sscanf (buf, "%f", &g_values.tol_col_err);
-#else
-          sscanf_s (buf, "%f", &g_values.tol_col_err);
-#endif
-        }
+        g_values.tol_col_err = g_ascii_strtod (buf, NULL);
+
       fclose (fp);
     }
 
