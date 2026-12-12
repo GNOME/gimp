@@ -69,6 +69,7 @@ static const gchar * get_enum_value_nick (GType          type,
                                           gint           value);
 
 static gchar  *      load_key            (GInputStream   *input,
+                                          gboolean        ibm_pc_format,
                                           GError        **error);
 
 static gint          load_type           (GInputStream   *input,
@@ -572,7 +573,7 @@ fread_pascal_string (gint32        *bytes_read,
   guchar        len = 0;
   gint32        padded_len;
 
-  *bytes_read = 0;
+  *bytes_read    = 0;
   *bytes_written = -1;
 
   if (psd_read (input, &len, 1, error) < 1)
@@ -723,25 +724,21 @@ fread_unicode_string (gint32        *bytes_read,
 
   gchar     *utf8_str;
   gunichar2 *utf16_str;
-  gint32     len = 0;
+  guint32    len = 0;
+  guint32    len_16;
   gint32     i;
   gint32     padded_len;
   glong      utf8_str_len;
 
-  *bytes_read = 0;
+  *bytes_read    = 0;
   *bytes_written = -1;
 
-  if (psd_read (input, &len, 4, error) < 4)
+  if (! psd_read_uint32 (input, &len, ibm_pc_format, error))
     {
       psd_set_error (error);
       return NULL;
     }
   *bytes_read += 4;
-
-  if (! ibm_pc_format)
-    len = GINT32_FROM_BE (len);
-  else
-    len = GINT32_FROM_LE (len);
 
   IFDBG(4) g_debug ("Unicode string length %d", len);
 
@@ -757,8 +754,8 @@ fread_unicode_string (gint32        *bytes_read,
       return NULL;
     }
 
-  utf16_str = g_try_malloc (len * 2);
-  if (! utf16_str)
+  if (! g_uint_checked_mul (&len_16, len, 2) ||
+      ! (utf16_str = g_try_malloc0 (len_16)))
     {
       psd_set_error (error);
       return NULL;
@@ -817,7 +814,7 @@ fwrite_unicode_string (const gchar    *src,
    */
 
   gunichar2 *utf16_str;
-  gchar      null_str = 0x0;
+  gchar      null_str  = 0x0;
   gint32     utf16_len = 0;
   gsize      bytes_written = 0;
   gint       i;
@@ -1179,7 +1176,7 @@ load_descriptor (GInputStream  *input,
     }
 
   IFDBG(4) g_debug ("Offset: %" G_GOFFSET_FORMAT, PSD_TELL(input));
-  classID_string = load_key (input, error);
+  classID_string = load_key (input, ibm_pc_format, error);
   /* root class ID seems to always be 'null' */
   IFDBG(3) g_debug ("Unique ID: %s, Class ID: %s", uniqueID, classID_string);
   g_free (uniqueID);
@@ -1227,7 +1224,7 @@ load_descriptor (GInputStream  *input,
 
       IFDBG(4) g_debug ("Offset: %" G_GOFFSET_FORMAT, PSD_TELL(input));
 
-      key = load_key (input, error);
+      key = load_key (input, ibm_pc_format, error);
       if (! key)
         {
           g_free (classID_string);
@@ -1264,17 +1261,18 @@ load_descriptor (GInputStream  *input,
 
 static gchar *
 load_key (GInputStream  *input,
+          gboolean       ibm_pc_format,
           GError       **error)
 {
   guint32  len = 0;
+  guint32  alloc;
   gchar   *key;
 
-  if (psd_read (input, &len, 4, error) < 4)
+  if (! psd_read_uint32 (input, &len, ibm_pc_format, error))
     {
       psd_set_error (error);
       return NULL;
     }
-  len = GUINT32_FROM_BE (len);
 
   if (len == 0)
     {
@@ -1284,11 +1282,11 @@ load_key (GInputStream  *input,
 
   /* We can't use fread_pascal_string since that expects a 1-byte length
      instead of 4-bytes. */
-  key = g_malloc0 (len+1);
-  if (! key)
+  if (! g_uint_checked_add (&alloc, len, 1) ||
+      ! (key = g_try_malloc0 (alloc)))
     return NULL;
 
-  if (psd_read (input, key, len, error) < len)
+  if (! psd_read_chars (input, key, len, ibm_pc_format, error))
     {
       psd_set_error (error);
       g_free (key);
@@ -2160,8 +2158,8 @@ load_type (GInputStream  *input,
       /* Enumerated descriptor */
       gchar  *nameID, *valueID;
 
-      nameID  = load_key (input, error);
-      valueID = load_key (input, error);
+      nameID  = load_key (input, ibm_pc_format, error);
+      valueID = load_key (input, ibm_pc_format, error);
       /* FIXME: Error handling */
 
       IFDBG(3) g_debug ("Enum name: %s, value: %s",
