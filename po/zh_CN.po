@@ -23,8 +23,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-09 14:18+0000\n"
-"PO-Revision-Date: 2026-12-10 17:45+0800\n"
+"POT-Creation-Date: 2026-12-11 22:16+0000\n"
+"PO-Revision-Date: 2026-12-12 08:15+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -3157,29 +3157,29 @@ msgctxt "dialogs-action"
 msgid "Search commands by keyword, and run them"
 msgstr "使用关键字搜索命令，然后运行它们"
 
-#: app/actions/dialogs-actions.c:379
+#: app/actions/dialogs-actions.c:378
 msgctxt "dialogs-action"
 msgid "Manage _Extensions"
 msgstr "管理扩展(_E)"
 
-#: app/actions/dialogs-actions.c:381
+#: app/actions/dialogs-actions.c:380
 msgctxt "dialogs-action"
 msgid "Manage Extensions: search, install, uninstall, update."
 msgstr "管理扩展：搜索、安装、卸载、更新。"
 
-#: app/actions/dialogs-actions.c:445
+#: app/actions/dialogs-actions.c:443
 msgid "Tool_box"
 msgstr "工具箱(_B)"
 
-#: app/actions/dialogs-actions.c:446
+#: app/actions/dialogs-actions.c:444
 msgid "Raise the toolbox"
 msgstr "提升工具箱"
 
-#: app/actions/dialogs-actions.c:450
+#: app/actions/dialogs-actions.c:448
 msgid "New Tool_box"
 msgstr "新建工具箱(_B)"
 
-#: app/actions/dialogs-actions.c:451
+#: app/actions/dialogs-actions.c:449
 msgid "Create a new toolbox"
 msgstr "创建新工具箱"
 
@@ -5604,7 +5604,7 @@ msgstr "编辑该渐变"
 msgid "Save '%s' as POV-Ray"
 msgstr "将“%s”保存为 POV-Ray"
 
-#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:903
+#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:901
 msgctxt "help-action"
 msgid "_Help"
 msgstr "帮助(_H)"
@@ -10295,7 +10295,7 @@ msgctxt "windows-action"
 msgid "Switch to the previous image"
 msgstr "切换到上一个图像"
 
-#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:892
+#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:890
 msgctxt "windows-action"
 msgid "_Tabs Position"
 msgstr "标签页位置(_T)"
@@ -13592,7 +13592,7 @@ msgid "Error loading '%s'"
 msgstr "载入“%s”时出错"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
+#: app/file-data/file-data-gex.c:460 app/file-data/file-data-gex.c:618
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -19803,56 +19803,62 @@ msgstr "“%s:”不是合法的 URI 格式"
 msgid "Invalid character sequence in URI"
 msgstr "URI 中有无效的字符序列"
 
-#: app/file-data/file-data-gex.c:147
+#: app/file-data/file-data-gex.c:191
 #, c-format
 msgid "Absolute path are forbidden in GIMP extension '%s': %s"
 msgstr "GIMP 扩展“%s”中不允许使用绝对路径：%s"
 
-#: app/file-data/file-data-gex.c:162
+#: app/file-data/file-data-gex.c:206
 #, c-format
 msgid "File not allowed in root of GIMP extension '%s': %s"
 msgstr "不允许存在于 GIMP 扩展“%s”根目录的文件：%s"
 
-#: app/file-data/file-data-gex.c:175
+#: app/file-data/file-data-gex.c:219
 #, c-format
 msgid "File not in GIMP extension '%s' folder id '%s': %s"
 msgstr "文件不在 GIMP 扩展“%s”的文件夹目录“%s”中：%s"
 
-#: app/file-data/file-data-gex.c:266 app/file-data/file-data-gex.c:273
+#: app/file-data/file-data-gex.c:309
 #, c-format
 msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
 msgstr "文件“mimetype”应为 GIMP 扩展“%s”中的常规文件。"
 
-#: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
-#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
+#: app/file-data/file-data-gex.c:316
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %ld bytes (expected "
+"file size: %ld bytes)."
+msgstr ""
+"GIMP 扩展“%s”中的“mimetype”文件包含 %ld 个字节（预期文件大小：%ld 字节）。"
+
+#: app/file-data/file-data-gex.c:333 app/file-data/file-data-gex.c:374
+#: app/file-data/file-data-gex.c:536 app/file-data/file-data-gex.c:554
+#: app/file-data/file-data-gex.c:571 app/file-data/file-data-gex.c:585
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "解压 GIMP 扩展“%s”时发生严重错误：%s"
 
-#: app/file-data/file-data-gex.c:308
+#: app/file-data/file-data-gex.c:352
 #, c-format
-msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
-"gimp-x-gex\"."
-msgstr "GIMP 扩展“%s”中的“mimetype”文件不包含“application/gimp-x-gex”。"
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr "GIMP 扩展“%s”中的“mimetype”文件不包含“%s”。"
 
-#: app/file-data/file-data-gex.c:373
+#: app/file-data/file-data-gex.c:415
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr "GIMP 扩展“%s”目录（%s）与 AppStream 标识不同：%s"
 
-#: app/file-data/file-data-gex.c:387
+#: app/file-data/file-data-gex.c:429
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "GIMP 扩展“%s”需要 AppStream 文件：%s"
 
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
+#: app/file-data/file-data-gex.c:442 app/file-data/file-data-gex.c:595
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "无效的 GIMP 扩展“%s”：%s"
 
-#: app/file-data/file-data-gex.c:522
+#: app/file-data/file-data-gex.c:563
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "解压 GIMP 扩展“%s”时警告：%s\n"
@@ -20947,7 +20953,7 @@ msgid "No patterns available for use with this tool."
 msgstr "没有可供此工具使用的图案。"
 
 #: app/paint/gimpcloneoptions.c:67 app/tools/gimpbucketfilloptions.c:214
-#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:246
+#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:243
 msgid "Source"
 msgstr "源"
 
@@ -21342,7 +21348,7 @@ msgstr "先设置源图像。"
 msgid "\"Registered\" alignment cannot paint on multiple drawables."
 msgstr "“已登记”对齐无法在多个可绘区上绘画。"
 
-#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:301
+#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:298
 #: app/tools/gimphealtool.c:106
 msgid "Alignment"
 msgstr "对齐方式"
@@ -23297,32 +23303,32 @@ msgstr "计算框架系数"
 msgid "Cage transform"
 msgstr "框架变换"
 
-#: app/tools/gimpcloneoptions-gui.c:159 app/tools/gimpcloneoptions-gui.c:267
+#: app/tools/gimpcloneoptions-gui.c:156 app/tools/gimpcloneoptions-gui.c:264
 msgid "No source selected"
 msgstr "未选择源"
 
-#: app/tools/gimpcloneoptions-gui.c:175
+#: app/tools/gimpcloneoptions-gui.c:172
 #, c-format
 msgid "Source: %d item to itself"
 msgid_plural "Source: %d items to themselves"
 msgstr[0] "源：%d 个项目至其自身"
 
-#: app/tools/gimpcloneoptions-gui.c:189
+#: app/tools/gimpcloneoptions-gui.c:186
 msgid "All composited visible layers"
 msgstr "全部已合成可见图层"
 
-#: app/tools/gimpcloneoptions-gui.c:191
+#: app/tools/gimpcloneoptions-gui.c:188
 #, c-format
 msgid "All composited visible layers from '%s'"
 msgstr "来自“%s”的全部已合成可见图层"
 
-#: app/tools/gimpcloneoptions-gui.c:197
+#: app/tools/gimpcloneoptions-gui.c:194
 #, c-format
 msgid "Source: %d item"
 msgid_plural "Source: %d items"
 msgstr[0] "源：%d 个项目"
 
-#: app/tools/gimpcloneoptions-gui.c:202
+#: app/tools/gimpcloneoptions-gui.c:199
 #, c-format
 msgid "Source: %d item from '%s'"
 msgid_plural "Source: %d items from '%s'"
@@ -29333,307 +29339,307 @@ msgctxt "edit-action"
 msgid "_Buffer"
 msgstr "缓冲区(_B)"
 
-#: menus/image-menu.ui.in.in:153
+#: menus/image-menu.ui.in.in:151
 msgctxt "select-action"
 msgid "_Select"
 msgstr "选择(_S)"
 
-#: menus/image-menu.ui.in.in:159
+#: menus/image-menu.ui.in.in:157
 msgctxt "view-action"
 msgid "_Float"
 msgstr "浮动(_F)"
 
-#: menus/image-menu.ui.in.in:186
+#: menus/image-menu.ui.in.in:184
 msgctxt "view-action"
 msgid "_View"
 msgstr "视图(_V)"
 
-#: menus/image-menu.ui.in.in:191
+#: menus/image-menu.ui.in.in:189
 msgctxt "view-action"
 msgid "_Zoom"
 msgstr "缩放(_Z)"
 
-#: menus/image-menu.ui.in.in:216
+#: menus/image-menu.ui.in.in:214
 msgctxt "view-action"
 msgid "_Flip & Rotate"
 msgstr "翻转和旋转(_F)"
 
-#: menus/image-menu.ui.in.in:240
+#: menus/image-menu.ui.in.in:238
 msgctxt "view-action"
 msgid "Move to Screen"
 msgstr "移动至屏幕"
 
-#: menus/image-menu.ui.in.in:249
+#: menus/image-menu.ui.in.in:247
 msgctxt "view-action"
 msgid "_Color Management"
 msgstr "色彩管理(_C)"
 
-#: menus/image-menu.ui.in.in:256
+#: menus/image-menu.ui.in.in:254
 msgctxt "view-action"
 msgid "Display _Rendering Intent"
 msgstr "显示再现意图(_R)"
 
-#: menus/image-menu.ui.in.in:288
+#: menus/image-menu.ui.in.in:286
 msgctxt "view-action"
 msgid "_Padding Color"
 msgstr "衬垫颜色(_P)"
 
-#: menus/image-menu.ui.in.in:312
+#: menus/image-menu.ui.in.in:310
 msgctxt "image-action"
 msgid "_Image"
 msgstr "图像(_I)"
 
-#: menus/image-menu.ui.in.in:319
+#: menus/image-menu.ui.in.in:317
 msgctxt "image-action"
 msgid "_Mode"
 msgstr "模式(_M)"
 
-#: menus/image-menu.ui.in.in:325
+#: menus/image-menu.ui.in.in:323
 msgctxt "image-action"
 msgid "_Encoding"
 msgstr "编码(_E)"
 
-#: menus/image-menu.ui.in.in:341
+#: menus/image-menu.ui.in.in:339
 msgctxt "image-action"
 msgid "Color Ma_nagement"
 msgstr "色彩管理(_N)"
 
-#: menus/image-menu.ui.in.in:358
+#: menus/image-menu.ui.in.in:356
 msgctxt "image-action"
 msgid "Soft-Proofing Re_ndering Intent"
 msgstr "软打样再现意图(_N)"
 
-#: menus/image-menu.ui.in.in:372
+#: menus/image-menu.ui.in.in:370
 msgctxt "image-action"
 msgid "_Transform"
 msgstr "变换(_T)"
 
-#: menus/image-menu.ui.in.in:405
+#: menus/image-menu.ui.in.in:403
 msgctxt "image-action"
 msgid "_Guides"
 msgstr "参考线(_G)"
 
-#: menus/image-menu.ui.in.in:413
+#: menus/image-menu.ui.in.in:411
 msgctxt "image-action"
 msgid "Meta_data"
 msgstr "元数据(_D)"
 
-#: menus/image-menu.ui.in.in:421
+#: menus/image-menu.ui.in.in:419
 msgctxt "layers-action"
 msgid "_Layer"
 msgstr "图层(_L)"
 
-#: menus/image-menu.ui.in.in:447
+#: menus/image-menu.ui.in.in:445
 msgctxt "layers-action"
 msgid "Stac_k"
 msgstr "堆叠(_K)"
 
-#: menus/image-menu.ui.in.in:464
+#: menus/image-menu.ui.in.in:462
 msgctxt "layers-action"
 msgid "_Mask"
 msgstr "蒙板(_M)"
 
-#: menus/image-menu.ui.in.in:486
+#: menus/image-menu.ui.in.in:484
 msgctxt "layers-action"
 msgid "Tr_ansparency"
 msgstr "透明(_A)"
 
-#: menus/image-menu.ui.in.in:504
+#: menus/image-menu.ui.in.in:502
 msgctxt "layers-action"
 msgid "_Transform"
 msgstr "变换(_T)"
 
-#: menus/image-menu.ui.in.in:534
+#: menus/image-menu.ui.in.in:532
 msgctxt "image-action"
 msgid "_Colors"
 msgstr "颜色(_C)"
 
-#: menus/image-menu.ui.in.in:555
+#: menus/image-menu.ui.in.in:553
 msgctxt "image-action"
 msgid "_Auto"
 msgstr "自动(_A)"
 
-#: menus/image-menu.ui.in.in:563
+#: menus/image-menu.ui.in.in:561
 msgctxt "image-action"
 msgid "C_omponents"
 msgstr "分量(_O)"
 
-#: menus/image-menu.ui.in.in:569
+#: menus/image-menu.ui.in.in:567
 msgctxt "image-action"
 msgid "D_esaturate"
 msgstr "去色(_E)"
 
-#: menus/image-menu.ui.in.in:576
+#: menus/image-menu.ui.in.in:574
 msgctxt "image-action"
 msgid "_Map"
 msgstr "映射(_M)"
 
-#: menus/image-menu.ui.in.in:587
+#: menus/image-menu.ui.in.in:585
 msgctxt "image-action"
 msgid "_Tone Mapping"
 msgstr "色彩映射(_T)"
 
-#: menus/image-menu.ui.in.in:594
+#: menus/image-menu.ui.in.in:592
 msgctxt "image-action"
 msgid "I_nfo"
 msgstr "信息(_N)"
 
-#: menus/image-menu.ui.in.in:612
+#: menus/image-menu.ui.in.in:610
 msgctxt "tools-action"
 msgid "_Tools"
 msgstr "工具(_T)"
 
-#: menus/image-menu.ui.in.in:615
+#: menus/image-menu.ui.in.in:613
 msgctxt "tools-action"
 msgid "_Selection Tools"
 msgstr "选择工具(_S)"
 
-#: menus/image-menu.ui.in.in:628
+#: menus/image-menu.ui.in.in:626
 msgctxt "tools-action"
 msgid "_Paint Tools"
 msgstr "绘画工具(_P)"
 
-#: menus/image-menu.ui.in.in:646
+#: menus/image-menu.ui.in.in:644
 msgctxt "tools-action"
 msgid "_Transform Tools"
 msgstr "变换工具(_T)"
 
-#: menus/image-menu.ui.in.in:685
+#: menus/image-menu.ui.in.in:683
 msgctxt "filters-action"
 msgid "Filte_rs"
 msgstr "滤镜(_R)"
 
-#: menus/image-menu.ui.in.in:690
+#: menus/image-menu.ui.in.in:688
 msgctxt "filters-action"
 msgid "Recently Used"
 msgstr "最近使用"
 
-#: menus/image-menu.ui.in.in:699
+#: menus/image-menu.ui.in.in:697
 msgctxt "filters-action"
 msgid "_Blur"
 msgstr "模糊(_B)"
 
-#: menus/image-menu.ui.in.in:714
+#: menus/image-menu.ui.in.in:712
 msgctxt "filters-action"
 msgid "En_hance"
 msgstr "增强(_H)"
 
-#: menus/image-menu.ui.in.in:724
+#: menus/image-menu.ui.in.in:722
 msgctxt "filters-action"
 msgid "_Distorts"
 msgstr "扭曲(_D)"
 
-#: menus/image-menu.ui.in.in:743
+#: menus/image-menu.ui.in.in:741
 msgctxt "filters-action"
 msgid "_Light and Shadow"
 msgstr "光照和阴影(_L)"
 
-#: menus/image-menu.ui.in.in:758
+#: menus/image-menu.ui.in.in:756
 msgctxt "filters-action"
 msgid "_Noise"
 msgstr "噪点(_N)"
 
-#: menus/image-menu.ui.in.in:768
+#: menus/image-menu.ui.in.in:766
 msgctxt "filters-action"
 msgid "Edge-De_tect"
 msgstr "边缘检测(_T)"
 
-#: menus/image-menu.ui.in.in:777
+#: menus/image-menu.ui.in.in:775
 msgctxt "filters-action"
 msgid "_Generic"
 msgstr "常规(_G)"
 
-#: menus/image-menu.ui.in.in:788
+#: menus/image-menu.ui.in.in:786
 msgctxt "filters-action"
 msgid "C_ombine"
 msgstr "合成(_O)"
 
-#: menus/image-menu.ui.in.in:791
+#: menus/image-menu.ui.in.in:789
 msgctxt "filters-action"
 msgid "_Artistic"
 msgstr "艺术(_A)"
 
-#: menus/image-menu.ui.in.in:803
+#: menus/image-menu.ui.in.in:801
 msgctxt "filters-action"
 msgid "_Decor"
 msgstr "装饰(_D)"
 
-#: menus/image-menu.ui.in.in:806
+#: menus/image-menu.ui.in.in:804
 msgctxt "filters-action"
 msgid "_Map"
 msgstr "映射(_M)"
 
-#: menus/image-menu.ui.in.in:818
+#: menus/image-menu.ui.in.in:816
 msgctxt "filters-action"
 msgid "_Render"
 msgstr "渲染(_R)"
 
-#: menus/image-menu.ui.in.in:821
+#: menus/image-menu.ui.in.in:819
 msgctxt "filters-action"
 msgid "_Fractals"
 msgstr "分形(_F)"
 
-#: menus/image-menu.ui.in.in:824
+#: menus/image-menu.ui.in.in:822
 msgctxt "filters-action"
 msgid "N_oise"
 msgstr "噪点(_O)"
 
-#: menus/image-menu.ui.in.in:832
+#: menus/image-menu.ui.in.in:830
 msgctxt "filters-action"
 msgid "_Pattern"
 msgstr "图案(_P)"
 
-#: menus/image-menu.ui.in.in:845
+#: menus/image-menu.ui.in.in:843
 msgctxt "filters-action"
 msgid "_Web"
 msgstr "网络(_W)"
 
-#: menus/image-menu.ui.in.in:851
+#: menus/image-menu.ui.in.in:849
 msgctxt "filters-action"
 msgid "An_imation"
 msgstr "动画(_I)"
 
-#: menus/image-menu.ui.in.in:854
+#: menus/image-menu.ui.in.in:852
 msgctxt "filters-action"
 msgid "De_velopment"
 msgstr "开发(_V)"
 
-#: menus/image-menu.ui.in.in:856
+#: menus/image-menu.ui.in.in:854
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
 msgstr "插件示例(_E)"
 
-#: menus/image-menu.ui.in.in:859
+#: menus/image-menu.ui.in.in:857
 msgctxt "filters-action"
 msgid "_Python-Fu"
 msgstr "_Python-Fu"
 
-#: menus/image-menu.ui.in.in:862
+#: menus/image-menu.ui.in.in:860
 msgctxt "filters-action"
 msgid "_Script-Fu"
 msgstr "_Script-Fu"
 
-#: menus/image-menu.ui.in.in:869
+#: menus/image-menu.ui.in.in:867
 msgctxt "windows-action"
 msgid "_Windows"
 msgstr "窗口(_W)"
 
-#: menus/image-menu.ui.in.in:872
+#: menus/image-menu.ui.in.in:870
 msgctxt "windows-action"
 msgid "_Recently Closed Docks"
 msgstr "最近关闭的停靠(_R)"
 
-#: menus/image-menu.ui.in.in:876
+#: menus/image-menu.ui.in.in:874
 msgctxt "windows-action"
 msgid "_Dockable Dialogs"
 msgstr "可停靠对话框(_D)"
 
-#: menus/image-menu.ui.in.in:908
+#: menus/image-menu.ui.in.in:906
 msgctxt "help-action"
 msgid "_User Manual"
 msgstr "用户手册(_U)"
 
-#: menus/image-menu.ui.in.in:927
+#: menus/image-menu.ui.in.in:925
 msgctxt "help-action"
 msgid "_GIMP Online"
 msgstr "GIMP 在线(_G)"
