@@ -717,8 +717,8 @@ rle_read (FILE     *fp,
   static gint   repeat = 0;
   static gint   direct = 0;
   static guchar sample[4];
-  gint head;
-  gint x, k;
+  gint          head;
+  gint          x, k;
 
   for (x = 0; x < info->width; x++)
     {
@@ -925,7 +925,7 @@ apply_index (guchar       *dest,
     }
 }
 
-static void
+static gboolean
 read_line (FILE         *fp,
            guchar       *row,
            guchar       *buf,
@@ -935,11 +935,13 @@ read_line (FILE         *fp,
 {
   if (info->imageCompression == TGA_COMP_RLE)
     {
-      rle_read (fp, buf, info);
+      if (rle_read (fp, buf, info) == EOF)
+        return FALSE;
     }
   else
     {
-      fread (buf, info->bytes, info->width, fp);
+      if (fread (buf, info->bytes, info->width, fp) < info->width)
+        return FALSE;
     }
 
   if (info->flipHoriz)
@@ -975,6 +977,8 @@ read_line (FILE         *fp,
     {
       memcpy (row, buf, info->width * info->bytes);
     }
+
+  return TRUE;
 }
 
 static GimpImage *
@@ -1112,8 +1116,8 @@ ReadImage (FILE     *fp,
 
   /* Allocate the data. */
   max_tileheight = gimp_tile_height ();
-  data = g_new (guchar, info->width * max_tileheight * bpp);
-  buf  = g_new (guchar, info->width * info->bytes);
+  data = g_new0 (guchar, info->width * max_tileheight * bpp);
+  buf  = g_new0 (guchar, info->width * info->bytes);
 
   if (info->flipVert)
     {
@@ -1126,7 +1130,8 @@ ReadImage (FILE     *fp,
           for (y = 1; y <= tileheight; ++y)
             {
               row = data + (info->width * bpp * (tileheight - y));
-              read_line (fp, row, buf, info, bpp, convert_cmap);
+              if (! read_line (fp, row, buf, info, bpp, convert_cmap))
+                break;
             }
 
           gegl_buffer_set (buffer,
@@ -1147,7 +1152,8 @@ ReadImage (FILE     *fp,
           for (y = 0; y < tileheight; ++y)
             {
               row= data + (info->width * bpp * y);
-              read_line (fp, row, buf, info, bpp, convert_cmap);
+              if (! read_line (fp, row, buf, info, bpp, convert_cmap))
+                break;
             }
 
           gegl_buffer_set (buffer,
