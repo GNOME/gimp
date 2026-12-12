@@ -2230,10 +2230,12 @@ preview_update (GimpPreviewArea *preview,
           guchar *row = NULL;
           guint   input_stride;
           guint   input_offset;
+          guint   pixel_row;
 
-          if (! g_uint_checked_mul (&input_stride, width, bpp) ||
-              ! (in  = g_try_new0 (guchar, input_stride))      ||
-              ! (row = g_malloc (width * n_components)))
+          if (! g_uint_checked_mul (&input_stride, width, bpp)       ||
+              ! (in  = g_try_new0 (guchar, input_stride))            ||
+              ! g_uint_checked_mul (&pixel_row, width, n_components) ||
+              ! (row = g_malloc (pixel_row)))
             {
               g_free (in);
               g_free (row);
@@ -2322,15 +2324,22 @@ preview_update (GimpPreviewArea *preview,
         }
       else
         {
-          guchar *in;
-          guchar *row;
+          guchar *in  = NULL;
+          guchar *row = NULL;
           gint    input_stride;
           guint   input_offset;
+          guint   pixel_row;
 
-          input_stride = width * bpc;
-
-          in  = g_new (guchar, input_stride);
-          row = g_malloc (width * n_components);
+          if (! g_uint_checked_mul (&input_stride, width, bpp)       ||
+              ! (in  = g_try_new0 (guchar, input_stride))            ||
+              ! g_uint_checked_mul (&pixel_row, width, n_components) ||
+              ! (row = g_malloc (pixel_row)))
+            {
+              g_free (in);
+              g_free (row);
+              g_clear_object (&palette_file);
+              return;
+            }
 
           for (y = 0; y < height; y++)
             {

@@ -287,11 +287,11 @@ sgiOpenFile(FILE *file, /* I - File to open */
             int  ysize, /* I - Height of image in pixels */
             int  zsize) /* I - Number of channels */
 {
-  int   i, j;           /* Looping var */
-  char  name[80];       /* Name of file in image header */
-  short magic;          /* Magic number */
+  int    i, j;          /* Looping var */
+  char   name[80];      /* Name of file in image header */
+  short  magic;         /* Magic number */
   sgi_t *sgip;          /* New image pointer */
-
+  gsize  alloc;
 
   if ((sgip = calloc(sizeof(sgi_t), 1)) == NULL)
     return (NULL);
@@ -465,11 +465,28 @@ sgiOpenFile(FILE *file, /* I - File to open */
                 }
               for (i = 1; i < sgip->zsize; i ++)
                 sgip->table[i] = sgip->table[0] + i * sgip->ysize;
-              sgip->length    = calloc(sgip->zsize, sizeof(goffset *));
-              sgip->length[0] =
-                g_try_malloc0 ((gsize) sgip->ysize * sgip->zsize *
-                               sizeof (goffset));
-              for (i = 1; i < sgip->zsize; i ++)
+
+              if (! g_size_checked_mul (&alloc, sgip->zsize, sizeof (goffset *)) ||
+                  ! (sgip->length = g_try_malloc0 (alloc)))
+                {
+                  free (sgip->table);
+                  free (sgip->arle_row);
+                  free (sgip);
+                  return (NULL);
+                }
+
+              if (! g_size_checked_mul (&alloc, sgip->ysize, sgip->zsize) ||
+                  ! g_size_checked_mul (&alloc, alloc, sizeof (goffset))  ||
+                  ! (sgip->length[0] = g_try_malloc0 (alloc)))
+                {
+                  free (sgip->length);
+                  free (sgip->table);
+                  free (sgip->arle_row);
+                  free (sgip);
+                  return (NULL);
+                }
+
+              for (i = 1; i < sgip->zsize; i++)
                 sgip->length[i] = sgip->length[0] + i * sgip->ysize;
               break;
         };

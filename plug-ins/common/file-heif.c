@@ -1602,7 +1602,8 @@ write_callback (struct heif_context *ctx,
   if (! g_output_stream_write_all (output, data, size, NULL, NULL, &error))
     {
       heif_error.code    = 99; /* hmm */
-      heif_error.message = error->message;
+      heif_error.message = g_strdup (error->message);
+      g_error_free (error);
     }
 
   return heif_error;

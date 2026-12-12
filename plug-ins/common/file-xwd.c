@@ -1914,20 +1914,20 @@ load_xwd_f2_d24_b32 (GFile            *file,
   /* (We rely on the the mask bits are grouped and not mixed) */
   redshift = greenshift = blueshift = 0;
 
-  while (((1 << redshift)   & redmask)   == 0) redshift++;
-  while (((1 << greenshift) & greenmask) == 0) greenshift++;
-  while (((1 << blueshift)  & bluemask)  == 0) blueshift++;
+  while ((((gint64) 1 << redshift)   & redmask)   == 0) redshift++;
+  while ((((gint64) 1 << greenshift) & greenmask) == 0) greenshift++;
+  while ((((gint64) 1 << blueshift)  & bluemask)  == 0) blueshift++;
 
   /* The bits_per_rgb may not be correct. Use redmask instead */
 
   maxred = 0; while (redmask >> (redshift + maxred)) maxred++;
-  maxred = (1 << maxred) - 1;
+  maxred = ((gint64) 1 << maxred) - 1;
 
   maxgreen = 0; while (greenmask >> (greenshift + maxgreen)) maxgreen++;
-  maxgreen = (1 << maxgreen) - 1;
+  maxgreen = ((gint64) 1 << maxgreen) - 1;
 
   maxblue = 0; while (bluemask >> (blueshift + maxblue)) maxblue++;
-  maxblue = (1 << maxblue) - 1;
+  maxblue = ((gint64) 1 << maxblue) - 1;
 
   if (maxred   == 0 || maxred   >= sizeof (redmap)   ||
       maxgreen == 0 || maxgreen >= sizeof (greenmap) ||
@@ -2177,24 +2177,24 @@ load_xwd_f2_d32_b32 (GFile           *file,
   /* (We rely on the the mask bits are grouped and not mixed) */
   redshift = greenshift = blueshift = alphashift = 0;
 
-  while (((1 << redshift)   & redmask)   == 0) redshift++;
-  while (((1 << greenshift) & greenmask) == 0) greenshift++;
-  while (((1 << blueshift)  & bluemask)  == 0) blueshift++;
-  while (((1 << alphashift) & alphamask) == 0) alphashift++;
+  while ((((gint64) 1 << redshift)   & redmask)   == 0) redshift++;
+  while ((((gint64) 1 << greenshift) & greenmask) == 0) greenshift++;
+  while ((((gint64) 1 << blueshift)  & bluemask)  == 0) blueshift++;
+  while ((((gint64) 1 << alphashift) & alphamask) == 0) alphashift++;
 
   /* The bits_per_rgb may not be correct. Use redmask instead */
 
   maxred = 0; while (redmask >> (redshift + maxred)) maxred++;
-  maxred = (1 << maxred) - 1;
+  maxred = ((gint64) 1 << maxred) - 1;
 
   maxgreen = 0; while (greenmask >> (greenshift + maxgreen)) maxgreen++;
-  maxgreen = (1 << maxgreen) - 1;
+  maxgreen = ((gint64) 1 << maxgreen) - 1;
 
   maxblue = 0; while (bluemask >> (blueshift + maxblue)) maxblue++;
-  maxblue = (1 << maxblue) - 1;
+  maxblue = ((gint64) 1 << maxblue) - 1;
 
   maxalpha = 0; while (alphamask >> (alphashift + maxalpha)) maxalpha++;
-  maxalpha = (1 << maxalpha) - 1;
+  maxalpha = ((gint64) 1 << maxalpha) - 1;
 
   if (maxred   == 0 || maxred   >= sizeof (redmap)   ||
       maxgreen == 0 || maxgreen >= sizeof (greenmap) ||
@@ -2387,20 +2387,20 @@ load_xwd_f1_d24_b1 (GFile            *file,
       /* How to shift RGB to be right aligned ? */
       /* (We rely on the the mask bits are grouped and not mixed) */
 
-      while (((1 << redshift)   & redmask)   == 0) redshift++;
-      while (((1 << greenshift) & greenmask) == 0) greenshift++;
-      while (((1 << blueshift)  & bluemask)  == 0) blueshift++;
+      while ((((gint64) 1 << redshift)   & redmask)   == 0) redshift++;
+      while ((((gint64) 1 << greenshift) & greenmask) == 0) greenshift++;
+      while ((((gint64) 1 << blueshift)  & bluemask)  == 0) blueshift++;
 
       /* The bits_per_rgb may not be correct. Use redmask instead */
 
       maxred = 0; while (redmask >> (redshift + maxred)) maxred++;
-      maxred = (1 << maxred) - 1;
+      maxred = ((gint64) 1 << maxred) - 1;
 
       maxgreen = 0; while (greenmask >> (greenshift + maxgreen)) maxgreen++;
-      maxgreen = (1 << maxgreen) - 1;
+      maxgreen = ((gint64) 1 << maxgreen) - 1;
 
       maxblue = 0; while (bluemask >> (blueshift + maxblue)) maxblue++;
-      maxblue = (1 << maxblue) - 1;
+      maxblue = ((gint64) 1 << maxblue) - 1;
 
       if (maxred   == 0 || maxred   >= sizeof (redmap)   ||
           maxgreen == 0 || maxgreen >= sizeof (greenmap) ||

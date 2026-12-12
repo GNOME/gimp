@@ -205,7 +205,14 @@ _br_find_exe_for_symbol (const void *symbol, GimpBinrelocInitError *error)
   g_object_unref (input);
 
   address_string_len = 4;
-  address_string = g_try_new (char, address_string_len);
+  if (! address_string = g_try_new0 (char, address_string_len))
+    {
+      if (error)
+        *error = GIMP_RELOC_INIT_ERROR_READ_MAPS;
+
+      g_object_unref (data_input);
+      return NULL;
+    }
 
   while ((maps_line = g_data_input_stream_read_line (data_input, NULL, NULL, &gerror)))
     {
@@ -291,7 +298,16 @@ _br_find_exe_for_symbol (const void *symbol, GimpBinrelocInitError *error)
       if (address_string_len < len + 3)
         {
           address_string_len = len + 3;
-          address_string = (char *) g_try_realloc (address_string, address_string_len);
+          address_string = (char *) g_try_realloc (address_string,
+                                                   address_string_len);
+
+          if (! address_string)
+            {
+              if (error)
+                *error = GIMP_RELOC_INIT_ERROR_READ_MAPS;
+
+              break;
+            }
         }
 
       memcpy (address_string, "0x", 2);

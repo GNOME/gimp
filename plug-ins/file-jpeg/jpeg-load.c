@@ -836,7 +836,7 @@ load_mpo_image (GFile      *file,
 
   /* TODO: Use APP2 marker information instead of looping through
    * file data */
-  for (gint i = 0; i < file_size; i++)
+  for (gint i = 0; (i + 3) < file_size; i++)
     {
       if (data[0] == 0xFF &&
           data[1] == 0xD8)
