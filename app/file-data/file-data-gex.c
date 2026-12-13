@@ -313,9 +313,10 @@ file_gex_validate (GFile        *file,
                       else if (archive_entry_size (entry) != strlen (GIMP_GEX_MIMETYPE))
                         {
                           *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
-                                                _("The file \"mimetype\" in GIMP extension '%s' contains %ld bytes (expected file size: %ld bytes)."),
+                                                _("The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected file size: %llu bytes)."),
                                                 gimp_file_get_utf8_name (file),
-                                                archive_entry_size (entry), strlen (GIMP_GEX_MIMETYPE));
+                                                (long long unsigned) archive_entry_size (entry),
+                                                (long long unsigned) strlen (GIMP_GEX_MIMETYPE));
                           break;
                         }
                       mimestring = g_string_new ("");
