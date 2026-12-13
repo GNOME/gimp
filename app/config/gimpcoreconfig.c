@@ -115,6 +115,7 @@ enum
   PROP_IMPORT_ADD_ALPHA,
   PROP_IMPORT_RAW_PLUG_IN,
   PROP_EXPORT_FILE_TYPE,
+  PROP_EXPORT_FILE_TYPE_EXTENSION,
   PROP_EXPORT_COLOR_PROFILE,
   PROP_EXPORT_COMMENT,
   PROP_EXPORT_THUMBNAIL,
@@ -758,6 +759,13 @@ gimp_core_config_class_init (GimpCoreConfigClass *klass)
                          GIMP_EXPORT_FILE_PNG,
                          GIMP_PARAM_STATIC_STRINGS);
 
+  GIMP_CONFIG_PROP_STRING (object_class, PROP_EXPORT_FILE_TYPE_EXTENSION,
+                           "export-file-type-extension",
+                           "Default export file type",
+                           EXPORT_FILE_TYPE_BLURB,
+                           "png",
+                           GIMP_PARAM_STATIC_STRINGS);
+
   GIMP_CONFIG_PROP_BOOLEAN (object_class, PROP_EXPORT_COLOR_PROFILE,
                             "export-color-profile",
                             "Export Color Profile",
@@ -922,6 +930,7 @@ gimp_core_config_finalize (GObject *object)
   g_free (core_config->default_font);
   g_free (core_config->plug_in_rc_path);
   g_free (core_config->import_raw_plug_in);
+  g_free (core_config->export_file_type_extension);
 
   g_clear_pointer (&core_config->last_known_release,   g_free);
   g_clear_pointer (&core_config->last_release_comment, g_free);
@@ -1189,6 +1198,10 @@ gimp_core_config_set_property (GObject      *object,
       break;
     case PROP_EXPORT_FILE_TYPE:
       core_config->export_file_type = g_value_get_enum (value);
+      break;
+    case PROP_EXPORT_FILE_TYPE_EXTENSION:
+      g_set_str (&core_config->export_file_type_extension,
+                 g_value_get_string (value));
       break;
     case PROP_EXPORT_COLOR_PROFILE:
       core_config->export_color_profile = g_value_get_boolean (value);
@@ -1460,6 +1473,9 @@ gimp_core_config_get_property (GObject    *object,
       break;
     case PROP_EXPORT_FILE_TYPE:
       g_value_set_enum (value, core_config->export_file_type);
+      break;
+    case PROP_EXPORT_FILE_TYPE_EXTENSION:
+      g_value_set_string (value, core_config->export_file_type_extension);
       break;
     case PROP_EXPORT_COLOR_PROFILE:
       g_value_set_boolean (value, core_config->export_color_profile);

@@ -431,6 +431,25 @@ prefs_compression_combo_box_add (GObject      *config,
   return combo;
 }
 
+GtkWidget *
+prefs_export_format_combo_box_add (GObject      *config,
+                                   const gchar  *property_name,
+                                   const gchar  *label,
+                                   Gimp         *gimp,
+                                   GtkGrid      *grid,
+                                   gint          grid_top,
+                                   GtkSizeGroup *group)
+{
+  GtkWidget *combo = gimp_prop_export_format_combo_box_new (config,
+                                                            property_name,
+                                                            gimp);
+
+  if (combo)
+    prefs_widget_add_aligned (combo, label, grid, grid_top, FALSE, group);
+
+  return combo;
+}
+
 void
 prefs_message (GtkWidget      *dialog,
                GtkMessageType  type,

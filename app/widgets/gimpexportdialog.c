@@ -183,9 +183,7 @@ gimp_export_dialog_set_image (GimpExportDialog *dialog,
       const gchar *extension;
       gchar       *uri;
 
-      gimp_enum_get_value (GIMP_TYPE_EXPORT_FILE_TYPE,
-                           image->gimp->config->export_file_type,
-                           NULL, &extension, NULL, NULL);
+      extension = image->gimp->config->export_file_type_extension;
 
       uri = g_strconcat ("file:///we/only/care/about/extension.",
                          extension, NULL);
@@ -196,6 +194,7 @@ gimp_export_dialog_set_image (GimpExportDialog *dialog,
   if (ext_file)
     {
       GFile *tmp_file = gimp_file_with_new_extension (name_file, ext_file);
+
       basename = g_path_get_basename (gimp_file_get_utf8_name (tmp_file));
       g_object_unref (tmp_file);
       g_object_unref (ext_file);
@@ -214,6 +213,7 @@ gimp_export_dialog_set_image (GimpExportDialog *dialog,
   else
     {
       GFile *parent_file = g_file_get_parent (dir_file);
+
       gtk_file_chooser_set_current_folder_file (GTK_FILE_CHOOSER (dialog),
                                                 parent_file, NULL);
       g_object_unref (parent_file);
