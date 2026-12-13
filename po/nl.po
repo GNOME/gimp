@@ -32,8 +32,8 @@
 msgid ""
 msgstr "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-11 22:16+0000\n"
-"PO-Revision-Date: 2026-12-12 12:04+0100\n"
+"POT-Creation-Date: 2026-12-13 10:09+0000\n"
+"PO-Revision-Date: 2026-12-13 13:09+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -2560,7 +2560,7 @@ msgstr "Geef een beschrijving van het markeerpunt"
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2557 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2555 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -13695,7 +13695,7 @@ msgid "Error loading '%s'"
 msgstr "Fout bij het laden van ‘%s’"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:460 app/file-data/file-data-gex.c:618
+#: app/file-data/file-data-gex.c:461 app/file-data/file-data-gex.c:619
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -13833,7 +13833,7 @@ msgstr "Kan effectmaskers niet hernoemen."
 msgid "%s mask"
 msgstr "%s masker"
 
-#: app/core/gimpdynamicsoutput.c:141
+#: app/core/gimpdynamicsoutput.c:148
 msgid "Output type"
 msgstr "Uitvoertype"
 
@@ -20028,38 +20028,38 @@ msgstr "Het bestand \"mimetype\" zou een normaal bestand moeten zijn in GIMP-uit
 #: app/file-data/file-data-gex.c:316
 #, c-format
 msgid ""
-"The file \"mimetype\" in GIMP extension '%s' contains %ld bytes (expected "
-"file size: %ld bytes)."
-msgstr "Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat %ld bytes (verwachtte bestandsgrootte: %ld bytes)."
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
+msgstr "Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat %llu bytes (verwachtte bestandsgrootte: %llu bytes)."
 
-#: app/file-data/file-data-gex.c:333 app/file-data/file-data-gex.c:374
-#: app/file-data/file-data-gex.c:536 app/file-data/file-data-gex.c:554
-#: app/file-data/file-data-gex.c:571 app/file-data/file-data-gex.c:585
+#: app/file-data/file-data-gex.c:334 app/file-data/file-data-gex.c:375
+#: app/file-data/file-data-gex.c:537 app/file-data/file-data-gex.c:555
+#: app/file-data/file-data-gex.c:572 app/file-data/file-data-gex.c:586
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:352
+#: app/file-data/file-data-gex.c:353
 #, c-format
 msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
 msgstr "Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat geen \"%s\"."
 
-#: app/file-data/file-data-gex.c:415
+#: app/file-data/file-data-gex.c:416
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr "GIMP-uitbreiding ‘%s’ map (%s) anders dan AppStream id: %s"
 
-#: app/file-data/file-data-gex.c:429
+#: app/file-data/file-data-gex.c:430
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "GIMP-uitbreiding ‘%s’ vereist een AppStream-bestand: %s"
 
-#: app/file-data/file-data-gex.c:442 app/file-data/file-data-gex.c:595
+#: app/file-data/file-data-gex.c:443 app/file-data/file-data-gex.c:596
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Ongeldige GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:563
+#: app/file-data/file-data-gex.c:564
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s\n"
