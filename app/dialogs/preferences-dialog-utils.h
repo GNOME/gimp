@@ -133,7 +133,15 @@ GtkWidget * prefs_compression_combo_box_add   (GObject        *config,
                                                GtkGrid        *grid,
                                                gint            grid_top,
                                                GtkSizeGroup   *group);
- void       prefs_message                     (GtkWidget      *dialog,
+GtkWidget * prefs_export_format_combo_box_add (GObject        *config,
+                                               const gchar    *property_name,
+                                               const gchar    *label,
+                                               Gimp           *gimp,
+                                               GtkGrid        *grid,
+                                               gint            grid_top,
+                                               GtkSizeGroup   *group);
+
+void        prefs_message                     (GtkWidget      *dialog,
                                                GtkMessageType  type,
                                                gboolean        destroy_with_parent,
                                                const gchar    *message);

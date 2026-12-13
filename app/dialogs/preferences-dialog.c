@@ -1657,9 +1657,9 @@ prefs_dialog_new (Gimp       *gimp,
   vbox2 = prefs_frame_new (_("Export File Type"), GTK_CONTAINER (vbox), FALSE);
   grid = prefs_grid_new (GTK_CONTAINER (vbox2));
 
-  prefs_enum_combo_box_add (object, "export-file-type", 0, 0,
-                            _("Default export file t_ype:"),
-                            GTK_GRID (grid), 0, size_group);
+  prefs_export_format_combo_box_add (object, "export-file-type-extension",
+                                     _("Default export file t_ype:"), gimp,
+                                     GTK_GRID (grid), 0, size_group);
 
   /*  Raw Image Importer  */
   vbox2 = prefs_frame_new (_("Raw Image Importer"),

@@ -98,6 +98,7 @@ struct _GimpCoreConfig
   gboolean                import_add_alpha;
   gchar                  *import_raw_plug_in;
   GimpExportFileType      export_file_type;
+  gchar                  *export_file_type_extension;
   gboolean                export_color_profile;
   gboolean                export_comment;
   gboolean                export_thumbnail;

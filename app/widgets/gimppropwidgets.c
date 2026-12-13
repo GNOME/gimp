@@ -37,8 +37,12 @@
 
 #include "widgets-types.h"
 
+#include "core/gimp.h"
 #include "core/gimpcontext.h"
 #include "core/gimpviewable.h"
+
+#include "plug-in/gimppluginmanager-file.h"
+#include "plug-in/gimppluginprocedure.h"
 
 #include "gimpcolorbar.h"
 #include "gimpcolorpanel.h"
@@ -1651,6 +1655,115 @@ gimp_prop_compression_combo_box_notify (GObject    *config,
   g_free (value);
 }
 
+/*****************************/
+/*  export format combo box  */
+/*****************************/
+
+enum
+{
+  EXPORT_FORMAT_COLUMN_LABEL,
+  EXPORT_FORMAT_COLUMN_EXT,
+  EXPORT_FORMAT_N_COLUMNS
+};
+
+static void gimp_prop_export_format_combo_box_callback (GtkWidget  *combo,
+                                                        GObject    *config);
+
+GtkWidget *
+gimp_prop_export_format_combo_box_new (GObject     *config,
+                                       const gchar *property_name,
+                                       Gimp        *gimp)
+{
+  GParamSpec        *param_spec;
+  GtkWidget         *combo = NULL;
+  GtkCellRenderer   *cell;
+  GSList            *file_procs;
+  GSList            *list;
+  GtkListStore      *store;
+  gchar             *value;
+
+  param_spec = check_param_spec_w (config, property_name,
+                                   G_TYPE_PARAM_STRING, G_STRFUNC);
+  if (! param_spec)
+    return NULL;
+
+  file_procs =
+    gimp_plug_in_manager_get_file_procedures (gimp->plug_in_manager,
+                                              GIMP_FILE_PROCEDURE_GROUP_EXPORT);
+
+  store = gtk_list_store_new (EXPORT_FORMAT_N_COLUMNS,
+                              G_TYPE_STRING,
+                              G_TYPE_STRING);
+
+
+  for (list = file_procs; list; list = g_slist_next (list))
+    {
+      GimpPlugInProcedure  *proc = list->data;
+      gchar                *label;
+      gchar                *ext;
+      gchar               **exts;
+
+      label = g_strdup (gimp_procedure_get_label (GIMP_PROCEDURE (proc)));
+      ext   = gimp_plug_in_procedure_get_export_extensions (proc, FALSE);
+      exts  = g_strsplit (ext, ",", 0);
+
+      gtk_list_store_insert_with_values (store, NULL, -1,
+                                         EXPORT_FORMAT_COLUMN_LABEL, label,
+                                         EXPORT_FORMAT_COLUMN_EXT, exts[0],
+                                         -1);
+
+      g_free (label);
+      g_free (ext);
+      g_strfreev (exts);
+    }
+
+  combo = gtk_combo_box_new_with_model (GTK_TREE_MODEL (store));
+  gtk_combo_box_set_id_column (GTK_COMBO_BOX (combo),
+                               EXPORT_FORMAT_COLUMN_EXT);
+  g_object_unref (store);
+
+  cell = gtk_cell_renderer_text_new ();
+  gtk_cell_layout_pack_start (GTK_CELL_LAYOUT (combo), cell, TRUE);
+  gtk_cell_layout_add_attribute (GTK_CELL_LAYOUT (combo), cell,
+                                 "text", 0);
+
+  g_object_get (config,
+                property_name, &value,
+                NULL);
+
+  gtk_combo_box_set_active_id (GTK_COMBO_BOX (combo), value);
+  g_free (value);
+
+  set_param_spec (G_OBJECT (combo), combo, param_spec);
+
+  g_signal_connect (combo, "changed",
+                    G_CALLBACK (gimp_prop_export_format_combo_box_callback),
+                    config);
+
+  gimp_widget_set_bound_property (combo, config, property_name);
+
+  return combo;
+}
+
+static void
+gimp_prop_export_format_combo_box_callback (GtkWidget *combo,
+                                            GObject   *config)
+{
+  GParamSpec *param_spec;
+  gchar      *extension;
+
+  param_spec = get_param_spec (G_OBJECT (combo));
+  if (! param_spec)
+    return;
+
+  extension = g_strdup (gtk_combo_box_get_active_id (GTK_COMBO_BOX (combo)));
+
+  g_object_set (config,
+                param_spec->name, extension,
+                NULL);
+
+  g_free (extension);
+}
 
 /*****************/
 /*  icon picker  */
