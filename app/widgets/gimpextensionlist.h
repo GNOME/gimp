@@ -52,7 +52,10 @@ GType        gimp_extension_list_get_type     (void);
 
 GtkWidget  * gimp_extension_list_new          (GimpExtensionManager *manager);
 
-void         gimp_extension_list_show_system  (GimpExtensionList *list);
-void         gimp_extension_list_show_user    (GimpExtensionList *list);
-void         gimp_extension_list_show_search  (GimpExtensionList *list,
-                                               const gchar       *search_terms);
+gboolean     gimp_extension_list_blink        (GimpExtensionList    *list,
+                                               GimpExtension        *extension);
+
+void         gimp_extension_list_show_system  (GimpExtensionList    *list);
+void         gimp_extension_list_show_user    (GimpExtensionList    *list);
+void         gimp_extension_list_show_search  (GimpExtensionList    *list,
+                                               const gchar          *search_terms);

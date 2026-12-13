@@ -31,6 +31,7 @@
 #include "core/gimpextensionmanager.h"
 
 #include "gimpextensionlist.h"
+#include "gimpwidgets-utils.h"
 
 #include "gimp-intl.h"
 
@@ -157,6 +158,35 @@ gimp_extension_list_new (GimpExtensionManager *manager)
                            list, 0);
 
   return GTK_WIDGET (list);
+}
+
+gboolean
+gimp_extension_list_blink (GimpExtensionList *list,
+                           GimpExtension     *extension)
+{
+  GList     *rows;
+  GList     *iter;
+  gboolean   success = FALSE;
+
+  rows = gtk_container_get_children (GTK_CONTAINER (list));
+  for (iter = rows; iter; iter = iter->next)
+    {
+      GimpExtension *row_ext;
+      GtkWidget     *outframe = gtk_bin_get_child (GTK_BIN (iter->data));
+
+      row_ext = g_object_get_data (G_OBJECT (outframe), "extension");
+      g_return_val_if_fail (row_ext, FALSE);
+
+      if (extension == row_ext)
+        {
+          gimp_widget_blink (iter->data);
+          success = TRUE;
+          break;
+        }
+    }
+  g_list_free (rows);
+
+  return success;
 }
 
 void
