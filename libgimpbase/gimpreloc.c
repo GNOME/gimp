@@ -205,7 +205,7 @@ _br_find_exe_for_symbol (const void *symbol, GimpBinrelocInitError *error)
   g_object_unref (input);
 
   address_string_len = 4;
-  if (! address_string = g_try_new0 (char, address_string_len))
+  if (! (address_string = g_try_new0 (char, address_string_len)))
     {
       if (error)
         *error = GIMP_RELOC_INIT_ERROR_READ_MAPS;
