@@ -1244,6 +1244,7 @@ user_update_sessionrc (const GMatchInfo *matched_value,
   "\\(style solid\\)"                          "|" \
   /* Second matching group */                      \
   "\\(precision (.*)-gamma\\)"                 "|" \
+  "\\(export-file-type (.*)\\)"                "|" \
   "\\(filter-tool-show-color-options [^)]*\\)" "|" \
   "\\(help-browser [^)]*\\)"                   "|" \
   \
@@ -1318,6 +1319,18 @@ user_update_gimprc (const GMatchInfo *matched_value,
       gchar *prop_value = g_match_info_fetch (matched_value, 3);
 
       g_string_append_printf (new_value, "(filter-tool-max-recent %s)", prop_value);
+    }
+  else if (g_str_has_prefix (match, "(export-file-type "))
+    {
+      gchar *export_match = g_match_info_fetch (matched_value, 2);
+
+      /* In GIMP 3.2.10, the enum-based export-file-type was replaced with
+       * a string-based export-file-type-extension which allows any valid
+       * export format to be used */
+      g_string_append_printf (new_value, "(export-file-type-extension \"%s\")",
+                              export_match);
+
+      g_free (export_match);
     }
   else
     {
