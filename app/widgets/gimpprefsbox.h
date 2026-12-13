@@ -43,6 +43,8 @@ GtkWidget   * gimp_prefs_box_add_page              (GimpPrefsBox *box,
                                                     const gchar  *help_id,
                                                     GtkTreeIter  *parent,
                                                     GtkTreeIter  *iter);
+void          gimp_prefs_box_show_page             (GimpPrefsBox *box,
+                                                    const gchar  *help_id);
 
 const gchar * gimp_prefs_box_get_current_icon_name (GimpPrefsBox *box);
 const gchar * gimp_prefs_box_get_current_help_id   (GimpPrefsBox *box);

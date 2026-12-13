@@ -59,7 +59,7 @@ static void extensions_dialog_extension_activated (GimpExtensionList    *list,
 static void extensions_dialog_back_button_clicked (GtkButton            *button,
                                                    GtkStack             *stack);
 
-/*  public function  */
+/*  Public functions  */
 
 GtkWidget *
 extensions_dialog_new (Gimp *gimp)
@@ -89,6 +89,7 @@ extensions_dialog_new (Gimp *gimp)
                     dialog);
 
   stack = gtk_stack_new ();
+  g_object_set_data (G_OBJECT (dialog), "top-stack", stack);
   gtk_stack_set_transition_type (GTK_STACK (stack),
                                  gimp_widget_animation_enabled ()        ?
                                    GTK_STACK_TRANSITION_TYPE_SLIDE_RIGHT :
@@ -100,6 +101,7 @@ extensions_dialog_new (Gimp *gimp)
   /* The extension lists. */
 
   stacked = gimp_prefs_box_new ();
+  g_object_set_data (G_OBJECT (dialog), "prefs-box", stacked);
   gtk_container_set_border_width (GTK_CONTAINER (stacked), 12);
   gtk_stack_add_named (GTK_STACK (stack), stacked,
                        GIMP_EXTENSION_LIST_STACK_CHILD);
@@ -115,6 +117,7 @@ extensions_dialog_new (Gimp *gimp)
                                   &top_iter);
 
   list = gimp_extension_list_new (gimp->extension_manager);
+  g_object_set_data (G_OBJECT (dialog), "user-extensions", list);
   g_signal_connect (list, "extension-activated",
                     G_CALLBACK (extensions_dialog_extension_activated),
                     stack);
@@ -131,6 +134,7 @@ extensions_dialog_new (Gimp *gimp)
                                   &top_iter);
 
   list = gimp_extension_list_new (gimp->extension_manager);
+  g_object_set_data (G_OBJECT (dialog), "system-extensions", list);
   g_signal_connect (list, "extension-activated",
                     G_CALLBACK (extensions_dialog_extension_activated),
                     stack);
@@ -196,6 +200,32 @@ extensions_dialog_new (Gimp *gimp)
                                     GIMP_EXTENSION_LIST_STACK_CHILD);
   return dialog;
 }
+
+void
+extensions_dialog_blink_extension (GtkWidget     *dialog,
+                                   GimpExtension *extension)
+{
+  GtkWidget *list;
+  GtkWidget *stack;
+  GtkWidget *box;
+
+  stack = g_object_get_data (G_OBJECT (dialog), "top-stack");
+  gtk_stack_set_visible_child_name (GTK_STACK (stack), GIMP_EXTENSION_LIST_STACK_CHILD);
+
+  box = g_object_get_data (G_OBJECT (dialog), "prefs-box");
+  gimp_prefs_box_show_page (GIMP_PREFS_BOX (box), GIMP_HELP_EXTENSIONS_INSTALLED);
+  list = g_object_get_data (G_OBJECT (dialog), "user-extensions");
+  gimp_extension_list_blink (GIMP_EXTENSION_LIST (list), extension);
+  if (! gimp_extension_list_blink (GIMP_EXTENSION_LIST (list), extension))
+    {
+      gimp_prefs_box_show_page (GIMP_PREFS_BOX (box), GIMP_HELP_EXTENSIONS_SYSTEM);
+      list = g_object_get_data (G_OBJECT (dialog), "system-extensions");
+      gimp_extension_list_blink (GIMP_EXTENSION_LIST (list), extension);
+    }
+}
+
+
+/* Private functions */
 
 static void
 extensions_dialog_response (GtkWidget  *widget,

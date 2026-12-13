@@ -374,6 +374,15 @@ gimp_prefs_box_add_page (GimpPrefsBox      *box,
   return vbox;
 }
 
+void
+gimp_prefs_box_show_page (GimpPrefsBox *box,
+                          const gchar  *help_id)
+{
+  GimpPrefsBoxPrivate *private = GET_PRIVATE (box);
+
+  gtk_stack_set_visible_child_name (GTK_STACK (private->stack), help_id);
+}
+
 const gchar *
 gimp_prefs_box_get_current_icon_name (GimpPrefsBox *box)
 {

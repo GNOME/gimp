@@ -40,6 +40,9 @@
 #include "plug-in/gimpenvirontable.h"
 #include "plug-in/gimppluginmanager.h"
 
+#include "dialogs/dialogs.h"
+#include "dialogs/extensions-dialog.h"
+
 #include "display/gimpcanvas-style.h"
 #include "display/gimpdisplay.h"
 #include "display/gimpdisplay-foreach.h"
@@ -146,6 +149,11 @@ static void        gui_single_window_mode_notify (GimpGuiConfig      *gui_config
                                                   GimpUIConfigurer   *ui_configurer);
 
 static void        gui_clipboard_changed         (Gimp               *gimp);
+
+static void        gui_extension_installed       (GimpExtensionManager *manager,
+                                                  GimpExtension        *extension,
+                                                  gboolean              is_system_ext,
+                                                  Gimp                 *gimp);
 
 static void        gui_menu_show_tooltip         (GimpUIManager      *manager,
                                                   const gchar        *tooltip,
@@ -620,6 +628,10 @@ gui_restore_callback (Gimp               *gimp,
 
   status_callback (NULL, _("Tool Options"), 1.0);
   gimp_tools_restore (gimp);
+
+  g_signal_connect_after (gimp->extension_manager, "extension-installed",
+                          G_CALLBACK (gui_extension_installed),
+                          NULL);
 }
 
 static void
@@ -871,6 +883,20 @@ gui_clipboard_changed (Gimp *gimp)
     gimp_clipboard_set_image (gimp, gimp_get_clipboard_image (gimp));
   else
     gimp_clipboard_set_buffer (gimp, gimp_get_clipboard_buffer (gimp));
+}
+
+static void
+gui_extension_installed (GimpExtensionManager *manager,
+                         GimpExtension        *extension,
+                         gboolean              is_system_ext,
+                         Gimp                 *gimp)
+{
+  GtkWidget *dialog;
+
+  dialog = gimp_dialog_factory_dialog_raise (gimp_dialog_factory_get_singleton (),
+                                             gimp_get_monitor_at_pointer (), NULL,
+                                             "gimp-extensions-dialog", -1);
+  extensions_dialog_blink_extension (dialog, extension);
 }
 
 static void

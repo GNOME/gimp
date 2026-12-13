@@ -21,4 +21,7 @@
 #pragma once
 
 
-GtkWidget * extensions_dialog_new (Gimp *gimp);
+GtkWidget * extensions_dialog_new             (Gimp *gimp);
+
+void        extensions_dialog_blink_extension (GtkWidget     *dialog,
+                                               GimpExtension *extension);
