@@ -1709,7 +1709,7 @@ gimp_prop_export_format_combo_box_new (GObject     *config,
 
       gtk_list_store_insert_with_values (store, NULL, -1,
                                          EXPORT_FORMAT_COLUMN_LABEL, label,
-                                         EXPORT_FORMAT_COLUMN_EXT, exts[0],
+                                         EXPORT_FORMAT_COLUMN_EXT,   exts[0],
                                          -1);
 
       g_free (label);
@@ -1720,6 +1720,7 @@ gimp_prop_export_format_combo_box_new (GObject     *config,
   combo = gtk_combo_box_new_with_model (GTK_TREE_MODEL (store));
   gtk_combo_box_set_id_column (GTK_COMBO_BOX (combo),
                                EXPORT_FORMAT_COLUMN_EXT);
+  gtk_widget_set_visible (combo, TRUE);
   g_object_unref (store);
 
   cell = gtk_cell_renderer_text_new ();

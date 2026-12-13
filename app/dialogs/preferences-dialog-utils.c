@@ -446,7 +446,6 @@ prefs_export_format_combo_box_add (GObject      *config,
 
   if (combo)
     prefs_widget_add_aligned (combo, label, grid, grid_top, FALSE, group);
-  gtk_widget_set_visible (combo, TRUE);
 
   return combo;
 }
