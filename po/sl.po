@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-11 21:05+0000\n"
-"PO-Revision-Date: 2026-12-11 22:21+0100\n"
+"POT-Creation-Date: 2026-12-13 10:09+0000\n"
+"PO-Revision-Date: 2026-12-13 12:44+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language: sl\n"
@@ -2562,7 +2562,7 @@ msgstr "Vnesite opis oznake"
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2557 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2555 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -3171,29 +3171,29 @@ msgctxt "dialogs-action"
 msgid "Search commands by keyword, and run them"
 msgstr "Poiščite ukaze po ključnih besedah in jih zaženite"
 
-#: app/actions/dialogs-actions.c:379
+#: app/actions/dialogs-actions.c:378
 msgctxt "dialogs-action"
 msgid "Manage _Extensions"
 msgstr "Upravljaj _razširitve"
 
-#: app/actions/dialogs-actions.c:381
+#: app/actions/dialogs-actions.c:380
 msgctxt "dialogs-action"
 msgid "Manage Extensions: search, install, uninstall, update."
 msgstr "Upravljanje razširitev: iskanje, namestitev, odstranitev, posodobitev."
 
-#: app/actions/dialogs-actions.c:445
+#: app/actions/dialogs-actions.c:443
 msgid "Tool_box"
 msgstr "O_rodjarna"
 
-#: app/actions/dialogs-actions.c:446
+#: app/actions/dialogs-actions.c:444
 msgid "Raise the toolbox"
 msgstr "Privzdigni orodjarno"
 
-#: app/actions/dialogs-actions.c:450
+#: app/actions/dialogs-actions.c:448
 msgid "New Tool_box"
 msgstr "Nova o_rodjarna"
 
-#: app/actions/dialogs-actions.c:451
+#: app/actions/dialogs-actions.c:449
 msgid "Create a new toolbox"
 msgstr "Ustvari novo orodjarno"
 
@@ -5639,7 +5639,7 @@ msgstr "Uredi ta preliv"
 msgid "Save '%s' as POV-Ray"
 msgstr "Shrani »%s« kot žarek POV"
 
-#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:903
+#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:901
 msgctxt "help-action"
 msgid "_Help"
 msgstr "Po_moč"
@@ -10391,7 +10391,7 @@ msgctxt "windows-action"
 msgid "Switch to the previous image"
 msgstr "Preklopi na predhodnjo sliko"
 
-#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:892
+#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:890
 msgctxt "windows-action"
 msgid "_Tabs Position"
 msgstr "Po_ložaj zavihkov"
@@ -13870,7 +13870,7 @@ msgid "Error loading '%s'"
 msgstr "Napaka pri nalaganju »%s«"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:460 app/file-data/file-data-gex.c:618
+#: app/file-data/file-data-gex.c:461 app/file-data/file-data-gex.c:619
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -14013,7 +14013,7 @@ msgstr "Mask učinkov ni mogoče preimenovati."
 msgid "%s mask"
 msgstr "Maska %s"
 
-#: app/core/gimpdynamicsoutput.c:141
+#: app/core/gimpdynamicsoutput.c:148
 msgid "Output type"
 msgstr "Vrsta izhoda"
 
@@ -20197,40 +20197,40 @@ msgstr ""
 #: app/file-data/file-data-gex.c:316
 #, c-format
 msgid ""
-"The file \"mimetype\" in GIMP extension '%s' contains %ld bytes (expected "
-"file size: %ld bytes)."
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
 msgstr ""
-"Datoteka »mimetype« v razširitvi GIMP »%s« vsebuje %ld bajtov (pričakovana "
-"velikost datoteke: %ld bajtov)."
+"Datoteka »mimetype« v razširitvi GIMP »%s« vsebuje %llu bajtov (pričakovana "
+"velikost datoteke: %llu bajtov)."
 
-#: app/file-data/file-data-gex.c:333 app/file-data/file-data-gex.c:374
-#: app/file-data/file-data-gex.c:536 app/file-data/file-data-gex.c:554
-#: app/file-data/file-data-gex.c:571 app/file-data/file-data-gex.c:585
+#: app/file-data/file-data-gex.c:334 app/file-data/file-data-gex.c:375
+#: app/file-data/file-data-gex.c:537 app/file-data/file-data-gex.c:555
+#: app/file-data/file-data-gex.c:572 app/file-data/file-data-gex.c:586
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Usodna napaka pri razširjanju razširitve GIMP »%s«: %s"
 
-#: app/file-data/file-data-gex.c:352
+#: app/file-data/file-data-gex.c:353
 #, c-format
 msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
 msgstr "Datoteka »mimetype« v razširitvi GIMP-a »%s« ne vsebuje »%s«."
 
-#: app/file-data/file-data-gex.c:415
+#: app/file-data/file-data-gex.c:416
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr "Mapa razširitve GIMP »%s« (%s) se razlikuje od id-ja AppStream: %s"
 
-#: app/file-data/file-data-gex.c:429
+#: app/file-data/file-data-gex.c:430
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "Razširitev GIMP »%s« zahteva datoteko AppStream: %s"
 
-#: app/file-data/file-data-gex.c:442 app/file-data/file-data-gex.c:595
+#: app/file-data/file-data-gex.c:443 app/file-data/file-data-gex.c:596
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Neveljavna razširitev GIMP »%s«: %s"
 
-#: app/file-data/file-data-gex.c:563
+#: app/file-data/file-data-gex.c:564
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Opozorilo pri razširjanju razširitve GIMP »%s«: %s\n"
@@ -29875,307 +29875,307 @@ msgctxt "edit-action"
 msgid "_Buffer"
 msgstr "_Medpomnilnik"
 
-#: menus/image-menu.ui.in.in:153
+#: menus/image-menu.ui.in.in:151
 msgctxt "select-action"
 msgid "_Select"
 msgstr "_Izberi"
 
-#: menus/image-menu.ui.in.in:159
+#: menus/image-menu.ui.in.in:157
 msgctxt "view-action"
 msgid "_Float"
 msgstr "_Plavajoče"
 
-#: menus/image-menu.ui.in.in:186
+#: menus/image-menu.ui.in.in:184
 msgctxt "view-action"
 msgid "_View"
 msgstr "Po_gled"
 
-#: menus/image-menu.ui.in.in:191
+#: menus/image-menu.ui.in.in:189
 msgctxt "view-action"
 msgid "_Zoom"
 msgstr "_Povečava"
 
-#: menus/image-menu.ui.in.in:216
+#: menus/image-menu.ui.in.in:214
 msgctxt "view-action"
 msgid "_Flip & Rotate"
 msgstr "Pre_zrcali in zasukaj"
 
-#: menus/image-menu.ui.in.in:240
+#: menus/image-menu.ui.in.in:238
 msgctxt "view-action"
 msgid "Move to Screen"
 msgstr "Premakni na zaslon"
 
-#: menus/image-menu.ui.in.in:249
+#: menus/image-menu.ui.in.in:247
 msgctxt "view-action"
 msgid "_Color Management"
 msgstr "_Upravljanje z barvami"
 
-#: menus/image-menu.ui.in.in:256
+#: menus/image-menu.ui.in.in:254
 msgctxt "view-action"
 msgid "Display _Rendering Intent"
 msgstr "_Namen upodabljanja prikaza"
 
-#: menus/image-menu.ui.in.in:288
+#: menus/image-menu.ui.in.in:286
 msgctxt "view-action"
 msgid "_Padding Color"
 msgstr "Barva za_polnjevanja"
 
-#: menus/image-menu.ui.in.in:312
+#: menus/image-menu.ui.in.in:310
 msgctxt "image-action"
 msgid "_Image"
 msgstr "_Slika"
 
-#: menus/image-menu.ui.in.in:319
+#: menus/image-menu.ui.in.in:317
 msgctxt "image-action"
 msgid "_Mode"
 msgstr "_Način"
 
-#: menus/image-menu.ui.in.in:325
+#: menus/image-menu.ui.in.in:323
 msgctxt "image-action"
 msgid "_Encoding"
 msgstr "_Kodiranje"
 
-#: menus/image-menu.ui.in.in:341
+#: menus/image-menu.ui.in.in:339
 msgctxt "image-action"
 msgid "Color Ma_nagement"
 msgstr "Upra_vljanje z barvami"
 
-#: menus/image-menu.ui.in.in:358
+#: menus/image-menu.ui.in.in:356
 msgctxt "image-action"
 msgid "Soft-Proofing Re_ndering Intent"
 msgstr "Namen upo_dabljanja za preverjanje"
 
-#: menus/image-menu.ui.in.in:372
+#: menus/image-menu.ui.in.in:370
 msgctxt "image-action"
 msgid "_Transform"
 msgstr "Preo_blikuj"
 
-#: menus/image-menu.ui.in.in:405
+#: menus/image-menu.ui.in.in:403
 msgctxt "image-action"
 msgid "_Guides"
 msgstr "_Vodila"
 
-#: menus/image-menu.ui.in.in:413
+#: menus/image-menu.ui.in.in:411
 msgctxt "image-action"
 msgid "Meta_data"
 msgstr "Metapo_datki"
 
-#: menus/image-menu.ui.in.in:421
+#: menus/image-menu.ui.in.in:419
 msgctxt "layers-action"
 msgid "_Layer"
 msgstr "P_last"
 
-#: menus/image-menu.ui.in.in:447
+#: menus/image-menu.ui.in.in:445
 msgctxt "layers-action"
 msgid "Stac_k"
 msgstr "S_klad"
 
-#: menus/image-menu.ui.in.in:464
+#: menus/image-menu.ui.in.in:462
 msgctxt "layers-action"
 msgid "_Mask"
 msgstr "_Maska"
 
-#: menus/image-menu.ui.in.in:486
+#: menus/image-menu.ui.in.in:484
 msgctxt "layers-action"
 msgid "Tr_ansparency"
 msgstr "Pr_osojnost"
 
-#: menus/image-menu.ui.in.in:504
+#: menus/image-menu.ui.in.in:502
 msgctxt "layers-action"
 msgid "_Transform"
 msgstr "Preo_blikuj"
 
-#: menus/image-menu.ui.in.in:534
+#: menus/image-menu.ui.in.in:532
 msgctxt "image-action"
 msgid "_Colors"
 msgstr "_Barve"
 
-#: menus/image-menu.ui.in.in:555
+#: menus/image-menu.ui.in.in:553
 msgctxt "image-action"
 msgid "_Auto"
 msgstr "_Samodejno"
 
-#: menus/image-menu.ui.in.in:563
+#: menus/image-menu.ui.in.in:561
 msgctxt "image-action"
 msgid "C_omponents"
 msgstr "_Komponente"
 
-#: menus/image-menu.ui.in.in:569
+#: menus/image-menu.ui.in.in:567
 msgctxt "image-action"
 msgid "D_esaturate"
 msgstr "Z_manjšaj nasičenost"
 
-#: menus/image-menu.ui.in.in:576
+#: menus/image-menu.ui.in.in:574
 msgctxt "image-action"
 msgid "_Map"
 msgstr "Pres_likaj "
 
-#: menus/image-menu.ui.in.in:587
+#: menus/image-menu.ui.in.in:585
 msgctxt "image-action"
 msgid "_Tone Mapping"
 msgstr "Preslikovanje _tonov"
 
-#: menus/image-menu.ui.in.in:594
+#: menus/image-menu.ui.in.in:592
 msgctxt "image-action"
 msgid "I_nfo"
 msgstr "_Podatki"
 
-#: menus/image-menu.ui.in.in:612
+#: menus/image-menu.ui.in.in:610
 msgctxt "tools-action"
 msgid "_Tools"
 msgstr "O_rodja"
 
-#: menus/image-menu.ui.in.in:615
+#: menus/image-menu.ui.in.in:613
 msgctxt "tools-action"
 msgid "_Selection Tools"
 msgstr "Orodja iz_bora"
 
-#: menus/image-menu.ui.in.in:628
+#: menus/image-menu.ui.in.in:626
 msgctxt "tools-action"
 msgid "_Paint Tools"
 msgstr "Orodja _barvanja"
 
-#: menus/image-menu.ui.in.in:646
+#: menus/image-menu.ui.in.in:644
 msgctxt "tools-action"
 msgid "_Transform Tools"
 msgstr "Orodja preo_blikovanja"
 
-#: menus/image-menu.ui.in.in:685
+#: menus/image-menu.ui.in.in:683
 msgctxt "filters-action"
 msgid "Filte_rs"
 msgstr "_Filtri"
 
-#: menus/image-menu.ui.in.in:690
+#: menus/image-menu.ui.in.in:688
 msgctxt "filters-action"
 msgid "Recently Used"
 msgstr "Nedavno uporabljeno"
 
-#: menus/image-menu.ui.in.in:699
+#: menus/image-menu.ui.in.in:697
 msgctxt "filters-action"
 msgid "_Blur"
 msgstr "Za_briši"
 
-#: menus/image-menu.ui.in.in:714
+#: menus/image-menu.ui.in.in:712
 msgctxt "filters-action"
 msgid "En_hance"
 msgstr "_Izboljšaj"
 
-#: menus/image-menu.ui.in.in:724
+#: menus/image-menu.ui.in.in:722
 msgctxt "filters-action"
 msgid "_Distorts"
 msgstr "Popa_čenja"
 
-#: menus/image-menu.ui.in.in:743
+#: menus/image-menu.ui.in.in:741
 msgctxt "filters-action"
 msgid "_Light and Shadow"
 msgstr "_Svetloba in sence"
 
-#: menus/image-menu.ui.in.in:758
+#: menus/image-menu.ui.in.in:756
 msgctxt "filters-action"
 msgid "_Noise"
 msgstr "Šu_m"
 
-#: menus/image-menu.ui.in.in:768
+#: menus/image-menu.ui.in.in:766
 msgctxt "filters-action"
 msgid "Edge-De_tect"
 msgstr "_Razpoznava robov"
 
-#: menus/image-menu.ui.in.in:777
+#: menus/image-menu.ui.in.in:775
 msgctxt "filters-action"
 msgid "_Generic"
 msgstr "Sp_lošno"
 
-#: menus/image-menu.ui.in.in:788
+#: menus/image-menu.ui.in.in:786
 msgctxt "filters-action"
 msgid "C_ombine"
 msgstr "Zdru_ži"
 
-#: menus/image-menu.ui.in.in:791
+#: menus/image-menu.ui.in.in:789
 msgctxt "filters-action"
 msgid "_Artistic"
 msgstr "_Umetniško"
 
-#: menus/image-menu.ui.in.in:803
+#: menus/image-menu.ui.in.in:801
 msgctxt "filters-action"
 msgid "_Decor"
 msgstr "O_krasitev"
 
-#: menus/image-menu.ui.in.in:806
+#: menus/image-menu.ui.in.in:804
 msgctxt "filters-action"
 msgid "_Map"
 msgstr "Pres_likaj "
 
-#: menus/image-menu.ui.in.in:818
+#: menus/image-menu.ui.in.in:816
 msgctxt "filters-action"
 msgid "_Render"
 msgstr "_Upodobi"
 
-#: menus/image-menu.ui.in.in:821
+#: menus/image-menu.ui.in.in:819
 msgctxt "filters-action"
 msgid "_Fractals"
 msgstr "_Fraktali"
 
-#: menus/image-menu.ui.in.in:824
+#: menus/image-menu.ui.in.in:822
 msgctxt "filters-action"
 msgid "N_oise"
 msgstr "_Šum"
 
-#: menus/image-menu.ui.in.in:832
+#: menus/image-menu.ui.in.in:830
 msgctxt "filters-action"
 msgid "_Pattern"
 msgstr "_Vzorec"
 
-#: menus/image-menu.ui.in.in:845
+#: menus/image-menu.ui.in.in:843
 msgctxt "filters-action"
 msgid "_Web"
 msgstr "S_plet"
 
-#: menus/image-menu.ui.in.in:851
+#: menus/image-menu.ui.in.in:849
 msgctxt "filters-action"
 msgid "An_imation"
 msgstr "An_imacija"
 
-#: menus/image-menu.ui.in.in:854
+#: menus/image-menu.ui.in.in:852
 msgctxt "filters-action"
 msgid "De_velopment"
 msgstr "Raz_voj"
 
-#: menus/image-menu.ui.in.in:856
+#: menus/image-menu.ui.in.in:854
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
 msgstr "Pri_meri vstavkov"
 
-#: menus/image-menu.ui.in.in:859
+#: menus/image-menu.ui.in.in:857
 msgctxt "filters-action"
 msgid "_Python-Fu"
 msgstr "_Python-Fu"
 
-#: menus/image-menu.ui.in.in:862
+#: menus/image-menu.ui.in.in:860
 msgctxt "filters-action"
 msgid "_Script-Fu"
 msgstr "_Skript-Fu"
 
-#: menus/image-menu.ui.in.in:869
+#: menus/image-menu.ui.in.in:867
 msgctxt "windows-action"
 msgid "_Windows"
 msgstr "_Okna"
 
-#: menus/image-menu.ui.in.in:872
+#: menus/image-menu.ui.in.in:870
 msgctxt "windows-action"
 msgid "_Recently Closed Docks"
 msgstr "_Nedavno zaprta sidrišča"
 
-#: menus/image-menu.ui.in.in:876
+#: menus/image-menu.ui.in.in:874
 msgctxt "windows-action"
 msgid "_Dockable Dialogs"
 msgstr "_Sidranju prilagojena okna"
 
-#: menus/image-menu.ui.in.in:908
+#: menus/image-menu.ui.in.in:906
 msgctxt "help-action"
 msgid "_User Manual"
 msgstr "_Uporabniški vodnik"
 
-#: menus/image-menu.ui.in.in:927
+#: menus/image-menu.ui.in.in:925
 msgctxt "help-action"
 msgid "_GIMP Online"
 msgstr "_GIMP na spletu"
