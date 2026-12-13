@@ -411,7 +411,7 @@ fread_unicode_string (gint32        *bytes_read,
   *bytes_read    = 0;
   *bytes_written = -1;
 
-  if (! psd_read (input, &len, ibm_pc_format, error))
+  if (psd_read (input, &len, 4, error) < 4)
     {
       psd_set_error (error);
       return NULL;
