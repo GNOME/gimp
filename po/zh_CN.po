@@ -23,8 +23,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-11 22:16+0000\n"
-"PO-Revision-Date: 2026-12-12 08:15+0800\n"
+"POT-Creation-Date: 2026-12-13 21:20+0000\n"
+"PO-Revision-Date: 2026-12-14 09:06+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -572,7 +572,7 @@ msgstr "文本工具"
 msgid "Text Editor"
 msgstr "文本编辑器"
 
-#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:621
+#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:629
 msgid "Tool Options"
 msgstr "工具选项"
 
@@ -2548,7 +2548,7 @@ msgstr "为该标记添加描述"
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2557 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2555 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -10249,7 +10249,7 @@ msgstr "打开显示器"
 #: app/dialogs/template-options-dialog.c:119
 #: app/display/gimpdisplayshell-filter-dialog.c:88
 #: app/display/gimpdisplayshell-rotate-dialog.c:124
-#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:200
+#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:208
 #: app/tools/gimpfiltertool.c:372 app/widgets/gimpcolordialog.c:493
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
@@ -10624,7 +10624,7 @@ msgid ""
 "backup of your configuration has been created at '%s'."
 msgstr "解析您的“%s”文件时出错。默认值将被使用。您的配置文件已被备份在“%s”。"
 
-#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1972
+#: app/config/gimpcoreconfig.c:843 app/dialogs/preferences-dialog.c:1972
 msgid "Pattern syntax for searching and selecting items:"
 msgstr "用于搜索和选择项目的模式语法："
 
@@ -13592,7 +13592,7 @@ msgid "Error loading '%s'"
 msgstr "载入“%s”时出错"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:460 app/file-data/file-data-gex.c:618
+#: app/file-data/file-data-gex.c:461 app/file-data/file-data-gex.c:619
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:406
 #, c-format
@@ -13730,7 +13730,7 @@ msgstr "无法重命名特效蒙板。"
 msgid "%s mask"
 msgstr "%s 蒙板"
 
-#: app/core/gimpdynamicsoutput.c:141
+#: app/core/gimpdynamicsoutput.c:148
 msgid "Output type"
 msgstr "输出类型"
 
@@ -15933,7 +15933,7 @@ msgid ""
 "Are you sure you want to remove '%s' from the list and delete it on disk?"
 msgstr "您确定要从列表移除“%s”并在硬盘上删除它吗？"
 
-#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
+#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:205
 #: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "GIMP 消息"
@@ -16013,23 +16013,23 @@ msgid "Extensions"
 msgstr "扩展"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:111 app/dialogs/extensions-dialog.c:112
+#: app/dialogs/extensions-dialog.c:113 app/dialogs/extensions-dialog.c:114
 msgid "Installed Extensions"
 msgstr "已安装扩展"
 
-#: app/dialogs/extensions-dialog.c:127 app/dialogs/extensions-dialog.c:128
+#: app/dialogs/extensions-dialog.c:130 app/dialogs/extensions-dialog.c:131
 msgid "System Extensions"
 msgstr "系统扩展"
 
-#: app/dialogs/extensions-dialog.c:143 app/dialogs/extensions-dialog.c:144
+#: app/dialogs/extensions-dialog.c:147 app/dialogs/extensions-dialog.c:148
 msgid "Install Extensions"
 msgstr "安装扩展"
 
-#: app/dialogs/extensions-dialog.c:161
+#: app/dialogs/extensions-dialog.c:165
 msgid "Search extension:"
 msgstr "搜索扩展："
 
-#: app/dialogs/extensions-dialog.c:177
+#: app/dialogs/extensions-dialog.c:181
 msgid "Search extensions matching these keywords"
 msgstr "搜索匹配这些关键词的扩展"
 
@@ -19826,39 +19826,39 @@ msgstr "文件“mimetype”应为 GIMP 扩展“%s”中的常规文件。"
 #: app/file-data/file-data-gex.c:316
 #, c-format
 msgid ""
-"The file \"mimetype\" in GIMP extension '%s' contains %ld bytes (expected "
-"file size: %ld bytes)."
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
 msgstr ""
-"GIMP 扩展“%s”中的“mimetype”文件包含 %ld 个字节（预期文件大小：%ld 字节）。"
+"GIMP 扩展“%s”中的“mimetype”文件包含 %llu 个字节（预期文件大小：%llu 字节）。"
 
-#: app/file-data/file-data-gex.c:333 app/file-data/file-data-gex.c:374
-#: app/file-data/file-data-gex.c:536 app/file-data/file-data-gex.c:554
-#: app/file-data/file-data-gex.c:571 app/file-data/file-data-gex.c:585
+#: app/file-data/file-data-gex.c:334 app/file-data/file-data-gex.c:375
+#: app/file-data/file-data-gex.c:537 app/file-data/file-data-gex.c:555
+#: app/file-data/file-data-gex.c:572 app/file-data/file-data-gex.c:586
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "解压 GIMP 扩展“%s”时发生严重错误：%s"
 
-#: app/file-data/file-data-gex.c:352
+#: app/file-data/file-data-gex.c:353
 #, c-format
 msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
 msgstr "GIMP 扩展“%s”中的“mimetype”文件不包含“%s”。"
 
-#: app/file-data/file-data-gex.c:415
+#: app/file-data/file-data-gex.c:416
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr "GIMP 扩展“%s”目录（%s）与 AppStream 标识不同：%s"
 
-#: app/file-data/file-data-gex.c:429
+#: app/file-data/file-data-gex.c:430
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "GIMP 扩展“%s”需要 AppStream 文件：%s"
 
-#: app/file-data/file-data-gex.c:442 app/file-data/file-data-gex.c:595
+#: app/file-data/file-data-gex.c:443 app/file-data/file-data-gex.c:596
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "无效的 GIMP 扩展“%s”：%s"
 
-#: app/file-data/file-data-gex.c:563
+#: app/file-data/file-data-gex.c:564
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "解压 GIMP 扩展“%s”时警告：%s\n"
@@ -20856,19 +20856,19 @@ msgstr "明度"
 msgid "The alpha value"
 msgstr "透明通道明度"
 
-#: app/gui/gui.c:349
+#: app/gui/gui.c:357
 msgid "Image Recovery"
 msgstr "图像恢复"
 
-#: app/gui/gui.c:351
+#: app/gui/gui.c:359
 msgid "_Discard"
 msgstr "丢弃(_D)"
 
-#: app/gui/gui.c:352
+#: app/gui/gui.c:360
 msgid "_Recover"
 msgstr "恢复(_R)"
 
-#: app/gui/gui.c:367
+#: app/gui/gui.c:375
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr "哈！貌似 GIMP 从崩溃中恢复了！"
 
@@ -20878,7 +20878,7 @@ msgstr "哈！貌似 GIMP 从崩溃中恢复了！"
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: app/gui/gui.c:376
+#: app/gui/gui.c:384
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -20889,7 +20889,7 @@ msgstr[0] "从崩溃中抢救了 %d 张图像。您想要尝试并恢复它们�
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: app/gui/gui.c:647
+#: app/gui/gui.c:659
 msgid "Documents"
 msgstr "文档"
 
