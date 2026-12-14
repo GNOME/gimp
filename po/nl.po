@@ -33,8 +33,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-12 21:21+0000\n"
-"PO-Revision-Date: 2026-12-13 13:17+0100\n"
+"POT-Creation-Date: 2026-12-14 02:08+0000\n"
+"PO-Revision-Date: 2026-12-14 10:01+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -608,7 +608,7 @@ msgstr "Tekst"
 msgid "Text Editor"
 msgstr "Tekstverwerker"
 
-#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:621
+#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:629
 msgid "Tool Options"
 msgstr "Gereedschapsopties"
 
@@ -10341,7 +10341,7 @@ msgstr "Weergave openen"
 #: app/dialogs/template-options-dialog.c:119
 #: app/display/gimpdisplayshell-filter-dialog.c:88
 #: app/display/gimpdisplayshell-rotate-dialog.c:124
-#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:200
+#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:208
 #: app/tools/gimpfiltertool.c:378 app/widgets/gimpcolordialog.c:493
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
@@ -13926,7 +13926,7 @@ msgid "Error loading '%s'"
 msgstr "Fout bij het laden van ‘%s’"
 
 #: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:460 app/file-data/file-data-gex.c:618
+#: app/file-data/file-data-gex.c:461 app/file-data/file-data-gex.c:619
 #: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
 #: app/xcf/xcf.c:407
 #, c-format
@@ -16310,7 +16310,7 @@ msgid ""
 msgstr ""
 "Bent u zeker dat u ‘%s’ uit de lijst en van de schijf wilt verwijderen?"
 
-#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
+#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:205
 #: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "GIMP-bericht"
@@ -16390,23 +16390,23 @@ msgid "Extensions"
 msgstr "Extensions"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:111 app/dialogs/extensions-dialog.c:112
+#: app/dialogs/extensions-dialog.c:113 app/dialogs/extensions-dialog.c:114
 msgid "Installed Extensions"
 msgstr "Geïnstalleerde uitbreidingen"
 
-#: app/dialogs/extensions-dialog.c:127 app/dialogs/extensions-dialog.c:128
+#: app/dialogs/extensions-dialog.c:130 app/dialogs/extensions-dialog.c:131
 msgid "System Extensions"
 msgstr "Systeemuitbreidingen"
 
-#: app/dialogs/extensions-dialog.c:143 app/dialogs/extensions-dialog.c:144
+#: app/dialogs/extensions-dialog.c:147 app/dialogs/extensions-dialog.c:148
 msgid "Install Extensions"
 msgstr "Installeer uitbreidingen"
 
-#: app/dialogs/extensions-dialog.c:161
+#: app/dialogs/extensions-dialog.c:165
 msgid "Search extension:"
 msgstr "Uitbreiding zoeken:"
 
-#: app/dialogs/extensions-dialog.c:177
+#: app/dialogs/extensions-dialog.c:181
 msgid "Search extensions matching these keywords"
 msgstr "Uitbreidingen zoeken die overeenkomen met deze sleutelwoorden"
 
@@ -20358,44 +20358,44 @@ msgstr ""
 
 #: app/file-data/file-data-gex.c:316
 #, c-format
+#| msgid ""
+#| "Het bestandstype \"mimetype\" in GIMP-extensie '%s' bevat %ld bytes "
+#| "(verwachtte bestandsgrootte: %ld bytes)."
 msgid ""
-"The file \"mimetype\" in GIMP extension '%s' contains %ld bytes (expected "
-"file size: %ld bytes)."
-msgstr "Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat %ld bytes (verwachtte "
-"bestandsgrootte: %ld bytes)."
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
+msgstr ""
+"Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat %llu bytes (verwachtte "
+"bestandsgrootte: %llu bytes)."
 
-#: app/file-data/file-data-gex.c:333 app/file-data/file-data-gex.c:374
-#: app/file-data/file-data-gex.c:536 app/file-data/file-data-gex.c:554
-#: app/file-data/file-data-gex.c:571 app/file-data/file-data-gex.c:585
+#: app/file-data/file-data-gex.c:334 app/file-data/file-data-gex.c:375
+#: app/file-data/file-data-gex.c:537 app/file-data/file-data-gex.c:555
+#: app/file-data/file-data-gex.c:572 app/file-data/file-data-gex.c:586
 #, c-format
 msgid "Fatal error when uncompressing GIMP extension '%s': %s"
 msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:352
+#: app/file-data/file-data-gex.c:353
 #, c-format
-#| msgid ""
-#| "The \"mimetype\" file in GIMP extension '%s' does not contain "
-#| "\"application/gimp-x-gex\"."
 msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
-msgstr ""
-"Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat geen \"%s\"."
+msgstr "Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat geen \"%s\"."
 
-#: app/file-data/file-data-gex.c:415
+#: app/file-data/file-data-gex.c:416
 #, c-format
 msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
 msgstr "GIMP-uitbreiding ‘%s’ map (%s) anders dan AppStream id: %s"
 
-#: app/file-data/file-data-gex.c:429
+#: app/file-data/file-data-gex.c:430
 #, c-format
 msgid "GIMP extension '%s' requires an AppStream file: %s"
 msgstr "GIMP-uitbreiding ‘%s’ vereist een AppStream-bestand: %s"
 
-#: app/file-data/file-data-gex.c:442 app/file-data/file-data-gex.c:595
+#: app/file-data/file-data-gex.c:443 app/file-data/file-data-gex.c:596
 #, c-format
 msgid "Invalid GIMP extension '%s': %s"
 msgstr "Ongeldige GIMP-uitbreiding ‘%s’: %s"
 
-#: app/file-data/file-data-gex.c:563
+#: app/file-data/file-data-gex.c:564
 #, c-format
 msgid "Warning when uncompressing GIMP extension '%s': %s\n"
 msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s\n"
@@ -21422,19 +21422,19 @@ msgstr "Waarde"
 msgid "The alpha value"
 msgstr "De alfawaarde"
 
-#: app/gui/gui.c:349
+#: app/gui/gui.c:357
 msgid "Image Recovery"
 msgstr "Beeldherstel"
 
-#: app/gui/gui.c:351
+#: app/gui/gui.c:359
 msgid "_Discard"
 msgstr "Wijzigingen _verwerpen"
 
-#: app/gui/gui.c:352
+#: app/gui/gui.c:360
 msgid "_Recover"
 msgstr "He_rstel"
 
-#: app/gui/gui.c:367
+#: app/gui/gui.c:375
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr "Oeps! Het lijkt erop dat GIMP zich herstelde van een crash!"
 
@@ -21444,7 +21444,7 @@ msgstr "Oeps! Het lijkt erop dat GIMP zich herstelde van een crash!"
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: app/gui/gui.c:376
+#: app/gui/gui.c:384
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -21460,7 +21460,7 @@ msgstr[1] ""
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: app/gui/gui.c:647
+#: app/gui/gui.c:659
 msgid "Documents"
 msgstr "Documenten"
 
