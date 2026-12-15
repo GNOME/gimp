@@ -1111,7 +1111,7 @@ wait_console_window (void)
 static void
 gimp_attach_console_window (void)
 {
-  /* If run on non-native shell, do nothing */
+  /* If run on non-native shell, do nothing but warn. See: #7354, #11424, #15192 */
   if (g_getenv ("TERM") || g_getenv ("SHELL"))
     {
       g_printerr ("Non-native shell detected, GIMP may "
