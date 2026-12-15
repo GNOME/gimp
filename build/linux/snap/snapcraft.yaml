@@ -41,6 +41,7 @@ apps:
       - network
       - removable-media
       - alsa
+      - mount-observe
       - intel-npu
       - npu-libs
       - gimp-plugins
