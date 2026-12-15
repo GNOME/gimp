@@ -1,6 +1,6 @@
-From cb0e7e0f829f5e65b4ffd9a0834b2fde4890968f Mon Sep 17 00:00:00 2001
+From b5c3fa889caa08032c927561615539288f758a6f Mon Sep 17 00:00:00 2001
 From: Bruno Lopes <brunvonlope@outlook.com>
-Date: Tue, 8 Dec 2026 14:52:37 -0300
+Date: Tue, 15 Dec 2026 12:01:15 -0300
 Subject: [PATCH] Disable some things due to lack of packages
 
 ---
@@ -111,7 +111,7 @@ index 518efbbcd6..a1863534a1 100644
    'file-open-location-dialog.c',
    'file-save-dialog.c',
 diff --git a/app/file-data/file-data.c b/app/file-data/file-data.c
-index 9e04541410..9f35f7cf80 100644
+index 148d7aca34..9f35f7cf80 100644
 --- a/app/file-data/file-data.c
 +++ b/app/file-data/file-data.c
 @@ -438,57 +438,6 @@ file_data_init (Gimp *gimp)
@@ -133,9 +133,9 @@ index 9e04541410..9f35f7cf80 100644
 -                                   strlen ("gimp-plugin") + 1,
 -                                   NULL);
 -  gimp_plug_in_procedure_set_file_proc (proc, "gex", NULL, "",
--                                        "30,string,mimetypeapplication/gimp-x-gex");
+-                                        "30,string,mimetype" GIMP_GEX_MIMETYPE);
 -  gimp_plug_in_procedure_set_generic_file_proc (proc, TRUE);
--  gimp_plug_in_procedure_set_mime_types (proc, "application/gimp-x-gex");
+-  gimp_plug_in_procedure_set_mime_types (proc, GIMP_GEX_MIMETYPE);
 -  gimp_plug_in_procedure_set_handles_remote (proc);
 -
 -  gimp_object_set_static_name (GIMP_OBJECT (procedure), "file-gex-load");
