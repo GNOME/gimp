@@ -3,6 +3,12 @@
 # Ensure the script work properly
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $false #to ensure error catching as in pre-7.4 PS
+if ($env:TERM -or $env:SHELL)
+  {
+    #MSYS2 shells are unsupported due to MSYSTEM flakiness (#7354, #11424, #15192)
+    #and their inherently bad performance due to CYGWIN translation (#11385).
+    Write-Host '(WARNING): Non-native shell detected, the script may behave unexpectedly on Unix shells in Windows.' -ForegroundColor Yellow
+  }
 if (-not (Test-Path build\windows) -and -not (Test-Path 1_build-deps-msys2.ps1 -Type Leaf) -or $PSScriptRoot -notlike "*build\windows*")
   {
     Write-Host '(ERROR): Script called from wrong dir. Please, read: https://developer.gimp.org/core/setup/build/windows/' -ForegroundColor Red
