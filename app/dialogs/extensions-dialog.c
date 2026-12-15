@@ -29,6 +29,7 @@
 #include "dialogs-types.h"
 
 #include "core/gimp.h"
+#include "core/gimp-utils.h"
 #include "core/gimpextensionmanager.h"
 #include "core/gimpextension.h"
 
@@ -59,12 +60,20 @@ static void extensions_dialog_extension_activated (GimpExtensionList    *list,
 static void extensions_dialog_back_button_clicked (GtkButton            *button,
                                                    GtkStack             *stack);
 
+static void extensions_dialog_reset_bar           (GtkWidget            *dialog);
+static void extensions_dialog_bar_response        (GtkInfoBar           *bar,
+                                                   gint                  response_id,
+                                                   GtkWidget            *dialog);
+
+
 /*  Public functions  */
 
 GtkWidget *
 extensions_dialog_new (Gimp *gimp)
 {
   GtkWidget   *dialog;
+  GtkWidget   *bar;
+  GtkWidget   *label;
   GtkWidget   *stack;
   GtkWidget   *stacked;
   GtkWidget   *vbox;
@@ -78,6 +87,7 @@ extensions_dialog_new (Gimp *gimp)
                             GIMP_HELP_EXTENSIONS_DIALOG,
                             _("_OK"), GTK_RESPONSE_OK,
                             NULL);
+  g_object_set_data (G_OBJECT (dialog), "extension-manager", gimp->extension_manager);
 
   widget = gtk_window_get_titlebar (GTK_WINDOW (dialog));
   if (widget)
@@ -87,6 +97,23 @@ extensions_dialog_new (Gimp *gimp)
   g_signal_connect (dialog, "response",
                     G_CALLBACK (extensions_dialog_response),
                     dialog);
+
+  bar = gtk_info_bar_new ();
+  gtk_widget_set_no_show_all (bar, TRUE);
+  gtk_box_pack_start (GTK_BOX (gtk_dialog_get_content_area (GTK_DIALOG (dialog))),
+                      bar, FALSE, FALSE, 0);
+  gtk_widget_set_visible (bar, FALSE);
+  gtk_info_bar_set_show_close_button (GTK_INFO_BAR (bar), TRUE);
+  g_object_set_data (G_OBJECT (dialog), "info-bar", bar);
+
+  g_signal_connect (bar, "response",
+                    G_CALLBACK (extensions_dialog_bar_response),
+                    dialog);
+
+  label = gtk_label_new ("");
+  gtk_container_add (GTK_CONTAINER (gtk_info_bar_get_content_area (GTK_INFO_BAR (bar))), label);
+  gtk_widget_set_visible (label, TRUE);
+  g_object_set_data (G_OBJECT (dialog), "info-label", label);
 
   stack = gtk_stack_new ();
   g_object_set_data (G_OBJECT (dialog), "top-stack", stack);
@@ -202,6 +229,94 @@ extensions_dialog_new (Gimp *gimp)
 }
 
 void
+extensions_dialog_error (GtkWidget   *dialog,
+                         const gchar *message)
+{
+  GtkWidget *bar;
+  GtkLabel  *label;
+
+  extensions_dialog_reset_bar (dialog);
+
+  bar     = g_object_get_data (G_OBJECT (dialog), "info-bar");
+  label   = g_object_get_data (G_OBJECT (dialog), "info-label");
+  g_return_if_fail (GTK_IS_INFO_BAR (bar) && GTK_IS_LABEL (label));
+
+  gtk_label_set_text (label, message);
+  gtk_info_bar_set_default_response (GTK_INFO_BAR (bar), GTK_RESPONSE_CLOSE);
+  gtk_info_bar_set_message_type (GTK_INFO_BAR (bar), GTK_MESSAGE_ERROR);
+
+  gtk_widget_set_visible (bar, TRUE);
+  gtk_info_bar_set_revealed (GTK_INFO_BAR (bar), TRUE);
+}
+
+void
+extensions_dialog_delay_install (GtkWidget   *dialog,
+                                 const gchar *extension_id,
+                                 const gchar *extension_version,
+                                 GFile       *extension_file)
+{
+  GimpExtensionManager *manager;
+  GimpExtension        *extension;
+  GtkWidget            *bar;
+  GtkWidget            *button;
+  GtkLabel             *label;
+  gchar                *msg;
+  gint                  default_response = GTK_RESPONSE_CLOSE;
+  const gchar          *button_text;
+  const gchar          *installed_version;
+
+  extensions_dialog_reset_bar (dialog);
+
+  manager = g_object_get_data (G_OBJECT (dialog), "extension-manager");
+  bar     = g_object_get_data (G_OBJECT (dialog), "info-bar");
+  label   = g_object_get_data (G_OBJECT (dialog), "info-label");
+  g_return_if_fail (GIMP_IS_EXTENSION_MANAGER (manager) && GTK_IS_INFO_BAR (bar) && GTK_IS_LABEL (label));
+
+  extension = gimp_extension_manager_find (manager, extension_id);
+  g_return_if_fail (GIMP_IS_EXTENSION (extension));
+
+  g_object_set_data_full (G_OBJECT (dialog), "delayed-extension-id",      g_strdup (extension_id),       g_free);
+  g_object_set_data_full (G_OBJECT (dialog), "delayed-extension-version", g_strdup (extension_version),  g_free);
+  g_object_set_data_full (G_OBJECT (dialog), "delayed-extension-file",    g_object_ref (extension_file), g_object_unref);
+
+  installed_version = gimp_extension_get_version (extension);
+  if (gimp_appstream_cmp_versions (installed_version, extension_version) > 0)
+    {
+      msg = g_strdup_printf (_("The extension \"%s\" (version %s) is already installed. "
+                               "You are trying to downgrade to version %s. Proceed anyway?"),
+                             extension_id, installed_version, extension_version);
+      button_text = _("Downgrade");
+    }
+  else if (gimp_appstream_cmp_versions (installed_version, extension_version) < 0)
+    {
+      msg = g_strdup_printf (_("The extension \"%s\" (version %s) is already installed. "
+                               "Upgrade to version %s?"),
+                             extension_id, installed_version, extension_version);
+      /* Only case where it makes sense to have OK as response. */
+      default_response = GTK_RESPONSE_OK;
+      button_text = _("Upgrade");
+    }
+  else
+    {
+      msg = g_strdup_printf (_("The extension \"%s\" (version %s) is already installed. "
+                               "Overwrite?"),
+                             extension_id, extension_version);
+      button_text = _("Overwrite");
+    }
+
+  gtk_label_set_text (label, msg);
+  button = gtk_info_bar_add_button (GTK_INFO_BAR (bar), button_text, GTK_RESPONSE_OK);
+  g_object_set_data (G_OBJECT (dialog), "info-bar-ok", button);
+  gtk_info_bar_set_default_response (GTK_INFO_BAR (bar), default_response);
+  gtk_info_bar_set_message_type (GTK_INFO_BAR (bar), GTK_MESSAGE_QUESTION);
+
+  gtk_widget_set_visible (bar, TRUE);
+  gtk_info_bar_set_revealed (GTK_INFO_BAR (bar), TRUE);
+
+  g_free (msg);
+}
+
+void
 extensions_dialog_blink_extension (GtkWidget     *dialog,
                                    GimpExtension *extension)
 {
@@ -298,4 +413,52 @@ extensions_dialog_back_button_clicked (GtkButton *button,
   gtk_stack_set_visible_child_name (stack,
                                     GIMP_EXTENSION_LIST_STACK_CHILD);
   gtk_widget_destroy (GTK_WIDGET (button));
+}
+
+static void
+extensions_dialog_reset_bar (GtkWidget *dialog)
+{
+  GtkWidget *widget;
+
+  widget = g_object_get_data (G_OBJECT (dialog), "info-bar");
+  gtk_widget_set_visible (widget, FALSE);
+
+  widget = g_object_get_data (G_OBJECT (dialog), "info-bar-ok");
+  if (widget)
+    gtk_widget_destroy (widget);
+  g_object_set_data (G_OBJECT (dialog), "info-bar-ok", NULL);
+}
+
+static void
+extensions_dialog_bar_response (GtkInfoBar *bar,
+                                gint        response_id,
+                                GtkWidget  *dialog)
+{
+  GimpExtensionManager *manager;
+  const gchar          *extension_id;
+  const gchar          *extension_version;
+  GFile                *extension_file;
+  GError               *error = NULL;
+
+  manager           = g_object_get_data (G_OBJECT (dialog), "extension-manager");
+  extension_id      = g_object_get_data (G_OBJECT (dialog), "delayed-extension-id");
+  extension_version = g_object_get_data (G_OBJECT (dialog), "delayed-extension-version");
+  extension_file    = g_object_get_data (G_OBJECT (dialog), "delayed-extension-file");
+  switch (response_id)
+    {
+    case GTK_RESPONSE_OK:
+      if (! gimp_extension_manager_install_from_file (manager, extension_id, extension_version,
+                                                      extension_file, TRUE, &error))
+        {
+          extensions_dialog_error (dialog, error->message);
+          g_clear_error (&error);
+          break;
+        }
+      /* Pass-through */
+    case GTK_RESPONSE_CLOSE:
+      gtk_widget_set_visible (GTK_WIDGET (bar), FALSE);
+      break;
+    default:
+      g_return_if_reached ();
+    }
 }

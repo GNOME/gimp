@@ -2,7 +2,7 @@
  * Copyright (C) 1995 Spencer Kimball and Peter Mattis
  *
  * gimpextension.c
- * Copyright (C) 2018 Jehan <jehan@girinstud.io>
+ * Copyright (C) 2018-2026 Jehan
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -227,6 +227,14 @@ gimp_extension_get_name (GimpExtension *extension)
   g_return_val_if_fail (extension->p->component != NULL, NULL);
 
   return as_component_get_name (extension->p->component);
+}
+
+const gchar *
+gimp_extension_get_version (GimpExtension *extension)
+{
+  g_return_val_if_fail (extension->p->component != NULL, NULL);
+
+  return gimp_appstream_get_version (extension->p->component);
 }
 
 const gchar *

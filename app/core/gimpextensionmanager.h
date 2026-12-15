@@ -22,6 +22,7 @@
 
 #include "gimpobject.h"
 
+#define GIMP_GEX_MIMETYPE "application/gimp-x-gex"
 
 #define GIMP_TYPE_EXTENSION_MANAGER            (gimp_extension_manager_get_type ())
 #define GIMP_EXTENSION_MANAGER(obj)            (G_TYPE_CHECK_INSTANCE_CAST ((obj), GIMP_TYPE_EXTENSION_MANAGER, GimpExtensionManager))
@@ -48,8 +49,13 @@ struct _GimpExtensionManagerClass
   void              (* extension_installed) (GimpExtensionManager *manager,
                                              GimpExtension        *extension,
                                              gboolean              is_system_ext);
+  gboolean          (* extension_delayed)   (GimpExtensionManager *manager,
+                                             const gchar          *extension_id,
+                                             const gchar          *extension_version,
+                                             GFile                *extension_file);
   void              (* extension_removed)   (GimpExtensionManager *manager,
-                                             gchar                *extension_id);
+                                             gchar                *extension_id,
+                                             gboolean              immediate);
   void              (* gegl_path_added)     (GimpExtensionManager *manager,
                                              GFile                *directory);
 };
@@ -72,11 +78,17 @@ gboolean               gimp_extension_manager_can_run               (GimpExtensi
 gboolean               gimp_extension_manager_is_removed            (GimpExtensionManager *manager,
                                                                      GimpExtension        *extension);
 
-gboolean               gimp_extension_manager_install               (GimpExtensionManager *manager,
-                                                                     GimpExtension        *extension,
+GimpExtension        * gimp_extension_manager_find                  (GimpExtensionManager *manager,
+                                                                     const gchar          *extension_id);
+gboolean               gimp_extension_manager_install_from_file     (GimpExtensionManager *manager,
+                                                                     const gchar          *extension_id,
+                                                                     const gchar          *extension_version,
+                                                                     GFile                *file,
+                                                                     gboolean              overwrite,
                                                                      GError              **error);
 gboolean               gimp_extension_manager_remove                (GimpExtensionManager *manager,
                                                                      GimpExtension        *extension,
+                                                                     gboolean              immediate,
                                                                      GError              **error);
 gboolean               gimp_extension_manager_undo_remove           (GimpExtensionManager *manager,
                                                                      GimpExtension        *extension,

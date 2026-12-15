@@ -2,7 +2,7 @@
  * Copyright (C) 1995-2002 Spencer Kimball, Peter Mattis, and others
  *
  * gimpextensionmanager.c
- * Copyright (C) 2018 Jehan <jehan@gimp.org>
+ * Copyright (C) 2018-2026 Jehan
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -22,6 +22,9 @@
 
 #include <string.h>
 
+#include <appstream.h>
+#include <archive.h>
+#include <archive_entry.h>
 #include <gdk-pixbuf/gdk-pixbuf.h>
 #include <gegl.h>
 
@@ -65,6 +68,7 @@ enum
 enum
 {
   EXTENSION_INSTALLED,
+  EXTENSION_DELAYED,
   EXTENSION_REMOVED,
   GEGL_PATHS_ADDED,
   LAST_SIGNAL
@@ -99,37 +103,79 @@ struct _GimpExtensionManagerPrivate
   GList      *plug_in_extensions;
 };
 
-static void     gimp_extension_manager_config_iface_init   (GimpConfigInterface  *iface);
-static gboolean gimp_extension_manager_serialize           (GimpConfig           *config,
-                                                            GimpConfigWriter     *writer,
-                                                            gpointer              data);
-static gboolean gimp_extension_manager_deserialize         (GimpConfig           *config,
-                                                            GScanner             *scanner,
-                                                            gint                  nest_level,
-                                                            gpointer              data);
+typedef struct
+{
+  GInputStream  *input;
+  void          *buffer;
+} GexReadData;
 
-static void     gimp_extension_manager_finalize            (GObject              *object);
-static void     gimp_extension_manager_set_property        (GObject              *object,
-                                                            guint                 property_id,
-                                                            const GValue         *value,
-                                                            GParamSpec           *pspec);
-static void     gimp_extension_manager_get_property        (GObject              *object,
-                                                            guint                 property_id,
-                                                            GValue               *value,
-                                                            GParamSpec           *pspec);
 
-static void     gimp_extension_manager_serialize_extension (GimpExtensionManager *manager,
-                                                            GimpExtension        *extension,
-                                                            GimpConfigWriter     *writer);
+static void          gimp_extension_manager_config_iface_init   (GimpConfigInterface   *iface);
+static gboolean      gimp_extension_manager_serialize           (GimpConfig            *config,
+                                                                 GimpConfigWriter      *writer,
+                                                                 gpointer               data);
+static gboolean      gimp_extension_manager_deserialize         (GimpConfig            *config,
+                                                                 GScanner              *scanner,
+                                                                 gint                   nest_level,
+                                                                 gpointer               data);
 
-static void     gimp_extension_manager_refresh             (GimpExtensionManager *manager);
-static void     gimp_extension_manager_search_directory    (GimpExtensionManager *manager,
-                                                            GFile                *directory,
-                                                            gboolean              system_dir);
+static void          gimp_extension_manager_finalize            (GObject               *object);
+static void          gimp_extension_manager_set_property        (GObject               *object,
+                                                                 guint                  property_id,
+                                                                 const GValue          *value,
+                                                                 GParamSpec            *pspec);
+static void          gimp_extension_manager_get_property        (GObject               *object,
+                                                                 guint                  property_id,
+                                                                 GValue                *value,
+                                                                 GParamSpec            *pspec);
 
-static void     gimp_extension_manager_extension_running   (GimpExtension        *extension,
-                                                            GParamSpec           *pspec,
-                                                            GimpExtensionManager *manager);
+static void          gimp_extension_manager_serialize_extension (GimpExtensionManager  *manager,
+                                                                 GimpExtension         *extension,
+                                                                 GimpConfigWriter      *writer);
+
+static gboolean      gimp_extension_manager_install             (GimpExtensionManager  *manager,
+                                                                 GimpExtension         *extension,
+                                                                 GError               **error);
+static gboolean      gimp_extension_manager_delayed_install     (GimpExtensionManager *manager,
+                                                                 const gchar          *extension_id,
+                                                                 const gchar          *version,
+                                                                 GFile                *file,
+                                                                 GError              **error);
+static gboolean      gimp_extension_manager_delete_files        (GimpExtensionManager  *manager,
+                                                                 GimpExtension         *extension,
+                                                                 GError               **error);
+static void          gimp_extension_manager_refresh             (GimpExtensionManager  *manager);
+static void          gimp_extension_manager_search_directory    (GimpExtensionManager  *manager,
+                                                                 GFile                 *directory,
+                                                                 gboolean               system_dir);
+
+static void          gimp_extension_manager_extension_running   (GimpExtension         *extension,
+                                                                 GParamSpec            *pspec,
+                                                                 GimpExtensionManager  *manager);
+
+gboolean             gimp_extension_manager_gex_validate        (GFile                *file,
+                                                                 gchar               **extension_id,
+                                                                 gchar               **extension_version,
+                                                                 GError              **error);
+static gchar      *  gimp_extension_manager_gex_decompress      (GFile                *file,
+                                                                 gchar                *plugin_id,
+                                                                 GError              **error);
+static int           gimp_extension_manager_gex_open_callback   (struct archive       *a,
+                                                                 void                 *client_data);
+static la_ssize_t    gimp_extension_manager_gex_read_callback   (struct archive       *a,
+                                                                 void                 *client_data,
+                                                                 const void          **buffer);
+static int           gimp_extension_manager_gex_close_callback  (struct archive       *a,
+                                                                 void                 *client_data);
+static la_int64_t     gimp_extension_manager_gex_seek_callback  (struct archive       *a,
+                                                                 void                 *client_data,
+                                                                 la_int64_t            offset,
+                                                                 int                   whence);
+static gboolean       gimp_extension_manager_gex_validate_path  (const gchar          *path,
+                                                                 const gchar          *file_name,
+                                                                 gboolean              leaf,
+                                                                 gchar               **plugin_id,
+                                                                 GError              **error);
 
 
 G_DEFINE_TYPE_WITH_CODE (GimpExtensionManager, gimp_extension_manager,
@@ -216,14 +262,25 @@ gimp_extension_manager_class_init (GimpExtensionManagerClass *klass)
                   G_TYPE_NONE, 2,
                   GIMP_TYPE_EXTENSION,
                   G_TYPE_BOOLEAN);
+  signals[EXTENSION_DELAYED] =
+    g_signal_new ("extension-delayed",
+                  G_TYPE_FROM_CLASS (klass),
+                  G_SIGNAL_RUN_FIRST,
+                  G_STRUCT_OFFSET (GimpExtensionManagerClass, extension_delayed),
+                  NULL, NULL, NULL,
+                  G_TYPE_BOOLEAN, 3,
+                  G_TYPE_STRING,
+                  G_TYPE_STRING,
+                  G_TYPE_FILE);
   signals[EXTENSION_REMOVED] =
     g_signal_new ("extension-removed",
                   G_TYPE_FROM_CLASS (klass),
                   G_SIGNAL_RUN_FIRST,
                   G_STRUCT_OFFSET (GimpExtensionManagerClass, extension_removed),
                   NULL, NULL, NULL,
-                  G_TYPE_NONE, 1,
-                  G_TYPE_STRING);
+                  G_TYPE_NONE, 2,
+                  G_TYPE_STRING,
+                  G_TYPE_BOOLEAN);
   signals[GEGL_PATHS_ADDED] =
     g_signal_new ("gegl-paths-added",
                   G_TYPE_FROM_CLASS (klass),
@@ -430,14 +487,12 @@ gimp_extension_manager_finalize (GObject *object)
 
   for (iter = manager->p->uninstalled_extensions; iter; iter = iter->next)
     {
-      /* Recursively delete folders of uninstalled extensions. */
       GError *error = NULL;
-      GFile  *file;
 
-      file = g_file_new_for_path (gimp_extension_get_path (iter->data));
-      if (! gimp_file_delete_recursive (file, &error))
+      if (! gimp_extension_manager_delete_files (manager, iter->data, &error))
         g_warning ("%s: %s\n", G_STRFUNC, error->message);
-      g_object_unref (file);
+
+      g_clear_error (&error);
     }
   g_list_free_full (manager->p->uninstalled_extensions, g_object_unref);
 
@@ -818,32 +873,128 @@ gimp_extension_manager_is_removed (GimpExtensionManager *manager,
   return (iter != NULL);
 }
 
+GimpExtension *
+gimp_extension_manager_find (GimpExtensionManager *manager,
+                             const gchar          *extension_id)
+{
+  GList *iter;
+
+  g_return_val_if_fail (GIMP_IS_EXTENSION_MANAGER (manager), FALSE);
+
+  iter = (GList *) gimp_extension_manager_get_user_extensions (manager);
+  for (; iter; iter = iter->next)
+    if (g_strcmp0 (gimp_object_get_name (iter->data), extension_id) == 0)
+      return iter->data;
+
+  iter = (GList *) gimp_extension_manager_get_system_extensions (manager);
+  for (; iter; iter = iter->next)
+    if (g_strcmp0 (gimp_object_get_name (iter->data), extension_id) == 0)
+      return iter->data;
+
+  return NULL;
+}
+
 /**
- * gimp_extension_manager_install:
+ * gimp_extension_manager_install_from_file:
  * @manager:
- * @extension:
+ * @extension_id: (nullable): expected extension ID in @file.
+ * @extension_version: (nullable): expected extension version in @file.
+ * @file:
+ * @overwrite:
  * @error:
  *
- * Install @extension. This merely adds the extension in the known
- * extension list to make the manager aware of it at runtime, and to
- * emit a signal for GUI update.
+ * Install the extension contained in @file which must be a valid GEX
+ * file. If the installation failed for any reason, %FALSE is returned
+ * and %error is set.
+ * A %TRUE return means that it either could be installed immediately or
+ * that it was at least valid and passed over to a further process able
+ * to handle it, which means typically to a GUI workflow (asking
+ * confirmation before installing).
+ * if @file has an error or if an extension with the same ID already
+ * existed, while no available way to handle the delayed install
+ * (typically for non-GUI runs which are not interactive), then %FALSE
+ * is returned and @error is set.
+ *
+ * When @overwrite is %TRUE though, the installation is immediate and
+ * not passed over, overwriting any existing installation with the same
+ * extension identifier.
+ *
+ * Returns: %FALSE in case of immediate failure, %TRUE if the install
+ * succeeded immediately or if it has been passed over for potential
+ * future handling.
  */
 gboolean
-gimp_extension_manager_install (GimpExtensionManager *manager,
-                                GimpExtension        *extension,
-                                GError              **error)
+gimp_extension_manager_install_from_file (GimpExtensionManager  *manager,
+                                          const gchar           *extension_id,
+                                          const gchar           *extension_version,
+                                          GFile                 *file,
+                                          gboolean               overwrite,
+                                          GError               **error)
 {
-  gboolean success = FALSE;
+  gchar     *ext_id      = NULL;
+  gchar     *ext_version = NULL;
+  gchar     *ext_dir     = NULL;
+  gboolean   success;
 
-  if ((success = gimp_extension_load (extension, error)))
+  success = gimp_extension_manager_gex_validate (file, &ext_id, &ext_version, error);
+  if (success)
     {
-      manager->p->extensions = g_list_prepend (manager->p->extensions,
-                                               extension);
-      g_signal_connect (extension, "notify::running",
-                        G_CALLBACK (gimp_extension_manager_extension_running),
-                        manager);
-      g_signal_emit (manager, signals[EXTENSION_INSTALLED], 0, extension, FALSE);
+      GimpExtension *duplicate;
+
+      if (extension_id != NULL && extension_version != NULL &&
+          (g_strcmp0 (extension_id, ext_id) != 0 ||
+           g_strcmp0 (extension_version, ext_version) != 0))
+        {
+          g_set_error (error, GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                       _("The extension file was swapped during installation. "
+                         "We expected to install \"%s\" version %s, but '%s' contains \"%s\" version %s."),
+                       extension_id, extension_version,
+                       g_file_peek_path (file), ext_id, ext_version);
+          success = FALSE;
+          g_free (ext_id);
+          g_free (ext_version);
+          return success;
+        }
+
+      duplicate = gimp_extension_manager_find (manager, ext_id);
+      if (duplicate != NULL && ! overwrite)
+        {
+          success = gimp_extension_manager_delayed_install (manager, ext_id, ext_version, file, error);
+        }
+      else
+        {
+          if (duplicate != NULL &&
+              ! gimp_extension_manager_remove (manager, duplicate, TRUE, error))
+            success = FALSE;
+
+          if (success)
+            ext_dir = gimp_extension_manager_gex_decompress (file, ext_id, error);
+        }
     }
+
+  if (ext_dir)
+    {
+      GimpExtension *extension;
+
+      extension = gimp_extension_new (ext_dir, TRUE);
+      success   = gimp_extension_manager_install (manager, extension, error);
+
+      if (! success)
+        {
+          GError *rm_error = NULL;
+
+          if (! gimp_extension_manager_delete_files (manager, extension, &rm_error))
+            g_warning ("%s: %s\n", G_STRFUNC, rm_error->message);
+
+          g_clear_error (&rm_error);
+        }
+
+      g_object_unref (extension);
+      g_free (ext_dir);
+    }
+
+  g_free (ext_id);
+  g_free (ext_version);
 
   return success;
 }
@@ -852,6 +1003,7 @@ gimp_extension_manager_install (GimpExtensionManager *manager,
  * gimp_extension_manager_remove:
  * @manager:
  * @extension:
+ * @immediate:
  * @error:
  *
  * Uninstall @extension. Technically this only move the object to a
@@ -862,9 +1014,11 @@ gimp_extension_manager_install (GimpExtensionManager *manager,
 gboolean
 gimp_extension_manager_remove (GimpExtensionManager  *manager,
                                GimpExtension         *extension,
+                               gboolean               immediate,
                                GError               **error)
 {
-  GList *iter;
+  GList    *iter;
+  gboolean  success = TRUE;
 
   g_return_val_if_fail (GIMP_IS_EXTENSION_MANAGER (manager), FALSE);
   g_return_val_if_fail (GIMP_IS_EXTENSION (extension), FALSE);
@@ -893,12 +1047,20 @@ gimp_extension_manager_remove (GimpExtensionManager  *manager,
 
   manager->p->extensions = g_list_remove_link (manager->p->extensions,
                                                iter);
-  manager->p->uninstalled_extensions = g_list_concat (manager->p->uninstalled_extensions,
-                                                      iter);
   g_signal_emit (manager, signals[EXTENSION_REMOVED], 0,
-                 gimp_object_get_name (extension));
+                 gimp_object_get_name (extension), immediate);
+  if (immediate)
+    {
+      success = gimp_extension_manager_delete_files (manager, iter->data, error);
+      g_list_free_full (iter, g_object_unref);
+    }
+  else
+    {
+      manager->p->uninstalled_extensions = g_list_concat (manager->p->uninstalled_extensions,
+                                                          iter);
+    }
 
-  return TRUE;
+  return success;
 }
 
 gboolean
@@ -925,6 +1087,7 @@ gimp_extension_manager_undo_remove (GimpExtensionManager *manager,
 
   return TRUE;
 }
+
 
 /* Private functions. */
 
@@ -956,6 +1119,91 @@ gimp_extension_manager_serialize_extension (GimpExtensionManager *manager,
   gimp_config_writer_close (writer);
 
   gimp_config_writer_close (writer);
+}
+
+/**
+ * gimp_extension_manager_install:
+ * @manager:
+ * @extension:
+ * @error:
+ *
+ * Install @extension. This merely adds the extension in the known
+ * extension list to make the manager aware of it at runtime, and to
+ * emit a signal for GUI update.
+ */
+static gboolean
+gimp_extension_manager_install (GimpExtensionManager *manager,
+                                GimpExtension        *extension,
+                                GError              **error)
+{
+  gboolean success = FALSE;
+
+  g_return_val_if_fail (gimp_extension_manager_find (manager, gimp_object_get_name (extension)) == NULL,
+                        FALSE);
+
+  if ((success = gimp_extension_load (extension, error)))
+    {
+      manager->p->extensions = g_list_prepend (manager->p->extensions,
+                                               g_object_ref (extension));
+      g_signal_connect (extension, "notify::running",
+                        G_CALLBACK (gimp_extension_manager_extension_running),
+                        manager);
+      g_signal_emit (manager, signals[EXTENSION_INSTALLED], 0, extension, FALSE);
+    }
+
+  return success;
+}
+
+gboolean
+gimp_extension_manager_delayed_install (GimpExtensionManager *manager,
+                                        const gchar          *extension_id,
+                                        const gchar          *version,
+                                        GFile                *file,
+                                        GError              **error)
+{
+  gboolean handling_delay = FALSE;
+
+  g_return_val_if_fail (error != NULL && *error == NULL, FALSE);
+
+  g_signal_emit (manager, signals[EXTENSION_DELAYED], 0, extension_id, version, file, &handling_delay);
+  if (! handling_delay)
+    {
+      GimpExtension *extension;
+      const gchar   *installed_version;
+
+      extension         = gimp_extension_manager_find (manager, extension_id);
+      installed_version = gimp_extension_get_version (extension);
+
+      if (gimp_appstream_cmp_versions (installed_version, version) > 0)
+        g_set_error (error, GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                     _("The extension \"%s\" is already installed with a newer version."),
+                     extension_id);
+      else if (gimp_appstream_cmp_versions (installed_version, version) < 0)
+        g_set_error (error, GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                     _("The extension \"%s\" is already installed with an older version."),
+                     extension_id);
+      else
+        g_set_error (error, GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                     _("The extension \"%s\" is already installed with the same version."),
+                     extension_id);
+    }
+
+  return handling_delay;
+}
+
+static gboolean
+gimp_extension_manager_delete_files (GimpExtensionManager  *manager,
+                                     GimpExtension         *extension,
+                                     GError               **error)
+{
+  GFile    *file;
+  gboolean  success;
+
+  file = g_file_new_for_path (gimp_extension_get_path (extension));
+  success = gimp_file_delete_recursive (file, error);
+  g_object_unref (file);
+
+  return success;
 }
 
 static void
@@ -1167,4 +1415,561 @@ gimp_extension_manager_extension_running (GimpExtension        *extension,
                          (gpointer) gimp_object_get_name (extension));
 
   gimp_extension_manager_refresh (manager);
+}
+
+/**
+ * gimp_extension_manager_gex_validate:
+ * @file:
+ * @extension_id:
+ * @extension_version:
+ * @error:
+ *
+ * Validate the extension file with the following tests:
+ * - No absolute path allowed.
+ * - All files must be in a single folder which determines the extension
+ *   ID.
+ * - This folder must contain the AppStream metadata file which must be
+ *   valid AppStream XML format.
+ * - The extension ID resulting from the AppStream parsing must
+ *   correspond to the extension ID resulting from the top folder.
+ *
+ * Returns: TRUE on success, allocates @metadata and sets @component,
+ *          FALSE otherwise with @error set.
+ */
+gboolean
+gimp_extension_manager_gex_validate (GFile    *file,
+                                     gchar   **extension_id,
+                                     gchar   **extension_version,
+                                     GError  **error)
+{
+  GInputStream *input;
+
+  g_return_val_if_fail (error != NULL && *error == NULL, FALSE);
+  g_return_val_if_fail (extension_id == NULL || *extension_id == NULL, FALSE);
+  g_return_val_if_fail (extension_version == NULL || *extension_version == NULL, FALSE);
+
+  input = G_INPUT_STREAM (g_file_read (file, NULL, error));
+  if (input)
+    {
+      struct archive        *a;
+      struct archive_entry *entry;
+      int                   r;
+      GexReadData           user_data;
+
+      user_data.input = input;
+      if ((a = archive_read_new ()))
+        {
+          archive_read_support_format_zip (a);
+          archive_read_set_seek_callback (a, gimp_extension_manager_gex_seek_callback);
+
+          r = archive_read_open (a, &user_data,
+                                 gimp_extension_manager_gex_open_callback,
+                                 gimp_extension_manager_gex_read_callback,
+                                 gimp_extension_manager_gex_close_callback);
+          if (r == ARCHIVE_OK)
+            {
+              gchar  *appdata_path = NULL;
+              GBytes *appdata      = NULL;
+              gchar  *plugin_id    = NULL;
+
+              while (archive_read_next_header (a, &entry) == ARCHIVE_OK &&
+                     gimp_extension_manager_gex_validate_path (archive_entry_pathname (entry),
+                                                               gimp_file_get_utf8_name (file),
+                                                               TRUE, &plugin_id, error))
+                {
+                  if (plugin_id && ! appdata_path)
+                    appdata_path = g_strdup_printf ("%s/%s.metainfo.xml", plugin_id, plugin_id);
+
+                  if (g_strcmp0 ("mimetype", archive_entry_pathname (entry)) == 0)
+                    {
+                      GString *mimestring;
+                      gchar   *mimetype = NULL;
+
+                      if (archive_entry_filetype (entry) != AE_IFREG)
+                        {
+                          *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                                _("The file \"mimetype\" should be a regular file in GIMP extension '%s'."),
+                                                gimp_file_get_utf8_name (file));
+                          break;
+                        }
+                      else if (archive_entry_size (entry) != strlen (GIMP_GEX_MIMETYPE))
+                        {
+                          *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                                _("The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected file size: %llu bytes)."),
+                                                gimp_file_get_utf8_name (file),
+                                                (long long unsigned) archive_entry_size (entry),
+                                                (long long unsigned) strlen (GIMP_GEX_MIMETYPE));
+                          break;
+                        }
+                      mimestring = g_string_new ("");
+                      while (TRUE)
+                        {
+                          const void *buffer;
+                          la_int64_t  offset;
+                          size_t      size;
+
+                          r = archive_read_data_block (a, &buffer, &size, &offset);
+
+                          if (r == ARCHIVE_FATAL)
+                            {
+                              *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                                    _("Fatal error when uncompressing GIMP extension '%s': %s"),
+                                                    gimp_file_get_utf8_name (file),
+                                                    archive_error_string (a));
+                              g_string_free (mimestring, TRUE);
+                              break;
+                            }
+                          else if (r == ARCHIVE_EOF)
+                            {
+                              mimetype = g_string_free (mimestring, FALSE);
+                              break;
+                            }
+
+                          mimestring = g_string_append_len (mimestring, (const gchar *) buffer, size);
+                        }
+
+                      if (g_strcmp0 (mimetype, GIMP_GEX_MIMETYPE) != 0)
+                        {
+                          if (*error == NULL)
+                            *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                                  _("The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."),
+                                                  gimp_file_get_utf8_name (file), GIMP_GEX_MIMETYPE);
+                          break;
+                        }
+                      continue;
+                    }
+                  else if (appdata_path &&
+                           g_strcmp0 (appdata_path, archive_entry_pathname (entry)) == 0)
+                    {
+                      GString *appstring = g_string_new ("");
+
+                      while (TRUE)
+                        {
+                          const void *buffer;
+                          la_int64_t  offset;
+                          size_t      size;
+
+                          r = archive_read_data_block (a, &buffer, &size, &offset);
+
+                          if (r == ARCHIVE_FATAL)
+                            {
+                              *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                                    _("Fatal error when uncompressing GIMP extension '%s': %s"),
+                                                    gimp_file_get_utf8_name (file),
+                                                    archive_error_string (a));
+                              g_string_free (appstring, TRUE);
+                              break;
+                            }
+                          else if (r == ARCHIVE_EOF)
+                            {
+                              appdata = g_string_free_to_bytes (appstring);
+                              break;
+                            }
+
+                          appstring = g_string_append_len (appstring, (const gchar *) buffer, size);
+                        }
+                      continue;
+                    }
+                  archive_read_data_skip (a);
+                }
+
+              if (*error == NULL)
+                {
+                  if (appdata)
+                    {
+                      AsMetadata  *metadata;
+                      AsComponent *component;
+
+                      metadata = as_metadata_new ();
+                      if (as_metadata_parse_bytes (metadata, appdata, AS_FORMAT_KIND_XML, error))
+                        {
+#if AS_CHECK_VERSION(1, 0, 0)
+                          AsComponentBox *components;
+
+                          components = as_metadata_get_components (metadata);
+                          component = as_component_box_index (components, 0);
+#else
+                          GPtrArray *components;
+
+                          components = as_metadata_get_components (metadata);
+                          component = g_ptr_array_index (components, 0);
+#endif
+
+                          if (g_strcmp0 (as_component_get_id (component), plugin_id) != 0)
+                            {
+                              *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                                    _("GIMP extension '%s' directory (%s) different from AppStream id: %s"),
+                                                    gimp_file_get_utf8_name (file),
+                                                    plugin_id, as_component_get_id (component));
+                            }
+                          else
+                            {
+                              if (extension_id)
+                                *extension_id = g_strdup (as_component_get_id (component));
+                              if (extension_version)
+                                *extension_version = g_strdup (gimp_appstream_get_version (component));
+                            }
+                        }
+                      g_clear_object (&metadata);
+                    }
+                  else
+                    {
+                      *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                            _("GIMP extension '%s' requires an AppStream file: %s"),
+                                            gimp_file_get_utf8_name (file),
+                                            appdata_path);
+                    }
+                }
+
+              g_free (appdata_path);
+              g_free (plugin_id);
+              g_bytes_unref (appdata);
+            }
+          else
+            {
+              *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                    _("Invalid GIMP extension '%s': %s"),
+                                    gimp_file_get_utf8_name (file),
+                                    archive_error_string (a));
+            }
+
+          archive_read_close (a);
+          archive_read_free (a);
+        }
+      else
+        {
+          *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                "%s: archive_read_new() failed.", G_STRFUNC);
+        }
+
+      g_object_unref (input);
+    }
+  else
+    {
+      g_prefix_error (error, _("Could not open '%s' for reading: "),
+                      gimp_file_get_utf8_name (file));
+    }
+
+  return (*error == NULL);
+}
+
+static gchar *
+gimp_extension_manager_gex_decompress (GFile   *file,
+                                       gchar   *plugin_id,
+                                       GError **error)
+{
+  GInputStream *input;
+  GFile        *ext_dir = gimp_directory_file ("extensions", NULL);
+  gchar        *plugin_dir = NULL;
+  gboolean      success = FALSE;
+
+  g_return_val_if_fail (error != NULL && *error == NULL, FALSE);
+  g_return_val_if_fail (plugin_id != NULL, FALSE);
+
+  input = G_INPUT_STREAM (g_file_read (file, NULL, error));
+  if (input)
+    {
+      struct archive       *a;
+      struct archive       *ext;
+      struct archive_entry *entry;
+      int                   r;
+      GexReadData           user_data;
+      const void           *buffer;
+
+      user_data.input = input;
+      if ((a = archive_read_new ()))
+        {
+          archive_read_support_format_zip (a);
+          archive_read_set_seek_callback (a, gimp_extension_manager_gex_seek_callback);
+
+          ext = archive_write_disk_new ();
+          archive_write_disk_set_options (ext,
+                                          ARCHIVE_EXTRACT_TIME | ARCHIVE_EXTRACT_PERM |
+                                          ARCHIVE_EXTRACT_ACL | ARCHIVE_EXTRACT_FFLAGS |
+                                          ARCHIVE_EXTRACT_SECURE_NODOTDOT |
+                                          ARCHIVE_EXTRACT_SECURE_SYMLINKS | ARCHIVE_EXTRACT_NO_OVERWRITE);
+          archive_write_disk_set_standard_lookup (ext);
+
+          r = archive_read_open (a, &user_data,
+                                 gimp_extension_manager_gex_open_callback,
+                                 gimp_extension_manager_gex_read_callback,
+                                 gimp_extension_manager_gex_close_callback);
+          if (r == ARCHIVE_OK)
+            {
+              while (archive_read_next_header (a, &entry) == ARCHIVE_OK &&
+                     /* Re-validate just in case the archive got swapped
+                      * between validation and decompression. */
+                     gimp_extension_manager_gex_validate_path (archive_entry_pathname (entry),
+                                                               gimp_file_get_utf8_name (file),
+                                                               TRUE, &plugin_id, error))
+                {
+                  gchar       *path;
+                  gchar       *dir;
+                  size_t       size;
+                  la_int64_t   offset;
+
+                  if (g_strcmp0 ("mimetype", archive_entry_pathname (entry)) == 0)
+                    /* Do not uncompress the mimetype file. */
+                    continue;
+
+                  dir  = g_file_get_path (ext_dir);
+                  path = g_build_filename (dir, archive_entry_pathname (entry),
+                                           NULL);
+                  g_free (dir);
+
+                  archive_entry_set_pathname (entry, path);
+                  g_free (path);
+
+                  r = archive_write_header (ext, entry);
+                  if (r < ARCHIVE_WARN)
+                    {
+                      *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                            _("Fatal error when uncompressing GIMP extension '%s': %s"),
+                                            gimp_file_get_utf8_name (file),
+                                            archive_error_string (ext));
+                      break;
+                    }
+
+                  if (archive_entry_size (entry) > 0)
+                    {
+                      while (TRUE)
+                        {
+                          r = archive_read_data_block (a, &buffer, &size, &offset);
+                          if (r == ARCHIVE_EOF)
+                            {
+                              break;
+                            }
+                          else if (r < ARCHIVE_WARN)
+                            {
+                              *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                                    _("Fatal error when uncompressing GIMP extension '%s': %s"),
+                                                    gimp_file_get_utf8_name (file),
+                                                    archive_error_string (a));
+                              break;
+                            }
+
+                          r = archive_write_data_block (ext, buffer, size, offset);
+                          if (r == ARCHIVE_WARN)
+                            {
+                              g_printerr (_("Warning when uncompressing GIMP extension '%s': %s\n"),
+                                          gimp_file_get_utf8_name (file),
+                                          archive_error_string (ext));
+                              break;
+                            }
+                          else if (r < ARCHIVE_OK)
+                            {
+                              *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                                    _("Fatal error when uncompressing GIMP extension '%s': %s"),
+                                                    gimp_file_get_utf8_name (file),
+                                                    archive_error_string (ext));
+                              break;
+                            }
+                        }
+                    }
+                  if (*error)
+                    break;
+
+                  r = archive_write_finish_entry (ext);
+                  if (r < ARCHIVE_OK)
+                    {
+                      *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                            _("Fatal error when uncompressing GIMP extension '%s': %s"),
+                                            gimp_file_get_utf8_name (file),
+                                            archive_error_string (ext));
+                      break;
+                    }
+                }
+            }
+          else
+            {
+              *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                    _("Invalid GIMP extension '%s': %s"),
+                                    gimp_file_get_utf8_name (file),
+                                    archive_error_string (a));
+            }
+
+          archive_read_close (a);
+          archive_read_free (a);
+          archive_write_close (ext);
+          archive_write_free (ext);
+
+          if (! *error)
+            success = TRUE;
+        }
+      else
+        {
+          *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                "%s: archive_read_new() failed.", G_STRFUNC);
+        }
+
+      g_object_unref (input);
+    }
+  else
+    {
+      g_prefix_error (error, _("Could not open '%s' for reading: "),
+                      gimp_file_get_utf8_name (file));
+    }
+
+  if (success)
+    {
+      gchar *dir = g_file_get_path (ext_dir);
+
+      plugin_dir = g_build_filename (dir, plugin_id, NULL);
+      g_free (dir);
+    }
+
+  g_object_unref (ext_dir);
+
+  return plugin_dir;
+}
+
+static int
+gimp_extension_manager_gex_open_callback (struct archive  *a,
+                                          void            *client_data)
+{
+  /* File already opened when we start with libarchive. */
+  GexReadData *data = client_data;
+
+  data->buffer = g_malloc0 (2048);
+
+  return ARCHIVE_OK;
+}
+
+static la_ssize_t
+gimp_extension_manager_gex_read_callback (struct archive  *a,
+                                          void            *client_data,
+                                          const void     **buffer)
+{
+  GexReadData *data  = client_data;
+  GError      *error = NULL;
+  gssize       read_count;
+
+  read_count = g_input_stream_read (data->input, data->buffer, 2048, NULL, &error);
+
+  if (read_count == -1)
+    {
+      archive_set_error (a, 0, "%s: %s", G_STRFUNC, error->message);
+      g_clear_error (&error);
+
+      return ARCHIVE_FATAL;
+    }
+
+  *buffer = data->buffer;
+
+  return read_count;
+}
+
+static int
+gimp_extension_manager_gex_close_callback (struct archive  *a,
+                                           void            *client_data)
+{
+  /* Input allocated outside, let's also unref it outside. */
+  GexReadData *data = client_data;
+
+  g_free (data->buffer);
+
+  return ARCHIVE_OK;
+}
+
+static la_int64_t
+gimp_extension_manager_gex_seek_callback (struct archive *a,
+                                          void           *client_data,
+                                          la_int64_t      offset,
+                                          int             whence)
+{
+  GexReadData *data  = client_data;
+  GError      *error = NULL;
+  GSeekType    seek_type;
+
+  switch (whence)
+    {
+    case SEEK_SET:
+      seek_type = G_SEEK_SET;
+      break;
+    case SEEK_CUR:
+      seek_type = G_SEEK_CUR;
+      break;
+    case SEEK_END:
+      seek_type = G_SEEK_END;
+      break;
+    default:
+      g_return_val_if_reached (ARCHIVE_FATAL);
+    }
+  if (! g_seekable_seek (G_SEEKABLE (data->input), (goffset) offset, seek_type, NULL, NULL))
+    {
+      if (error != NULL)
+        {
+          g_clear_error (&error);
+          return ARCHIVE_FAILED;
+        }
+      else
+        {
+          return ARCHIVE_FATAL;
+        }
+    }
+
+  return g_seekable_tell (G_SEEKABLE (data->input));
+
+}
+
+static gboolean
+gimp_extension_manager_gex_validate_path (const gchar  *path,
+                                          const gchar  *file_name,
+                                          gboolean      leaf,
+                                          gchar       **plugin_id,
+                                          GError      **error)
+{
+  gchar    *dirname = g_path_get_dirname (path);
+  gboolean  valid   = TRUE;
+
+  if (g_path_is_absolute (path) || g_strcmp0 (dirname, "/") == 0)
+    {
+      *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                            _("Absolute path are forbidden in GIMP extension '%s': %s"),
+                            file_name, path);
+      g_free (dirname);
+      return FALSE;
+    }
+
+  if (g_strcmp0 (dirname, ".") == 0)
+    {
+      if (leaf)
+        {
+          gchar *basename = g_path_get_basename (path);
+          /* Only leaf-file allowed at root is the mimetype. */
+          if (g_strcmp0 (basename, "mimetype") != 0)
+            {
+              *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                    _("File not allowed in root of GIMP extension '%s': %s"),
+                                    file_name, path);
+              valid = FALSE;
+            }
+          g_free (basename);
+        }
+      else
+        {
+          if (*plugin_id)
+            {
+              if (g_strcmp0 (path, *plugin_id) != 0)
+                {
+                  *error = g_error_new (GIMP_EXTENSION_ERROR, GIMP_EXTENSION_FAILED,
+                                        _("File not in GIMP extension '%s' folder id '%s': %s"),
+                                        file_name, *plugin_id, path);
+                  valid = FALSE;
+                }
+            }
+          else
+            {
+              *plugin_id = g_strdup (path);
+            }
+        }
+    }
+  else
+    {
+      valid = gimp_extension_manager_gex_validate_path (dirname, file_name, FALSE, plugin_id, error);
+    }
+
+  g_free (dirname);
+
+  return valid;
 }

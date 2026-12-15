@@ -154,6 +154,11 @@ static void        gui_extension_installed       (GimpExtensionManager *manager,
                                                   GimpExtension        *extension,
                                                   gboolean              is_system_ext,
                                                   Gimp                 *gimp);
+static gboolean    gui_extension_delayed         (GimpExtensionManager *manager,
+                                                  const gchar          *extension_id,
+                                                  const gchar          *version,
+                                                  GFile                *file,
+                                                  Gimp                 *gimp);
 
 static void        gui_menu_show_tooltip         (GimpUIManager      *manager,
                                                   const gchar        *tooltip,
@@ -631,7 +636,10 @@ gui_restore_callback (Gimp               *gimp,
 
   g_signal_connect_after (gimp->extension_manager, "extension-installed",
                           G_CALLBACK (gui_extension_installed),
-                          NULL);
+                          gimp);
+  g_signal_connect (gimp->extension_manager, "extension-delayed",
+                    G_CALLBACK (gui_extension_delayed),
+                    gimp);
 }
 
 static void
@@ -897,6 +905,23 @@ gui_extension_installed (GimpExtensionManager *manager,
                                              gimp_get_monitor_at_pointer (), NULL,
                                              "gimp-extensions-dialog", -1);
   extensions_dialog_blink_extension (dialog, extension);
+}
+
+static gboolean
+gui_extension_delayed (GimpExtensionManager *manager,
+                       const gchar          *extension_id,
+                       const gchar          *version,
+                       GFile                *file,
+                       Gimp                 *gimp)
+{
+  GtkWidget *dialog;
+
+  dialog = gimp_dialog_factory_dialog_raise (gimp_dialog_factory_get_singleton (),
+                                             gimp_get_monitor_at_pointer (), NULL,
+                                             "gimp-extensions-dialog", -1);
+  extensions_dialog_delay_install (dialog, extension_id, version, file);
+
+  return TRUE;
 }
 
 static void

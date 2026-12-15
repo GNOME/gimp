@@ -18,8 +18,6 @@
 
 #pragma once
 
-#define GIMP_GEX_MIMETYPE "application/gimp-x-gex"
-
 
 GimpValueArray * file_gex_load_invoker (GimpProcedure         *procedure,
                                         Gimp                  *gimp,
