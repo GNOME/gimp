@@ -131,10 +131,13 @@ gboolean     gimp_ascii_strtod                     (const gchar       *nptr,
                                                     gchar            **endptr,
                                                     gdouble           *result);
 
-gchar     *  gimp_appstream_to_pango_markup        (const gchar       *as_text);
-void         gimp_appstream_to_pango_markups       (const gchar       *as_text,
-                                                    gchar            **introduction,
-                                                    GList            **release_items);
+gchar       * gimp_appstream_to_pango_markup        (const gchar       *as_text);
+void          gimp_appstream_to_pango_markups       (const gchar       *as_text,
+                                                     gchar            **introduction,
+                                                     GList            **release_items);
+const gchar * gimp_appstream_get_version            (gpointer           component);
+gint          gimp_appstream_cmp_versions           (const gchar       *version1,
+                                                     const gchar       *version2);
 
 gint         gimp_g_list_compare                   (GList             *list1,
                                                     GList             *list2);

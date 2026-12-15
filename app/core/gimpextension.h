@@ -51,6 +51,7 @@ GType           gimp_extension_get_type (void);
 GimpExtension * gimp_extension_new                     (const gchar    *dir,
                                                         gboolean        writable);
 const gchar   * gimp_extension_get_name                (GimpExtension  *extension);
+const gchar   * gimp_extension_get_version             (GimpExtension  *extension);
 const gchar   * gimp_extension_get_comment             (GimpExtension  *extension);
 const gchar   * gimp_extension_get_description         (GimpExtension  *extension);
 GdkPixbuf     * gimp_extension_get_screenshot          (GimpExtension  *extension,

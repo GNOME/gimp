@@ -42,6 +42,7 @@
 #include <mach/mach.h>
 #endif
 
+#include <appstream.h>
 #include <cairo.h>
 #include <gegl.h>
 #include <gobject/gvaluecollector.h>
@@ -1269,6 +1270,45 @@ gimp_appstream_to_pango_markups (const gchar  *as_text,
 
   markup = gimp_appstream_parse (as_text, introduction, release_items);
   g_free (markup);
+}
+
+const gchar *
+gimp_appstream_get_version (gpointer as_component)
+{
+  AsComponent    *component;
+  AsRelease      *release = NULL;
+#if AS_CHECK_VERSION(1, 0, 0)
+  AsReleaseList  *rlist   = NULL;
+#else
+  GPtrArray      *rlist   = NULL;
+#endif
+
+  g_return_val_if_fail (AS_IS_COMPONENT (as_component), NULL);
+
+  component = AS_COMPONENT (as_component);
+
+#if AS_CHECK_VERSION(1, 0, 0)
+  rlist = as_component_get_releases_plain (component);
+  if (rlist != NULL && !as_release_list_is_empty (rlist))
+    {
+      release = as_release_list_index (rlist, 0);
+    }
+#else
+  rlist = as_component_get_releases (component);
+  if (rlist != NULL && rlist->len > 0)
+    {
+      release = g_ptr_array_index (rlist, 0);
+    }
+#endif
+
+  return as_release_get_version (release);
+}
+
+gint
+gimp_appstream_cmp_versions (const gchar *version1,
+                             const gchar *version2)
+{
+  return as_vercmp_simple (version1, version2);
 }
 
 gint

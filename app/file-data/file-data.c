@@ -26,6 +26,7 @@
 
 #include "core/gimp.h"
 #include "core/gimpdrawable.h"
+#include "core/gimpextensionmanager.h"
 #include "core/gimpparamspecs.h"
 
 #include "plug-in/gimppluginmanager.h"
