@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-15 10:46+0000\n"
-"PO-Revision-Date: 2026-12-15 16:54+0200\n"
+"POT-Creation-Date: 2026-12-16 16:27+0000\n"
+"PO-Revision-Date: 2026-12-16 21:43+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -190,15 +190,7 @@ msgstr ""
 "Якщо ви хочете негайно завершити роботу програми, запустіть GIMP з "
 "параметром --quit."
 
-#: app/gimp-update.c:434
-msgid "Perhaps you are missing GIO backends and need to install GVFS?"
-msgstr "Можливо, не вистачає механізму GIO, і треба встановити GVFS?"
-
-#: app/gimp-update.c:439
-msgid "Perhaps you are missing GIO backends."
-msgstr "Можливо, у вас не вистачає модулів обробки GIO."
-
-#: app/gimp-update.c:476
+#: app/gimp-update.c:413
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -207,17 +199,17 @@ msgstr ""
 "Випущено нову версію GIMP (%s).\n"
 "Рекомендуємо встановити оновлення."
 
-#: app/gimp-version.c:72
+#: app/gimp-version.c:75
 #, c-format
 msgid "%s version %s"
 msgstr "%s версії %s"
 
-#: app/gimp-version.c:170 app/gimp-version.c:289
+#: app/gimp-version.c:181 app/gimp-version.c:300
 #, c-format
 msgid "using %s version %s (compiled against version %s)"
 msgstr "використовує %s версії %s (зібрано з версією %s)"
 
-#: app/gimp-version.c:311
+#: app/gimp-version.c:322
 #, c-format
 msgid "using %s version %s"
 msgstr "з використанням версії %s %s"
@@ -576,7 +568,7 @@ msgstr "Текст"
 msgid "Text Editor"
 msgstr "Текстовий редактор"
 
-#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:629
+#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:634
 msgid "Tool Options"
 msgstr "Параметри інструменту"
 
@@ -10358,7 +10350,7 @@ msgstr "Перемістити це вікно на екран %s"
 msgid "Open Display"
 msgstr "Відкрити дисплей"
 
-#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:79
+#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:90
 #: app/dialogs/file-save-dialog.c:682 app/dialogs/grid-dialog.c:103
 #: app/dialogs/image-new-dialog.c:107 app/dialogs/image-new-dialog.c:327
 #: app/dialogs/input-devices-dialog.c:67 app/dialogs/item-options-dialog.c:148
@@ -10368,7 +10360,7 @@ msgstr "Відкрити дисплей"
 #: app/dialogs/template-options-dialog.c:119
 #: app/display/gimpdisplayshell-filter-dialog.c:88
 #: app/display/gimpdisplayshell-rotate-dialog.c:124
-#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:208
+#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:213
 #: app/tools/gimpfiltertool.c:372 app/widgets/gimpcolordialog.c:493
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
@@ -13155,7 +13147,7 @@ msgstr "Вставлений шар"
 msgid "Global Buffer"
 msgstr "Глобальний буфер"
 
-#: app/core/gimpextension.c:285
+#: app/core/gimpextension.c:293
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
@@ -13164,39 +13156,39 @@ msgstr ""
 "Некоректні метадані AppStream: не вдалося знайти типовий знімок вікна для "
 "розширення «%s»"
 
-#: app/core/gimpextension.c:311
+#: app/core/gimpextension.c:319
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr ""
 "Некоректні метадані AppStream: помилка під час спроби завантаження "
 "зображення: «%s»"
 
-#: app/core/gimpextension.c:438
+#: app/core/gimpextension.c:446
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr "Додаток AppData повинен мати тип \"addon\", натомість знайдено «%s»."
 
-#: app/core/gimpextension.c:454
+#: app/core/gimpextension.c:462
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "Додаток AppData повинен розширювати \"org.gimp.GIMP\"."
 
-#: app/core/gimpextension.c:468
+#: app/core/gimpextension.c:476
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr "У додатка AppData ідентифікатор («%s») і тека («%s») мають збігатись."
 
-#: app/core/gimpextension.c:496
+#: app/core/gimpextension.c:504
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr "Додаток AppData повинен вказувати версію в тегові <release>."
 
-#: app/core/gimpextension.c:522
+#: app/core/gimpextension.c:530
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "Непідтримуване <relation> «%s» (тип %s)."
 
-#: app/core/gimpextension.c:537
+#: app/core/gimpextension.c:545
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
@@ -13205,40 +13197,136 @@ msgstr ""
 "<requires><id>org.gimp.GIMP</id></requires> є обов'язковим для порівняння "
 "версій."
 
-#: app/core/gimpextension.c:863
+#: app/core/gimpextension.c:871
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "«%s» не є відносним шляхом."
 
-#: app/core/gimpextension.c:879
+#: app/core/gimpextension.c:887
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "«%s» не є нащадком додатка."
 
-#: app/core/gimpextension.c:895
+#: app/core/gimpextension.c:903
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "«%s» не є текою."
 
-#: app/core/gimpextension.c:909
+#: app/core/gimpextension.c:917
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "«%s» не є правильним файлом."
 
-#: app/core/gimpextensionmanager.c:880
+#: app/core/gimpextensionmanager.c:949
+#, c-format
+msgid ""
+"The extension file was swapped during installation. We expected to install "
+"\"%s\" version %s, but '%s' contains \"%s\" version %s."
+msgstr ""
+"Під час встановлення файл розширення було замінено. Ми очікували встановити «"
+"%s» версії %s, але «%s» містить «%s» версії %s."
+
+#: app/core/gimpextensionmanager.c:1034
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "Загальносистемні розширення не може бути вилучено."
 
-#: app/core/gimpextensionmanager.c:1131
+#: app/core/gimpextensionmanager.c:1179
+#, c-format
+msgid "The extension \"%s\" is already installed with a newer version."
+msgstr "Розширення «%s» вже встановлено; наявна новіша версія."
+
+#: app/core/gimpextensionmanager.c:1183
+#, c-format
+msgid "The extension \"%s\" is already installed with an older version."
+msgstr "Розширення «%s» вже встановлено, але старішої версії."
+
+#: app/core/gimpextensionmanager.c:1187
+#, c-format
+msgid "The extension \"%s\" is already installed with the same version."
+msgstr "Розширення «%s» вже встановлено; версія збігається із запропонованою."
+
+#: app/core/gimpextensionmanager.c:1379
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "Пропуск додатків «%s»: %s\n"
 
-#: app/core/gimpextensionmanager.c:1139
+#: app/core/gimpextensionmanager.c:1387
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "Пропускаємо невідомий файл «%s» у каталозі додатків.\n"
+
+#: app/core/gimpextensionmanager.c:1491
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr "Файл «mimetype» має бути звичайним файлом у розширенні GIMP «%s»."
+
+#: app/core/gimpextensionmanager.c:1498
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
+msgstr ""
+"Файл «mimetype» у розширенні «%s» міститься %llu байтів (очікуваний розмір "
+"файла: %llu байтів)."
+
+#: app/core/gimpextensionmanager.c:1516 app/core/gimpextensionmanager.c:1557
+#: app/core/gimpextensionmanager.c:1727 app/core/gimpextensionmanager.c:1745
+#: app/core/gimpextensionmanager.c:1762 app/core/gimpextensionmanager.c:1776
+#, c-format
+msgid "Fatal error when uncompressing GIMP extension '%s': %s"
+msgstr "Критична помилка під час спроби розпакувати розширення GIMP «%s»: %s"
+
+#: app/core/gimpextensionmanager.c:1535
+#, c-format
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr "Файл «mimetype» у розширенні GIMP «%s» не містить «%s»."
+
+#: app/core/gimpextensionmanager.c:1601
+#, c-format
+msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
+msgstr ""
+"Каталог розширень GIMP «%s» (%s) відрізняється від значення ідентифікатора "
+"AppStream: %s"
+
+#: app/core/gimpextensionmanager.c:1618
+#, c-format
+msgid "GIMP extension '%s' requires an AppStream file: %s"
+msgstr "Для розширення GIMP «%s» потрібен файл AppStream: %s"
+
+#: app/core/gimpextensionmanager.c:1631 app/core/gimpextensionmanager.c:1786
+#, c-format
+msgid "Invalid GIMP extension '%s': %s"
+msgstr "Некоректне розширення GIMP «%s»: %s"
+
+#: app/core/gimpextensionmanager.c:1649 app/core/gimpextensionmanager.c:1809
+#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
+#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
+#: app/xcf/xcf.c:406
+#, c-format
+msgid "Could not open '%s' for reading: "
+msgstr "Не вдалось відкрити «%s» для зчитування: "
+
+#: app/core/gimpextensionmanager.c:1754
+#, c-format
+msgid "Warning when uncompressing GIMP extension '%s': %s\n"
+msgstr "Попередження під час спроби розпакувати розширення GIMP «%s»: %s\n"
+
+#: app/core/gimpextensionmanager.c:1928
+#, c-format
+msgid "Absolute path are forbidden in GIMP extension '%s': %s"
+msgstr "Не можна використовувати абсолютні шляхи у розширенні GIMP «%s»: %s"
+
+#: app/core/gimpextensionmanager.c:1943
+#, c-format
+msgid "File not allowed in root of GIMP extension '%s': %s"
+msgstr ""
+"Не можна використовувати такий файл у кореневій теці розширення GIMP «%s»: %s"
+
+#: app/core/gimpextensionmanager.c:1956
+#, c-format
+msgid "File not in GIMP extension '%s' folder id '%s': %s"
+msgstr "Немає файла у розширенні GIMP «%s», ідентифікатор теки «%s»: %s"
 
 #: app/core/gimp-gradients.c:65
 msgid "Custom"
@@ -13355,11 +13443,11 @@ msgstr "Створення теки «%s»…"
 msgid "Cannot create folder '%s': %s"
 msgstr "Не вдалось створити теку \"%s\": %s"
 
-#: app/core/gimp-utils.c:651 app/core/gimpfilloptions.c:585
+#: app/core/gimp-utils.c:673 app/core/gimpfilloptions.c:585
 msgid "No patterns available for this operation."
 msgstr "Немає доступних текстур для цієї операції."
 
-#: app/core/gimp-utils.c:1228
+#: app/core/gimp-utils.c:1250
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13367,21 +13455,29 @@ msgstr ""
 "Критична помилка під час обробки файла ресурсів Photoshop: пошкоджено "
 "стиснені RLE дані."
 
-#: app/core/gimp-utils.c:1899
+#: app/core/gimp-utils.c:2032
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr ""
 "У цьому засобі обробки не передбачено підтримки упорядкованих списків."
 
-#: app/core/gimp-utils.c:1922
+#: app/core/gimp-utils.c:2055
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> має бути вкладено до теґів <ol> або <ul>."
 
-#: app/core/gimp-utils.c:1927
+#: app/core/gimp-utils.c:2060
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "Невідомий програмі теґ <%s>."
+
+#: app/core/gimp-utils.c:2273
+msgid "Perhaps you are missing GIO backends and need to install GVFS?"
+msgstr "Можливо, не вистачає механізму GIO, і треба встановити GVFS?"
+
+#: app/core/gimp-utils.c:2278
+msgid "Perhaps you are missing GIO backends."
+msgstr "Можливо, у вас не вистачає модулів обробки GIO."
 
 #: app/core/gimpbrush-load.c:159
 #, c-format
@@ -13916,14 +14012,6 @@ msgstr "Помилка завантаження «%s»: "
 #, c-format
 msgid "Error loading '%s'"
 msgstr "Помилка завантаження «%s»: "
-
-#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:461 app/file-data/file-data-gex.c:619
-#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
-#: app/xcf/xcf.c:406
-#, c-format
-msgid "Could not open '%s' for reading: "
-msgstr "Не вдалось відкрити «%s» для зчитування: "
 
 #: app/core/gimpdataloaderfactory.c:552
 #, c-format
@@ -16291,7 +16379,7 @@ msgid ""
 "Are you sure you want to remove '%s' from the list and delete it on disk?"
 msgstr "Вилучити «%s» зі списку зображень на диску?"
 
-#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:205
+#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:210
 #: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "Повідомлення GIMP"
@@ -16365,31 +16453,75 @@ msgstr "Пер.план/тло"
 msgid "FG/BG Color"
 msgstr "Колір пер.плану/тла"
 
-#: app/dialogs/extensions-dialog.c:76
+#: app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "Розширення"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:113 app/dialogs/extensions-dialog.c:114
+#: app/dialogs/extensions-dialog.c:142 app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "Встановлені розширення"
 
-#: app/dialogs/extensions-dialog.c:130 app/dialogs/extensions-dialog.c:131
+#: app/dialogs/extensions-dialog.c:159 app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "Загальносистемні розширення"
 
-#: app/dialogs/extensions-dialog.c:147 app/dialogs/extensions-dialog.c:148
+#: app/dialogs/extensions-dialog.c:176 app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "Встановити розширення"
 
-#: app/dialogs/extensions-dialog.c:165
+#: app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "Шукати розширення:"
 
-#: app/dialogs/extensions-dialog.c:181
+#: app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "Шукати розширення за цими ключовими словами"
+
+#: app/dialogs/extensions-dialog.c:269
+#, c-format
+#| msgid "You installed GIMP %s"
+msgid "You just installed: %s (%s)"
+msgstr "Вами щойно встановлено: %s (%s)"
+
+#: app/dialogs/extensions-dialog.c:313
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. You are trying to "
+"downgrade to version %s. Proceed anyway?"
+msgstr ""
+"Розширення «%s» (версія %s) вже встановлено. Ви намагаєтеся встановити старіш"
+"у версію — %s. Продовжити попри це?"
+
+#: app/dialogs/extensions-dialog.c:316
+#| msgctxt "undo-type"
+#| msgid "Engrave"
+msgid "Downgrade"
+msgstr "Зниження версії"
+
+#: app/dialogs/extensions-dialog.c:320
+#, c-format
+#| msgid "using %s version %s (compiled against version %s)"
+msgid ""
+"The extension \"%s\" (version %s) is already installed. Upgrade to version "
+"%s?"
+msgstr "Розширення «%s» (версія %s) вже встановлено. Оновити до версії %s?"
+
+#: app/dialogs/extensions-dialog.c:325
+msgid "Upgrade"
+msgstr "Оновлення"
+
+#: app/dialogs/extensions-dialog.c:329
+#, c-format
+msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
+msgstr "Розширення «%s» (версія %s) вже встановлено. Перезаписати?"
+
+#: app/dialogs/extensions-dialog.c:332
+#| msgctxt "layer-mode"
+#| msgid "Overwrite"
+msgid "Overwrite"
+msgstr "Перезапис"
 
 #: app/dialogs/file-open-dialog.c:142 app/dialogs/file-open-dialog.c:168
 #: app/dialogs/file-open-dialog.c:291
@@ -20252,73 +20384,6 @@ msgstr "'%s:' некоректна схема URI"
 msgid "Invalid character sequence in URI"
 msgstr "Неправильна послідовність символів у URL"
 
-#: app/file-data/file-data-gex.c:191
-#, c-format
-msgid "Absolute path are forbidden in GIMP extension '%s': %s"
-msgstr "Не можна використовувати абсолютні шляхи у розширенні GIMP «%s»: %s"
-
-#: app/file-data/file-data-gex.c:206
-#, c-format
-msgid "File not allowed in root of GIMP extension '%s': %s"
-msgstr ""
-"Не можна використовувати такий файл у кореневій теці розширення GIMP «%s»: %s"
-
-#: app/file-data/file-data-gex.c:219
-#, c-format
-msgid "File not in GIMP extension '%s' folder id '%s': %s"
-msgstr "Немає файла у розширенні GIMP «%s», ідентифікатор теки «%s»: %s"
-
-#: app/file-data/file-data-gex.c:309
-#, c-format
-msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
-msgstr "Файл «mimetype» має бути звичайним файлом у розширенні GIMP «%s»."
-
-#: app/file-data/file-data-gex.c:316
-#, c-format
-msgid ""
-"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
-"file size: %llu bytes)."
-msgstr ""
-"Файл «mimetype» у розширенні «%s» міститься %llu байтів (очікуваний розмір фа"
-"йла: %llu байтів)."
-
-#: app/file-data/file-data-gex.c:334 app/file-data/file-data-gex.c:375
-#: app/file-data/file-data-gex.c:537 app/file-data/file-data-gex.c:555
-#: app/file-data/file-data-gex.c:572 app/file-data/file-data-gex.c:586
-#, c-format
-msgid "Fatal error when uncompressing GIMP extension '%s': %s"
-msgstr "Критична помилка під час спроби розпакувати розширення GIMP «%s»: %s"
-
-#: app/file-data/file-data-gex.c:353
-#, c-format
-#| msgid ""
-#| "The \"mimetype\" file in GIMP extension '%s' does not contain "
-#| "\"application/gimp-x-gex\"."
-msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
-msgstr "Файл «mimetype» у розширенні GIMP «%s» не містить «%s»."
-
-#: app/file-data/file-data-gex.c:416
-#, c-format
-msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
-msgstr ""
-"Каталог розширень GIMP «%s» (%s) відрізняється від значення ідентифікатора "
-"AppStream: %s"
-
-#: app/file-data/file-data-gex.c:430
-#, c-format
-msgid "GIMP extension '%s' requires an AppStream file: %s"
-msgstr "Для розширення GIMP «%s» потрібен файл AppStream: %s"
-
-#: app/file-data/file-data-gex.c:443 app/file-data/file-data-gex.c:596
-#, c-format
-msgid "Invalid GIMP extension '%s': %s"
-msgstr "Некоректне розширення GIMP «%s»: %s"
-
-#: app/file-data/file-data-gex.c:564
-#, c-format
-msgid "Warning when uncompressing GIMP extension '%s': %s\n"
-msgstr "Попередження під час спроби розпакувати розширення GIMP «%s»: %s\n"
-
 #: app/file-data/file-data-gih.c:300
 #, c-format
 msgid "Negative x offset: %d for layer %s corrected."
@@ -20329,19 +20394,19 @@ msgstr "Виправлено від'ємний зсув за x, %d, для ша�
 msgid "Negative y offset: %d for layer %s corrected."
 msgstr "Виправлено від'ємний зсув за y, %d, для шару %s."
 
-#: app/file-data/file-data.c:60 app/file-data/file-data.c:116
+#: app/file-data/file-data.c:61 app/file-data/file-data.c:117
 msgid "GIMP brush"
 msgstr "Пензель GIMP"
 
-#: app/file-data/file-data.c:192 app/file-data/file-data.c:245
+#: app/file-data/file-data.c:193 app/file-data/file-data.c:246
 msgid "GIMP brush (animated)"
 msgstr "Пензель GIMP (анімований)"
 
-#: app/file-data/file-data.c:328 app/file-data/file-data.c:380
+#: app/file-data/file-data.c:329 app/file-data/file-data.c:381
 msgid "GIMP pattern"
 msgstr "Текстура GIMP"
 
-#: app/file-data/file-data.c:450
+#: app/file-data/file-data.c:451
 msgid "GIMP extension"
 msgstr "Розширення GIMP"
 
@@ -21319,19 +21384,19 @@ msgstr "Значення"
 msgid "The alpha value"
 msgstr "Значення прозорості"
 
-#: app/gui/gui.c:357
+#: app/gui/gui.c:362
 msgid "Image Recovery"
 msgstr "Відновлення зображення"
 
-#: app/gui/gui.c:359
+#: app/gui/gui.c:364
 msgid "_Discard"
 msgstr "Від_кинути"
 
-#: app/gui/gui.c:360
+#: app/gui/gui.c:365
 msgid "_Recover"
 msgstr "Від_новити"
 
-#: app/gui/gui.c:375
+#: app/gui/gui.c:380
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr ""
 "Оце тобі! Здається, роботу GIMP відновлено після аварійного завершення!"
@@ -21342,7 +21407,7 @@ msgstr ""
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: app/gui/gui.c:384
+#: app/gui/gui.c:389
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -21360,7 +21425,7 @@ msgstr[3] ""
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: app/gui/gui.c:659
+#: app/gui/gui.c:667
 msgid "Documents"
 msgstr "Документи"
 
@@ -29539,12 +29604,12 @@ msgstr "%s (спробуйте %s, %s, %s)"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1483
+#: app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "Увімкнути «%s»"
 
-#: app/widgets/gimpwidgets-utils.c:1485
+#: app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "Вимкнути «%s»"
@@ -29554,7 +29619,7 @@ msgstr "Вимкнути «%s»"
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1504
+#: app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "Вибрати «%s»"
@@ -29562,27 +29627,27 @@ msgstr "Вибрати «%s»"
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: app/widgets/gimpwidgets-utils.c:1535
+#: app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "Активувати інструмент «%s»"
 
-#: app/widgets/gimpwidgets-utils.c:2134
+#: app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "Вбудовані відтінки сірого  (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2141
+#: app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "Вбудований RGB (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2161
+#: app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "Бажаний відтінків сірого (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2170
+#: app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "Бажаний RGB (%s)"
@@ -30837,10 +30902,6 @@ msgstr "Меню журналу скасувань"
 #~ msgctxt "undo-type"
 #~ msgid "Emboss"
 #~ msgstr "Барельєф"
-
-#~ msgctxt "undo-type"
-#~ msgid "Engrave"
-#~ msgstr "Гравірування"
 
 #~ msgctxt "undo-type"
 #~ msgid "Color Exchange"
