@@ -1360,6 +1360,7 @@ gimp_procedure_dialog_get_int_combo (GimpProcedureDialog *dialog,
   else
     {
       const gchar *tooltip = g_param_spec_get_blurb (pspec);
+
       if (tooltip)
         gimp_help_set_help_data (widget, tooltip, NULL);
       if (GIMP_IS_LABELED (widget))
@@ -1670,7 +1671,6 @@ gimp_procedure_dialog_get_size_entry (GimpProcedureDialog       *dialog,
   GimpProcedureDialogPrivate *priv;
   GtkWidget                  *widget = NULL;
   GtkWidget                  *label  = NULL;
-  GtkSizeGroup               *group;
   GParamSpec                 *pspec;
   GParamSpec                 *pspec_unit;
 
@@ -1716,9 +1716,7 @@ gimp_procedure_dialog_get_size_entry (GimpProcedureDialog       *dialog,
                                         g_param_spec_get_nick (pspec), 1, 0, 0.0);
   gtk_widget_set_margin_end (label, 6);
 
-  group = gtk_size_group_new (GTK_SIZE_GROUP_HORIZONTAL);
-  gtk_size_group_add_widget (group, label);
-  g_object_unref (group);
+  gtk_size_group_add_widget (priv->label_group, label);
 
   g_hash_table_insert (priv->widgets, g_strdup (property), widget);
   if (g_object_is_floating (widget))
@@ -3172,6 +3170,7 @@ gimp_procedure_dialog_fill_container_list (GimpProcedureDialog *dialog,
           if (GIMP_IS_LABELED (widget))
             {
               GtkWidget *label = gimp_labeled_get_label (GIMP_LABELED (widget));
+
               gtk_size_group_remove_widget (priv->label_group, label);
               gtk_size_group_add_widget (sz_group, label);
             }
