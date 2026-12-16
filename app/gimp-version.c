@@ -17,6 +17,8 @@
 
 #include "config.h"
 
+#include <string.h>
+
 #include <glib.h>
 #include <cairo.h>
 #include <fontconfig/fontconfig.h>
@@ -335,6 +337,8 @@ gimp_snap_info (void)
   const gchar *snap_path;
   const gchar *value;
   gchar       *core_os;
+  gchar       *plugins_path;
+  GDir        *plugins_dir;
   gchar       *apparmor    = NULL;
   gchar       *stdout_buf  = NULL;
   gint         wait_status = 0;
@@ -376,6 +380,54 @@ gimp_snap_info (void)
   if (value && value[0] != '\0')
     g_string_append_printf (info, "app-revision=%s\n", value);
 
+  plugins_path = g_build_filename (snap_path, "gimp-plugins", NULL);
+  plugins_dir  = g_dir_open (plugins_path, 0, NULL);
+  if (plugins_dir)
+    {
+      GString     *plugins = g_string_new (NULL);
+      const gchar *name;
+
+      while ((name = g_dir_read_name (plugins_dir)) != NULL)
+        {
+          gchar *subdir_path = g_build_filename (plugins_path, name, NULL);
+          GDir  *subdir      = (name[0] != '.') ? g_dir_open (subdir_path, 0, NULL) : NULL;
+
+          if (subdir)
+            {
+              const gchar *child;
+
+              while ((child = g_dir_read_name (subdir)) != NULL)
+                {
+                  gsize  len = strlen (name);
+                  gchar *child_path;
+
+                  if (! g_str_has_prefix (child, name) ||
+                      (child[len] != '\0' && child[len] != '.'))
+                    continue;
+
+                  child_path = g_build_filename (subdir_path, child, NULL);
+                  if (g_file_test (child_path, G_FILE_TEST_IS_EXECUTABLE) &&
+                      ! g_file_test (child_path, G_FILE_TEST_IS_DIR))
+                    {
+                      g_string_append_printf (plugins, "%s%s", plugins->len ? ";" : "", name);
+                      g_free (child_path);
+                      break;
+                    }
+                  g_free (child_path);
+                }
+              g_dir_close (subdir);
+            }
+          g_free (subdir_path);
+        }
+
+      if (plugins->len > 0)
+        g_string_append_printf (info, "app-plugins=%s\n", plugins->str);
+
+      g_string_free (plugins, TRUE);
+      g_dir_close (plugins_dir);
+    }
+  g_free (plugins_path);
+
   value = g_getenv ("SNAP_LIBRARY_PATH");
   if (value && value[0] != '\0')
     g_string_append_printf (info, "library-path=%s\n", value);
@@ -392,7 +444,7 @@ gimp_snap_info (void)
             channel += 8;
 
           g_strstrip (channel);
-          if (channel[0] != '\0')
+          if (channel[0] != '\0' && g_strcmp0 (channel, "null") != 0)
             g_string_append_printf (info, "channel=%s\n", channel);
         }
       g_clear_pointer (&stdout_buf, g_free);
@@ -409,21 +461,59 @@ gimp_snap_info (void)
       /* `snapctl version` is available on snapd >= 2.73 */
       if (g_spawn_check_wait_status (wait_status, NULL) && stdout_buf)
         {
-          g_strstrip (stdout_buf);
-          if (stdout_buf[0] != '\0')
-            g_string_append_printf (info, "snapd-version=%s\n", stdout_buf);
+          gchar **lines = g_strsplit (stdout_buf, "\n", -1);
+          gint    i;
+
+          for (i = 0; lines[i] != NULL; i++)
+            {
+              gchar *line = g_strstrip (lines[i]);
+
+              if (g_str_has_prefix (line, "snapd") && g_ascii_isspace (line[5]))
+                {
+                  gchar *ver = g_strstrip (line + 5);
+
+                  if (ver[0] != '\0')
+                    g_string_append_printf (info, "snapd-version=%s\n", ver);
+                  break;
+                }
+            }
+          g_strfreev (lines);
         }
-      g_free (stdout_buf);
+      g_clear_pointer (&stdout_buf, g_free);
     }
 
   /* Context section */
-  if (g_file_get_contents ("/proc/self/attr/apparmor/current", &apparmor, NULL, NULL) ||
-      g_file_get_contents ("/proc/self/attr/current", &apparmor, NULL, NULL))
+  g_string_append (info, "\n[Context]\n");
+
+  /* /proc/self/attr/* is denied by snapd's default AppArmor profile,
+   * whereas /sys/module/apparmor/parameters/enabled is explicitly allowed.
+   */
+  if (g_file_get_contents ("/sys/module/apparmor/parameters/enabled", &apparmor, NULL, NULL))
     {
       g_strstrip (apparmor);
-      if (apparmor[0] != '\0')
-        g_string_append_printf (info, "\n[Context]\napparmor=%s\n", apparmor);
+      g_string_append_printf (info, "apparmor=%s\n",
+                              g_strcmp0 (apparmor, "Y") == 0 ? "enabled" : "disabled");
       g_free (apparmor);
+    }
+  else
+    {
+      g_string_append (info, "apparmor=disabled\n");
+    }
+
+  if (g_spawn_sync (NULL, (gchar **) (const gchar *[]) { "snapctl", "is-connected", "--list", NULL }, NULL,
+                    G_SPAWN_SEARCH_PATH | G_SPAWN_STDERR_TO_DEV_NULL,
+                    NULL, NULL, &stdout_buf, NULL, &wait_status, NULL))
+    {
+      if (g_spawn_check_wait_status (wait_status, NULL) && stdout_buf)
+        {
+          g_strstrip (stdout_buf);
+          if (stdout_buf[0] != '\0')
+            {
+              g_strdelimit (stdout_buf, "\n", ';');
+              g_string_append_printf (info, "interfaces=%s\n", stdout_buf);
+            }
+        }
+      g_clear_pointer (&stdout_buf, g_free);
     }
 
   return g_string_free (info, FALSE);
