@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-13 10:09+0000\n"
-"PO-Revision-Date: 2026-12-13 12:44+0100\n"
+"POT-Creation-Date: 2026-12-16 19:57+0000\n"
+"PO-Revision-Date: 2026-12-16 22:19+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language: sl\n"
@@ -186,15 +186,7 @@ msgstr ""
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "Če želite namesto tega takoj prenehati, pokličite GIMP s --quit."
 
-#: app/gimp-update.c:434
-msgid "Perhaps you are missing GIO backends and need to install GVFS?"
-msgstr "Morda vam manjka ogrodje GIO in morate namestiti GVFS?"
-
-#: app/gimp-update.c:439
-msgid "Perhaps you are missing GIO backends."
-msgstr "Morda vam manjka ogrodje GIO."
-
-#: app/gimp-update.c:476
+#: app/gimp-update.c:418
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -203,17 +195,17 @@ msgstr ""
 "Izšla je nova različica programa GIMP (%s).\n"
 "Priporočamo, da nadgradite na novo izdajo."
 
-#: app/gimp-version.c:72
+#: app/gimp-version.c:75
 #, c-format
 msgid "%s version %s"
 msgstr "%s različice %s"
 
-#: app/gimp-version.c:170 app/gimp-version.c:289
+#: app/gimp-version.c:181 app/gimp-version.c:300
 #, c-format
 msgid "using %s version %s (compiled against version %s)"
 msgstr "uporablja %s različice %s (prevedeno z različico %s)"
 
-#: app/gimp-version.c:311
+#: app/gimp-version.c:322
 #, c-format
 msgid "using %s version %s"
 msgstr "uporablja %s različice %s"
@@ -499,7 +491,7 @@ msgstr "Urejevalnik prednastavitev orodja"
 
 #. Help
 #. fix native search bar not appearing on non-Enligsh locales
-#: app/actions/actions.c:189 app/menus/menus.c:722
+#: app/actions/actions.c:189 app/menus/menus.c:736
 msgid "Help"
 msgstr "Pomoč"
 
@@ -573,7 +565,7 @@ msgstr "Orodje za besedilo"
 msgid "Text Editor"
 msgstr "Urejevalnik besedila"
 
-#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:621
+#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:634
 msgid "Tool Options"
 msgstr "Možnosti orodja"
 
@@ -596,7 +588,7 @@ msgstr "Pogled"
 
 #. Windows
 #. fix native windows list not appearing on dock. See: #428
-#: app/actions/actions.c:249 app/menus/menus.c:711
+#: app/actions/actions.c:249 app/menus/menus.c:725
 msgid "Windows"
 msgstr "Okna"
 
@@ -3141,7 +3133,7 @@ msgid "Show some helpful tips on using GIMP"
 msgstr "Pokaže priročne namige pri delu s programom GIMP"
 
 #. Welcome Dialog
-#: app/actions/dialogs-actions.c:353 app/menus/menus.c:660
+#: app/actions/dialogs-actions.c:353 app/menus/menus.c:667
 msgctxt "dialogs-action"
 msgid "Welcome Dialog"
 msgstr "Pogovorno okno dobrodošlice"
@@ -3171,7 +3163,8 @@ msgctxt "dialogs-action"
 msgid "Search commands by keyword, and run them"
 msgstr "Poiščite ukaze po ključnih besedah in jih zaženite"
 
-#: app/actions/dialogs-actions.c:378
+#. Extensions
+#: app/actions/dialogs-actions.c:378 app/menus/menus.c:679
 msgctxt "dialogs-action"
 msgid "Manage _Extensions"
 msgstr "Upravljaj _razširitve"
@@ -5639,7 +5632,7 @@ msgstr "Uredi ta preliv"
 msgid "Save '%s' as POV-Ray"
 msgstr "Shrani »%s« kot žarek POV"
 
-#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:901
+#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:904
 msgctxt "help-action"
 msgid "_Help"
 msgstr "Po_moč"
@@ -10335,7 +10328,7 @@ msgstr "Pomakni okno na zaslon %s"
 msgid "Open Display"
 msgstr "Odpri zaslon"
 
-#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:79
+#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:90
 #: app/dialogs/file-save-dialog.c:682 app/dialogs/grid-dialog.c:103
 #: app/dialogs/image-new-dialog.c:107 app/dialogs/image-new-dialog.c:327
 #: app/dialogs/input-devices-dialog.c:67 app/dialogs/item-options-dialog.c:148
@@ -10345,7 +10338,7 @@ msgstr "Odpri zaslon"
 #: app/dialogs/template-options-dialog.c:119
 #: app/display/gimpdisplayshell-filter-dialog.c:88
 #: app/display/gimpdisplayshell-rotate-dialog.c:124
-#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:200
+#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:213
 #: app/tools/gimpfiltertool.c:372 app/widgets/gimpcolordialog.c:493
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
@@ -10391,7 +10384,7 @@ msgctxt "windows-action"
 msgid "Switch to the previous image"
 msgstr "Preklopi na predhodnjo sliko"
 
-#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:890
+#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:893
 msgctxt "windows-action"
 msgid "_Tabs Position"
 msgstr "Po_ložaj zavihkov"
@@ -10729,7 +10722,7 @@ msgstr ""
 "Napaka pri razčlenjevanju datoteke »%s«. Uporabljene bodo privzete "
 "vrednosti. Varnostna kopija nastavitev je bila shranjena v »%s«."
 
-#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1972
+#: app/config/gimpcoreconfig.c:843 app/dialogs/preferences-dialog.c:1972
 msgid "Pattern syntax for searching and selecting items:"
 msgstr "Skladnja vzorca za iskanje in izbiranje elementov:"
 
@@ -13007,7 +13000,7 @@ msgstr "Zajedalci"
 #. initialize the module list
 #. Modules
 #: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3654
-#: app/menus/menus.c:686
+#: app/menus/menus.c:700
 msgid "Modules"
 msgstr "Gradniki"
 
@@ -13108,7 +13101,7 @@ msgstr "Prilepljena plast"
 msgid "Global Buffer"
 msgstr "Splošni medpomnilnik"
 
-#: app/core/gimpextension.c:285
+#: app/core/gimpextension.c:293
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
@@ -13117,38 +13110,38 @@ msgstr ""
 "Neveljavni metapodatki AppStream: ni bilo mogoče najti privzetega posnetka "
 "zaslona za razširitev »%s«"
 
-#: app/core/gimpextension.c:311
+#: app/core/gimpextension.c:319
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr "Neveljavni metapodatki AppStream: napaka pri nalaganju slike: »%s«"
 
-#: app/core/gimpextension.c:438
+#: app/core/gimpextension.c:446
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr ""
 "AppData razširitve mora biti vrste »addon«, namesto tega je najden »%s«."
 
-#: app/core/gimpextension.c:454
+#: app/core/gimpextension.c:462
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "AppData razširitve mora razširiti »org.gimp.GIMP«."
 
-#: app/core/gimpextension.c:468
+#: app/core/gimpextension.c:476
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr "ID AppData razširitve (»%s«) in mapa (»%s«) morata biti enaka."
 
-#: app/core/gimpextension.c:496
+#: app/core/gimpextension.c:504
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr "AppData razširitve mora oglaševati različico v oznaki <release>."
 
-#: app/core/gimpextension.c:522
+#: app/core/gimpextension.c:530
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "Nepodprta <relation> »%s« (vrsta %s)."
 
-#: app/core/gimpextension.c:537
+#: app/core/gimpextension.c:545
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
@@ -13157,40 +13150,134 @@ msgstr ""
 "<requires><id>org.gimp.GIMP </id></requires> za primerjavo različic je "
 "obvezna."
 
-#: app/core/gimpextension.c:863
+#: app/core/gimpextension.c:871
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "»%s« ni relativna pot."
 
-#: app/core/gimpextension.c:879
+#: app/core/gimpextension.c:887
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "»%s« ni veljaven podrejeni predmet razširitve."
 
-#: app/core/gimpextension.c:895
+#: app/core/gimpextension.c:903
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "»%s« ni mapa."
 
-#: app/core/gimpextension.c:909
+#: app/core/gimpextension.c:917
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "»%s« ni veljavna datoteka."
 
-#: app/core/gimpextensionmanager.c:880
+#: app/core/gimpextensionmanager.c:949
+#, c-format
+msgid ""
+"The extension file was swapped during installation. We expected to install "
+"\"%s\" version %s, but '%s' contains \"%s\" version %s."
+msgstr ""
+"Datoteka razširitve je bila med nameščanjem zamenjana. Pričakovali smo "
+"namestitev »%s« z različico %s, vendar »%s« vsebuje »%s« različice %s."
+
+#: app/core/gimpextensionmanager.c:1034
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "Sistemskih razširitev ni mogoče odnamestiti."
 
-#: app/core/gimpextensionmanager.c:1131
+#: app/core/gimpextensionmanager.c:1179
+#, c-format
+msgid "The extension \"%s\" is already installed with a newer version."
+msgstr "Razširitev »%s« je že nameščena z novejšo različico."
+
+#: app/core/gimpextensionmanager.c:1183
+#, c-format
+msgid "The extension \"%s\" is already installed with an older version."
+msgstr "Razširitev »%s« je že nameščena s starejšo različico."
+
+#: app/core/gimpextensionmanager.c:1187
+#, c-format
+msgid "The extension \"%s\" is already installed with the same version."
+msgstr "Razširitev »%s« je že nameščena z isto različico."
+
+#: app/core/gimpextensionmanager.c:1379
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "Preskočitev razširitve »%s«: %s\n"
 
-#: app/core/gimpextensionmanager.c:1139
+#: app/core/gimpextensionmanager.c:1387
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "Preskakovanje neznane datoteke »%s« v mapi razširitev.\n"
+
+#: app/core/gimpextensionmanager.c:1491
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr ""
+"Datoteka »mimetype« mora biti običajna datoteka v razširitvi GIMP-a »%s«."
+
+#: app/core/gimpextensionmanager.c:1498
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
+msgstr ""
+"Datoteka »mimetype« v razširitvi GIMP »%s« vsebuje %llu bajtov (pričakovana "
+"velikost datoteke: %llu bajtov)."
+
+#: app/core/gimpextensionmanager.c:1516 app/core/gimpextensionmanager.c:1557
+#: app/core/gimpextensionmanager.c:1727 app/core/gimpextensionmanager.c:1745
+#: app/core/gimpextensionmanager.c:1762 app/core/gimpextensionmanager.c:1776
+#, c-format
+msgid "Fatal error when uncompressing GIMP extension '%s': %s"
+msgstr "Usodna napaka pri razširjanju razširitve GIMP »%s«: %s"
+
+#: app/core/gimpextensionmanager.c:1535
+#, c-format
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr "Datoteka »mimetype« v razširitvi GIMP-a »%s« ne vsebuje »%s«."
+
+#: app/core/gimpextensionmanager.c:1601
+#, c-format
+msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
+msgstr "Mapa razširitve GIMP »%s« (%s) se razlikuje od id-ja AppStream: %s"
+
+#: app/core/gimpextensionmanager.c:1618
+#, c-format
+msgid "GIMP extension '%s' requires an AppStream file: %s"
+msgstr "Razširitev GIMP »%s« zahteva datoteko AppStream: %s"
+
+#: app/core/gimpextensionmanager.c:1631 app/core/gimpextensionmanager.c:1786
+#, c-format
+msgid "Invalid GIMP extension '%s': %s"
+msgstr "Neveljavna razširitev GIMP »%s«: %s"
+
+#: app/core/gimpextensionmanager.c:1649 app/core/gimpextensionmanager.c:1809
+#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
+#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
+#: app/xcf/xcf.c:406
+#, c-format
+msgid "Could not open '%s' for reading: "
+msgstr "»%s« ni mogoče odpreti za branje: "
+
+#: app/core/gimpextensionmanager.c:1754
+#, c-format
+msgid "Warning when uncompressing GIMP extension '%s': %s\n"
+msgstr "Opozorilo pri razširjanju razširitve GIMP »%s«: %s\n"
+
+#: app/core/gimpextensionmanager.c:1928
+#, c-format
+msgid "Absolute path are forbidden in GIMP extension '%s': %s"
+msgstr "Absolutne poti so v razširitvi GIMP »%s« prepovedane: %s"
+
+#: app/core/gimpextensionmanager.c:1943
+#, c-format
+msgid "File not allowed in root of GIMP extension '%s': %s"
+msgstr "Datoteka ne sme biti v korenski mapi razširitve GIMP »%s«: %s"
+
+#: app/core/gimpextensionmanager.c:1956
+#, c-format
+msgid "File not in GIMP extension '%s' folder id '%s': %s"
+msgstr "Datoteka ni v mapi razširitve GIMP »%s« z id. »%s«: %s"
 
 #: app/core/gimp-gradients.c:65
 msgid "Custom"
@@ -13303,11 +13390,11 @@ msgstr "Ustvarjanje mape »%s« ..."
 msgid "Cannot create folder '%s': %s"
 msgstr "Mape »%s« ni mogoče ustvariti: %s"
 
-#: app/core/gimp-utils.c:651 app/core/gimpfilloptions.c:585
+#: app/core/gimp-utils.c:671 app/core/gimpfilloptions.c:585
 msgid "No patterns available for this operation."
 msgstr "Za ta postopek vzorci niso na voljo."
 
-#: app/core/gimp-utils.c:1228
+#: app/core/gimp-utils.c:1248
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13315,20 +13402,28 @@ msgstr ""
 "Usodna napaka pri razčlenjevanju datoteke virov Photoshop: RLE-stisnjeni "
 "podatki so okvarjeni."
 
-#: app/core/gimp-utils.c:1899
+#: app/core/gimp-utils.c:2030
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr "Ta razčlenjevalnik ne podpira prekrivnih seznamov."
 
-#: app/core/gimp-utils.c:1922
+#: app/core/gimp-utils.c:2053
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> mora biti znotraj oznak <ol> ali <ul>."
 
-#: app/core/gimp-utils.c:1927
+#: app/core/gimp-utils.c:2058
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "Neznana oznaka: <%s>."
+
+#: app/core/gimp-utils.c:2271
+msgid "Perhaps you are missing GIO backends and need to install GVFS?"
+msgstr "Morda vam manjka ogrodje GIO in morate namestiti GVFS?"
+
+#: app/core/gimp-utils.c:2276
+msgid "Perhaps you are missing GIO backends."
+msgstr "Morda vam manjka ogrodje GIO."
 
 #: app/core/gimpbrush-load.c:159
 #, c-format
@@ -13868,14 +13963,6 @@ msgstr "Napaka pri nalaganju »%s«: "
 #, c-format
 msgid "Error loading '%s'"
 msgstr "Napaka pri nalaganju »%s«"
-
-#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:461 app/file-data/file-data-gex.c:619
-#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
-#: app/xcf/xcf.c:406
-#, c-format
-msgid "Could not open '%s' for reading: "
-msgstr "»%s« ni mogoče odpreti za branje: "
 
 #: app/core/gimpdataloaderfactory.c:552
 #, c-format
@@ -16232,7 +16319,7 @@ msgid ""
 "Are you sure you want to remove '%s' from the list and delete it on disk?"
 msgstr "Ste prepričani, da želite izbrisati »%s« s seznama in z diska?"
 
-#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
+#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:210
 #: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "Sporočilo GIMP"
@@ -16306,31 +16393,71 @@ msgstr "FG/BG"
 msgid "FG/BG Color"
 msgstr "Barva ospredja/ozadja"
 
-#: app/dialogs/extensions-dialog.c:76
+#: app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "Razširitve"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:111 app/dialogs/extensions-dialog.c:112
+#: app/dialogs/extensions-dialog.c:142 app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "Nameščene razširitve"
 
-#: app/dialogs/extensions-dialog.c:127 app/dialogs/extensions-dialog.c:128
+#: app/dialogs/extensions-dialog.c:159 app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "Sistemske razširitve"
 
-#: app/dialogs/extensions-dialog.c:143 app/dialogs/extensions-dialog.c:144
+#: app/dialogs/extensions-dialog.c:176 app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "Namesti razširitve"
 
-#: app/dialogs/extensions-dialog.c:161
+#: app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "Najdi razširitev:"
 
-#: app/dialogs/extensions-dialog.c:177
+#: app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "Išči razširitve, ki se ujemajo s temi ključnimi besedami"
+
+#: app/dialogs/extensions-dialog.c:269
+#, c-format
+msgid "You just installed: %s (%s)"
+msgstr "Namestili ste: %s (%s)"
+
+#: app/dialogs/extensions-dialog.c:313
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. You are trying to "
+"downgrade to version %s. Proceed anyway?"
+msgstr ""
+"Razširitev »%s« (različica %s) je že nameščena. Poskušate jo povrniti na "
+"starejšo različico %s. Ali želite kljub temu nadaljevati="
+
+#: app/dialogs/extensions-dialog.c:316
+msgid "Downgrade"
+msgstr "Povrni na starejšo različico"
+
+#: app/dialogs/extensions-dialog.c:320
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. Upgrade to version "
+"%s?"
+msgstr ""
+"Razširitev »%s« (različica %s) je že nameščena. Ali jo želite nadgraditi na "
+"različico %s?"
+
+#: app/dialogs/extensions-dialog.c:325
+msgid "Upgrade"
+msgstr "Nadgradi"
+
+#: app/dialogs/extensions-dialog.c:329
+#, c-format
+msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
+msgstr "Razširitev »%s« (različica %s) je že nameščena. Jo želite prepisati?"
+
+#: app/dialogs/extensions-dialog.c:332
+msgid "Overwrite"
+msgstr "Prepiši"
 
 #: app/dialogs/file-open-dialog.c:142 app/dialogs/file-open-dialog.c:168
 #: app/dialogs/file-open-dialog.c:291
@@ -17611,7 +17738,7 @@ msgid "Item search"
 msgstr "Iskanje elementov"
 
 #. Keyboard Shortcuts
-#: app/dialogs/preferences-dialog.c:1976 app/menus/menus.c:679
+#: app/dialogs/preferences-dialog.c:1976 app/menus/menus.c:693
 msgid "Keyboard Shortcuts"
 msgstr "Bližnjice"
 
@@ -18368,7 +18495,7 @@ msgstr "Oblika vrstice stanja"
 
 #. Input Devices
 #: app/dialogs/preferences-dialog.c:3402 app/dialogs/preferences-dialog.c:3403
-#: app/menus/menus.c:672
+#: app/menus/menus.c:686
 msgid "Input Devices"
 msgstr "Vhodne naprave"
 
@@ -19359,7 +19486,7 @@ msgid "Y"
 msgstr "Y"
 
 #. Units
-#: app/display/gimpcursorview.c:249 app/menus/menus.c:693
+#: app/display/gimpcursorview.c:249 app/menus/menus.c:707
 msgid "Units"
 msgstr "Enote"
 
@@ -20173,68 +20300,6 @@ msgstr "»%s:« ni veljaven zapis URI"
 msgid "Invalid character sequence in URI"
 msgstr "Neveljavno zaporedje znakov v naslovu URI"
 
-#: app/file-data/file-data-gex.c:191
-#, c-format
-msgid "Absolute path are forbidden in GIMP extension '%s': %s"
-msgstr "Absolutne poti so v razširitvi GIMP »%s« prepovedane: %s"
-
-#: app/file-data/file-data-gex.c:206
-#, c-format
-msgid "File not allowed in root of GIMP extension '%s': %s"
-msgstr "Datoteka ne sme biti v korenski mapi razširitve GIMP »%s«: %s"
-
-#: app/file-data/file-data-gex.c:219
-#, c-format
-msgid "File not in GIMP extension '%s' folder id '%s': %s"
-msgstr "Datoteka ni v mapi razširitve GIMP »%s« z id. »%s«: %s"
-
-#: app/file-data/file-data-gex.c:309
-#, c-format
-msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
-msgstr ""
-"Datoteka »mimetype« mora biti običajna datoteka v razširitvi GIMP-a »%s«."
-
-#: app/file-data/file-data-gex.c:316
-#, c-format
-msgid ""
-"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
-"file size: %llu bytes)."
-msgstr ""
-"Datoteka »mimetype« v razširitvi GIMP »%s« vsebuje %llu bajtov (pričakovana "
-"velikost datoteke: %llu bajtov)."
-
-#: app/file-data/file-data-gex.c:334 app/file-data/file-data-gex.c:375
-#: app/file-data/file-data-gex.c:537 app/file-data/file-data-gex.c:555
-#: app/file-data/file-data-gex.c:572 app/file-data/file-data-gex.c:586
-#, c-format
-msgid "Fatal error when uncompressing GIMP extension '%s': %s"
-msgstr "Usodna napaka pri razširjanju razširitve GIMP »%s«: %s"
-
-#: app/file-data/file-data-gex.c:353
-#, c-format
-msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
-msgstr "Datoteka »mimetype« v razširitvi GIMP-a »%s« ne vsebuje »%s«."
-
-#: app/file-data/file-data-gex.c:416
-#, c-format
-msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
-msgstr "Mapa razširitve GIMP »%s« (%s) se razlikuje od id-ja AppStream: %s"
-
-#: app/file-data/file-data-gex.c:430
-#, c-format
-msgid "GIMP extension '%s' requires an AppStream file: %s"
-msgstr "Razširitev GIMP »%s« zahteva datoteko AppStream: %s"
-
-#: app/file-data/file-data-gex.c:443 app/file-data/file-data-gex.c:596
-#, c-format
-msgid "Invalid GIMP extension '%s': %s"
-msgstr "Neveljavna razširitev GIMP »%s«: %s"
-
-#: app/file-data/file-data-gex.c:564
-#, c-format
-msgid "Warning when uncompressing GIMP extension '%s': %s\n"
-msgstr "Opozorilo pri razširjanju razširitve GIMP »%s«: %s\n"
-
 #: app/file-data/file-data-gih.c:300
 #, c-format
 msgid "Negative x offset: %d for layer %s corrected."
@@ -20245,19 +20310,19 @@ msgstr "Negativen odmik X: popravljeno %d za plast %s."
 msgid "Negative y offset: %d for layer %s corrected."
 msgstr "Negativen odmik Y: popravljeno %d za plast %s."
 
-#: app/file-data/file-data.c:60 app/file-data/file-data.c:116
+#: app/file-data/file-data.c:61 app/file-data/file-data.c:117
 msgid "GIMP brush"
 msgstr "Čopič GIMP"
 
-#: app/file-data/file-data.c:192 app/file-data/file-data.c:245
+#: app/file-data/file-data.c:193 app/file-data/file-data.c:246
 msgid "GIMP brush (animated)"
 msgstr "Čopič GIMP (animiran)"
 
-#: app/file-data/file-data.c:328 app/file-data/file-data.c:380
+#: app/file-data/file-data.c:329 app/file-data/file-data.c:381
 msgid "GIMP pattern"
 msgstr "Vzorec GIMP"
 
-#: app/file-data/file-data.c:450
+#: app/file-data/file-data.c:451
 msgid "GIMP extension"
 msgstr "Razširitev GIMP"
 
@@ -21233,19 +21298,19 @@ msgstr "Vrednost"
 msgid "The alpha value"
 msgstr "Vrednost alfe"
 
-#: app/gui/gui.c:349
+#: app/gui/gui.c:362
 msgid "Image Recovery"
 msgstr "Obnovitev slike"
 
-#: app/gui/gui.c:351
+#: app/gui/gui.c:364
 msgid "_Discard"
 msgstr "_Zavrzi"
 
-#: app/gui/gui.c:352
+#: app/gui/gui.c:365
 msgid "_Recover"
 msgstr "_Obnovi"
 
-#: app/gui/gui.c:367
+#: app/gui/gui.c:380
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr "Ojoj! Videti je, da se je GIMP obnovil iz sesutja!"
 
@@ -21255,7 +21320,7 @@ msgstr "Ojoj! Videti je, da se je GIMP obnovil iz sesutja!"
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: app/gui/gui.c:376
+#: app/gui/gui.c:389
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -21273,7 +21338,7 @@ msgstr[3] ""
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: app/gui/gui.c:647
+#: app/gui/gui.c:667
 msgid "Documents"
 msgstr "Dokumenti"
 
@@ -29422,12 +29487,12 @@ msgstr "%s (poskusi %s, %s, %s)"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1483
+#: app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "Stikalo »%s« VKLJUČENO"
 
-#: app/widgets/gimpwidgets-utils.c:1485
+#: app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "Stikalo »%s« IZKLJUČENO"
@@ -29437,7 +29502,7 @@ msgstr "Stikalo »%s« IZKLJUČENO"
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1504
+#: app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "Izberi »%s«"
@@ -29445,27 +29510,27 @@ msgstr "Izberi »%s«"
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: app/widgets/gimpwidgets-utils.c:1535
+#: app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "Aktiviraj orodje »%s«"
 
-#: app/widgets/gimpwidgets-utils.c:2134
+#: app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "Vgrajena sivinska (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2141
+#: app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "Vgrajeni RGB (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2161
+#: app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "Prednostna sivinska (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2170
+#: app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "Prednostni RGB (%s)"
@@ -29875,307 +29940,307 @@ msgctxt "edit-action"
 msgid "_Buffer"
 msgstr "_Medpomnilnik"
 
-#: menus/image-menu.ui.in.in:151
+#: menus/image-menu.ui.in.in:154
 msgctxt "select-action"
 msgid "_Select"
 msgstr "_Izberi"
 
-#: menus/image-menu.ui.in.in:157
+#: menus/image-menu.ui.in.in:160
 msgctxt "view-action"
 msgid "_Float"
 msgstr "_Plavajoče"
 
-#: menus/image-menu.ui.in.in:184
+#: menus/image-menu.ui.in.in:187
 msgctxt "view-action"
 msgid "_View"
 msgstr "Po_gled"
 
-#: menus/image-menu.ui.in.in:189
+#: menus/image-menu.ui.in.in:192
 msgctxt "view-action"
 msgid "_Zoom"
 msgstr "_Povečava"
 
-#: menus/image-menu.ui.in.in:214
+#: menus/image-menu.ui.in.in:217
 msgctxt "view-action"
 msgid "_Flip & Rotate"
 msgstr "Pre_zrcali in zasukaj"
 
-#: menus/image-menu.ui.in.in:238
+#: menus/image-menu.ui.in.in:241
 msgctxt "view-action"
 msgid "Move to Screen"
 msgstr "Premakni na zaslon"
 
-#: menus/image-menu.ui.in.in:247
+#: menus/image-menu.ui.in.in:250
 msgctxt "view-action"
 msgid "_Color Management"
 msgstr "_Upravljanje z barvami"
 
-#: menus/image-menu.ui.in.in:254
+#: menus/image-menu.ui.in.in:257
 msgctxt "view-action"
 msgid "Display _Rendering Intent"
 msgstr "_Namen upodabljanja prikaza"
 
-#: menus/image-menu.ui.in.in:286
+#: menus/image-menu.ui.in.in:289
 msgctxt "view-action"
 msgid "_Padding Color"
 msgstr "Barva za_polnjevanja"
 
-#: menus/image-menu.ui.in.in:310
+#: menus/image-menu.ui.in.in:313
 msgctxt "image-action"
 msgid "_Image"
 msgstr "_Slika"
 
-#: menus/image-menu.ui.in.in:317
+#: menus/image-menu.ui.in.in:320
 msgctxt "image-action"
 msgid "_Mode"
 msgstr "_Način"
 
-#: menus/image-menu.ui.in.in:323
+#: menus/image-menu.ui.in.in:326
 msgctxt "image-action"
 msgid "_Encoding"
 msgstr "_Kodiranje"
 
-#: menus/image-menu.ui.in.in:339
+#: menus/image-menu.ui.in.in:342
 msgctxt "image-action"
 msgid "Color Ma_nagement"
 msgstr "Upra_vljanje z barvami"
 
-#: menus/image-menu.ui.in.in:356
+#: menus/image-menu.ui.in.in:359
 msgctxt "image-action"
 msgid "Soft-Proofing Re_ndering Intent"
 msgstr "Namen upo_dabljanja za preverjanje"
 
-#: menus/image-menu.ui.in.in:370
+#: menus/image-menu.ui.in.in:373
 msgctxt "image-action"
 msgid "_Transform"
 msgstr "Preo_blikuj"
 
-#: menus/image-menu.ui.in.in:403
+#: menus/image-menu.ui.in.in:406
 msgctxt "image-action"
 msgid "_Guides"
 msgstr "_Vodila"
 
-#: menus/image-menu.ui.in.in:411
+#: menus/image-menu.ui.in.in:414
 msgctxt "image-action"
 msgid "Meta_data"
 msgstr "Metapo_datki"
 
-#: menus/image-menu.ui.in.in:419
+#: menus/image-menu.ui.in.in:422
 msgctxt "layers-action"
 msgid "_Layer"
 msgstr "P_last"
 
-#: menus/image-menu.ui.in.in:445
+#: menus/image-menu.ui.in.in:448
 msgctxt "layers-action"
 msgid "Stac_k"
 msgstr "S_klad"
 
-#: menus/image-menu.ui.in.in:462
+#: menus/image-menu.ui.in.in:465
 msgctxt "layers-action"
 msgid "_Mask"
 msgstr "_Maska"
 
-#: menus/image-menu.ui.in.in:484
+#: menus/image-menu.ui.in.in:487
 msgctxt "layers-action"
 msgid "Tr_ansparency"
 msgstr "Pr_osojnost"
 
-#: menus/image-menu.ui.in.in:502
+#: menus/image-menu.ui.in.in:505
 msgctxt "layers-action"
 msgid "_Transform"
 msgstr "Preo_blikuj"
 
-#: menus/image-menu.ui.in.in:532
+#: menus/image-menu.ui.in.in:535
 msgctxt "image-action"
 msgid "_Colors"
 msgstr "_Barve"
 
-#: menus/image-menu.ui.in.in:553
+#: menus/image-menu.ui.in.in:556
 msgctxt "image-action"
 msgid "_Auto"
 msgstr "_Samodejno"
 
-#: menus/image-menu.ui.in.in:561
+#: menus/image-menu.ui.in.in:564
 msgctxt "image-action"
 msgid "C_omponents"
 msgstr "_Komponente"
 
-#: menus/image-menu.ui.in.in:567
+#: menus/image-menu.ui.in.in:570
 msgctxt "image-action"
 msgid "D_esaturate"
 msgstr "Z_manjšaj nasičenost"
 
-#: menus/image-menu.ui.in.in:574
+#: menus/image-menu.ui.in.in:577
 msgctxt "image-action"
 msgid "_Map"
 msgstr "Pres_likaj "
 
-#: menus/image-menu.ui.in.in:585
+#: menus/image-menu.ui.in.in:588
 msgctxt "image-action"
 msgid "_Tone Mapping"
 msgstr "Preslikovanje _tonov"
 
-#: menus/image-menu.ui.in.in:592
+#: menus/image-menu.ui.in.in:595
 msgctxt "image-action"
 msgid "I_nfo"
 msgstr "_Podatki"
 
-#: menus/image-menu.ui.in.in:610
+#: menus/image-menu.ui.in.in:613
 msgctxt "tools-action"
 msgid "_Tools"
 msgstr "O_rodja"
 
-#: menus/image-menu.ui.in.in:613
+#: menus/image-menu.ui.in.in:616
 msgctxt "tools-action"
 msgid "_Selection Tools"
 msgstr "Orodja iz_bora"
 
-#: menus/image-menu.ui.in.in:626
+#: menus/image-menu.ui.in.in:629
 msgctxt "tools-action"
 msgid "_Paint Tools"
 msgstr "Orodja _barvanja"
 
-#: menus/image-menu.ui.in.in:644
+#: menus/image-menu.ui.in.in:647
 msgctxt "tools-action"
 msgid "_Transform Tools"
 msgstr "Orodja preo_blikovanja"
 
-#: menus/image-menu.ui.in.in:683
+#: menus/image-menu.ui.in.in:686
 msgctxt "filters-action"
 msgid "Filte_rs"
 msgstr "_Filtri"
 
-#: menus/image-menu.ui.in.in:688
+#: menus/image-menu.ui.in.in:691
 msgctxt "filters-action"
 msgid "Recently Used"
 msgstr "Nedavno uporabljeno"
 
-#: menus/image-menu.ui.in.in:697
+#: menus/image-menu.ui.in.in:700
 msgctxt "filters-action"
 msgid "_Blur"
 msgstr "Za_briši"
 
-#: menus/image-menu.ui.in.in:712
+#: menus/image-menu.ui.in.in:715
 msgctxt "filters-action"
 msgid "En_hance"
 msgstr "_Izboljšaj"
 
-#: menus/image-menu.ui.in.in:722
+#: menus/image-menu.ui.in.in:725
 msgctxt "filters-action"
 msgid "_Distorts"
 msgstr "Popa_čenja"
 
-#: menus/image-menu.ui.in.in:741
+#: menus/image-menu.ui.in.in:744
 msgctxt "filters-action"
 msgid "_Light and Shadow"
 msgstr "_Svetloba in sence"
 
-#: menus/image-menu.ui.in.in:756
+#: menus/image-menu.ui.in.in:759
 msgctxt "filters-action"
 msgid "_Noise"
 msgstr "Šu_m"
 
-#: menus/image-menu.ui.in.in:766
+#: menus/image-menu.ui.in.in:769
 msgctxt "filters-action"
 msgid "Edge-De_tect"
 msgstr "_Razpoznava robov"
 
-#: menus/image-menu.ui.in.in:775
+#: menus/image-menu.ui.in.in:778
 msgctxt "filters-action"
 msgid "_Generic"
 msgstr "Sp_lošno"
 
-#: menus/image-menu.ui.in.in:786
+#: menus/image-menu.ui.in.in:789
 msgctxt "filters-action"
 msgid "C_ombine"
 msgstr "Zdru_ži"
 
-#: menus/image-menu.ui.in.in:789
+#: menus/image-menu.ui.in.in:792
 msgctxt "filters-action"
 msgid "_Artistic"
 msgstr "_Umetniško"
 
-#: menus/image-menu.ui.in.in:801
+#: menus/image-menu.ui.in.in:804
 msgctxt "filters-action"
 msgid "_Decor"
 msgstr "O_krasitev"
 
-#: menus/image-menu.ui.in.in:804
+#: menus/image-menu.ui.in.in:807
 msgctxt "filters-action"
 msgid "_Map"
 msgstr "Pres_likaj "
 
-#: menus/image-menu.ui.in.in:816
+#: menus/image-menu.ui.in.in:819
 msgctxt "filters-action"
 msgid "_Render"
 msgstr "_Upodobi"
 
-#: menus/image-menu.ui.in.in:819
+#: menus/image-menu.ui.in.in:822
 msgctxt "filters-action"
 msgid "_Fractals"
 msgstr "_Fraktali"
 
-#: menus/image-menu.ui.in.in:822
+#: menus/image-menu.ui.in.in:825
 msgctxt "filters-action"
 msgid "N_oise"
 msgstr "_Šum"
 
-#: menus/image-menu.ui.in.in:830
+#: menus/image-menu.ui.in.in:833
 msgctxt "filters-action"
 msgid "_Pattern"
 msgstr "_Vzorec"
 
-#: menus/image-menu.ui.in.in:843
+#: menus/image-menu.ui.in.in:846
 msgctxt "filters-action"
 msgid "_Web"
 msgstr "S_plet"
 
-#: menus/image-menu.ui.in.in:849
+#: menus/image-menu.ui.in.in:852
 msgctxt "filters-action"
 msgid "An_imation"
 msgstr "An_imacija"
 
-#: menus/image-menu.ui.in.in:852
+#: menus/image-menu.ui.in.in:855
 msgctxt "filters-action"
 msgid "De_velopment"
 msgstr "Raz_voj"
 
-#: menus/image-menu.ui.in.in:854
+#: menus/image-menu.ui.in.in:857
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
 msgstr "Pri_meri vstavkov"
 
-#: menus/image-menu.ui.in.in:857
+#: menus/image-menu.ui.in.in:860
 msgctxt "filters-action"
 msgid "_Python-Fu"
 msgstr "_Python-Fu"
 
-#: menus/image-menu.ui.in.in:860
+#: menus/image-menu.ui.in.in:863
 msgctxt "filters-action"
 msgid "_Script-Fu"
 msgstr "_Skript-Fu"
 
-#: menus/image-menu.ui.in.in:867
+#: menus/image-menu.ui.in.in:870
 msgctxt "windows-action"
 msgid "_Windows"
 msgstr "_Okna"
 
-#: menus/image-menu.ui.in.in:870
+#: menus/image-menu.ui.in.in:873
 msgctxt "windows-action"
 msgid "_Recently Closed Docks"
 msgstr "_Nedavno zaprta sidrišča"
 
-#: menus/image-menu.ui.in.in:874
+#: menus/image-menu.ui.in.in:877
 msgctxt "windows-action"
 msgid "_Dockable Dialogs"
 msgstr "_Sidranju prilagojena okna"
 
-#: menus/image-menu.ui.in.in:906
+#: menus/image-menu.ui.in.in:909
 msgctxt "help-action"
 msgid "_User Manual"
 msgstr "_Uporabniški vodnik"
 
-#: menus/image-menu.ui.in.in:925
+#: menus/image-menu.ui.in.in:928
 msgctxt "help-action"
 msgid "_GIMP Online"
 msgstr "_GIMP na spletu"
