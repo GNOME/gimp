@@ -301,6 +301,7 @@ gimp_extension_list_ext_installed (GimpExtensionManager *manager,
                   gtk_widget_set_sensitive (iter->data, TRUE);
                 }
             }
+          gtk_widget_set_sensitive (gtk_frame_get_label_widget (GTK_FRAME (outframe)), TRUE);
 
           g_list_free (children);
           g_list_free (rows);
@@ -491,6 +492,7 @@ gimp_extension_list_disable (GtkWidget *row,
               gtk_widget_set_sensitive (iter->data, FALSE);
             }
         }
+      gtk_widget_set_sensitive (gtk_frame_get_label_widget (GTK_FRAME (outframe)), FALSE);
 
       g_list_free (children);
     }
