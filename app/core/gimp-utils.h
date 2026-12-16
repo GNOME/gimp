@@ -18,6 +18,11 @@
 #pragma once
 
 
+typedef void (* GimpDownloadAsyncCallback) (GFile    *uri,
+                                            gchar    *file_contents,
+                                            gsize     file_size,
+                                            gpointer  data);
+
 #ifdef GIMP_RELEASE
 #define GIMP_TIMER_START()
 #define GIMP_TIMER_END(message)
@@ -175,3 +180,8 @@ GList       * gimp_get_type_children                (GType                type,
 
 const gchar * gimp_get_enum_value_nick              (GType                enum_type,
                                                      gint                 value);
+
+void          gimp_download_remote_url_async        (GFile               *uri,
+                                                     GimpDownloadAsyncCallback callback,
+                                                     gpointer             user_data,
+                                                     GDestroyNotify       free_data);

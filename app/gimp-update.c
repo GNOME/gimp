@@ -57,24 +57,16 @@ static gboolean      gimp_update_known               (GimpCoreConfig   *config,
                                                       gint64            release_timestamp,
                                                       gint              build_revision,
                                                       const gchar      *comment);
-static void          gimp_check_updates_process      (const gchar      *source,
+static void          gimp_check_updates_process      (GFile            *source,
                                                       gchar            *file_contents,
                                                       gsize             file_length,
                                                       GimpCoreConfig   *config);
-#if !defined(PLATFORM_OSX) || MAC_OS_X_VERSION_MIN_REQUIRED < 1090 /* NSURLSession */
-static void          gimp_check_updates_callback     (GObject          *source,
-                                                      GAsyncResult     *result,
-                                                      gpointer          user_data);
-#endif /* PLATFORM_OSX */
 static void          gimp_update_about_dialog        (GimpCoreConfig   *config,
                                                       const GParamSpec *pspec,
                                                       gpointer          user_data);
 
 static const gchar * gimp_get_version_url            (void);
 
-#if defined(PLATFORM_OSX) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1090 /* NSURLSession */
-static gint          gimp_check_updates_process_idle (gpointer          data);
-#endif
 
 /* Private Functions */
 
@@ -337,11 +329,12 @@ gimp_update_get_highest (JsonParser  *parser,
 }
 
 static void
-gimp_check_updates_process (const gchar    *source,
+gimp_check_updates_process (GFile          *source,
                             gchar          *file_contents,
                             gsize           file_length,
                             GimpCoreConfig *config)
 {
+  gchar       *uri               = g_file_get_uri (source);
   gchar       *last_version      = NULL;
   gchar       *build_comment     = NULL;
   gint64       release_timestamp = 0;
@@ -349,14 +342,13 @@ gimp_check_updates_process (const gchar    *source,
   GError      *error             = NULL;
   JsonParser  *parser;
 
-  GIMP_LOG (UPDATE, "processing %s (%" G_GSIZE_FORMAT " bytes)",
-            source, file_length);
+  GIMP_LOG (UPDATE, "processing %s (%" G_GSIZE_FORMAT " bytes)", uri, file_length);
   parser = json_parser_new ();
   if (! json_parser_load_from_data (parser, file_contents, file_length, &error))
     {
-      g_printerr ("%s: parsing of %s failed: %s\n", G_STRFUNC,
-                  source, error->message);
+      g_printerr ("%s: parsing of %s failed: %s\n", G_STRFUNC, uri, error->message);
 
+      g_free (uri);
       g_free (file_contents);
       g_clear_object (&parser);
       g_clear_error (&error);
@@ -402,58 +394,8 @@ gimp_check_updates_process (const gchar    *source,
   g_clear_pointer (&build_comment, g_free);
   g_object_unref (parser);
   g_free (file_contents);
-}
-
-#if !defined(PLATFORM_OSX) || MAC_OS_X_VERSION_MIN_REQUIRED < 1090 /* NSURLSession */
-static void
-gimp_check_updates_callback (GObject      *source,
-                             GAsyncResult *result,
-                             gpointer      user_data)
-{
-  GimpCoreConfig *config        = user_data;
-  char           *file_contents = NULL;
-  gsize           file_length   = 0;
-  GError         *error         = NULL;
-  gchar          *uri           = g_file_get_uri (G_FILE (source));
-
-  if (g_file_load_contents_finish (G_FILE (source), result,
-                                   &file_contents, &file_length,
-                                   NULL, &error))
-    {
-      gimp_check_updates_process (uri, file_contents, file_length, config);
-    }
-  else
-    {
-#ifndef GIMP_CONSOLE_COMPILATION
-      if (error->domain == G_IO_ERROR &&
-          error->code == G_IO_ERROR_NOT_SUPPORTED)
-        {
-#ifndef G_OS_WIN32
-          g_message ("%s: loading of %s failed: %s\n\n%s",
-                     G_STRFUNC, uri, error->message,
-                     _("Perhaps you are missing GIO backends and need "
-                       "to install GVFS?"));
-#else
-          g_message ("%s: loading of %s failed: %s\n\n%s",
-                     G_STRFUNC, uri, error->message,
-                     _("Perhaps you are missing GIO backends."));
-#endif /* G_OS_WIN32 */
-        }
-      else
-        {
-          g_printerr ("%s: loading of %s failed: %s\n", G_STRFUNC,
-                      uri, error->message);
-        }
-#else
-      g_printerr ("%s: loading of %s failed: %s\n", G_STRFUNC,
-                  uri, error->message);
-#endif /* GIMP_CONSOLE_COMPILATION */
-
-      g_clear_error (&error);
-    }
   g_free (uri);
 }
-#endif /* PLATFORM_OSX */
 
 static void
 gimp_update_about_dialog (GimpCoreConfig   *config,
@@ -494,30 +436,6 @@ gimp_get_version_url (void)
 #endif
 }
 
-#if defined(PLATFORM_OSX) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1090 /* NSURLSession */
-typedef struct _GimpCheckUpdatesData
-{
-  const gchar    *gimp_versions;
-  gchar          *json_result;
-  gsize           json_size;
-  GimpCoreConfig *config;
-} GimpCheckUpdatesData;
-
-static int
-gimp_check_updates_process_idle (gpointer data)
-{
-  GimpCheckUpdatesData *check_updates_data = (GimpCheckUpdatesData *) data;
-
-  gimp_check_updates_process (check_updates_data->gimp_versions,
-                              check_updates_data->json_result,
-                              check_updates_data->json_size,
-                              check_updates_data->config);
-
-  g_free (check_updates_data);
-
-  return FALSE; /* remove idle */
-}
-#endif /* PLATFORM_OSX */
 
 /* Public Functions */
 
@@ -620,68 +538,14 @@ gimp_update_auto_check (GimpCoreConfig *config,
 void
 gimp_update_check (GimpCoreConfig *config)
 {
-#if defined(PLATFORM_OSX) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1090 /* NSURLSession */
-  const gchar         *gimp_versions;
-  NSMutableURLRequest *request;
-  NSURLSession        *session;
-
-  gimp_versions = gimp_get_version_url ();
-  GIMP_LOG (UPDATE, "[macOS] fetching versions from '%s'", gimp_versions);
-
-  request = [[NSMutableURLRequest alloc] init];
-  [request setURL:[NSURL URLWithString:@(gimp_versions)]];
-  [request setHTTPMethod:@"GET"];
-
-  session = [NSURLSession sessionWithConfiguration:[NSURLSessionConfiguration defaultSessionConfiguration]];
-  /* completionHandler is called on a background thread */
-  [[session dataTaskWithRequest:request completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
-    NSString             *reply;
-    gchar                *json_result;
-    GimpCheckUpdatesData *update_results;
-
-    if (error)
-      {
-        g_printerr ("%s: gimp_update_check failed to get update from %s, with error: %s\n",
-                    G_STRFUNC,
-                    gimp_versions,
-                    [error.localizedDescription UTF8String]);
-        return;
-      }
-
-    if ([response isKindOfClass:[NSHTTPURLResponse class]]) {
-        NSInteger statusCode = [(NSHTTPURLResponse *)response statusCode];
-
-        if (statusCode != 200)
-          {
-            g_printerr ("%s: gimp_update_check failed to get update from %s, with status code: %d\n",
-                        G_STRFUNC,
-                        gimp_versions,
-                        (int)statusCode);
-            return;
-          }
-    }
-
-    reply       = [[NSString alloc] initWithData:data encoding:NSUTF8StringEncoding];
-    json_result = g_strdup ([reply UTF8String]); /* will be freed by gimp_check_updates_process */
-
-    update_results = g_new (GimpCheckUpdatesData, 1);
-
-    update_results->gimp_versions = gimp_versions;
-    update_results->json_result   = json_result;
-    update_results->json_size     = [reply lengthOfBytesUsingEncoding:NSUTF8StringEncoding];
-    update_results->config        = config;
-
-    g_idle_add ((GSourceFunc) gimp_check_updates_process_idle, (gpointer) update_results);
-  }] resume];
-#else
   GFile *gimp_versions;
 
   GIMP_LOG (UPDATE, "[GIO] fetching versions from '%s'", gimp_get_version_url ());
   gimp_versions = g_file_new_for_uri (gimp_get_version_url ());
 
-  g_file_load_contents_async (gimp_versions, NULL, gimp_check_updates_callback, config);
-  g_object_unref (gimp_versions);
-#endif /* PLATFORM_OSX */
+  gimp_download_remote_url_async (gimp_versions,
+                                  (GimpDownloadAsyncCallback) gimp_check_updates_process,
+                                  config, NULL);
 }
 
 /*

@@ -64,11 +64,22 @@
 #include "gimperror.h"
 #include "gimpimage.h"
 
+#include "gimp-log.h"
 #include "gimp-intl.h"
 
 
 #define MAX_FUNC 100
 
+
+typedef struct _GimpDownloadData
+{
+  GimpDownloadAsyncCallback  callback;
+  const gchar               *uri;
+  gchar                     *file_contents;
+  gsize                      file_size;
+  gpointer                   user_data;
+  GDestroyNotify             free_data;
+} GimpDownloadData;
 
 typedef struct
 {
@@ -115,6 +126,14 @@ static gboolean     gimp_version_break             (const gchar          *v,
                                                     gint                 *micro,
                                                     gint                 *rc,
                                                     gboolean             *is_git);
+
+#if defined(PLATFORM_OSX) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1090 /* NSURLSession */
+static int          gimp_download_remote_url_idle     (gpointer      data);
+#else
+static void         gimp_download_remote_url_async_cb (GObject      *source,
+                                                       GAsyncResult *result,
+                                                       gpointer      user_data);
+#endif
 
 
 gint
@@ -1824,6 +1843,78 @@ gimp_get_enum_value_nick (GType enum_type,
   return nick;
 }
 
+void
+gimp_download_remote_url_async (GFile                     *file,
+                                GimpDownloadAsyncCallback  callback,
+                                gpointer                   user_data,
+                                GDestroyNotify             free_data)
+{
+  GimpDownloadData    *cb_data;
+#if defined(PLATFORM_OSX) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1090 /* NSURLSession */
+  const gchar         *uri;
+  NSMutableURLRequest *request;
+  NSURLSession        *session;
+
+  uri = g_file_get_uri (file);
+  GIMP_LOG (UPDATE, "[macOS] fetching file from '%s'", uri);
+
+  request = [[NSMutableURLRequest alloc] init];
+  [request setURL:[NSURL URLWithString:@(uri)]];
+  [request setHTTPMethod:@"GET"];
+
+  session = [NSURLSession sessionWithConfiguration:[NSURLSessionConfiguration defaultSessionConfiguration]];
+  /* completionHandler is called on a background thread */
+  [[session dataTaskWithRequest:request completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
+    NSString             *reply;
+    gchar                *file_contents;
+
+    if (error)
+      {
+        g_printerr ("%s: failed to download from %s, with error: %s\n",
+                    G_STRFUNC, uri, [error.localizedDescription UTF8String]);
+        return;
+      }
+
+    if ([response isKindOfClass:[NSHTTPURLResponse class]]) {
+        NSInteger statusCode = [(NSHTTPURLResponse *)response statusCode];
+
+        if (statusCode != 200)
+          {
+            g_printerr ("%s: failed to download from %s, with status code: %d\n",
+                        G_STRFUNC, uri, (int)statusCode);
+            return;
+          }
+    }
+
+    reply       = [[NSString alloc] initWithData:data encoding:NSUTF8StringEncoding];
+    file_contents = g_strdup ([reply UTF8String]); /* will be freed by gimp_check_updates_process */
+
+    cb_data = g_new (GimpDownloadData, 1);
+
+    cb_data->callback      = callback;
+    cb_data->uri           = uri;
+    cb_data->file_contents = file_contents;
+    cb_data->file_size     = [reply lengthOfBytesUsingEncoding:NSUTF8StringEncoding];
+    cb_data->user_data     = user_data;
+    cb_data->free_data     = free_data;
+
+    g_idle_add ((GSourceFunc) gimp_download_remote_url_idle, (gpointer) cb_data);
+  }] resume];
+#else
+  gchar *uri = g_file_get_uri (file);
+
+  GIMP_LOG (UPDATE, "[GIO] fetching versions from '%s'", uri);
+
+  cb_data = g_new (GimpDownloadData, 1);
+  cb_data->callback  = callback;
+  cb_data->user_data = user_data;
+  cb_data->free_data = free_data;
+  g_file_load_contents_async (file, NULL, gimp_download_remote_url_async_cb, cb_data);
+
+  g_free (uri);
+#endif /* PLATFORM_OSX */
+}
+
 
 /* Private functions */
 
@@ -2128,3 +2219,78 @@ gimp_version_break (const gchar *v,
 
   return (*major > 0 || *minor > 0 || *micro > 0);
 }
+
+#if defined(PLATFORM_OSX) && MAC_OS_X_VERSION_MIN_REQUIRED >= 1090 /* NSURLSession */
+
+static int
+gimp_download_remote_url_idle (gpointer data)
+{
+  GimpCheckUpdatesData *cb_data = (GimpCheckUpdatesData *) data;
+
+  cb_data->callback (cb_data->uri,
+                     cb_data->file_contents,
+                     cb_data->file_size,
+                     cb_data->user_data);
+
+  g_free (cb_data->file_contents);
+  if (cb_data->free_data)
+    cb_data->free_data (cb_data->user_data);
+  g_free (cb_data);
+
+  return G_SOURCE_REMOVE;
+}
+
+#else
+
+static void
+gimp_download_remote_url_async_cb (GObject      *source,
+                                   GAsyncResult *result,
+                                   gpointer      user_data)
+{
+  GimpDownloadData *cb_data       = user_data;
+  char             *file_contents = NULL;
+  gsize             file_length   = 0;
+  GError           *error         = NULL;
+
+  if (g_file_load_contents_finish (G_FILE (source), result,
+                                   &file_contents, &file_length,
+                                   NULL, &error))
+    {
+      cb_data->callback (G_FILE (source), file_contents, file_length, cb_data->user_data);
+    }
+  else
+    {
+      gchar *uri = g_file_get_uri (G_FILE (source));
+#ifndef GIMP_CONSOLE_COMPILATION
+      if (error->domain == G_IO_ERROR &&
+          error->code == G_IO_ERROR_NOT_SUPPORTED)
+        {
+#ifndef G_OS_WIN32
+          g_message ("%s: loading of %s failed: %s\n\n%s",
+                     G_STRFUNC, uri, error->message,
+                     _("Perhaps you are missing GIO backends and need "
+                       "to install GVFS?"));
+#else
+          g_message ("%s: loading of %s failed: %s\n\n%s",
+                     G_STRFUNC, uri, error->message,
+                     _("Perhaps you are missing GIO backends."));
+#endif /* G_OS_WIN32 */
+        }
+      else
+        {
+          g_printerr ("%s: loading of %s failed: %s\n", G_STRFUNC,
+                      uri, error->message);
+        }
+#else
+      g_printerr ("%s: loading of %s failed: %s\n", G_STRFUNC,
+                  uri, error->message);
+#endif /* GIMP_CONSOLE_COMPILATION */
+
+      g_clear_error (&error);
+      g_free (uri);
+    }
+
+  if (cb_data->free_data)
+    cb_data->free_data (cb_data->user_data);
+}
+#endif /* PLATFORM_OSX */
