@@ -17,6 +17,8 @@
 
 #include "config.h"
 
+#include <string.h>
+
 #include <glib.h>
 #include <cairo.h>
 #include <fontconfig/fontconfig.h>
@@ -49,6 +51,7 @@ static gchar * gimp_library_version          (const gchar *package,
                                               gint         run_time_micro,
                                               gboolean     localized);
 static gchar * gimp_library_versions         (gboolean     localized);
+static gchar * gimp_snap_info                (void);
 static void    gimp_version_get_release_info (gint        *package_revision,
                                               gboolean    *package_check_update);
 
@@ -80,6 +83,7 @@ gimp_version (gboolean be_verbose,
       gchar *verbose_info;
       gchar *lib_versions;
       gchar *flatpak_info = NULL;
+      gchar *snap_info    = NULL;
 
       lib_versions = gimp_library_versions (localized);
       verbose_info = g_strdup_printf ("git-describe: %s\n"
@@ -111,10 +115,17 @@ gimp_version (gboolean be_verbose,
           g_free (flatpak_info);
           flatpak_info = temp;
         }
-      temp = g_strconcat (version, verbose_info, flatpak_info, NULL);
+
+      snap_info = gimp_snap_info ();
+
+      temp = g_strconcat (version, verbose_info,
+                          flatpak_info ? flatpak_info : "",
+                          snap_info ? snap_info : "",
+                          NULL);
       g_free (version);
       g_free (verbose_info);
       g_free (flatpak_info);
+      g_free (snap_info);
 
       version = temp;
     }
@@ -317,6 +328,192 @@ gimp_library_versions (gboolean localized)
   lib_versions = temp;
 
   return lib_versions;
+}
+
+static gchar *
+gimp_snap_info (void)
+{
+  GString     *info;
+  const gchar *snap_path;
+  const gchar *value;
+  gchar       *core_os;
+  gchar       *plugins_path;
+  GDir        *plugins_dir;
+  gchar       *apparmor    = NULL;
+  gchar       *stdout_buf  = NULL;
+  gint         wait_status = 0;
+
+  snap_path = g_getenv ("SNAP");
+  if (! snap_path || ! g_file_test (snap_path, G_FILE_TEST_IS_DIR))
+    return NULL;
+
+  /* Application section */
+  info = g_string_new ("\n# Snap info #\n[Application]\n");
+
+  value = g_getenv ("SNAP_NAME");
+  if (value && value[0] != '\0')
+    g_string_append_printf (info, "name=%s\n", value);
+
+  value = g_getenv ("SNAP_APP_COMMON_ID");
+  if (value && value[0] != '\0')
+    g_string_append_printf (info, "common-id=%s\n", value);
+
+  core_os = g_get_os_info (G_OS_INFO_KEY_PRETTY_NAME);
+  if (core_os && core_os[0] != '\0')
+    g_string_append_printf (info, "base=%s\n", core_os);
+  g_free (core_os);
+
+  /* Instance section */
+  g_string_append (info, "\n[Instance]\n");
+
+  value = g_getenv ("SNAP_INSTANCE_NAME");
+  if (value && value[0] != '\0')
+    g_string_append_printf (info, "instance-name=%s\n", value);
+
+  value = g_getenv ("SNAP_USER_DATA");
+  if (value && value[0] != '\0')
+    g_string_append_printf (info, "instance-path=%s\n", value);
+
+  g_string_append_printf (info, "app-path=%s\n", snap_path);
+
+  value = g_getenv ("SNAP_REVISION");
+  if (value && value[0] != '\0')
+    g_string_append_printf (info, "app-revision=%s\n", value);
+
+  plugins_path = g_build_filename (snap_path, "gimp-plugins", NULL);
+  plugins_dir  = g_dir_open (plugins_path, 0, NULL);
+  if (plugins_dir)
+    {
+      GString     *plugins = g_string_new (NULL);
+      const gchar *name;
+
+      while ((name = g_dir_read_name (plugins_dir)) != NULL)
+        {
+          gchar *subdir_path = g_build_filename (plugins_path, name, NULL);
+          GDir  *subdir      = (name[0] != '.') ? g_dir_open (subdir_path, 0, NULL) : NULL;
+
+          if (subdir)
+            {
+              const gchar *child;
+
+              while ((child = g_dir_read_name (subdir)) != NULL)
+                {
+                  gsize  len = strlen (name);
+                  gchar *child_path;
+
+                  if (! g_str_has_prefix (child, name) ||
+                      (child[len] != '\0' && child[len] != '.'))
+                    continue;
+
+                  child_path = g_build_filename (subdir_path, child, NULL);
+                  if (g_file_test (child_path, G_FILE_TEST_IS_EXECUTABLE) &&
+                      ! g_file_test (child_path, G_FILE_TEST_IS_DIR))
+                    {
+                      g_string_append_printf (plugins, "%s%s", plugins->len ? ";" : "", name);
+                      g_free (child_path);
+                      break;
+                    }
+                  g_free (child_path);
+                }
+              g_dir_close (subdir);
+            }
+          g_free (subdir_path);
+        }
+
+      if (plugins->len > 0)
+        g_string_append_printf (info, "app-plugins=%s\n", plugins->str);
+
+      g_string_free (plugins, TRUE);
+      g_dir_close (plugins_dir);
+    }
+  g_free (plugins_path);
+
+  value = g_getenv ("SNAP_LIBRARY_PATH");
+  if (value && value[0] != '\0')
+    g_string_append_printf (info, "library-path=%s\n", value);
+
+  if (g_spawn_sync (NULL, (gchar **) (const gchar *[]) { "snapctl", "refresh", "--tracking", NULL }, NULL,
+                    G_SPAWN_SEARCH_PATH | G_SPAWN_STDERR_TO_DEV_NULL,
+                    NULL, NULL, &stdout_buf, NULL, &wait_status, NULL))
+    {
+      if (g_spawn_check_wait_status (wait_status, NULL) && stdout_buf)
+        {
+          gchar *channel = stdout_buf;
+
+          if (g_str_has_prefix (channel, "channel:"))
+            channel += 8;
+
+          g_strstrip (channel);
+          if (channel[0] != '\0' && g_strcmp0 (channel, "null") != 0)
+            g_string_append_printf (info, "channel=%s\n", channel);
+        }
+      g_clear_pointer (&stdout_buf, g_free);
+    }
+
+  value = g_getenv ("SNAP_ARCH");
+  if (value && value[0] != '\0')
+    g_string_append_printf (info, "arch=%s\n", value);
+
+  if (g_spawn_sync (NULL, (gchar **) (const gchar *[]) { "snapctl", "version", NULL }, NULL,
+                    G_SPAWN_SEARCH_PATH | G_SPAWN_STDERR_TO_DEV_NULL,
+                    NULL, NULL, &stdout_buf, NULL, &wait_status, NULL))
+    {
+      /* `snapctl version` is available on snapd >= 2.73 */
+      if (g_spawn_check_wait_status (wait_status, NULL) && stdout_buf)
+        {
+          gchar **lines = g_strsplit (stdout_buf, "\n", -1);
+          gint    i;
+
+          for (i = 0; lines[i] != NULL; i++)
+            {
+              gchar *line = g_strstrip (lines[i]);
+
+              if (g_str_has_prefix (line, "snapd") && g_ascii_isspace (line[5]))
+                {
+                  gchar *ver = g_strstrip (line + 5);
+
+                  if (ver[0] != '\0')
+                    g_string_append_printf (info, "snapd-version=%s\n", ver);
+                  break;
+                }
+            }
+          g_strfreev (lines);
+        }
+      g_clear_pointer (&stdout_buf, g_free);
+    }
+
+  /* Context section */
+  g_string_append (info, "\n[Context]\n");
+
+  if (g_file_get_contents ("/sys/module/apparmor/parameters/enabled", &apparmor, NULL, NULL))
+    {
+      g_strstrip (apparmor);
+      g_string_append_printf (info, "apparmor=%s\n",
+                              g_strcmp0 (apparmor, "Y") == 0 ? "enabled" : "disabled");
+      g_free (apparmor);
+    }
+  else
+    {
+      g_string_append (info, "apparmor=disabled\n");
+    }
+
+  if (g_spawn_sync (NULL, (gchar **) (const gchar *[]) { "snapctl", "is-connected", "--list", NULL }, NULL,
+                    G_SPAWN_SEARCH_PATH | G_SPAWN_STDERR_TO_DEV_NULL,
+                    NULL, NULL, &stdout_buf, NULL, &wait_status, NULL))
+    {
+      if (g_spawn_check_wait_status (wait_status, NULL) && stdout_buf)
+        {
+          g_strstrip (stdout_buf);
+          if (stdout_buf[0] != '\0')
+            {
+              g_strdelimit (stdout_buf, "\n", ';');
+              g_string_append_printf (info, "interfaces=%s\n", stdout_buf);
+            }
+        }
+      g_clear_pointer (&stdout_buf, g_free);
+    }
+
+  return g_string_free (info, FALSE);
 }
 
 static void
