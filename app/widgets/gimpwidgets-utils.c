@@ -1202,7 +1202,9 @@ gimp_highlight_widget_draw (GtkWidget *widget,
                             cairo_t   *cr,
                             gpointer   data)
 {
-  GdkRectangle *rect = (GdkRectangle *) data;
+  GdkRectangle *rect       = (GdkRectangle *) data;
+  gdouble       line_width = 1.0;
+  gboolean      fill;
 
   /* this code is a straight copy of draw_flash() from gtk-inspector's
    * inspect-button.c
@@ -1236,11 +1238,25 @@ gimp_highlight_widget_draw (GtkWidget *widget,
       alloc.height = gtk_widget_get_allocated_height (widget);
     }
 
+  /* TODO: we should really use CSS styling instead of hardcoding a
+   * transparent blue.
+   */
   cairo_set_source_rgba (cr, 0.0, 0.0, 1.0, 0.2);
+
+  fill = GPOINTER_TO_INT (g_object_get_data (G_OBJECT (widget),
+                                             "gimp-widget-highlight-fill"));
+  if (! fill)
+    {
+      line_width = 2.0 * gtk_widget_get_scale_factor (widget);
+      cairo_set_line_width (cr, line_width);
+    }
   cairo_rectangle (cr,
-                   alloc.x + 0.5, alloc.y + 0.5,
-                   alloc.width - 1, alloc.height - 1);
-  cairo_fill (cr);
+                   alloc.x + line_width / 2, alloc.y + line_width / 2,
+                   alloc.width - line_width, alloc.height - line_width);
+  if (fill)
+    cairo_fill (cr);
+  else
+    cairo_stroke (cr);
 
   return FALSE;
 }
@@ -1250,6 +1266,7 @@ gimp_highlight_widget_draw (GtkWidget *widget,
  * @widget:
  * @highlight:
  * @rect:
+ * @fill:
  *
  * Turns highlighting for @widget on or off according to
  * @highlight, in a similar fashion to gtk_drag_highlight()
@@ -1259,11 +1276,16 @@ gimp_highlight_widget_draw (GtkWidget *widget,
  * specific rectangle in widget coordinates.
  * When unhighlighting (i.e. @highlight is %FALSE), the value of @rect
  * doesn't matter, as the previously used rectangle will be reused.
+ *
+ * If @fill is %TRUE, the full area will be highlighted, otherwise only
+ * the borders will be stroked. Of course, if @rect is %NULL, this
+ * argument doesn't matter.
  **/
 void
 gimp_highlight_widget (GtkWidget    *widget,
                        gboolean      highlight,
-                       GdkRectangle *rect)
+                       GdkRectangle *rect,
+                       gboolean      fill)
 {
   GdkRectangle *old_rect;
   gboolean      old_highlight;
@@ -1280,7 +1302,7 @@ gimp_highlight_widget (GtkWidget    *widget,
       rect && old_rect && ! gdk_rectangle_equal (rect, old_rect))
     {
       /* Highlight area changed. */
-      gimp_highlight_widget (widget, FALSE, NULL);
+      gimp_highlight_widget (widget, FALSE, NULL, fill);
       old_highlight = GPOINTER_TO_INT (g_object_get_data (G_OBJECT (widget),
                                                           "gimp-widget-highlight"));
       old_rect = g_object_get_data (G_OBJECT (widget), "gimp-widget-highlight-rect");
@@ -1301,6 +1323,9 @@ gimp_highlight_widget (GtkWidget    *widget,
                                       new_rect,
                                       (GDestroyNotify) g_free);
             }
+          g_object_set_data (G_OBJECT (widget),
+                             "gimp-widget-highlight-fill",
+                             GINT_TO_POINTER (fill));
           g_signal_connect_after (widget, "draw",
                                   G_CALLBACK (gimp_highlight_widget_draw),
                                   new_rect);
@@ -1405,7 +1430,7 @@ gimp_widget_blink_timeout (GtkWidget *widget)
   blink  = g_object_get_data (G_OBJECT (widget), "gimp-widget-blink");
   script = g_object_get_data (G_OBJECT (widget), "gimp-widget-blink-script");
 
-  gimp_highlight_widget (widget, blink->counter % 2 == 1, blink->rect);
+  gimp_highlight_widget (widget, blink->counter % 2 == 1, blink->rect, TRUE);
   blink->counter++;
 
   if (blink->counter == 1)
@@ -1601,7 +1626,7 @@ gimp_widget_blink (GtkWidget *widget)
                                      (GSourceFunc) gimp_widget_blink_timeout,
                                      widget);
 
-  gimp_highlight_widget (widget, TRUE, NULL);
+  gimp_highlight_widget (widget, TRUE, NULL, TRUE);
 
   while ((widget = gtk_widget_get_parent (widget)))
     gimp_widget_blink_cancel (widget);
@@ -1667,7 +1692,7 @@ gimp_widget_blink_rect (GtkWidget    *widget,
                                      (GSourceFunc) gimp_widget_blink_timeout,
                                      widget);
 
-  gimp_highlight_widget (widget, TRUE, blink->rect);
+  gimp_highlight_widget (widget, TRUE, blink->rect, TRUE);
 
   while ((widget = gtk_widget_get_parent (widget)))
     gimp_widget_blink_cancel (widget);
@@ -1680,7 +1705,7 @@ gimp_widget_blink_cancel (GtkWidget *widget)
 
   if (g_object_get_data (G_OBJECT (widget), "gimp-widget-blink"))
     {
-      gimp_highlight_widget (widget, FALSE, NULL);
+      gimp_highlight_widget (widget, FALSE, NULL, TRUE);
 
       g_object_set_data (G_OBJECT (widget), "gimp-widget-blink", NULL);
     }
