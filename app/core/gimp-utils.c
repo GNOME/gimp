@@ -39,8 +39,6 @@
 #endif
 
 #ifdef PLATFORM_OSX
-#include <AvailabilityMacros.h>
-#import <Foundation/Foundation.h>
 #include <mach/mach.h>
 #endif
 
