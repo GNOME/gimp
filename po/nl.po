@@ -32,8 +32,8 @@
 msgid ""
 msgstr "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-15 23:10+0000\n"
-"PO-Revision-Date: 2026-12-16 08:50+0100\n"
+"POT-Creation-Date: 2026-12-16 12:39+0000\n"
+"PO-Revision-Date: 2026-12-16 15:22+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -10370,7 +10370,7 @@ msgstr "Dit venster verplaatsen naar scherm %s"
 msgid "Open Display"
 msgstr "Weergave openen"
 
-#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:88
+#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:90
 #: app/dialogs/file-save-dialog.c:682 app/dialogs/grid-dialog.c:103
 #: app/dialogs/image-new-dialog.c:107 app/dialogs/image-new-dialog.c:327
 #: app/dialogs/input-devices-dialog.c:67 app/dialogs/item-options-dialog.c:148
@@ -16222,60 +16222,65 @@ msgstr "VG/AG"
 msgid "FG/BG Color"
 msgstr "VG/AG-kleur"
 
-#: app/dialogs/extensions-dialog.c:85
+#: app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "Extensions"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:140 app/dialogs/extensions-dialog.c:141
+#: app/dialogs/extensions-dialog.c:142 app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "Geïnstalleerde uitbreidingen"
 
-#: app/dialogs/extensions-dialog.c:157 app/dialogs/extensions-dialog.c:158
+#: app/dialogs/extensions-dialog.c:159 app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "Systeemuitbreidingen"
 
-#: app/dialogs/extensions-dialog.c:174 app/dialogs/extensions-dialog.c:175
+#: app/dialogs/extensions-dialog.c:176 app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "Installeer uitbreidingen"
 
-#: app/dialogs/extensions-dialog.c:192
+#: app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "Uitbreiding zoeken:"
 
-#: app/dialogs/extensions-dialog.c:208
+#: app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "Uitbreidingen zoeken die overeenkomen met deze sleutelwoorden"
 
-#: app/dialogs/extensions-dialog.c:285
+#: app/dialogs/extensions-dialog.c:269
+#, c-format
+msgid "You just installed: %s (%s)"
+msgstr "U hebt zojuist geïnstalleerd: %s (%s)"
+
+#: app/dialogs/extensions-dialog.c:313
 #, c-format
 msgid ""
 "The extension \"%s\" (version %s) is already installed. You are trying to "
 "downgrade to version %s. Proceed anyway?"
 msgstr "De extensie ‘%s’ (versie %s) is al geïnstalleerd. U probeert te downgraden naar versie %s. Toch doorgaan?"
 
-#: app/dialogs/extensions-dialog.c:288
+#: app/dialogs/extensions-dialog.c:316
 msgid "Downgrade"
 msgstr "Downgraden"
 
-#: app/dialogs/extensions-dialog.c:292
+#: app/dialogs/extensions-dialog.c:320
 #, c-format
 msgid ""
 "The extension \"%s\" (version %s) is already installed. Upgrade to version "
 "%s?"
 msgstr "De extensie ‘%s’ (versie %s) is al geïnstalleerd. Upgraden naar versie %s?"
 
-#: app/dialogs/extensions-dialog.c:297
+#: app/dialogs/extensions-dialog.c:325
 msgid "Upgrade"
 msgstr "Opwaarderen"
 
-#: app/dialogs/extensions-dialog.c:301
+#: app/dialogs/extensions-dialog.c:329
 #, c-format
 msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
 msgstr "De extensie ‘%s’ (versie %s) is al geïnstalleerd. Overschrijven?"
 
-#: app/dialogs/extensions-dialog.c:304
+#: app/dialogs/extensions-dialog.c:332
 msgid "Overwrite"
 msgstr "Overschrijven"
 
@@ -29215,12 +29220,12 @@ msgstr "%s (probeer %s, %s, %s)"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1483
+#: app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "Schakel ‘%s’ IN"
 
-#: app/widgets/gimpwidgets-utils.c:1485
+#: app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "Schakel ‘%s’ UIT"
@@ -29230,7 +29235,7 @@ msgstr "Schakel ‘%s’ UIT"
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1504
+#: app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "‘%s’ selecteren"
@@ -29238,27 +29243,27 @@ msgstr "‘%s’ selecteren"
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: app/widgets/gimpwidgets-utils.c:1535
+#: app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "Activeer het gereedschap ‘%s’"
 
-#: app/widgets/gimpwidgets-utils.c:2134
+#: app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "Ingebouwde grijswaarden (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2141
+#: app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "Ingebouwd RGB (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2161
+#: app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "Preferente grijswaarden (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2170
+#: app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "Preferent RGB (%s)"
