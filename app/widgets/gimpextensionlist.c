@@ -137,9 +137,9 @@ gboolean
 gimp_extension_list_blink (GimpExtensionList *list,
                            GimpExtension     *extension)
 {
-  GList     *rows;
-  GList     *iter;
-  gboolean   success = FALSE;
+  GList    *rows;
+  GList    *iter;
+  gboolean  success = FALSE;
 
   rows = gtk_container_get_children (GTK_CONTAINER (list));
   for (iter = rows; iter; iter = iter->next)
@@ -160,6 +160,46 @@ gimp_extension_list_blink (GimpExtensionList *list,
   g_list_free (rows);
 
   return success;
+}
+
+gboolean
+gimp_extension_list_highlight (GimpExtensionList *list,
+                               GimpExtension     *extension)
+{
+  GList    *rows;
+  GList    *iter;
+  gboolean  success = FALSE;
+
+  rows = gtk_container_get_children (GTK_CONTAINER (list));
+  for (iter = rows; iter; iter = iter->next)
+    {
+      GimpExtension *row_ext;
+      GtkWidget     *outframe = gtk_bin_get_child (GTK_BIN (iter->data));
+
+      row_ext = g_object_get_data (G_OBJECT (outframe), "extension");
+      g_return_val_if_fail (row_ext, FALSE);
+
+      if (extension == row_ext)
+        {
+          gimp_highlight_widget (iter->data, TRUE, NULL, FALSE);
+          success = TRUE;
+          break;
+        }
+    }
+  g_list_free (rows);
+
+  return success;
+}
+
+void
+gimp_extension_list_highlight_none (GimpExtensionList *list)
+{
+  GList *rows;
+  GList *iter;
+
+  rows = gtk_container_get_children (GTK_CONTAINER (list));
+  for (iter = rows; iter; iter = iter->next)
+    gimp_highlight_widget (iter->data, FALSE, NULL, FALSE);
 }
 
 void

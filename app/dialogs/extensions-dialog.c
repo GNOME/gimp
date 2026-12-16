@@ -64,6 +64,8 @@ static void extensions_dialog_reset_bar           (GtkWidget            *dialog)
 static void extensions_dialog_bar_response        (GtkInfoBar           *bar,
                                                    gint                  response_id,
                                                    GtkWidget            *dialog);
+static void extensions_dialog_highlight_extension (GtkWidget            *dialog,
+                                                   GimpExtension        *extension);
 
 
 /*  Public functions  */
@@ -250,6 +252,32 @@ extensions_dialog_error (GtkWidget   *dialog,
 }
 
 void
+extensions_dialog_installed (GtkWidget     *dialog,
+                             GimpExtension *extension)
+{
+  gchar     *message;
+  GtkWidget *bar;
+  GtkLabel  *label;
+
+  extensions_dialog_reset_bar (dialog);
+  extensions_dialog_highlight_extension (dialog, extension);
+
+  bar     = g_object_get_data (G_OBJECT (dialog), "info-bar");
+  label   = g_object_get_data (G_OBJECT (dialog), "info-label");
+  g_return_if_fail (GTK_IS_INFO_BAR (bar) && GTK_IS_LABEL (label));
+
+  message = g_strdup_printf (_("You just installed: %s (%s)"),
+                             gimp_extension_get_name (extension),
+                             gimp_object_get_name (extension));
+  gtk_label_set_text (label, message);
+  gtk_info_bar_set_default_response (GTK_INFO_BAR (bar), GTK_RESPONSE_CLOSE);
+  gtk_info_bar_set_message_type (GTK_INFO_BAR (bar), GTK_MESSAGE_INFO);
+
+  gtk_widget_set_visible (bar, TRUE);
+  gtk_info_bar_set_revealed (GTK_INFO_BAR (bar), TRUE);
+}
+
+void
 extensions_dialog_delay_install (GtkWidget   *dialog,
                                  const gchar *extension_id,
                                  const gchar *extension_version,
@@ -314,29 +342,6 @@ extensions_dialog_delay_install (GtkWidget   *dialog,
   gtk_info_bar_set_revealed (GTK_INFO_BAR (bar), TRUE);
 
   g_free (msg);
-}
-
-void
-extensions_dialog_blink_extension (GtkWidget     *dialog,
-                                   GimpExtension *extension)
-{
-  GtkWidget *list;
-  GtkWidget *stack;
-  GtkWidget *box;
-
-  stack = g_object_get_data (G_OBJECT (dialog), "top-stack");
-  gtk_stack_set_visible_child_name (GTK_STACK (stack), GIMP_EXTENSION_LIST_STACK_CHILD);
-
-  box = g_object_get_data (G_OBJECT (dialog), "prefs-box");
-  gimp_prefs_box_show_page (GIMP_PREFS_BOX (box), GIMP_HELP_EXTENSIONS_INSTALLED);
-  list = g_object_get_data (G_OBJECT (dialog), "user-extensions");
-  gimp_extension_list_blink (GIMP_EXTENSION_LIST (list), extension);
-  if (! gimp_extension_list_blink (GIMP_EXTENSION_LIST (list), extension))
-    {
-      gimp_prefs_box_show_page (GIMP_PREFS_BOX (box), GIMP_HELP_EXTENSIONS_SYSTEM);
-      list = g_object_get_data (G_OBJECT (dialog), "system-extensions");
-      gimp_extension_list_blink (GIMP_EXTENSION_LIST (list), extension);
-    }
 }
 
 
@@ -420,6 +425,11 @@ extensions_dialog_reset_bar (GtkWidget *dialog)
 {
   GtkWidget *widget;
 
+  widget = g_object_get_data (G_OBJECT (dialog), "user-extensions");
+  gimp_extension_list_highlight_none (GIMP_EXTENSION_LIST (widget));
+  widget = g_object_get_data (G_OBJECT (dialog), "system-extensions");
+  gimp_extension_list_highlight_none (GIMP_EXTENSION_LIST (widget));
+
   widget = g_object_get_data (G_OBJECT (dialog), "info-bar");
   gtk_widget_set_visible (widget, FALSE);
 
@@ -456,9 +466,31 @@ extensions_dialog_bar_response (GtkInfoBar *bar,
         }
       /* Pass-through */
     case GTK_RESPONSE_CLOSE:
-      gtk_widget_set_visible (GTK_WIDGET (bar), FALSE);
+      extensions_dialog_reset_bar (dialog);
       break;
     default:
       g_return_if_reached ();
+    }
+}
+
+static void
+extensions_dialog_highlight_extension (GtkWidget     *dialog,
+                                       GimpExtension *extension)
+{
+  GtkWidget *list;
+  GtkWidget *stack;
+  GtkWidget *box;
+
+  stack = g_object_get_data (G_OBJECT (dialog), "top-stack");
+  gtk_stack_set_visible_child_name (GTK_STACK (stack), GIMP_EXTENSION_LIST_STACK_CHILD);
+
+  box = g_object_get_data (G_OBJECT (dialog), "prefs-box");
+  gimp_prefs_box_show_page (GIMP_PREFS_BOX (box), GIMP_HELP_EXTENSIONS_INSTALLED);
+  list = g_object_get_data (G_OBJECT (dialog), "user-extensions");
+  if (! gimp_extension_list_highlight (GIMP_EXTENSION_LIST (list), extension))
+    {
+      gimp_prefs_box_show_page (GIMP_PREFS_BOX (box), GIMP_HELP_EXTENSIONS_SYSTEM);
+      list = g_object_get_data (G_OBJECT (dialog), "system-extensions");
+      gimp_extension_list_highlight (GIMP_EXTENSION_LIST (list), extension);
     }
 }

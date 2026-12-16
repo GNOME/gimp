@@ -48,14 +48,17 @@ struct _GimpExtensionListClass
 };
 
 
-GType        gimp_extension_list_get_type     (void);
+GType        gimp_extension_list_get_type       (void);
 
-GtkWidget  * gimp_extension_list_new          (GimpExtensionManager *manager);
+GtkWidget  * gimp_extension_list_new            (GimpExtensionManager *manager);
 
-gboolean     gimp_extension_list_blink        (GimpExtensionList    *list,
-                                               GimpExtension        *extension);
+gboolean     gimp_extension_list_blink          (GimpExtensionList    *list,
+                                                 GimpExtension        *extension);
+gboolean     gimp_extension_list_highlight      (GimpExtensionList     *list,
+                                                 GimpExtension         *extension);
+void         gimp_extension_list_highlight_none (GimpExtensionList    *list);
 
-void         gimp_extension_list_show_system  (GimpExtensionList    *list);
-void         gimp_extension_list_show_user    (GimpExtensionList    *list);
-void         gimp_extension_list_show_search  (GimpExtensionList    *list,
-                                               const gchar          *search_terms);
+void         gimp_extension_list_show_system    (GimpExtensionList    *list);
+void         gimp_extension_list_show_user      (GimpExtensionList    *list);
+void         gimp_extension_list_show_search    (GimpExtensionList    *list,
+                                                 const gchar          *search_terms);

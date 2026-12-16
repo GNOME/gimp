@@ -904,7 +904,7 @@ gui_extension_installed (GimpExtensionManager *manager,
   dialog = gimp_dialog_factory_dialog_raise (gimp_dialog_factory_get_singleton (),
                                              gimp_get_monitor_at_pointer (), NULL,
                                              "gimp-extensions-dialog", -1);
-  extensions_dialog_blink_extension (dialog, extension);
+  extensions_dialog_installed (dialog, extension);
 }
 
 static gboolean
