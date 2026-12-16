@@ -25,9 +25,9 @@ GtkWidget * extensions_dialog_new             (Gimp          *gimp);
 
 void        extensions_dialog_error           (GtkWidget     *dialog,
                                                const gchar   *message);
+void        extensions_dialog_installed       (GtkWidget     *dialog,
+                                               GimpExtension *extension);
 void        extensions_dialog_delay_install   (GtkWidget     *dialog,
                                                const gchar   *extension_id,
                                                const gchar   *version,
                                                GFile         *extension_file);
-void        extensions_dialog_blink_extension (GtkWidget     *dialog,
-                                               GimpExtension *extension);
