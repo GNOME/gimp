@@ -180,6 +180,42 @@ gimp_drawable_clear_filters (GimpDrawable *drawable)
   gimp_drawable_filters_changed (drawable);
 }
 
+void
+gimp_drawable_duplicate_filters (GimpDrawable *drawable,
+                                 GimpDrawable *new_drawable)
+{
+  GimpContainer *filters;
+  GList         *list;
+
+  g_return_if_fail (GIMP_IS_DRAWABLE (drawable));
+  g_return_if_fail (GIMP_IS_DRAWABLE (new_drawable));
+
+  filters = gimp_drawable_get_filters (drawable);
+
+  for (list = GIMP_LIST (filters)->queue->tail;
+       list;
+       list = g_list_previous (list))
+    {
+      GimpDrawableFilter *filter = list->data;
+
+      if (GIMP_IS_DRAWABLE_FILTER (filter))
+        {
+          GimpDrawableFilter *new_filter;
+
+          new_filter = gimp_drawable_filter_duplicate (new_drawable,
+                                                       filter);
+          if (new_filter != NULL)
+            {
+              gimp_drawable_filter_apply (new_filter, NULL);
+              gimp_drawable_filter_commit (new_filter, TRUE, NULL, FALSE);
+
+              gimp_drawable_filter_layer_mask_freeze (new_filter);
+              g_object_unref (new_filter);
+            }
+        }
+    }
+}
+
 gboolean
 gimp_drawable_has_filter (GimpDrawable *drawable,
                           GimpFilter   *filter)

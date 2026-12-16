@@ -42,6 +42,8 @@ void            gimp_drawable_add_filter            (GimpDrawable *drawable,
 void            gimp_drawable_remove_filter         (GimpDrawable *drawable,
                                                      GimpFilter   *filter);
 void            gimp_drawable_clear_filters         (GimpDrawable *drawable);
+void            gimp_drawable_duplicate_filters     (GimpDrawable *drawable,
+                                                     GimpDrawable *new_drawable);
 
 gboolean        gimp_drawable_has_filter            (GimpDrawable *drawable,
                                                      GimpFilter   *filter);

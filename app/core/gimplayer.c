@@ -1044,6 +1044,9 @@ gimp_layer_duplicate (GimpItem *item,
 
           new_layer->apply_mask = layer->apply_mask;
           new_layer->show_mask  = layer->show_mask;
+
+          gimp_drawable_duplicate_filters (GIMP_DRAWABLE (layer->mask),
+                                           GIMP_DRAWABLE (mask));
         }
     }
 
