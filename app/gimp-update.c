@@ -24,11 +24,6 @@
 #include <json-glib/json-glib.h>
 #include <stdio.h>
 
-#ifdef PLATFORM_OSX
-#include <AvailabilityMacros.h>
-#import <Foundation/Foundation.h>
-#endif /* PLATFORM_OSX */
-
 #ifndef GIMP_CONSOLE_COMPILATION
 #include <gtk/gtk.h>
 #endif
