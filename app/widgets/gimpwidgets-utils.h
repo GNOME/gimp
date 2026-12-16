@@ -94,7 +94,8 @@ void              gimp_pango_layout_set_weight     (PangoLayout          *layout
 
 void              gimp_highlight_widget            (GtkWidget            *widget,
                                                     gboolean              highlight,
-                                                    GdkRectangle         *rect);
+                                                    GdkRectangle         *rect,
+                                                    gboolean              fill);
 void              gimp_widget_blink_rect           (GtkWidget            *widget,
                                                     GdkRectangle         *rect);
 void              gimp_widget_blink                (GtkWidget             *widget);
