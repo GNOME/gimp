@@ -1231,21 +1231,16 @@ gimp_color_frame_update (GimpColorFrame *frame)
           else
             gtk_label_set_text (GTK_LABEL (frame->value_labels[i]),
                                 C_("Color value", "n/a"));
-
-          /* Prevent long color profiles from stretching color frame */
-          if (g_str_has_prefix (names[i], C_("Color", "Profile:")))
-            {
-              gtk_label_set_ellipsize (GTK_LABEL (frame->value_labels[i]),
-                                       PANGO_ELLIPSIZE_END);
-              gtk_label_set_max_width_chars (GTK_LABEL (frame->value_labels[i]),
-                                             15);
-            }
         }
       else
         {
           gtk_label_set_text (GTK_LABEL (frame->name_labels[i]),  " ");
           gtk_label_set_text (GTK_LABEL (frame->value_labels[i]), " ");
         }
+
+      gtk_label_set_ellipsize (GTK_LABEL (frame->value_labels[i]),
+                               PANGO_ELLIPSIZE_END);
+      gtk_label_set_max_width_chars (GTK_LABEL (frame->value_labels[i]), 15);
 
       gtk_widget_set_tooltip_text (GTK_WIDGET (frame->value_labels[i]),
                                    tooltip[i]);
