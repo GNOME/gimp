@@ -2,21 +2,22 @@
 # Copyright (C) 2018 the gimp authors
 # This file is distributed under the same license as the GIMP package.
 # Kiyotaka Nishibori (as nishbone2016) <ml.nishibori.kiyotaka@gmail.com>, 2018-2019.
-# YOSHIDA Shigeto <shigep640509@gmail.com>, 2025.
+# YOSHIDA Shigeto <yoshida.shigeto1964@gmail.com>, 2025-2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gimp master\n"
+"Project-Id-Version: gimp-3.2\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2025-12-28 11:26+0000\n"
-"PO-Revision-Date: 2026-03-03 09:00+0900\n"
-"Last-Translator: YOSHIDA Shigeto <shigep640509@gmail.com>\n"
+"POT-Creation-Date: 2026-10-14 13:38+0000\n"
+"PO-Revision-Date: 2026-11-27 09:00+0900\n"
+"Last-Translator: YOSHIDA Shigeto <yoshida.shigeto1964@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.gnome.org/teams/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.9\n"
 
 #  InfoBefore page is used instead of license page because the GPL only
 #  concerns distribution, not use, and as such doesn't have to be accepted
@@ -49,15 +50,13 @@ msgid ""
 "day-to-day work as it may be unstable, and you could lose your work.%nIf you "
 "encounter any problems, first verify that they haven't already been fixed in "
 "GIT before you contact the developers or report it in GIMP gitlab:%n_https://"
-"gitlab.gnome.org/GNOME/gimp/issues%n%nDo you wish to continue with "
-"installation anyway?"
+"www.gimp.org/bugs%n%nDo you wish to continue with installation anyway?"
 msgstr ""
 "今回インストールする GIMP は開発版で、未完成の機能が含まれ動作も安定していま"
 "せん。このため日常の作業には適しませんし、作業中のデータが失われる可能性もあ"
 "ります。%nもし問題に直面したときは、GIT においても未修正であることを確認のう"
 "え、開発陣へ連絡するか GIMP gitlab へ報告してください。%nGIMP gitlab の URL "
-"は次のとおりです。%n_https://gitlab.gnome.org/GNOME/gimp/issues%n%nインストー"
-"ルを続行しますか?"
+"は次のとおりです。%n_https://www.gimp.org/bugs%n%nインストールを続行しますか?"
 
 #: build/windows/installer/lang/setup.isl.xml.in:30
 #: build/windows/installer/lang/setup.isl.xml.in:43
@@ -145,7 +144,7 @@ msgstr "デバッグシンボル"
 
 #: build/windows/installer/lang/setup.isl.xml.in:104
 msgid "Include information to help with debugging GIMP"
-msgstr "デバッグやバグ報告に役立つ情報"
+msgstr "デバッグやバグ報告に役立つ情報が含まれます"
 
 #: build/windows/installer/lang/setup.isl.xml.in:108
 msgid "Resource development files"
@@ -156,8 +155,8 @@ msgid ""
 "Include some files to help with building GEGL filters and GIMP plug-ins in "
 "MSYS2"
 msgstr ""
-"MSYS2 で GEGL フィルターや GIMP プラグインの構築に役立つファイルをいくつか含"
-"めてください"
+"MSYS2 で GEGL フィルターや GIMP プラグインをビルドするための補助ファイルがい"
+"くつか含まれます"
 
 #: build/windows/installer/lang/setup.isl.xml.in:116
 #: build/windows/installer/lang/setup.isl.xml.in:120
@@ -181,32 +180,29 @@ msgid "Allows you to use GIMP plugins written in Lua scripting language."
 msgstr "Lua で記述されたプラグインを使用可能にするコンポーネントです。"
 
 #: build/windows/installer/lang/setup.isl.xml.in:140
+msgid "JavaScript scripting"
+msgstr "JavaScript スクリプティング"
+
+#: build/windows/installer/lang/setup.isl.xml.in:144
+msgid ""
+"Allows you to use GIMP plugins written in JavaScript scripting language."
+msgstr "JavaScript で記述されたプラグインを使用可能にするコンポーネントです。"
+
+#: build/windows/installer/lang/setup.isl.xml.in:148
 msgid "MyPaint brushes"
 msgstr "MyPaint ブラシ"
 
-#: build/windows/installer/lang/setup.isl.xml.in:144
+#: build/windows/installer/lang/setup.isl.xml.in:152
 msgid "Install the default set of MyPaint brushes"
 msgstr "Mypaint ブラシの標準セット"
 
-#: build/windows/installer/lang/setup.isl.xml.in:148
+#: build/windows/installer/lang/setup.isl.xml.in:156
 msgid "PostScript support"
 msgstr "PostScript のサポート"
 
-#: build/windows/installer/lang/setup.isl.xml.in:152
-msgid "Allow GIMP to load PostScript files"
-msgstr "PostScript ファイルを読み込み可能にするコンポーネント"
-
-#: build/windows/installer/lang/setup.isl.xml.in:156
-msgid "Support for 32-bit plug-ins"
-msgstr "32 ビットプラグインサポート"
-
 #: build/windows/installer/lang/setup.isl.xml.in:160
-msgid ""
-"Include files necessary for using 32-bit plug-ins.%nRequired for TWAIN "
-"support."
-msgstr ""
-"32 ビットプラグイン使用のために必要なファイルです。%nTWAIN のサポートに必須で"
-"す。"
+msgid "Allow GIMP to load PostScript files"
+msgstr "PostScript ファイルを読み込み可能にするコンポーネントです"
 
 #: build/windows/installer/lang/setup.isl.xml.in:165
 msgid "Additional icons:"
@@ -282,6 +278,16 @@ msgstr ""
 #: build/windows/installer/lang/setup.isl.xml.in:225
 msgid "Internal error (%1)."
 msgstr "内部エラーが発生しました (%1)。"
+
+#~ msgid "Support for 32-bit plug-ins"
+#~ msgstr "32 ビットプラグインサポート"
+
+#~ msgid ""
+#~ "Include files necessary for using 32-bit plug-ins.%nRequired for TWAIN "
+#~ "support."
+#~ msgstr ""
+#~ "32 ビットプラグイン使用のために必要なファイルです。%nTWAIN のサポートに必"
+#~ "須です。"
 
 #, fuzzy
 #~ msgid "MS-Windows engine for GTK"
