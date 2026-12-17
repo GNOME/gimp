@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
 "POT-Creation-Date: 2026-12-16 19:57+0000\n"
-"PO-Revision-Date: 2026-12-17 10:03+0800\n"
+"PO-Revision-Date: 2026-12-17 12:45+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -3021,17 +3021,17 @@ msgstr "打开文档历史对话框"
 #: app/actions/dialogs-actions.c:285
 msgctxt "dialogs-action"
 msgid "_Templates Dialog"
-msgstr "模版对话框(_T)"
+msgstr "模板对话框(_T)"
 
 #: app/actions/dialogs-actions.c:286
 msgctxt "dialogs-action"
 msgid "_Templates"
-msgstr "模版(_T)"
+msgstr "模板(_T)"
 
 #: app/actions/dialogs-actions.c:288
 msgctxt "dialogs-action"
 msgid "Open the image templates dialog"
-msgstr "打开图像模版对话框"
+msgstr "打开图像模板对话框"
 
 #: app/actions/dialogs-actions.c:293 app/actions/dialogs-actions.c:294
 msgctxt "dialogs-action"
@@ -18558,14 +18558,14 @@ msgstr "改变大小(_R)"
 
 #: app/dialogs/resize-dialog.c:294
 msgid "Reset the template selection"
-msgstr "重置模版选择"
+msgstr "重置模板选择"
 
 #: app/dialogs/resize-dialog.c:301
 msgid ""
 "Template and image print resolution don't match.\n"
 "Choose how to scale the canvas:"
 msgstr ""
-"模版和图像打印分辨率不匹配。\n"
+"模板和图像打印分辨率不匹配。\n"
 "选择如何缩放画布："
 
 #. offset frame
@@ -18608,7 +18608,7 @@ msgstr "改变文本图层大小将使它们不可编辑"
 #: app/dialogs/resize-dialog.c:771
 #, c-format
 msgid "Scale template to %.2f ppi"
-msgstr "缩放模版为 %.2f ppi"
+msgstr "缩放模板为 %.2f ppi"
 
 #: app/dialogs/resize-dialog.c:776
 #, c-format
