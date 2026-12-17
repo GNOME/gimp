@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
 "POT-Creation-Date: 2026-12-16 21:58+0000\n"
-"PO-Revision-Date: 2026-12-17 12:54+0800\n"
+"PO-Revision-Date: 2026-12-17 12:58+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -11142,7 +11142,7 @@ msgstr "要使用主题的名称。"
 
 #: app/config/gimprc-blurbs.h:554
 msgid "Chooses the color scheme variant of the theme."
-msgstr "选择主题的颜色方案变种。"
+msgstr "选择主题的配色方案变种。"
 
 #: app/config/gimprc-blurbs.h:560
 msgid "The name of the icon theme to use."
@@ -17266,7 +17266,7 @@ msgstr "选择主题"
 
 #: app/dialogs/preferences-dialog.c:2136
 msgid "Color scheme variant (if available)"
-msgstr "颜色方案变种（如果可用）"
+msgstr "配色方案变种（如果可用）"
 
 #: app/dialogs/preferences-dialog.c:2141 app/dialogs/welcome-dialog.c:671
 msgid "_Override icon sizes set by the theme"
@@ -18682,7 +18682,7 @@ msgstr "捐助"
 
 #: app/dialogs/welcome-dialog.c:629
 msgid "Color scheme"
-msgstr "颜色方案"
+msgstr "配色方案"
 
 #: app/dialogs/welcome-dialog.c:655
 msgid "Icon theme"
