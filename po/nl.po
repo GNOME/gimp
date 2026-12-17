@@ -33,8 +33,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-14 02:08+0000\n"
-"PO-Revision-Date: 2026-12-14 10:01+0100\n"
+"POT-Creation-Date: 2026-12-16 21:58+0000\n"
+"PO-Revision-Date: 2026-12-17 11:01+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -230,17 +230,17 @@ msgstr ""
 "Een nieuwe versie van GIMP (%s) werd uitgegeven.\n"
 "Aanbevolen wordt om bij te werken."
 
-#: app/gimp-version.c:72
+#: app/gimp-version.c:75
 #, c-format
 msgid "%s version %s"
 msgstr "%s versie %s"
 
-#: app/gimp-version.c:170 app/gimp-version.c:289
+#: app/gimp-version.c:181 app/gimp-version.c:300
 #, c-format
 msgid "using %s version %s (compiled against version %s)"
 msgstr "%s versie %s wordt gebruikt (gecompileerd met versie %s)"
 
-#: app/gimp-version.c:311
+#: app/gimp-version.c:322
 #, c-format
 msgid "using %s version %s"
 msgstr "%s versie %s wordt gebruikt"
@@ -531,7 +531,7 @@ msgstr "Bewerker gereedschapsvoorinstellingen"
 
 #. Help
 #. fix native search bar not appearing on non-Enligsh locales
-#: app/actions/actions.c:189 app/menus/menus.c:722
+#: app/actions/actions.c:189 app/menus/menus.c:736
 msgid "Help"
 msgstr "Hulp"
 
@@ -608,7 +608,7 @@ msgstr "Tekst"
 msgid "Text Editor"
 msgstr "Tekstverwerker"
 
-#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:629
+#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:634
 msgid "Tool Options"
 msgstr "Gereedschapsopties"
 
@@ -631,7 +631,7 @@ msgstr "Beeld"
 
 #. Windows
 #. fix native windows list not appearing on dock. See: #428
-#: app/actions/actions.c:249 app/menus/menus.c:711
+#: app/actions/actions.c:249 app/menus/menus.c:725
 msgid "Windows"
 msgstr "Vensters"
 
@@ -3215,7 +3215,7 @@ msgid "Show some helpful tips on using GIMP"
 msgstr "Nuttige tips voor het gebruik van GIMP tonen"
 
 #. Welcome Dialog
-#: app/actions/dialogs-actions.c:353 app/menus/menus.c:660
+#: app/actions/dialogs-actions.c:353 app/menus/menus.c:667
 msgctxt "dialogs-action"
 msgid "Welcome Dialog"
 msgstr "Welkomstvenster"
@@ -3245,7 +3245,8 @@ msgctxt "dialogs-action"
 msgid "Search commands by keyword, and run them"
 msgstr "Functies zoeken op steekwoorden en deze uitvoeren"
 
-#: app/actions/dialogs-actions.c:378
+#. Extensions
+#: app/actions/dialogs-actions.c:378 app/menus/menus.c:679
 msgctxt "dialogs-action"
 msgid "Manage _Extensions"
 msgstr "Uitbr_eidingen beheren"
@@ -5687,7 +5688,7 @@ msgstr "Dit kleurverloop bewerken"
 msgid "Save '%s' as POV-Ray"
 msgstr "‘%s’ opslaan als POV-Ray"
 
-#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:900
+#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:903
 msgctxt "help-action"
 msgid "_Help"
 msgstr "_Hulp"
@@ -10331,7 +10332,7 @@ msgstr "Dit venster verplaatsen naar scherm %s"
 msgid "Open Display"
 msgstr "Weergave openen"
 
-#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:79
+#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:90
 #: app/dialogs/file-save-dialog.c:682 app/dialogs/grid-dialog.c:103
 #: app/dialogs/image-new-dialog.c:107 app/dialogs/image-new-dialog.c:327
 #: app/dialogs/input-devices-dialog.c:67 app/dialogs/item-options-dialog.c:148
@@ -10341,7 +10342,7 @@ msgstr "Weergave openen"
 #: app/dialogs/template-options-dialog.c:119
 #: app/display/gimpdisplayshell-filter-dialog.c:88
 #: app/display/gimpdisplayshell-rotate-dialog.c:124
-#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:208
+#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:213
 #: app/tools/gimpfiltertool.c:378 app/widgets/gimpcolordialog.c:493
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
@@ -10387,7 +10388,7 @@ msgctxt "windows-action"
 msgid "Switch to the previous image"
 msgstr "Wisselen naar vorige afbeelding"
 
-#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:889
+#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:892
 msgctxt "windows-action"
 msgid "_Tabs Position"
 msgstr "Positie van _tabbladen"
@@ -13072,7 +13073,7 @@ msgstr "Parasieten"
 #. initialize the module list
 #. Modules
 #: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3673
-#: app/menus/menus.c:686
+#: app/menus/menus.c:700
 msgid "Modules"
 msgstr "Modules"
 
@@ -13171,7 +13172,7 @@ msgstr "Geplakte laag"
 msgid "Global Buffer"
 msgstr "Algemene buffer"
 
-#: app/core/gimpextension.c:286
+#: app/core/gimpextension.c:294
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
@@ -13180,39 +13181,39 @@ msgstr ""
 "Ongeldige metadata AppStream: standaard schermafdruk zoeken voor extensie "
 "\"%s\" mislukt"
 
-#: app/core/gimpextension.c:312
+#: app/core/gimpextension.c:320
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr "Ongeldige metadata AppStream: Fout bij laden van afbeelding: \"%s\""
 
-#: app/core/gimpextension.c:439
+#: app/core/gimpextension.c:447
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr ""
 "Extensie AppData moet van het type \"addon\" zijn, \"%s\" daarentegen "
 "gevonden."
 
-#: app/core/gimpextension.c:455
+#: app/core/gimpextension.c:463
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "Extensie AppData moet volgen op \"org.gimp.GIMP\"."
 
-#: app/core/gimpextension.c:469
+#: app/core/gimpextension.c:477
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr "Extensie AppData id (\"%s\") en map (\"%s\") moeten hetzelfde zijn."
 
-#: app/core/gimpextension.c:497
+#: app/core/gimpextension.c:505
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr "Extensie AppData moet een versie tonen in een <release> label."
 
-#: app/core/gimpextension.c:523
+#: app/core/gimpextension.c:531
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "Niet ondersteunde <relation> \"%s\" (type %s)."
 
-#: app/core/gimpextension.c:538
+#: app/core/gimpextension.c:546
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
@@ -13221,40 +13222,135 @@ msgstr ""
 "<requires><id>org.gimp.GIMP</id></requires> voor versievergelijking is "
 "vereist."
 
-#: app/core/gimpextension.c:868
+#: app/core/gimpextension.c:876
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "‘%s’ is geen relatief pad."
 
-#: app/core/gimpextension.c:902
+#: app/core/gimpextension.c:910
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "‘%s’ is geen afstammeling van de extensie."
 
-#: app/core/gimpextension.c:916
+#: app/core/gimpextension.c:924
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "‘%s’ is geen map."
 
-#: app/core/gimpextension.c:930
+#: app/core/gimpextension.c:938
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "‘%s’ is geen geldig bestand."
 
-#: app/core/gimpextensionmanager.c:880
+#: app/core/gimpextensionmanager.c:949
+#, c-format
+msgid ""
+"The extension file was swapped during installation. We expected to install "
+"\"%s\" version %s, but '%s' contains \"%s\" version %s."
+msgstr ""
+"Het extensiebestand werd gewisseld tijdens het installeren. We verwachten te installeren "
+"\"%s\" versie %s, maar '%s' bevat \"%s\" versie %s."
+
+#: app/core/gimpextensionmanager.c:1034
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "Systeemuitbreidingen kunnen niet worden gedeïnstalleerd."
 
-#: app/core/gimpextensionmanager.c:1132
+#: app/core/gimpextensionmanager.c:1179
+#, c-format
+msgid "The extension \"%s\" is already installed with a newer version."
+msgstr "De extensie \"%s\" is al geïnstalleerd met een nieuwere versie."
+
+#: app/core/gimpextensionmanager.c:1183
+#, c-format
+msgid "The extension \"%s\" is already installed with an older version."
+msgstr "De extensie \"%s\" is al geïnstalleerd met een oudere versie."
+
+#: app/core/gimpextensionmanager.c:1187
+#, c-format
+msgid "The extension \"%s\" is already installed with the same version."
+msgstr "De extensie \"%s\" is al geïnstalleerd met dezelfde versie."
+
+#: app/core/gimpextensionmanager.c:1380
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "Extensie overgeslagen ‘%s’: %s\n"
 
-#: app/core/gimpextensionmanager.c:1140
+#: app/core/gimpextensionmanager.c:1388
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "Onbekend bestand ‘%s’ in uitbreidingsmap overgeslagen.\n"
+
+#: app/core/gimpextensionmanager.c:1492
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr ""
+"Het bestand \"mimetype\" zou een normaal bestand moeten zijn in GIMP-"
+"extensie ‘%s’."
+
+#: app/core/gimpextensionmanager.c:1499
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
+msgstr ""
+"Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat %llu bytes (verwachtte "
+"bestandsgrootte: %llu bytes)."
+
+#: app/core/gimpextensionmanager.c:1517 app/core/gimpextensionmanager.c:1558
+#: app/core/gimpextensionmanager.c:1728 app/core/gimpextensionmanager.c:1746
+#: app/core/gimpextensionmanager.c:1763 app/core/gimpextensionmanager.c:1777
+#, c-format
+msgid "Fatal error when uncompressing GIMP extension '%s': %s"
+msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s"
+
+#: app/core/gimpextensionmanager.c:1536
+#, c-format
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr "Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat geen \"%s\"."
+
+#: app/core/gimpextensionmanager.c:1602
+#, c-format
+msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
+msgstr "GIMP-uitbreiding ‘%s’ map (%s) anders dan AppStream id: %s"
+
+#: app/core/gimpextensionmanager.c:1619
+#, c-format
+msgid "GIMP extension '%s' requires an AppStream file: %s"
+msgstr "GIMP-uitbreiding ‘%s’ vereist een AppStream-bestand: %s"
+
+#: app/core/gimpextensionmanager.c:1632 app/core/gimpextensionmanager.c:1787
+#, c-format
+msgid "Invalid GIMP extension '%s': %s"
+msgstr "Ongeldige GIMP-uitbreiding ‘%s’: %s"
+
+#: app/core/gimpextensionmanager.c:1650 app/core/gimpextensionmanager.c:1810
+#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
+#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
+#: app/xcf/xcf.c:407
+#, c-format
+msgid "Could not open '%s' for reading: "
+msgstr "Kon ‘%s’ niet openen om te lezen: "
+
+#: app/core/gimpextensionmanager.c:1755
+#, c-format
+msgid "Warning when uncompressing GIMP extension '%s': %s\n"
+msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s\n"
+
+#: app/core/gimpextensionmanager.c:1929
+#, c-format
+msgid "Absolute path are forbidden in GIMP extension '%s': %s"
+msgstr "Absoluut pad verboden in GIMP-uitbreiding ‘%s’:%s"
+
+#: app/core/gimpextensionmanager.c:1944
+#, c-format
+msgid "File not allowed in root of GIMP extension '%s': %s"
+msgstr "Bestand niet toegestaan in root van GIMP-uitbreiding ‘%s’: %s"
+
+#: app/core/gimpextensionmanager.c:1957
+#, c-format
+msgid "File not in GIMP extension '%s' folder id '%s': %s"
+msgstr "Bestand niet in GIMP-uitbreiding ‘%s’ folder id ‘%s’: %s"
 
 #: app/core/gimp-gradients.c:65
 msgid "Custom"
@@ -13366,11 +13462,11 @@ msgstr "Map ‘%s’ wordt aangemaakt…"
 msgid "Cannot create folder '%s': %s"
 msgstr "Kan map ‘%s’ niet aanmaken: %s"
 
-#: app/core/gimp-utils.c:651 app/core/gimpfilloptions.c:450
+#: app/core/gimp-utils.c:652 app/core/gimpfilloptions.c:450
 msgid "No patterns available for this operation."
 msgstr "Geen patronen beschikbaar voor deze bewerking."
 
-#: app/core/gimp-utils.c:1194
+#: app/core/gimp-utils.c:1195
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13378,17 +13474,17 @@ msgstr ""
 "Fatale fout bij parsen in Photoshop bronbestand: RLE gecomprimeerde gegevens "
 "zijn corrupt."
 
-#: app/core/gimp-utils.c:1846
+#: app/core/gimp-utils.c:1886
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr "Deze parser ondersteunt geen overlappende lijsten."
 
-#: app/core/gimp-utils.c:1869
+#: app/core/gimp-utils.c:1909
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> moet tussen <ol> of <ul> labels."
 
-#: app/core/gimp-utils.c:1874
+#: app/core/gimp-utils.c:1914
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "Onbekend label <%s>."
@@ -13924,14 +14020,6 @@ msgstr "Fout bij het laden van ‘%s’: "
 #, c-format
 msgid "Error loading '%s'"
 msgstr "Fout bij het laden van ‘%s’"
-
-#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:461 app/file-data/file-data-gex.c:619
-#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
-#: app/xcf/xcf.c:407
-#, c-format
-msgid "Could not open '%s' for reading: "
-msgstr "Kon ‘%s’ niet openen om te lezen: "
 
 #: app/core/gimpdataloaderfactory.c:552
 #, c-format
@@ -16310,7 +16398,7 @@ msgid ""
 msgstr ""
 "Bent u zeker dat u ‘%s’ uit de lijst en van de schijf wilt verwijderen?"
 
-#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:205
+#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:210
 #: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "GIMP-bericht"
@@ -16384,31 +16472,77 @@ msgstr "VG/AG"
 msgid "FG/BG Color"
 msgstr "VG/AG-kleur"
 
-#: app/dialogs/extensions-dialog.c:76
+#: app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "Extensions"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:113 app/dialogs/extensions-dialog.c:114
+#: app/dialogs/extensions-dialog.c:142 app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "Geïnstalleerde uitbreidingen"
 
-#: app/dialogs/extensions-dialog.c:130 app/dialogs/extensions-dialog.c:131
+#: app/dialogs/extensions-dialog.c:159 app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "Systeemuitbreidingen"
 
-#: app/dialogs/extensions-dialog.c:147 app/dialogs/extensions-dialog.c:148
+#: app/dialogs/extensions-dialog.c:176 app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "Installeer uitbreidingen"
 
-#: app/dialogs/extensions-dialog.c:165
+#: app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "Uitbreiding zoeken:"
 
-#: app/dialogs/extensions-dialog.c:181
+#: app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "Uitbreidingen zoeken die overeenkomen met deze sleutelwoorden"
+
+#: app/dialogs/extensions-dialog.c:269
+#, c-format
+#| msgid "You installed GIMP %s!"
+msgid "You just installed: %s (%s)"
+msgstr "U hebt zojuist geïnstalleerd: %s (%s)"
+
+#: app/dialogs/extensions-dialog.c:313
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. You are trying to "
+"downgrade to version %s. Proceed anyway?"
+msgstr ""
+"De extensie \"%s\" (versie %s) is al geïnstalleerd. U probeert "
+"af te waarderen naar versie %s. Toch doorgaan?"
+
+#: app/dialogs/extensions-dialog.c:316
+#| msgctxt "undo-type"
+#| msgid "Engrave"
+msgid "Downgrade"
+msgstr "Afwaarderen"
+
+#: app/dialogs/extensions-dialog.c:320
+#, c-format
+#| msgid "using %s version %s (compiled against version %s)"
+msgid ""
+"The extension \"%s\" (version %s) is already installed. Upgrade to version "
+"%s?"
+msgstr ""
+"De extensie \"%s\" (versie %s) is al geïnstalleerd. Opwaarderen naar versie "
+"%s?"
+
+#: app/dialogs/extensions-dialog.c:325
+msgid "Upgrade"
+msgstr "Opwaarderen"
+
+#: app/dialogs/extensions-dialog.c:329
+#, c-format
+msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
+msgstr "De extensie \"%s\" (versie %s) is al geïnstalleerd. Overschrijven?"
+
+#: app/dialogs/extensions-dialog.c:332
+#| msgctxt "layer-mode"
+#| msgid "Overwrite"
+msgid "Overwrite"
+msgstr "Overschrijven"
 
 #: app/dialogs/file-open-dialog.c:142 app/dialogs/file-open-dialog.c:168
 #: app/dialogs/file-open-dialog.c:291
@@ -17714,7 +17848,7 @@ msgid "Item search"
 msgstr "Item zoeken"
 
 #. Keyboard Shortcuts
-#: app/dialogs/preferences-dialog.c:1984 app/menus/menus.c:679
+#: app/dialogs/preferences-dialog.c:1984 app/menus/menus.c:693
 msgid "Keyboard Shortcuts"
 msgstr "Sneltoetsen"
 
@@ -18487,7 +18621,7 @@ msgstr "Indeling statusbalk"
 
 #. Input Devices
 #: app/dialogs/preferences-dialog.c:3421 app/dialogs/preferences-dialog.c:3422
-#: app/menus/menus.c:672
+#: app/menus/menus.c:686
 msgid "Input Devices"
 msgstr "Invoerapparaten"
 
@@ -19504,7 +19638,7 @@ msgid "Y"
 msgstr "Y"
 
 #. Units
-#: app/display/gimpcursorview.c:249 app/menus/menus.c:693
+#: app/display/gimpcursorview.c:249 app/menus/menus.c:707
 msgid "Units"
 msgstr "Eenheden"
 
@@ -20334,72 +20468,6 @@ msgstr "'%s:' is geen geldig URI-schema"
 msgid "Invalid character sequence in URI"
 msgstr "Ongeldige tekenreeks in URI"
 
-#: app/file-data/file-data-gex.c:191
-#, c-format
-msgid "Absolute path are forbidden in GIMP extension '%s': %s"
-msgstr "Absoluut pad verboden in GIMP-uitbreiding ‘%s’:%s"
-
-#: app/file-data/file-data-gex.c:206
-#, c-format
-msgid "File not allowed in root of GIMP extension '%s': %s"
-msgstr "Bestand niet toegestaan in root van GIMP-uitbreiding ‘%s’: %s"
-
-#: app/file-data/file-data-gex.c:219
-#, c-format
-msgid "File not in GIMP extension '%s' folder id '%s': %s"
-msgstr "Bestand niet in GIMP-uitbreiding ‘%s’ folder id ‘%s’: %s"
-
-#: app/file-data/file-data-gex.c:309
-#, c-format
-msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
-msgstr ""
-"Het bestand \"mimetype\" zou een normaal bestand moeten zijn in GIMP-"
-"extensie ‘%s’."
-
-#: app/file-data/file-data-gex.c:316
-#, c-format
-#| msgid ""
-#| "Het bestandstype \"mimetype\" in GIMP-extensie '%s' bevat %ld bytes "
-#| "(verwachtte bestandsgrootte: %ld bytes)."
-msgid ""
-"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
-"file size: %llu bytes)."
-msgstr ""
-"Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat %llu bytes (verwachtte "
-"bestandsgrootte: %llu bytes)."
-
-#: app/file-data/file-data-gex.c:334 app/file-data/file-data-gex.c:375
-#: app/file-data/file-data-gex.c:537 app/file-data/file-data-gex.c:555
-#: app/file-data/file-data-gex.c:572 app/file-data/file-data-gex.c:586
-#, c-format
-msgid "Fatal error when uncompressing GIMP extension '%s': %s"
-msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s"
-
-#: app/file-data/file-data-gex.c:353
-#, c-format
-msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
-msgstr "Het bestand \"mimetype\" in GIMP-extensie ‘%s’ bevat geen \"%s\"."
-
-#: app/file-data/file-data-gex.c:416
-#, c-format
-msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
-msgstr "GIMP-uitbreiding ‘%s’ map (%s) anders dan AppStream id: %s"
-
-#: app/file-data/file-data-gex.c:430
-#, c-format
-msgid "GIMP extension '%s' requires an AppStream file: %s"
-msgstr "GIMP-uitbreiding ‘%s’ vereist een AppStream-bestand: %s"
-
-#: app/file-data/file-data-gex.c:443 app/file-data/file-data-gex.c:596
-#, c-format
-msgid "Invalid GIMP extension '%s': %s"
-msgstr "Ongeldige GIMP-uitbreiding ‘%s’: %s"
-
-#: app/file-data/file-data-gex.c:564
-#, c-format
-msgid "Warning when uncompressing GIMP extension '%s': %s\n"
-msgstr "Fatale fout tijdens uitpakken GIMP-uitbreiding ‘%s’: %s\n"
-
 #: app/file-data/file-data-gih.c:300
 #, c-format
 msgid "Negative x offset: %d for layer %s corrected."
@@ -20410,19 +20478,19 @@ msgstr "Negatieve X-verplaatsing: %d van laag %s gecorrigeerd."
 msgid "Negative y offset: %d for layer %s corrected."
 msgstr "Negatieve Y-verplaatsing: %d van laag %s gecorrigeerd."
 
-#: app/file-data/file-data.c:61 app/file-data/file-data.c:118
+#: app/file-data/file-data.c:62 app/file-data/file-data.c:119
 msgid "GIMP brush"
 msgstr "GIMP-penseel"
 
-#: app/file-data/file-data.c:195 app/file-data/file-data.c:249
+#: app/file-data/file-data.c:196 app/file-data/file-data.c:250
 msgid "GIMP brush (animated)"
 msgstr "GIMP-penseel (bewegend)"
 
-#: app/file-data/file-data.c:333 app/file-data/file-data.c:386
+#: app/file-data/file-data.c:334 app/file-data/file-data.c:387
 msgid "GIMP pattern"
 msgstr "GIMP patroon"
 
-#: app/file-data/file-data.c:457
+#: app/file-data/file-data.c:458
 msgid "GIMP extension"
 msgstr "GIMP-uitbreiding"
 
@@ -21422,19 +21490,19 @@ msgstr "Waarde"
 msgid "The alpha value"
 msgstr "De alfawaarde"
 
-#: app/gui/gui.c:357
+#: app/gui/gui.c:362
 msgid "Image Recovery"
 msgstr "Beeldherstel"
 
-#: app/gui/gui.c:359
+#: app/gui/gui.c:364
 msgid "_Discard"
 msgstr "Wijzigingen _verwerpen"
 
-#: app/gui/gui.c:360
+#: app/gui/gui.c:365
 msgid "_Recover"
 msgstr "He_rstel"
 
-#: app/gui/gui.c:375
+#: app/gui/gui.c:380
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr "Oeps! Het lijkt erop dat GIMP zich herstelde van een crash!"
 
@@ -21444,7 +21512,7 @@ msgstr "Oeps! Het lijkt erop dat GIMP zich herstelde van een crash!"
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: app/gui/gui.c:384
+#: app/gui/gui.c:389
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -21460,7 +21528,7 @@ msgstr[1] ""
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: app/gui/gui.c:659
+#: app/gui/gui.c:667
 msgid "Documents"
 msgstr "Documenten"
 
@@ -29624,12 +29692,12 @@ msgstr "%s (probeer %s, %s, %s)"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1483
+#: app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "Schakel ‘%s’ IN"
 
-#: app/widgets/gimpwidgets-utils.c:1485
+#: app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "Schakel ‘%s’ UIT"
@@ -29639,7 +29707,7 @@ msgstr "Schakel ‘%s’ UIT"
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1504
+#: app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "‘%s’ selecteren"
@@ -29647,27 +29715,27 @@ msgstr "‘%s’ selecteren"
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: app/widgets/gimpwidgets-utils.c:1535
+#: app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "Activeer het gereedschap ‘%s’"
 
-#: app/widgets/gimpwidgets-utils.c:2134
+#: app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "Ingebouwde grijswaarden (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2141
+#: app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "Ingebouwd RGB (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2161
+#: app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "Preferente grijswaarden (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2170
+#: app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "Preferent RGB (%s)"
@@ -30079,38 +30147,38 @@ msgctxt "edit-action"
 msgid "_Buffer"
 msgstr "_Buffers"
 
-#: menus/image-menu.ui.in.in:151
+#: menus/image-menu.ui.in.in:154
 msgctxt "select-action"
 msgid "_Select"
 msgstr "_Selecteren"
 
-#: menus/image-menu.ui.in.in:157
+#: menus/image-menu.ui.in.in:160
 msgctxt "view-action"
 msgid "_Float"
 msgstr "_Zwevend"
 
 # view-actions = menu: Beeld
-#: menus/image-menu.ui.in.in:184
+#: menus/image-menu.ui.in.in:187
 msgctxt "view-action"
 msgid "_View"
 msgstr "Beel_d"
 
-#: menus/image-menu.ui.in.in:189
+#: menus/image-menu.ui.in.in:192
 msgctxt "view-action"
 msgid "_Zoom"
 msgstr "_Zoomen"
 
-#: menus/image-menu.ui.in.in:214
+#: menus/image-menu.ui.in.in:217
 msgctxt "view-action"
 msgid "_Flip & Rotate"
 msgstr "_Spiegelen en draaien"
 
-#: menus/image-menu.ui.in.in:238
+#: menus/image-menu.ui.in.in:241
 msgctxt "view-action"
 msgid "Move to Screen"
 msgstr "Verplaatsen naar scherm"
 
-#: menus/image-menu.ui.in.in:247
+#: menus/image-menu.ui.in.in:250
 msgctxt "view-action"
 msgid "_Color Management"
 msgstr "_Kleurbeheer"
@@ -30119,32 +30187,32 @@ msgstr "_Kleurbeheer"
 # opties: gevoelsmatig, relative colorimetric, Verzadiging,
 #  absolute colorimetric
 # 03/02/08: bij Adobeprogramma’s is dit de "renderintentie"
-#: menus/image-menu.ui.in.in:254
+#: menus/image-menu.ui.in.in:257
 msgctxt "view-action"
 msgid "Display _Rendering Intent"
 msgstr "_Renderintentie beeldscherm"
 
-#: menus/image-menu.ui.in.in:286
+#: menus/image-menu.ui.in.in:289
 msgctxt "view-action"
 msgid "_Padding Color"
 msgstr "_Opvulkleur"
 
-#: menus/image-menu.ui.in.in:310
+#: menus/image-menu.ui.in.in:313
 msgctxt "image-action"
 msgid "_Image"
 msgstr "_Afbeelding"
 
-#: menus/image-menu.ui.in.in:317
+#: menus/image-menu.ui.in.in:320
 msgctxt "image-action"
 msgid "_Mode"
 msgstr "_Modus"
 
-#: menus/image-menu.ui.in.in:323
+#: menus/image-menu.ui.in.in:326
 msgctxt "image-action"
 msgid "_Encoding"
 msgstr "_Codering"
 
-#: menus/image-menu.ui.in.in:339
+#: menus/image-menu.ui.in.in:342
 msgctxt "image-action"
 msgid "Color Ma_nagement"
 msgstr "_Kleurbeheer"
@@ -30152,98 +30220,98 @@ msgstr "_Kleurbeheer"
 # Tooltip: sets how colors are converted from workspace to the print
 # simulation device.
 # afdrukvoorbeeld/softproof/
-#: menus/image-menu.ui.in.in:356
+#: menus/image-menu.ui.in.in:359
 msgctxt "image-action"
 msgid "Soft-Proofing Re_ndering Intent"
 msgstr "_Renderintentie afdrukvoorbeeld"
 
-#: menus/image-menu.ui.in.in:370
+#: menus/image-menu.ui.in.in:373
 msgctxt "image-action"
 msgid "_Transform"
 msgstr "_Transformeren"
 
-#: menus/image-menu.ui.in.in:403
+#: menus/image-menu.ui.in.in:406
 msgctxt "image-action"
 msgid "_Guides"
 msgstr "_Hulplijnen"
 
-#: menus/image-menu.ui.in.in:411
+#: menus/image-menu.ui.in.in:414
 msgctxt "image-action"
 msgid "Meta_data"
 msgstr "M_etadata"
 
 # BUG: meervoud is hier beter: Lagen ipv Laag
-#: menus/image-menu.ui.in.in:419
+#: menus/image-menu.ui.in.in:422
 msgctxt "layers-action"
 msgid "_Layer"
 msgstr "_Laag"
 
-#: menus/image-menu.ui.in.in:445
+#: menus/image-menu.ui.in.in:448
 msgctxt "layers-action"
 msgid "Stac_k"
 msgstr "_Stapel"
 
 # maskeren
-#: menus/image-menu.ui.in.in:462
+#: menus/image-menu.ui.in.in:465
 msgctxt "layers-action"
 msgid "_Mask"
 msgstr "_Masker"
 
-#: menus/image-menu.ui.in.in:484
+#: menus/image-menu.ui.in.in:487
 msgctxt "layers-action"
 msgid "Tr_ansparency"
 msgstr "T_ransparantie"
 
-#: menus/image-menu.ui.in.in:502
+#: menus/image-menu.ui.in.in:505
 msgctxt "layers-action"
 msgid "_Transform"
 msgstr "_Transformeren"
 
-#: menus/image-menu.ui.in.in:532
+#: menus/image-menu.ui.in.in:535
 msgctxt "image-action"
 msgid "_Colors"
 msgstr "_Kleuren"
 
-#: menus/image-menu.ui.in.in:553
+#: menus/image-menu.ui.in.in:556
 msgctxt "image-action"
 msgid "_Auto"
 msgstr "Auto_matisch"
 
 # frame for Comment
-#: menus/image-menu.ui.in.in:561
+#: menus/image-menu.ui.in.in:564
 msgctxt "image-action"
 msgid "C_omponents"
 msgstr "_Componenten"
 
-#: menus/image-menu.ui.in.in:567
+#: menus/image-menu.ui.in.in:570
 msgctxt "image-action"
 msgid "D_esaturate"
 msgstr "_Grijswaarden"
 
-#: menus/image-menu.ui.in.in:574
+#: menus/image-menu.ui.in.in:577
 msgctxt "image-action"
 msgid "_Map"
 msgstr "_Projecteren"
 
-#: menus/image-menu.ui.in.in:585
+#: menus/image-menu.ui.in.in:588
 msgctxt "image-action"
 msgid "_Tone Mapping"
 msgstr "_Toonmappen"
 
-#: menus/image-menu.ui.in.in:592
+#: menus/image-menu.ui.in.in:595
 msgctxt "image-action"
 msgid "I_nfo"
 msgstr "I_nfo"
 
 # Attention! Singular in Dutch!
-#: menus/image-menu.ui.in.in:610
+#: menus/image-menu.ui.in.in:613
 msgctxt "tools-action"
 msgid "_Tools"
 msgstr "_Gereedschap"
 
 # Selectiegereedschap
 # het is hier duidelijker om ’tools’ niet mee te vertalen
-#: menus/image-menu.ui.in.in:613
+#: menus/image-menu.ui.in.in:616
 msgctxt "tools-action"
 msgid "_Selection Tools"
 msgstr "_Selectie"
@@ -30251,7 +30319,7 @@ msgstr "_Selectie"
 # het zijn penselen en potloden/stiften.
 # schilderen en tekenen kan dus allebei.
 # tekenen vond ik net iets duidelijker
-#: menus/image-menu.ui.in.in:626
+#: menus/image-menu.ui.in.in:629
 msgctxt "tools-action"
 msgid "_Paint Tools"
 msgstr "T_ekenen"
@@ -30259,151 +30327,151 @@ msgstr "T_ekenen"
 # Transformatie/transformeren
 # is niet consequent met ‘tekenen’ of ‘schilderen’
 # maar het is hier mooier dan Transformeren
-#: menus/image-menu.ui.in.in:643
+#: menus/image-menu.ui.in.in:646
 msgctxt "tools-action"
 msgid "_Transform Tools"
 msgstr "_Transformeren"
 
 # de F was nog ongebruikt
-#: menus/image-menu.ui.in.in:682
+#: menus/image-menu.ui.in.in:685
 msgctxt "filters-action"
 msgid "Filte_rs"
 msgstr "_Filters"
 
-#: menus/image-menu.ui.in.in:687
+#: menus/image-menu.ui.in.in:690
 msgctxt "filters-action"
 msgid "Recently Used"
 msgstr "Onlangs gebr_uikt"
 
-#: menus/image-menu.ui.in.in:696
+#: menus/image-menu.ui.in.in:699
 msgctxt "filters-action"
 msgid "_Blur"
 msgstr "_Vervagen"
 
 # verbeteren/versterken/verscherpen
-#: menus/image-menu.ui.in.in:711
+#: menus/image-menu.ui.in.in:714
 msgctxt "filters-action"
 msgid "En_hance"
 msgstr "Ver_beteren"
 
-#: menus/image-menu.ui.in.in:721
+#: menus/image-menu.ui.in.in:724
 msgctxt "filters-action"
 msgid "_Distorts"
 msgstr "Vervor_men"
 
-#: menus/image-menu.ui.in.in:740
+#: menus/image-menu.ui.in.in:743
 msgctxt "filters-action"
 msgid "_Light and Shadow"
 msgstr "_Licht en schaduw"
 
-#: menus/image-menu.ui.in.in:755
+#: menus/image-menu.ui.in.in:758
 msgctxt "filters-action"
 msgid "_Noise"
 msgstr "_Ruis"
 
-#: menus/image-menu.ui.in.in:765
+#: menus/image-menu.ui.in.in:768
 msgctxt "filters-action"
 msgid "Edge-De_tect"
 msgstr "R_anden"
 
-#: menus/image-menu.ui.in.in:774
+#: menus/image-menu.ui.in.in:777
 msgctxt "filters-action"
 msgid "_Generic"
 msgstr "_Generiek"
 
-#: menus/image-menu.ui.in.in:785
+#: menus/image-menu.ui.in.in:788
 msgctxt "filters-action"
 msgid "C_ombine"
 msgstr "C_ombineren"
 
-#: menus/image-menu.ui.in.in:788
+#: menus/image-menu.ui.in.in:791
 msgctxt "filters-action"
 msgid "_Artistic"
 msgstr "_Artistiek"
 
-#: menus/image-menu.ui.in.in:800
+#: menus/image-menu.ui.in.in:803
 msgctxt "filters-action"
 msgid "_Decor"
 msgstr "_Decoreren"
 
-#: menus/image-menu.ui.in.in:803
+#: menus/image-menu.ui.in.in:806
 msgctxt "filters-action"
 msgid "_Map"
 msgstr "_Projecteren"
 
 # betere vertaling?
-#: menus/image-menu.ui.in.in:815
+#: menus/image-menu.ui.in.in:818
 msgctxt "filters-action"
 msgid "_Render"
 msgstr "Gene_reren"
 
-#: menus/image-menu.ui.in.in:818
+#: menus/image-menu.ui.in.in:821
 msgctxt "filters-action"
 msgid "_Fractals"
 msgstr "_Fractals"
 
-#: menus/image-menu.ui.in.in:821
+#: menus/image-menu.ui.in.in:824
 msgctxt "filters-action"
 msgid "N_oise"
 msgstr "_Ruis"
 
-#: menus/image-menu.ui.in.in:829
+#: menus/image-menu.ui.in.in:832
 msgctxt "filters-action"
 msgid "_Pattern"
 msgstr "_Patroon"
 
-#: menus/image-menu.ui.in.in:842
+#: menus/image-menu.ui.in.in:845
 msgctxt "filters-action"
 msgid "_Web"
 msgstr "We_b"
 
-#: menus/image-menu.ui.in.in:848
+#: menus/image-menu.ui.in.in:851
 msgctxt "filters-action"
 msgid "An_imation"
 msgstr "Ani_meren"
 
-#: menus/image-menu.ui.in.in:851
+#: menus/image-menu.ui.in.in:854
 msgctxt "filters-action"
 msgid "De_velopment"
 msgstr "Ontwikkeling"
 
-#: menus/image-menu.ui.in.in:853
+#: menus/image-menu.ui.in.in:856
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
 msgstr "Plug-in _Voorbeelden"
 
-#: menus/image-menu.ui.in.in:856
+#: menus/image-menu.ui.in.in:859
 msgctxt "filters-action"
 msgid "_Python-Fu"
 msgstr "_Python-Fu"
 
-#: menus/image-menu.ui.in.in:859
+#: menus/image-menu.ui.in.in:862
 msgctxt "filters-action"
 msgid "_Script-Fu"
 msgstr "_Script-Fu"
 
-#: menus/image-menu.ui.in.in:866
+#: menus/image-menu.ui.in.in:869
 msgctxt "windows-action"
 msgid "_Windows"
 msgstr "_Vensters"
 
-#: menus/image-menu.ui.in.in:869
+#: menus/image-menu.ui.in.in:872
 msgctxt "windows-action"
 msgid "_Recently Closed Docks"
 msgstr "_Onlangs gesloten dokken"
 
 # Dokbaar/aanlegbaar/aankoppelbaar
-#: menus/image-menu.ui.in.in:873
+#: menus/image-menu.ui.in.in:876
 msgctxt "windows-action"
 msgid "_Dockable Dialogs"
 msgstr "_Dokbare vensters"
 
-#: menus/image-menu.ui.in.in:905
+#: menus/image-menu.ui.in.in:908
 msgctxt "help-action"
 msgid "_User Manual"
 msgstr "Gebruikers_handleiding"
 
-#: menus/image-menu.ui.in.in:924
+#: menus/image-menu.ui.in.in:927
 msgctxt "help-action"
 msgid "_GIMP Online"
 msgstr "_GIMP online"
@@ -30956,10 +31024,6 @@ msgstr "Menu Geschiedenis"
 #~ msgctxt "undo-type"
 #~ msgid "Emboss"
 #~ msgstr "Reliëf"
-
-#~ msgctxt "undo-type"
-#~ msgid "Engrave"
-#~ msgstr "Graveren"
 
 #~ msgctxt "undo-type"
 #~ msgid "Color Exchange"
