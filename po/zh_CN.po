@@ -23,8 +23,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-15 23:10+0000\n"
-"PO-Revision-Date: 2026-12-16 14:48+0800\n"
+"POT-Creation-Date: 2026-12-16 19:57+0000\n"
+"PO-Revision-Date: 2026-12-17 10:03+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -188,15 +188,7 @@ msgstr "GIMP 现在作为后台进程运行。您可以随时按 Ctrl-C（SIGINT
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "如果您想要立即退出，可以带 --quit 命令选项调用 GIMP。"
 
-#: app/gimp-update.c:434
-msgid "Perhaps you are missing GIO backends and need to install GVFS?"
-msgstr "可能您缺少 GIO 后端而需要安装 GVFS？"
-
-#: app/gimp-update.c:439
-msgid "Perhaps you are missing GIO backends."
-msgstr "可能您缺少 GIO 后端。"
-
-#: app/gimp-update.c:476
+#: app/gimp-update.c:418
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -205,17 +197,17 @@ msgstr ""
 "新版本的 GIMP（%s）已经发布。\n"
 "推荐进行更新。"
 
-#: app/gimp-version.c:72
+#: app/gimp-version.c:75
 #, c-format
 msgid "%s version %s"
 msgstr "%s 版本 %s"
 
-#: app/gimp-version.c:170 app/gimp-version.c:289
+#: app/gimp-version.c:181 app/gimp-version.c:300
 #, c-format
 msgid "using %s version %s (compiled against version %s)"
 msgstr "使用 %s 版本 %s（针对版本 %s 编译）"
 
-#: app/gimp-version.c:311
+#: app/gimp-version.c:322
 #, c-format
 msgid "using %s version %s"
 msgstr "使用 %s 版本 %s"
@@ -10240,7 +10232,7 @@ msgstr "移动此窗口至屏幕 %s"
 msgid "Open Display"
 msgstr "打开显示器"
 
-#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:88
+#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:90
 #: app/dialogs/file-save-dialog.c:682 app/dialogs/grid-dialog.c:103
 #: app/dialogs/image-new-dialog.c:107 app/dialogs/image-new-dialog.c:327
 #: app/dialogs/input-devices-dialog.c:67 app/dialogs/item-options-dialog.c:148
@@ -13138,30 +13130,38 @@ msgstr "正在创建文件夹“%s”…"
 msgid "Cannot create folder '%s': %s"
 msgstr "无法创建“%s”文件夹：%s"
 
-#: app/core/gimp-utils.c:652 app/core/gimpfilloptions.c:585
+#: app/core/gimp-utils.c:671 app/core/gimpfilloptions.c:585
 msgid "No patterns available for this operation."
 msgstr "没有可供此操作使用的图案。"
 
-#: app/core/gimp-utils.c:1229
+#: app/core/gimp-utils.c:1248
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
 msgstr "Photoshop 资源文件中出现致命解析错误：RLE 压缩数据损坏。"
 
-#: app/core/gimp-utils.c:1939
+#: app/core/gimp-utils.c:2030
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr "该解析器不支持瓦状层叠式列表。"
 
-#: app/core/gimp-utils.c:1962
+#: app/core/gimp-utils.c:2053
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> 必须内置 <ol> 或 <ul> 标签。"
 
-#: app/core/gimp-utils.c:1967
+#: app/core/gimp-utils.c:2058
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "未知标签 <%s>。"
+
+#: app/core/gimp-utils.c:2271
+msgid "Perhaps you are missing GIO backends and need to install GVFS?"
+msgstr "可能您缺少 GIO 后端而需要安装 GVFS？"
+
+#: app/core/gimp-utils.c:2276
+msgid "Perhaps you are missing GIO backends."
+msgstr "可能您缺少 GIO 后端。"
 
 #: app/core/gimpbrush-load.c:159
 #, c-format
@@ -16092,60 +16092,65 @@ msgstr "前景/背景"
 msgid "FG/BG Color"
 msgstr "前景/背景颜色"
 
-#: app/dialogs/extensions-dialog.c:85
+#: app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "扩展"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:140 app/dialogs/extensions-dialog.c:141
+#: app/dialogs/extensions-dialog.c:142 app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "已安装扩展"
 
-#: app/dialogs/extensions-dialog.c:157 app/dialogs/extensions-dialog.c:158
+#: app/dialogs/extensions-dialog.c:159 app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "系统扩展"
 
-#: app/dialogs/extensions-dialog.c:174 app/dialogs/extensions-dialog.c:175
+#: app/dialogs/extensions-dialog.c:176 app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "安装扩展"
 
-#: app/dialogs/extensions-dialog.c:192
+#: app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "搜索扩展："
 
-#: app/dialogs/extensions-dialog.c:208
+#: app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "搜索匹配这些关键词的扩展"
 
-#: app/dialogs/extensions-dialog.c:285
+#: app/dialogs/extensions-dialog.c:269
+#, c-format
+msgid "You just installed: %s (%s)"
+msgstr "您刚已安装：%s（%s）"
+
+#: app/dialogs/extensions-dialog.c:313
 #, c-format
 msgid ""
 "The extension \"%s\" (version %s) is already installed. You are trying to "
 "downgrade to version %s. Proceed anyway?"
 msgstr "扩展“%s”（版本 %s）已经安装。您正在将其降级到版本 %s。仍然执行吗？"
 
-#: app/dialogs/extensions-dialog.c:288
+#: app/dialogs/extensions-dialog.c:316
 msgid "Downgrade"
 msgstr "降级"
 
-#: app/dialogs/extensions-dialog.c:292
+#: app/dialogs/extensions-dialog.c:320
 #, c-format
 msgid ""
 "The extension \"%s\" (version %s) is already installed. Upgrade to version "
 "%s?"
 msgstr "扩展“%s”（版本 %s）已经安装。升级到版本 %s 吗？"
 
-#: app/dialogs/extensions-dialog.c:297
+#: app/dialogs/extensions-dialog.c:325
 msgid "Upgrade"
 msgstr "升级"
 
-#: app/dialogs/extensions-dialog.c:301
+#: app/dialogs/extensions-dialog.c:329
 #, c-format
 msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
 msgstr "扩展“%s”（版本 %s）已经安装。覆盖吗？"
 
-#: app/dialogs/extensions-dialog.c:304
+#: app/dialogs/extensions-dialog.c:332
 msgid "Overwrite"
 msgstr "覆盖"
 
@@ -28954,12 +28959,12 @@ msgstr "%s（尝试 %s, %s, %s）"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1483
+#: app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "开启“%s”"
 
-#: app/widgets/gimpwidgets-utils.c:1485
+#: app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "关闭“%s”"
@@ -28969,7 +28974,7 @@ msgstr "关闭“%s”"
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1504
+#: app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "选择“%s”"
@@ -28977,27 +28982,27 @@ msgstr "选择“%s”"
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: app/widgets/gimpwidgets-utils.c:1535
+#: app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "激活“%s”工具"
 
-#: app/widgets/gimpwidgets-utils.c:2134
+#: app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "内置灰度（%s）"
 
-#: app/widgets/gimpwidgets-utils.c:2141
+#: app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "内置 RGB（%s）"
 
-#: app/widgets/gimpwidgets-utils.c:2161
+#: app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "首选灰度（%s）"
 
-#: app/widgets/gimpwidgets-utils.c:2170
+#: app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "首选 RGB（%s）"
