@@ -1238,6 +1238,10 @@ gimp_color_frame_update (GimpColorFrame *frame)
           gtk_label_set_text (GTK_LABEL (frame->value_labels[i]), " ");
         }
 
+      gtk_label_set_ellipsize (GTK_LABEL (frame->value_labels[i]),
+                               PANGO_ELLIPSIZE_END);
+      gtk_label_set_max_width_chars (GTK_LABEL (frame->value_labels[i]), 15);
+
       gtk_widget_set_tooltip_text (GTK_WIDGET (frame->value_labels[i]),
                                    tooltip[i]);
     }
