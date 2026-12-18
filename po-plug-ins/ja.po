@@ -13,9 +13,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-10 23:38+0000\n"
+"POT-Creation-Date: 2026-12-14 01:58+0000\n"
 "PO-Revision-Date: 2026-12-11 09:00+0900\n"
-"Last-Translator: YOSHIDA Shigeto <shigep640509@gmail.com>\n"
+"Last-Translator: YOSHIDA Shigeto <yoshida.shigeto1964@gmail.com\n"
 "Language-Team: Japanese <https://l10n.gnome.org/teams/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
@@ -69,7 +69,7 @@ msgstr "C 言語で開発したプラグインの作成例"
 #: plug-ins/common/busy-dialog.c:290 plug-ins/common/cml-explorer.c:1374
 #: plug-ins/common/cml-explorer.c:2144 plug-ins/common/cml-explorer.c:2354
 #: plug-ins/common/curve-bend.c:1892 plug-ins/common/curve-bend.c:1927
-#: plug-ins/common/file-gif-export.c:1230 plug-ins/common/file-heif.c:2513
+#: plug-ins/common/file-gif-export.c:1230 plug-ins/common/file-heif.c:2514
 #: plug-ins/common/file-pdf-export.c:1054 plug-ins/common/file-pdf-load.c:585
 #: plug-ins/common/qbist.c:839 plug-ins/common/qbist.c:881
 #: plug-ins/common/sphere-designer.c:2294
@@ -144,7 +144,7 @@ msgstr "JavaScript (GJS) で開発したプラグインの作成例"
 #: extensions/goat-exercises/goat-exercise-gjs.js:98
 #: extensions/goat-exercises/goat-exercise-lua.lua:75
 #: extensions/goat-exercises/goat-exercise-py3.py:81
-#: plug-ins/common/cml-explorer.c:1375 plug-ins/common/file-heif.c:2514
+#: plug-ins/common/cml-explorer.c:1375 plug-ins/common/file-heif.c:2515
 #: plug-ins/common/file-pdf-load.c:586 plug-ins/common/sphere-designer.c:2659
 #: plug-ins/common/unit-editor.c:290 plug-ins/file-exr/file-exr.c:457
 #: plug-ins/file-psd/psd-load.c:4176 plug-ins/flame/flame.c:824
@@ -636,13 +636,13 @@ msgstr "ブラインド"
 #: plug-ins/common/file-pix.c:431 plug-ins/common/file-png.c:1082
 #: plug-ins/common/file-pnm.c:850 plug-ins/common/file-qoi.c:296
 #: plug-ins/common/file-raw-data.c:838 plug-ins/common/file-raw-data.c:1974
-#: plug-ins/common/file-sunras.c:1061 plug-ins/common/file-tga.c:1103
+#: plug-ins/common/file-sunras.c:1061 plug-ins/common/file-tga.c:1107
 #: plug-ins/common/file-tim.c:403 plug-ins/common/file-tim.c:556
 #: plug-ins/common/file-wbmp.c:402 plug-ins/common/file-wbmp.c:479
 #: plug-ins/common/file-xbm.c:892 plug-ins/common/film.c:868
 #: plug-ins/common/smooth-palette.c:301 plug-ins/common/tile.c:398
 #: plug-ins/file-bmp/bmp-load.c:809 plug-ins/file-exr/file-exr.c:301
-#: plug-ins/file-faxg3/faxg3.c:583 plug-ins/file-fits/fits.c:713
+#: plug-ins/file-faxg3/faxg3.c:589 plug-ins/file-fits/fits.c:713
 #: plug-ins/file-jpeg/jpeg-load.c:254
 #: plug-ins/file-psd/psd-image-res-load.c:1120
 #: plug-ins/file-psd/psd-load.c:3332 plug-ins/file-sgi/sgi.c:456
@@ -1266,7 +1266,7 @@ msgstr "CML エクスプローラーのパラメーター保存"
 #: plug-ins/common/file-pcx.c:1261 plug-ins/common/file-pdf-export.c:683
 #: plug-ins/common/file-png.c:1945 plug-ins/common/file-raw-data.c:1542
 #: plug-ins/common/file-raw-data.c:1571 plug-ins/common/file-sunras.c:616
-#: plug-ins/common/file-tga.c:1218 plug-ins/common/file-tim.c:778
+#: plug-ins/common/file-tga.c:1224 plug-ins/common/file-tim.c:778
 #: plug-ins/common/file-xmc.c:1294 plug-ins/common/sphere-designer.c:2208
 #: plug-ins/file-bmp/bmp-export.c:336 plug-ins/file-fli/fli-gimp.c:809
 #: plug-ins/file-icns/file-icns-export.c:442
@@ -2746,7 +2746,7 @@ msgstr "'%s': パレットデータの読み取り中にエラーが発生した
 #: plug-ins/common/file-png.c:1937 plug-ins/common/file-pnm.c:1634
 #: plug-ins/common/file-ps.c:1375 plug-ins/common/file-qoi.c:351
 #: plug-ins/common/file-sunras.c:607 plug-ins/common/file-svg.c:799
-#: plug-ins/common/file-tga.c:1210 plug-ins/common/file-tim.c:770
+#: plug-ins/common/file-tga.c:1216 plug-ins/common/file-tim.c:770
 #: plug-ins/common/file-xbm.c:1041 plug-ins/common/file-xpm.c:720
 #: plug-ins/common/file-xwd.c:693 plug-ins/file-bmp/bmp-export.c:328
 #: plug-ins/file-fits/fits.c:686 plug-ins/file-fli/fli-gimp.c:776
@@ -3809,42 +3809,42 @@ msgstr ""
 msgid "image content"
 msgstr "画像のコメント"
 
-#: plug-ins/common/file-heif.c:1713
+#: plug-ins/common/file-heif.c:1714
 #, c-format
 msgid "Exporting '%s' using %s encoder"
 msgstr "%2$s エンコーダーを使用して '%1$s' をエクスポートしています"
 
-#: plug-ins/common/file-heif.c:1761 plug-ins/common/file-heif.c:2154
+#: plug-ins/common/file-heif.c:1762 plug-ins/common/file-heif.c:2155
 #, c-format
 msgid "Encoding HEIF image failed: %s"
 msgstr "HEIF 画像のエンコードに失敗しましtた: %s"
 
-#: plug-ins/common/file-heif.c:2275
+#: plug-ins/common/file-heif.c:2276
 #, c-format
 msgid "Writing HEIF image failed: %s"
 msgstr "HEIF 画像の書き込みに失敗しました。 %s"
 
-#: plug-ins/common/file-heif.c:2364
+#: plug-ins/common/file-heif.c:2365
 msgid "primary"
 msgstr "優先"
 
-#: plug-ins/common/file-heif.c:2509
+#: plug-ins/common/file-heif.c:2510
 msgid "Load HEIF Image"
 msgstr "HEIF 画像を読み込みます"
 
-#: plug-ins/common/file-heif.c:2530
+#: plug-ins/common/file-heif.c:2531
 msgid "Select Image"
 msgstr "画像を選択"
 
-#: plug-ins/common/file-heif.c:2679 plug-ins/common/file-jpegxl.c:2032
+#: plug-ins/common/file-heif.c:2680 plug-ins/common/file-jpegxl.c:2032
 msgid "8 bit/channel"
 msgstr "8 bit/ch"
 
-#: plug-ins/common/file-heif.c:2680
+#: plug-ins/common/file-heif.c:2681
 msgid "10 bit/channel"
 msgstr "10 bit/ch"
 
-#: plug-ins/common/file-heif.c:2681
+#: plug-ins/common/file-heif.c:2682
 msgid "12 bit/channel"
 msgstr "12 bit/ch"
 
@@ -6311,7 +6311,7 @@ msgstr "パレットファイル(_P)"
 msgid "The file containing palette data"
 msgstr "ファイル中にパレットデータが含まれていいます"
 
-#: plug-ins/common/file-raw-data.c:462 plug-ins/common/file-raw-data.c:3000
+#: plug-ins/common/file-raw-data.c:462 plug-ins/common/file-raw-data.c:3009
 msgid "Digital Elevation Model data"
 msgstr "DEM データ"
 
@@ -6395,7 +6395,7 @@ msgstr ""
 msgid "Could not open '%s' for size verification: %s"
 msgstr "'%s' をサイズ検証用に開けません: %s"
 
-#: plug-ins/common/file-raw-data.c:2879
+#: plug-ins/common/file-raw-data.c:2888
 msgid "Load Image from Raw Data"
 msgstr "Raw データから画像読み込み"
 
@@ -6403,43 +6403,43 @@ msgstr "Raw データから画像読み込み"
 #. * used for 3D surface modeling or relief maps; so it must be
 #. * translated by the proper technical term in your language.
 #.
-#: plug-ins/common/file-raw-data.c:2994
+#: plug-ins/common/file-raw-data.c:3003
 msgid "Digital Elevation Model data (1 arc-second)"
 msgstr "デジタル標高モデルデータ (1 秒角)"
 
-#: plug-ins/common/file-raw-data.c:2997
+#: plug-ins/common/file-raw-data.c:3006
 msgid "Digital Elevation Model data (3 arc-seconds)"
 msgstr "デジタル標高モデルデータ (3 秒角)"
 
-#: plug-ins/common/file-raw-data.c:3004
+#: plug-ins/common/file-raw-data.c:3013
 msgid "Image"
 msgstr "画像"
 
-#: plug-ins/common/file-raw-data.c:3016
+#: plug-ins/common/file-raw-data.c:3025
 msgid "Palette"
 msgstr "パレット"
 
 #. TRANSLATORS: %s is a sample to describe the planar configuration
 #. * (e.g. RGB,RGB,RGB vs RRR,GGG,BBB).
 #.
-#: plug-ins/common/file-raw-data.c:3106
+#: plug-ins/common/file-raw-data.c:3115
 #, c-format
 msgid "_Contiguous (%s)"
 msgstr "連続している %s を選択(_C)"
 
-#: plug-ins/common/file-raw-data.c:3108
+#: plug-ins/common/file-raw-data.c:3117
 msgid "_Contiguous"
 msgstr "連続している部分を選択(_C)"
 
 #. TRANSLATORS: %s is a sample to describe the planar configuration
 #. * (e.g. RGB,RGB,RGB vs RRR,GGG,BBB).
 #.
-#: plug-ins/common/file-raw-data.c:3114
+#: plug-ins/common/file-raw-data.c:3123
 #, c-format
 msgid "_Planar (%s)"
 msgstr "平面型 (%s)(_P)"
 
-#: plug-ins/common/file-raw-data.c:3116
+#: plug-ins/common/file-raw-data.c:3125
 msgid "_Planar"
 msgstr "平面型 RGB(_P)"
 
@@ -8387,11 +8387,11 @@ msgstr "出力レベル:"
 msgid "Get _Sample Colors"
 msgstr "ソース色の取得(_S)"
 
-#: plug-ins/common/sample-colorize.c:2591
+#: plug-ins/common/sample-colorize.c:2586
 msgid "Sample analyze"
 msgstr "サンプルを解析しています"
 
-#: plug-ins/common/sample-colorize.c:3002
+#: plug-ins/common/sample-colorize.c:2997
 msgid "Remap colorized"
 msgstr "色を置き換えています"
 
@@ -10067,7 +10067,7 @@ msgstr "RGB データ用の bpp 値が不正です: %d"
 msgid "Invalid bpp value for luminance data: %d"
 msgstr "輝度データ用の bpp 値が不正です: %d"
 
-#: plug-ins/file-dds/ddsread.c:995 plug-ins/file-faxg3/faxg3.c:569
+#: plug-ins/file-dds/ddsread.c:995 plug-ins/file-faxg3/faxg3.c:575
 #, c-format
 msgid "Invalid image dimensions (%d x %d). Image may be corrupt."
 msgstr "不正な画像寸法 (%d x %d) です。画像が壊れているかもしれません。"
@@ -10169,12 +10169,12 @@ msgstr ""
 msgid "G3 fax image"
 msgstr "G3 fax 画像"
 
-#: plug-ins/file-faxg3/faxg3.c:304 plug-ins/file-faxg3/faxg3.c:602
+#: plug-ins/file-faxg3/faxg3.c:304 plug-ins/file-faxg3/faxg3.c:608
 #, c-format
 msgid "Could not create buffer to process image data."
 msgstr "画像データを処理するためのバッファーが生成できません。"
 
-#: plug-ins/file-faxg3/faxg3.c:579
+#: plug-ins/file-faxg3/faxg3.c:585
 #, c-format
 msgid "Could not create image."
 msgstr "新規画像を作成できません。"
