@@ -1168,7 +1168,7 @@ gimp_core_config_set_property (GObject      *object,
         {
           const gchar *version = g_value_get_string (value);
 
-          if (gimp_version_cmp (version, NULL) > 0)
+          if (version == NULL || gimp_version_cmp (version, NULL) > 0)
             g_set_str (&core_config->last_known_release, version);
         }
       break;
