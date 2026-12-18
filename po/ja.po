@@ -18,8 +18,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp-3-2\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-26 23:28+0000\n"
-"PO-Revision-Date: 2026-12-11 09:00+0900\n"
+"POT-Creation-Date: 2026-12-16 21:58+0000\n"
+"PO-Revision-Date: 2026-12-18 09:00+0900\n"
 "Last-Translator: YOSHIDA Shigeto <yoshida.shigeto1964@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.gnome.org/teams/ja/>\n"
 "Language: ja\n"
@@ -104,7 +104,7 @@ msgid "Scanned engraving being edited in GIMP. Artwork by Liam (CC0)"
 msgstr ""
 "GIMP で編集した彫刻画 (スキャンしたもの) です。アートワーク by Liam (CC0)"
 
-#: desktop/org.gimp.GIMP.appdata.xml.in.in:67 app/about.h:22
+#: desktop/org.gimp.GIMP.appdata.xml.in.in.in:67 app/about.h:22
 msgid "GIMP"
 msgstr "GIMP"
 
@@ -217,17 +217,17 @@ msgstr ""
 "新しいバージョンの GIMP (%s) がリリースされました。\n"
 "更新することをお勧めします。"
 
-#: app/gimp-version.c:72
+#: app/gimp-version.c:75
 #, c-format
 msgid "%s version %s"
 msgstr "%s ver.%s"
 
-#: app/gimp-version.c:170 app/gimp-version.c:289
+#: app/gimp-version.c:181 app/gimp-version.c:300
 #, c-format
 msgid "using %s version %s (compiled against version %s)"
 msgstr "%s ver.%s を使用 (ver.%s 上でコンパイル)"
 
-#: app/gimp-version.c:311
+#: app/gimp-version.c:322
 #, c-format
 msgid "using %s version %s"
 msgstr "%s ver.%s を使用"
@@ -515,7 +515,7 @@ msgstr "ツールプリセットエディター"
 
 #. Help
 #. fix native search bar not appearing on non-Enligsh locales
-#: app/actions/actions.c:189 app/menus/menus.c:722
+#: app/actions/actions.c:189 app/menus/menus.c:736
 msgid "Help"
 msgstr "ヘルプ"
 
@@ -589,7 +589,7 @@ msgstr "テキストツール"
 msgid "Text Editor"
 msgstr "テキストエディター"
 
-#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:621
+#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:634
 msgid "Tool Options"
 msgstr "ツールオプション"
 
@@ -612,7 +612,7 @@ msgstr "表示"
 
 #. Windows
 #. fix native windows list not appearing on dock. See: #428
-#: app/actions/actions.c:249 app/menus/menus.c:711
+#: app/actions/actions.c:249 app/menus/menus.c:725
 msgid "Windows"
 msgstr "ウィンドウ"
 
@@ -2600,7 +2600,7 @@ msgstr "マーカーの説明を入力してください"
 #: app/dialogs/file-open-dialog.c:300
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
-#: app/display/gimpdisplayshell-dnd.c:726 app/display/gimpimagewindow.c:2557
+#: app/display/gimpdisplayshell-dnd.c:726 app/display/gimpimagewindow.c:2555
 #: app/widgets/gimplayertreeview.c:859 app/widgets/gimptoolbox.c:852
 #: app/widgets/gimptoolbox-dnd.c:170 app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -3214,7 +3214,7 @@ msgid "Show some helpful tips on using GIMP"
 msgstr "GIMP を上手に使うための技を表示します"
 
 #. Welcome Dialog
-#: app/actions/dialogs-actions.c:353 app/menus/menus.c:660
+#: app/actions/dialogs-actions.c:353 app/menus/menus.c:667
 msgctxt "dialogs-action"
 msgid "Welcome Dialog"
 msgstr "ウェルカムダイアログ"
@@ -3244,29 +3244,30 @@ msgctxt "dialogs-action"
 msgid "Search commands by keyword, and run them"
 msgstr "コマンドを検索して実行します"
 
-#: app/actions/dialogs-actions.c:379
+#. Extensions
+#: app/actions/dialogs-actions.c:378 app/menus/menus.c:679
 msgctxt "dialogs-action"
 msgid "Manage _Extensions"
 msgstr "拡張機能の管理(_E)"
 
-#: app/actions/dialogs-actions.c:381
+#: app/actions/dialogs-actions.c:380
 msgctxt "dialogs-action"
 msgid "Manage Extensions: search, install, uninstall, update."
 msgstr "拡張機能を検索、インストール、アンインストール、更新します。"
 
-#: app/actions/dialogs-actions.c:445
+#: app/actions/dialogs-actions.c:443
 msgid "Tool_box"
 msgstr "ツールボックス(_B)"
 
-#: app/actions/dialogs-actions.c:446
+#: app/actions/dialogs-actions.c:444
 msgid "Raise the toolbox"
 msgstr "ツールボックスを前面に表示します"
 
-#: app/actions/dialogs-actions.c:450
+#: app/actions/dialogs-actions.c:448
 msgid "New Tool_box"
 msgstr "新しいツールボックス(_B)"
 
-#: app/actions/dialogs-actions.c:451
+#: app/actions/dialogs-actions.c:449
 msgid "Create a new toolbox"
 msgstr "新しいツールボックスを作成します"
 
@@ -5694,7 +5695,7 @@ msgstr "このグラデーションを編集します"
 msgid "Save '%s' as POV-Ray"
 msgstr "'%s' を POV-Ray 形式で保存"
 
-#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:902
+#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:903
 msgctxt "help-action"
 msgid "_Help"
 msgstr "ヘルプ(_H)"
@@ -10250,7 +10251,7 @@ msgstr "このウィンドウをスクリーン %s に移動します"
 msgid "Open Display"
 msgstr "ディスプレイを開く"
 
-#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:79
+#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:90
 #: app/dialogs/file-save-dialog.c:682 app/dialogs/grid-dialog.c:103
 #: app/dialogs/image-new-dialog.c:107 app/dialogs/image-new-dialog.c:327
 #: app/dialogs/input-devices-dialog.c:67 app/dialogs/item-options-dialog.c:148
@@ -10260,7 +10261,7 @@ msgstr "ディスプレイを開く"
 #: app/dialogs/template-options-dialog.c:119
 #: app/display/gimpdisplayshell-filter-dialog.c:88
 #: app/display/gimpdisplayshell-rotate-dialog.c:124
-#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:200
+#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:213
 #: app/tools/gimpfiltertool.c:378 app/widgets/gimpcolordialog.c:493
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
@@ -10307,7 +10308,7 @@ msgid "Switch to the previous image"
 msgstr "前の画像に移動します"
 
 # ツールオプションダイアログで、矩形選択などの左上座標を示す（または入力）するテキストボックスのラベル
-#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:891
+#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:892
 msgctxt "windows-action"
 msgid "_Tabs Position"
 msgstr "タブの位置(_T)"
@@ -12956,7 +12957,7 @@ msgstr "パラサイト"
 #. initialize the module list
 #. Modules
 #: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3673
-#: app/menus/menus.c:686
+#: app/menus/menus.c:700
 msgid "Modules"
 msgstr "モジュール"
 
@@ -13054,7 +13055,7 @@ msgstr "貼り付けられたレイヤー"
 msgid "Global Buffer"
 msgstr "クリップボード"
 
-#: app/core/gimpextension.c:286
+#: app/core/gimpextension.c:294
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
@@ -13063,42 +13064,42 @@ msgstr ""
 "無効な AppStream メタデータ: 拡張機能 \"%s\" のデフォルトスクリーンショットが"
 "見つかりませんでした"
 
-#: app/core/gimpextension.c:312
+#: app/core/gimpextension.c:320
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr "無効な AppStream メタデータ: 画像の読み込みに失敗しました: \"%s\""
 
-#: app/core/gimpextension.c:439
+#: app/core/gimpextension.c:447
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr ""
 "拡張機能の AppData の種類は \"addon\" である必要がありますが \"%s\" でした。"
 
-#: app/core/gimpextension.c:455
+#: app/core/gimpextension.c:463
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "拡張機能の AppData は \"org.gimp.GIMP\" を継承している必要があります。"
 
-#: app/core/gimpextension.c:469
+#: app/core/gimpextension.c:477
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr ""
 "拡張機能の AppData ID (\"%s\") とディレクトリ (\"%s\") は同一である必要があり"
 "ます。"
 
-#: app/core/gimpextension.c:497
+#: app/core/gimpextension.c:505
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr ""
 "拡張機能の AppData は <release> タグ内にバージョンを明記しておく必要がありま"
 "す。"
 
-#: app/core/gimpextension.c:523
+#: app/core/gimpextension.c:531
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "非サポートの <relation> \"%s\" (種類: %s) です。"
 
-#: app/core/gimpextension.c:538
+#: app/core/gimpextension.c:546
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
@@ -13106,40 +13107,141 @@ msgid ""
 msgstr ""
 "バージョン比較用の <requires><id>org.gimp.GIMP</id></requires> は必須です。"
 
-#: app/core/gimpextension.c:868
+#: app/core/gimpextension.c:876
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "'%s' は相対パスではありません。"
 
-#: app/core/gimpextension.c:902
+#: app/core/gimpextension.c:910
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "'%s' は拡張機能の下位要素ではありません。"
 
-#: app/core/gimpextension.c:916
+#: app/core/gimpextension.c:924
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "'%s' はディレクトリではありません。"
 
-#: app/core/gimpextension.c:930
+#: app/core/gimpextension.c:938
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "'%s' は不正なファイルです。"
 
-#: app/core/gimpextensionmanager.c:880
+#: app/core/gimpextensionmanager.c:949
+#, c-format
+msgid ""
+"The extension file was swapped during installation. We expected to install "
+"\"%s\" version %s, but '%s' contains \"%s\" version %s."
+msgstr ""
+"インストール中に拡張ファイルが入れ替わってしまいました。\"%s\" バージョン %s "
+"をインストールする予定でしたが、\"%s\" には \"%s\" バージョン %s が含まれてい"
+"ました。"
+
+#: app/core/gimpextensionmanager.c:1034
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "システムの拡張機能はアンインストールできません。"
 
-#: app/core/gimpextensionmanager.c:1132
+#: app/core/gimpextensionmanager.c:1179
+#, c-format
+msgid "The extension \"%s\" is already installed with a newer version."
+msgstr ""
+"GIMP 拡張機能 \"%s\" はすでに新しいバージョンがインストールされています。"
+
+#: app/core/gimpextensionmanager.c:1183
+#, c-format
+msgid "The extension \"%s\" is already installed with an older version."
+msgstr ""
+"GIMP 拡張機能 \"%s\" はすでに古いバージョンがインストールされています。"
+
+#: app/core/gimpextensionmanager.c:1187
+#, c-format
+msgid "The extension \"%s\" is already installed with the same version."
+msgstr ""
+"GIMP 拡張機能 \"%s\" はすでに同じバージョンがインストールされています。"
+
+#: app/core/gimpextensionmanager.c:1380
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "拡張機能 '%s' のスキップ: %s\n"
 
-#: app/core/gimpextensionmanager.c:1140
+#: app/core/gimpextensionmanager.c:1388
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "拡張機能ディレクトリ内の不明なファイル '%s' をスキップします。\n"
+
+#: app/core/gimpextensionmanager.c:1492
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr ""
+"ファイル \"mimetype\" は GIMP 拡張機能 ‘%s’ の通常のファイルである必要があり"
+"ます。"
+
+#: app/core/gimpextensionmanager.c:1499
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
+msgstr ""
+"GIMP 拡張機能 '%s' 内の \"mimetype\" ファイルは %llu バイトあります (想定ファ"
+"イルサイズ: %llu バイト)。"
+
+#: app/core/gimpextensionmanager.c:1517 app/core/gimpextensionmanager.c:1558
+#: app/core/gimpextensionmanager.c:1728 app/core/gimpextensionmanager.c:1746
+#: app/core/gimpextensionmanager.c:1763 app/core/gimpextensionmanager.c:1777
+#, c-format
+msgid "Fatal error when uncompressing GIMP extension '%s': %s"
+msgstr "GIMP 拡張機能 '%s': %s の解凍中に致命的なエラーが発生しました"
+
+#: app/core/gimpextensionmanager.c:1536
+#, c-format
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr ""
+"GIMP 拡張機能 \"%s\" 内の \"mimetype\" ファイルに \"%s\" が含まれていません。"
+
+#: app/core/gimpextensionmanager.c:1602
+#, c-format
+msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
+msgstr "GIMP 拡張機能 '%s' ディレクトリ (%s) は AppStream id: %s と異なります"
+
+#: app/core/gimpextensionmanager.c:1619
+#, c-format
+msgid "GIMP extension '%s' requires an AppStream file: %s"
+msgstr "GIMP 拡張機能 '%s' は AppStream のファイル: %s が必要です"
+
+#: app/core/gimpextensionmanager.c:1632 app/core/gimpextensionmanager.c:1787
+#, c-format
+msgid "Invalid GIMP extension '%s': %s"
+msgstr "GIMP 拡張機能 '%s': %s が不適切です"
+
+#: app/core/gimpextensionmanager.c:1650 app/core/gimpextensionmanager.c:1810
+#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
+#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
+#: app/xcf/xcf.c:407
+#, c-format
+msgid "Could not open '%s' for reading: "
+msgstr "'%s' を開いて読み込むことができません: "
+
+#: app/core/gimpextensionmanager.c:1755
+#, c-format
+msgid "Warning when uncompressing GIMP extension '%s': %s\n"
+msgstr "GIMP 拡張機能 '%s': %s の解凍中に警告が発生しました\n"
+
+#: app/core/gimpextensionmanager.c:1929
+#, c-format
+msgid "Absolute path are forbidden in GIMP extension '%s': %s"
+msgstr "GIMP 拡張機能 '%s': %s 内の絶対パスは禁止されています"
+
+#: app/file-data/file-data-gex.c:162
+#, c-format
+msgid "File not allowed in root of GIMP extension '%s': %s"
+msgstr ""
+"GIMP 拡張機能 '%s': %s のルートにファイルを置くことは許可されていません"
+
+#: app/core/gimpextensionmanager.c:1957
+#, c-format
+msgid "File not in GIMP extension '%s' folder id '%s': %s"
+msgstr "GIMP 拡張機能 '%s' のフォルダー ID '%s': %s にファイルがありません"
 
 #: app/core/gimp-gradients.c:65
 msgid "Custom"
@@ -13196,7 +13298,7 @@ msgstr "フォークに失敗しました (%s)"
 
 #: app/core/gimp-spawn.c:227 app/core/gimp-spawn.c:257
 #, c-format
-msgid "Failed to execute child process “%s” (%s)"
+msgid "Failed to execute child process \"%s\" (%s)"
 msgstr "子プロセス \"%s\" の実行に失敗しました (%s)"
 
 #. This is a special string to specify the language identifier to
@@ -13253,11 +13355,11 @@ msgstr ""
 "フォルダー '%s' を作成できません。\n"
 "%s"
 
-#: app/core/gimp-utils.c:651 app/core/gimpfilloptions.c:450
+#: app/core/gimp-utils.c:652 app/core/gimpfilloptions.c:450
 msgid "No patterns available for this operation."
 msgstr "有効なパターンがありません。"
 
-#: app/core/gimp-utils.c:1194
+#: app/core/gimp-utils.c:1195
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13265,18 +13367,18 @@ msgstr ""
 "Photoshop のリソースファイルで致命的な解析エラー: RLE 圧縮データが壊れていま"
 "す。"
 
-#: app/core/gimp-utils.c:1846
+#: app/core/gimp-utils.c:1886
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr ""
 "この構文解析は入れ子リスト (ネストされたリスト) をサポートしていません。"
 
-#: app/core/gimp-utils.c:1869
+#: app/core/gimp-utils.c:1909
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> タグは <ol> タグまたは <ul> タグ内にある必要があります。"
 
-#: app/core/gimp-utils.c:1874
+#: app/core/gimp-utils.c:1914
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "<%s> は不明なタグです。"
@@ -13814,14 +13916,6 @@ msgstr "'%s' の読み込み中にエラーが発生しました: "
 #, c-format
 msgid "Error loading '%s'"
 msgstr "'%s' の読み込み中にエラーが発生しました"
-
-#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
-#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
-#: app/xcf/xcf.c:407
-#, c-format
-msgid "Could not open '%s' for reading: "
-msgstr "'%s' を開いて読み込むことができません: "
 
 #: app/core/gimpdataloaderfactory.c:552
 #, c-format
@@ -16171,7 +16265,7 @@ msgid ""
 "Are you sure you want to remove '%s' from the list and delete it on disk?"
 msgstr "'%s' を一覧とディスクから削除してよろしいですか?"
 
-#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
+#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:210
 #: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "GIMP メッセージ"
@@ -16247,31 +16341,73 @@ msgid "FG/BG Color"
 msgstr "描画色/背景色"
 
 #  この用語はファイル保存ダイアログで使われるので拡張機能とかエクステンションなどと訳さない。
-#: app/dialogs/extensions-dialog.c:76
+#: app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "GIMP 拡張子"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:111 app/dialogs/extensions-dialog.c:112
+#: app/dialogs/extensions-dialog.c:142 app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "インストール済み拡張機能"
 
-#: app/dialogs/extensions-dialog.c:127 app/dialogs/extensions-dialog.c:128
+#: app/dialogs/extensions-dialog.c:159 app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "システムの拡張機能"
 
-#: app/dialogs/extensions-dialog.c:143 app/dialogs/extensions-dialog.c:144
+#: app/dialogs/extensions-dialog.c:176 app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "拡張機能のインストール"
 
-#: app/dialogs/extensions-dialog.c:161
+#: app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "拡張機能の検索:"
 
-#: app/dialogs/extensions-dialog.c:177
+#: app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "入力したキーワードに一致する拡張機能を検索します"
+
+#: app/dialogs/extensions-dialog.c:269
+#, c-format
+msgid "You just installed: %s (%s)"
+msgstr "インストールされたもの: %s (%s)"
+
+#: app/dialogs/extensions-dialog.c:313
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. You are trying to "
+"downgrade to version %s. Proceed anyway?"
+msgstr ""
+"拡張機能 \"%s\"(バージョン %s) がすでにインストールされています。%s にダウン"
+"グレードしようとしていますが、処理を続けてもよろしいですか?"
+
+#: app/dialogs/extensions-dialog.c:316
+msgid "Downgrade"
+msgstr "ダウングレード"
+
+#: app/dialogs/extensions-dialog.c:320
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. Upgrade to version "
+"%s?"
+msgstr ""
+"拡張機能 \"%s\"(バージョン %s) がすでにインストールされています。%s にアップ"
+"グレードしてもよろしいですか?"
+
+#: app/dialogs/extensions-dialog.c:325
+msgid "Upgrade"
+msgstr "アップグレード"
+
+#: app/dialogs/extensions-dialog.c:329
+#, c-format
+msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
+msgstr ""
+"拡張機能 \"%s\"(バージョン %s) がすでにインストールされています。上書きしても"
+"よろしいですか?"
+
+#: app/dialogs/extensions-dialog.c:332
+msgid "Overwrite"
+msgstr "上書き"
 
 #: app/dialogs/file-open-dialog.c:142 app/dialogs/file-open-dialog.c:168
 #: app/dialogs/file-open-dialog.c:291
@@ -17536,7 +17672,7 @@ msgid "Item search"
 msgstr "アイテムの検索"
 
 #. Keyboard Shortcuts
-#: app/dialogs/preferences-dialog.c:1984 app/menus/menus.c:679
+#: app/dialogs/preferences-dialog.c:1984 app/menus/menus.c:693
 msgid "Keyboard Shortcuts"
 msgstr "キーボードショートカット"
 
@@ -18283,7 +18419,7 @@ msgstr "画像ステータスバーの書式"
 
 #. Input Devices
 #: app/dialogs/preferences-dialog.c:3421 app/dialogs/preferences-dialog.c:3422
-#: app/menus/menus.c:672
+#: app/menus/menus.c:686
 msgid "Input Devices"
 msgstr "入力デバイス"
 
@@ -19290,7 +19426,7 @@ msgid "Y"
 msgstr "Y"
 
 #. Units
-#: app/display/gimpcursorview.c:249 app/menus/menus.c:693
+#: app/display/gimpcursorview.c:249 app/menus/menus.c:707
 msgid "Units"
 msgstr "単位"
 
@@ -20094,65 +20230,6 @@ msgstr "'%s:' は、不正な URI スキームです"
 msgid "Invalid character sequence in URI"
 msgstr "URI 中に不適切な文字列が含まれます"
 
-#: app/file-data/file-data-gex.c:147
-#, c-format
-msgid "Absolute path are forbidden in GIMP extension '%s': %s"
-msgstr "GIMP 拡張機能 '%s': %s 内の絶対パスは禁止されています"
-
-#: app/file-data/file-data-gex.c:162
-#, c-format
-msgid "File not allowed in root of GIMP extension '%s': %s"
-msgstr ""
-"GIMP 拡張機能 '%s': %s のルートにファイルを置くことは許可されていません"
-
-#: app/file-data/file-data-gex.c:175
-#, c-format
-msgid "File not in GIMP extension '%s' folder id '%s': %s"
-msgstr "GIMP 拡張機能 '%s' のフォルダー ID '%s': %s にファイルがありません"
-
-#: app/file-data/file-data-gex.c:266 app/file-data/file-data-gex.c:273
-#, c-format
-msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
-msgstr ""
-"ファイル “mimetype” は GIMP 拡張機能 ‘%s’ の通常のファイルである必要がありま"
-"す。"
-
-#: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
-#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
-#, c-format
-msgid "Fatal error when uncompressing GIMP extension '%s': %s"
-msgstr "GIMP 拡張機能 '%s': %s の解凍中に致命的なエラーが発生しました"
-
-#: app/file-data/file-data-gex.c:308
-#, c-format
-msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"application/"
-"gimp-x-gex\"."
-msgstr ""
-"GIMP 拡張機能 '%s' の “mimetype” ファイルには “image/gimp-x-gex” が含まれてい"
-"ません。"
-
-#: app/file-data/file-data-gex.c:373
-#, c-format
-msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
-msgstr "GIMP 拡張機能 '%s' ディレクトリ (%s) は AppStream id: %s と異なります"
-
-#: app/file-data/file-data-gex.c:387
-#, c-format
-msgid "GIMP extension '%s' requires an AppStream file: %s"
-msgstr "GIMP 拡張機能 '%s' は AppStream のファイル: %s が必要です"
-
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
-#, c-format
-msgid "Invalid GIMP extension '%s': %s"
-msgstr "GIMP 拡張機能 '%s': %s が不適切です"
-
-#: app/file-data/file-data-gex.c:522
-#, c-format
-msgid "Warning when uncompressing GIMP extension '%s': %s\n"
-msgstr "GIMP 拡張機能 '%s': %s の解凍中に警告が発生しました\n"
-
 #: app/file-data/file-data-gih.c:300
 #, c-format
 msgid "Negative x offset: %d for layer %s corrected."
@@ -20163,19 +20240,19 @@ msgstr "レイヤー %2$s の負の X オフセット (%1$d) は修正されま�
 msgid "Negative y offset: %d for layer %s corrected."
 msgstr "レイヤー %2$s の負の Y オフセット (%1$d) は修正されました。"
 
-#: app/file-data/file-data.c:61 app/file-data/file-data.c:118
+#: app/file-data/file-data.c:62 app/file-data/file-data.c:119
 msgid "GIMP brush"
 msgstr "GIMP ブラシ"
 
-#: app/file-data/file-data.c:195 app/file-data/file-data.c:249
+#: app/file-data/file-data.c:196 app/file-data/file-data.c:250
 msgid "GIMP brush (animated)"
 msgstr "GIMP ブラシ (アニメーション)"
 
-#: app/file-data/file-data.c:333 app/file-data/file-data.c:386
+#: app/file-data/file-data.c:334 app/file-data/file-data.c:387
 msgid "GIMP pattern"
 msgstr "GIMP パターン"
 
-#: app/file-data/file-data.c:457
+#: app/file-data/file-data.c:458
 msgid "GIMP extension"
 msgstr "GIMP 拡張機能"
 
@@ -21161,19 +21238,19 @@ msgstr "値"
 msgid "The alpha value"
 msgstr "アルファ値"
 
-#: app/gui/gui.c:349
+#: app/gui/gui.c:362
 msgid "Image Recovery"
 msgstr "画像の復元"
 
-#: app/gui/gui.c:351
+#: app/gui/gui.c:364
 msgid "_Discard"
 msgstr "保存しない(_D)"
 
-#: app/gui/gui.c:352
+#: app/gui/gui.c:365
 msgid "_Recover"
 msgstr "復元(_R)"
 
-#: app/gui/gui.c:367
+#: app/gui/gui.c:380
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr "うそ! GIMP がクラッシュから回復したようです!"
 
@@ -21183,7 +21260,7 @@ msgstr "うそ! GIMP がクラッシュから回復したようです!"
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: app/gui/gui.c:376
+#: app/gui/gui.c:389
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -21194,7 +21271,7 @@ msgstr[0] "クラッシュから %d 個の画像が救出されました。復�
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: app/gui/gui.c:647
+#: app/gui/gui.c:667
 msgid "Documents"
 msgstr "ファイル"
 
@@ -29319,12 +29396,12 @@ msgstr "%s (%s, %s, %s 操作も試してください)"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1483
+#: app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "\"%s\" をオンにする"
 
-#: app/widgets/gimpwidgets-utils.c:1485
+#: app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "\"%s\" をオフにする"
@@ -29334,7 +29411,7 @@ msgstr "\"%s\" をオフにする"
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1504
+#: app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "\"%s\" を選択"
@@ -29342,27 +29419,27 @@ msgstr "\"%s\" を選択"
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: app/widgets/gimpwidgets-utils.c:1535
+#: app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "\"%s\" ツールをアクティブにする"
 
-#: app/widgets/gimpwidgets-utils.c:2134
+#: app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "組み込みグレースケール (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2141
+#: app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "組み込み RGB (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2161
+#: app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "優先グレースケール (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2170
+#: app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "優先 RGB (%s)"
@@ -29777,307 +29854,307 @@ msgctxt "edit-action"
 msgid "_Buffer"
 msgstr "バッファー操作(_B)"
 
-#: menus/image-menu.ui.in.in:153
+#: menus/image-menu.ui.in.in:154
 msgctxt "select-action"
 msgid "_Select"
 msgstr "選択(_S)"
 
-#: menus/image-menu.ui.in.in:159
+#: menus/image-menu.ui.in.in:160
 msgctxt "view-action"
 msgid "_Float"
 msgstr "選択範囲のフロート化(_F)"
 
-#: menus/image-menu.ui.in.in:186
+#: menus/image-menu.ui.in.in:187
 msgctxt "view-action"
 msgid "_View"
 msgstr "表示(_V)"
 
-#: menus/image-menu.ui.in.in:191
+#: menus/image-menu.ui.in.in:192
 msgctxt "view-action"
 msgid "_Zoom"
 msgstr "ズーム(_Z)"
 
-#: menus/image-menu.ui.in.in:216
+#: menus/image-menu.ui.in.in:217
 msgctxt "view-action"
 msgid "_Flip & Rotate"
 msgstr "反転と回転(_F)"
 
-#: menus/image-menu.ui.in.in:240
+#: menus/image-menu.ui.in.in:241
 msgctxt "view-action"
 msgid "Move to Screen"
 msgstr "スクリーンに移動"
 
-#: menus/image-menu.ui.in.in:249
+#: menus/image-menu.ui.in.in:250
 msgctxt "view-action"
 msgid "_Color Management"
 msgstr "カラーマネジメント(_C)"
 
-#: menus/image-menu.ui.in.in:256
+#: menus/image-menu.ui.in.in:257
 msgctxt "view-action"
 msgid "Display _Rendering Intent"
 msgstr "モニター表示のレンダリングインテント(_R)"
 
-#: menus/image-menu.ui.in.in:288
+#: menus/image-menu.ui.in.in:289
 msgctxt "view-action"
 msgid "_Padding Color"
 msgstr "キャンバス周りの色(_P)"
 
-#: menus/image-menu.ui.in.in:312
+#: menus/image-menu.ui.in.in:313
 msgctxt "image-action"
 msgid "_Image"
 msgstr "画像(_I)"
 
-#: menus/image-menu.ui.in.in:319
+#: menus/image-menu.ui.in.in:320
 msgctxt "image-action"
 msgid "_Mode"
 msgstr "モード(_M)"
 
-#: menus/image-menu.ui.in.in:325
+#: menus/image-menu.ui.in.in:326
 msgctxt "image-action"
 msgid "_Encoding"
 msgstr "エンコーディング(_E)"
 
-#: menus/image-menu.ui.in.in:341
+#: menus/image-menu.ui.in.in:342
 msgctxt "image-action"
 msgid "Color Ma_nagement"
 msgstr "カラーマネジメント(_N)"
 
-#: menus/image-menu.ui.in.in:358
+#: menus/image-menu.ui.in.in:359
 msgctxt "image-action"
 msgid "Soft-Proofing Re_ndering Intent"
 msgstr "ソフトプルーフのレンダリングインテント(_N)"
 
-#: menus/image-menu.ui.in.in:372
+#: menus/image-menu.ui.in.in:373
 msgctxt "image-action"
 msgid "_Transform"
 msgstr "変形(_T)"
 
-#: menus/image-menu.ui.in.in:405
+#: menus/image-menu.ui.in.in:406
 msgctxt "image-action"
 msgid "_Guides"
 msgstr "ガイド(_G)"
 
-#: menus/image-menu.ui.in.in:413
+#: menus/image-menu.ui.in.in:414
 msgctxt "image-action"
 msgid "Meta_data"
 msgstr "メタデータ(_D)"
 
-#: menus/image-menu.ui.in.in:421
+#: menus/image-menu.ui.in.in:422
 msgctxt "layers-action"
 msgid "_Layer"
 msgstr "レイヤー(_L)"
 
-#: menus/image-menu.ui.in.in:447
+#: menus/image-menu.ui.in.in:448
 msgctxt "layers-action"
 msgid "Stac_k"
 msgstr "重なり(_K)"
 
-#: menus/image-menu.ui.in.in:464
+#: menus/image-menu.ui.in.in:465
 msgctxt "layers-action"
 msgid "_Mask"
 msgstr "レイヤーマスク(_M)"
 
-#: menus/image-menu.ui.in.in:486
+#: menus/image-menu.ui.in.in:487
 msgctxt "layers-action"
 msgid "Tr_ansparency"
 msgstr "透明部分(_A)"
 
-#: menus/image-menu.ui.in.in:504
+#: menus/image-menu.ui.in.in:505
 msgctxt "layers-action"
 msgid "_Transform"
 msgstr "変形(_T)"
 
-#: menus/image-menu.ui.in.in:534
+#: menus/image-menu.ui.in.in:535
 msgctxt "image-action"
 msgid "_Colors"
 msgstr "色(_C)"
 
-#: menus/image-menu.ui.in.in:555
+#: menus/image-menu.ui.in.in:556
 msgctxt "image-action"
 msgid "_Auto"
 msgstr "自動補正(_A)"
 
-#: menus/image-menu.ui.in.in:563
+#: menus/image-menu.ui.in.in:564
 msgctxt "image-action"
 msgid "C_omponents"
 msgstr "色要素(_O)"
 
-#: menus/image-menu.ui.in.in:569
+#: menus/image-menu.ui.in.in:570
 msgctxt "image-action"
 msgid "D_esaturate"
 msgstr "脱色(_E)"
 
-#: menus/image-menu.ui.in.in:576
+#: menus/image-menu.ui.in.in:577
 msgctxt "image-action"
 msgid "_Map"
 msgstr "カラーマッピング(_M)"
 
-#: menus/image-menu.ui.in.in:587
+#: menus/image-menu.ui.in.in:588
 msgctxt "image-action"
 msgid "_Tone Mapping"
 msgstr "トーンマッピング(_T)"
 
-#: menus/image-menu.ui.in.in:594
+#: menus/image-menu.ui.in.in:595
 msgctxt "image-action"
 msgid "I_nfo"
 msgstr "色の情報(_N)"
 
-#: menus/image-menu.ui.in.in:612
+#: menus/image-menu.ui.in.in:613
 msgctxt "tools-action"
 msgid "_Tools"
 msgstr "ツール(_T)"
 
-#: menus/image-menu.ui.in.in:615
+#: menus/image-menu.ui.in.in:616
 msgctxt "tools-action"
 msgid "_Selection Tools"
 msgstr "選択ツール(_S)"
 
-#: menus/image-menu.ui.in.in:628
+#: menus/image-menu.ui.in.in:629
 msgctxt "tools-action"
 msgid "_Paint Tools"
 msgstr "描画ツール(_P)"
 
-#: menus/image-menu.ui.in.in:645
+#: menus/image-menu.ui.in.in:646
 msgctxt "tools-action"
 msgid "_Transform Tools"
 msgstr "変形ツール(_T)"
 
-#: menus/image-menu.ui.in.in:684
+#: menus/image-menu.ui.in.in:685
 msgctxt "filters-action"
 msgid "Filte_rs"
 msgstr "フィルター(_R)"
 
-#: menus/image-menu.ui.in.in:689
+#: menus/image-menu.ui.in.in:690
 msgctxt "filters-action"
 msgid "Recently Used"
 msgstr "最近使ったフィルター"
 
-#: menus/image-menu.ui.in.in:698
+#: menus/image-menu.ui.in.in:699
 msgctxt "filters-action"
 msgid "_Blur"
 msgstr "ぼかし(_B)"
 
-#: menus/image-menu.ui.in.in:713
+#: menus/image-menu.ui.in.in:714
 msgctxt "filters-action"
 msgid "En_hance"
 msgstr "強調(_H)"
 
-#: menus/image-menu.ui.in.in:723
+#: menus/image-menu.ui.in.in:724
 msgctxt "filters-action"
 msgid "_Distorts"
 msgstr "変形(_D)"
 
-#: menus/image-menu.ui.in.in:742
+#: menus/image-menu.ui.in.in:743
 msgctxt "filters-action"
 msgid "_Light and Shadow"
 msgstr "照明と投影(_L)"
 
-#: menus/image-menu.ui.in.in:757
+#: menus/image-menu.ui.in.in:758
 msgctxt "filters-action"
 msgid "_Noise"
 msgstr "ノイズ(_N)"
 
-#: menus/image-menu.ui.in.in:767
+#: menus/image-menu.ui.in.in:768
 msgctxt "filters-action"
 msgid "Edge-De_tect"
 msgstr "輪郭抽出(_T)"
 
-#: menus/image-menu.ui.in.in:776
+#: menus/image-menu.ui.in.in:777
 msgctxt "filters-action"
 msgid "_Generic"
 msgstr "汎用(_G)"
 
-#: menus/image-menu.ui.in.in:787
+#: menus/image-menu.ui.in.in:788
 msgctxt "filters-action"
 msgid "C_ombine"
 msgstr "合成(_O)"
 
-#: menus/image-menu.ui.in.in:790
+#: menus/image-menu.ui.in.in:791
 msgctxt "filters-action"
 msgid "_Artistic"
 msgstr "芸術的効果(_A)"
 
-#: menus/image-menu.ui.in.in:802
+#: menus/image-menu.ui.in.in:803
 msgctxt "filters-action"
 msgid "_Decor"
 msgstr "装飾(_D)"
 
-#: menus/image-menu.ui.in.in:805
+#: menus/image-menu.ui.in.in:806
 msgctxt "filters-action"
 msgid "_Map"
 msgstr "カラーマッピング(_M)"
 
-#: menus/image-menu.ui.in.in:817
+#: menus/image-menu.ui.in.in:818
 msgctxt "filters-action"
 msgid "_Render"
 msgstr "下塗り(_R)"
 
-#: menus/image-menu.ui.in.in:820
+#: menus/image-menu.ui.in.in:821
 msgctxt "filters-action"
 msgid "_Fractals"
 msgstr "フラクタル(_F)"
 
-#: menus/image-menu.ui.in.in:823
+#: menus/image-menu.ui.in.in:824
 msgctxt "filters-action"
 msgid "N_oise"
 msgstr "ノイズ(_O)"
 
-#: menus/image-menu.ui.in.in:831
+#: menus/image-menu.ui.in.in:832
 msgctxt "filters-action"
 msgid "_Pattern"
 msgstr "パターン(_P)"
 
-#: menus/image-menu.ui.in.in:844
+#: menus/image-menu.ui.in.in:845
 msgctxt "filters-action"
 msgid "_Web"
 msgstr "ウェブ(_W)"
 
-#: menus/image-menu.ui.in.in:850
+#: menus/image-menu.ui.in.in:851
 msgctxt "filters-action"
 msgid "An_imation"
 msgstr "アニメーション(_I)"
 
-#: menus/image-menu.ui.in.in:853
+#: menus/image-menu.ui.in.in:854
 msgctxt "filters-action"
 msgid "De_velopment"
 msgstr "開発者向け機能(_V)"
 
-#: menus/image-menu.ui.in.in:855
+#: menus/image-menu.ui.in.in:856
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
 msgstr "プラグインの例(_E)"
 
-#: menus/image-menu.ui.in.in:858
+#: menus/image-menu.ui.in.in:859
 msgctxt "filters-action"
 msgid "_Python-Fu"
 msgstr "Python-Fu(_P)"
 
-#: menus/image-menu.ui.in.in:861
+#: menus/image-menu.ui.in.in:862
 msgctxt "filters-action"
 msgid "_Script-Fu"
 msgstr "Script-Fu(_S)"
 
-#: menus/image-menu.ui.in.in:868
+#: menus/image-menu.ui.in.in:869
 msgctxt "windows-action"
 msgid "_Windows"
 msgstr "ウィンドウ(_W)"
 
-#: menus/image-menu.ui.in.in:871
+#: menus/image-menu.ui.in.in:872
 msgctxt "windows-action"
 msgid "_Recently Closed Docks"
 msgstr "最近閉じたドック(_R)"
 
-#: menus/image-menu.ui.in.in:875
+#: menus/image-menu.ui.in.in:876
 msgctxt "windows-action"
 msgid "_Dockable Dialogs"
 msgstr "ドッキング可能なダイアログ(_D)"
 
-#: menus/image-menu.ui.in.in:907
+#: menus/image-menu.ui.in.in:908
 msgctxt "help-action"
 msgid "_User Manual"
 msgstr "ユーザーマニュアル(_U)"
 
-#: menus/image-menu.ui.in.in:926
+#: menus/image-menu.ui.in.in:927
 msgctxt "help-action"
 msgid "_GIMP Online"
 msgstr "GIMP 関連のウェブサイト(_G)"
