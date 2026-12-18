@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp 2.8\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-06 05:54+0000\n"
-"PO-Revision-Date: 2026-12-06 17:59+0100\n"
+"POT-Creation-Date: 2026-12-16 19:57+0000\n"
+"PO-Revision-Date: 2026-12-18 14:47+0100\n"
 "Last-Translator: Kolbjørn Stuestøl <kolbjoern@stuestoel.no>\n"
 "Language-Team: Norwegian nynorsk <l10n-no@lister.huftis.org>\n"
 "Language: nn\n"
@@ -178,15 +178,7 @@ msgstr ""
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "Viss du i staden ønskjer å avslutta straks, opna GIMP med --quit."
 
-#: app/gimp-update.c:434
-msgid "Perhaps you are missing GIO backends and need to install GVFS?"
-msgstr "Kanskje du manglar gio backends og treng å installera GVFS?"
-
-#: app/gimp-update.c:439
-msgid "Perhaps you are missing GIO backends."
-msgstr "Kanskje du manglar GIO backends."
-
-#: app/gimp-update.c:476
+#: app/gimp-update.c:418
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -195,17 +187,17 @@ msgstr ""
 "Ein ny versjon (%s) av GIMP er tilgjengeleg.\n"
 "Du bør oppdatera."
 
-#: app/gimp-version.c:72
+#: app/gimp-version.c:75
 #, c-format
 msgid "%s version %s"
 msgstr "%s versjon %s"
 
-#: app/gimp-version.c:170 app/gimp-version.c:289
+#: app/gimp-version.c:181 app/gimp-version.c:300
 #, c-format
 msgid "using %s version %s (compiled against version %s)"
 msgstr "brukar %s versjon %s (kompilert mot versjon %s)"
 
-#: app/gimp-version.c:311
+#: app/gimp-version.c:322
 #, c-format
 msgid "using %s version %s"
 msgstr "brukar %s versjon %s"
@@ -490,7 +482,7 @@ msgstr "Rediger verktøyforvala"
 
 #. Help
 #. fix native search bar not appearing on non-Enligsh locales
-#: app/actions/actions.c:189 app/menus/menus.c:722
+#: app/actions/actions.c:189 app/menus/menus.c:736
 msgid "Help"
 msgstr "Hjelp"
 
@@ -564,7 +556,7 @@ msgstr "Tekstverktøyet"
 msgid "Text Editor"
 msgstr "Teksthandsamar"
 
-#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:621
+#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:634
 msgid "Tool Options"
 msgstr "Verktøyinnstillingar"
 
@@ -587,7 +579,7 @@ msgstr "Vis"
 
 #. Windows
 #. fix native windows list not appearing on dock. See: #428
-#: app/actions/actions.c:249 app/menus/menus.c:711
+#: app/actions/actions.c:249 app/menus/menus.c:725
 msgid "Windows"
 msgstr "Vindauge"
 
@@ -2544,7 +2536,7 @@ msgstr "Skriv inn ei beskriving av markøren"
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2557 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2555 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -3123,7 +3115,7 @@ msgid "Show some helpful tips on using GIMP"
 msgstr "Viser tips som kan vera til hjelp når du brukar GIMP"
 
 #. Welcome Dialog
-#: app/actions/dialogs-actions.c:353 app/menus/menus.c:660
+#: app/actions/dialogs-actions.c:353 app/menus/menus.c:667
 msgctxt "dialogs-action"
 msgid "Welcome Dialog"
 msgstr "Dialogvindauget for velkomst"
@@ -3153,29 +3145,30 @@ msgctxt "dialogs-action"
 msgid "Search commands by keyword, and run them"
 msgstr "Finn kommmandoar etter nøkkelord og køyr dei"
 
-#: app/actions/dialogs-actions.c:379
+#. Extensions
+#: app/actions/dialogs-actions.c:378 app/menus/menus.c:679
 msgctxt "dialogs-action"
 msgid "Manage _Extensions"
 msgstr "Handsam _programutvidingane"
 
-#: app/actions/dialogs-actions.c:381
+#: app/actions/dialogs-actions.c:380
 msgctxt "dialogs-action"
 msgid "Manage Extensions: search, install, uninstall, update."
 msgstr "Handsam utvidingar: søk, installer, avinstaller, oppdater."
 
-#: app/actions/dialogs-actions.c:445
+#: app/actions/dialogs-actions.c:443
 msgid "Tool_box"
 msgstr "_Verktøykassen"
 
-#: app/actions/dialogs-actions.c:446
+#: app/actions/dialogs-actions.c:444
 msgid "Raise the toolbox"
 msgstr "Lyft verktøykassen på skjermen"
 
-#: app/actions/dialogs-actions.c:450
+#: app/actions/dialogs-actions.c:448
 msgid "New Tool_box"
 msgstr "_Ny verktøykasse"
 
-#: app/actions/dialogs-actions.c:451
+#: app/actions/dialogs-actions.c:449
 msgid "Create a new toolbox"
 msgstr "Lag ei ny verktøykasse"
 
@@ -5624,7 +5617,7 @@ msgstr "Rediger denne fargeovergangen"
 msgid "Save '%s' as POV-Ray"
 msgstr "Lagra «%s» som POV-Ray"
 
-#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:903
+#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:904
 msgctxt "help-action"
 msgid "_Help"
 msgstr "_Hjelp"
@@ -10296,7 +10289,7 @@ msgstr "Flytt dette vindauget til skjerm %s"
 msgid "Open Display"
 msgstr "Opna visinga"
 
-#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:79
+#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:90
 #: app/dialogs/file-save-dialog.c:682 app/dialogs/grid-dialog.c:103
 #: app/dialogs/image-new-dialog.c:107 app/dialogs/image-new-dialog.c:327
 #: app/dialogs/input-devices-dialog.c:67 app/dialogs/item-options-dialog.c:148
@@ -10306,7 +10299,7 @@ msgstr "Opna visinga"
 #: app/dialogs/template-options-dialog.c:119
 #: app/display/gimpdisplayshell-filter-dialog.c:88
 #: app/display/gimpdisplayshell-rotate-dialog.c:124
-#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:200
+#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:213
 #: app/tools/gimpfiltertool.c:372 app/widgets/gimpcolordialog.c:493
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
@@ -10352,7 +10345,7 @@ msgctxt "windows-action"
 msgid "Switch to the previous image"
 msgstr "Byt til det førre biletet"
 
-#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:892
+#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:893
 msgctxt "windows-action"
 msgid "_Tabs Position"
 msgstr "_Tabulatorposisjon"
@@ -10688,7 +10681,7 @@ msgstr ""
 "Tolkinga av «%s»-fila feila. Brukar standardverdiar i staden. Det er laga "
 "ein reservekopi av innstillingane på «%s»."
 
-#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1972
+#: app/config/gimpcoreconfig.c:843 app/dialogs/preferences-dialog.c:1972
 msgid "Pattern syntax for searching and selecting items:"
 msgstr "Mønstersyntaks for å søkja og merkja element:"
 
@@ -12966,7 +12959,7 @@ msgstr "Parasitter"
 #. initialize the module list
 #. Modules
 #: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3654
-#: app/menus/menus.c:686
+#: app/menus/menus.c:700
 msgid "Modules"
 msgstr "Modular"
 
@@ -13061,7 +13054,7 @@ msgstr "Innlimt lag"
 msgid "Global Buffer"
 msgstr "Global buffer"
 
-#: app/core/gimpextension.c:285
+#: app/core/gimpextension.c:293
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
@@ -13070,37 +13063,37 @@ msgstr ""
 "Ugyldige AppStream-metadata: fann ikkje standard skjermdump for utvidinga "
 "«%s»"
 
-#: app/core/gimpextension.c:311
+#: app/core/gimpextension.c:319
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr "Ugyldige AppStream-metadata: Feil ved lasting av biletet: «%s»"
 
-#: app/core/gimpextension.c:438
+#: app/core/gimpextension.c:446
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr "Utvidinga AppData må vera av typen «addon», fann «%s» i staden."
 
-#: app/core/gimpextension.c:454
+#: app/core/gimpextension.c:462
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "Utvidinga AppData må utvida «org.gimp.GIMP»."
 
-#: app/core/gimpextension.c:468
+#: app/core/gimpextension.c:476
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr "ID (\"%s\") og mappa (\"%s\") for utvidinga AppData må vera det same."
 
-#: app/core/gimpextension.c:496
+#: app/core/gimpextension.c:504
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr "Utvidinga AppData må annonsera ein versjon i ein <release>-tagg."
 
-#: app/core/gimpextension.c:522
+#: app/core/gimpextension.c:530
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "Utan støtte for <relation> «%s» (type %s)."
 
-#: app/core/gimpextension.c:537
+#: app/core/gimpextension.c:545
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
@@ -13109,40 +13102,133 @@ msgstr ""
 "<requires><id>org.gimp.GIMP</id></requires> for samanlikning av versjonar er "
 "obligatorisk."
 
-#: app/core/gimpextension.c:863
+#: app/core/gimpextension.c:871
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "«%s» er ikkje ein relativ bane."
 
-#: app/core/gimpextension.c:879
+#: app/core/gimpextension.c:887
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "«%s» er ikkje underordna utvidinga."
 
-#: app/core/gimpextension.c:895
+#: app/core/gimpextension.c:903
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "«%s» er ikkje ei mappe."
 
-#: app/core/gimpextension.c:909
+#: app/core/gimpextension.c:917
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "«%s» er ikkje gyldig fil."
 
-#: app/core/gimpextensionmanager.c:880
+#: app/core/gimpextensionmanager.c:949
+#, c-format
+msgid ""
+"The extension file was swapped during installation. We expected to install "
+"\"%s\" version %s, but '%s' contains \"%s\" version %s."
+msgstr ""
+"Utvidingsfila vart bytt under installasjonen. Me venta å installera «%s» "
+"versjon %s, men «%s» inneheld «%s» versjon %s."
+
+#: app/core/gimpextensionmanager.c:1034
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "Det er ikkje råd å avinstallera systemutvidingar."
 
-#: app/core/gimpextensionmanager.c:1131
+#: app/core/gimpextensionmanager.c:1179
+#, c-format
+msgid "The extension \"%s\" is already installed with a newer version."
+msgstr "Utvidinga «%s» er alt installert med ein nyare versjon."
+
+#: app/core/gimpextensionmanager.c:1183
+#, c-format
+msgid "The extension \"%s\" is already installed with an older version."
+msgstr "Utvidinga «%s» er alt installert med ein eldre versjon."
+
+#: app/core/gimpextensionmanager.c:1187
+#, c-format
+msgid "The extension \"%s\" is already installed with the same version."
+msgstr "Utvidinga «%s» er alt installert med den same versjonen."
+
+#: app/core/gimpextensionmanager.c:1379
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "Hopp over utvidinga «%s»: %s\n"
 
-#: app/core/gimpextensionmanager.c:1139
+#: app/core/gimpextensionmanager.c:1387
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "Hopp over ukjend fil «%s» i utvidingsmappa.\n"
+
+#: app/core/gimpextensionmanager.c:1491
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr "Fila «mimetype» skal vera ei vanleg fil med GIMP-utvidinga «%s»."
+
+#: app/core/gimpextensionmanager.c:1498
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
+msgstr ""
+"Fila «mimetype» i GIMP-utvidinga «%s» inneheld %llu byte (venta filstorleik: "
+"%llu byte)."
+
+#: app/core/gimpextensionmanager.c:1516 app/core/gimpextensionmanager.c:1557
+#: app/core/gimpextensionmanager.c:1727 app/core/gimpextensionmanager.c:1745
+#: app/core/gimpextensionmanager.c:1762 app/core/gimpextensionmanager.c:1776
+#, c-format
+msgid "Fatal error when uncompressing GIMP extension '%s': %s"
+msgstr "Fatal feil ved dekomprimeringa av GIMP-utvidinga «%s»: %s"
+
+#: app/core/gimpextensionmanager.c:1535
+#, c-format
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr "Fila «mimetype» i GIMP-utvidinga «%s» inneheld ikkje «%s»."
+
+#: app/core/gimpextensionmanager.c:1601
+#, c-format
+msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
+msgstr "Mappa %s for GIMP-utvidinga «%s» er ulik AppStream-ID: %s"
+
+#: app/core/gimpextensionmanager.c:1618
+#, c-format
+msgid "GIMP extension '%s' requires an AppStream file: %s"
+msgstr "GIMP-utvidinga «%s» treng ei AppStream-fil: %s"
+
+#: app/core/gimpextensionmanager.c:1631 app/core/gimpextensionmanager.c:1786
+#, c-format
+msgid "Invalid GIMP extension '%s': %s"
+msgstr "Ugyldig GIMP-utviding «%s»: %s"
+
+#: app/core/gimpextensionmanager.c:1649 app/core/gimpextensionmanager.c:1809
+#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
+#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
+#: app/xcf/xcf.c:406
+#, c-format
+msgid "Could not open '%s' for reading: "
+msgstr "Klarte ikkje opna «%s» for lesing: "
+
+#: app/core/gimpextensionmanager.c:1754
+#, c-format
+msgid "Warning when uncompressing GIMP extension '%s': %s\n"
+msgstr "Åtvaring når du dekomprimerer GIMP-utvidiinga «%s»: %s\n"
+
+#: app/core/gimpextensionmanager.c:1928
+#, c-format
+msgid "Absolute path are forbidden in GIMP extension '%s': %s"
+msgstr "Absolutt sti er ikkje lov å bruka i GIMP-utvidinga «%s»: %s"
+
+#: app/core/gimpextensionmanager.c:1943
+#, c-format
+msgid "File not allowed in root of GIMP extension '%s': %s"
+msgstr "Fila er ikkje tillate i rota til GIMP-utvidinga «%s»: %s"
+
+#: app/core/gimpextensionmanager.c:1956
+#, c-format
+msgid "File not in GIMP extension '%s' folder id '%s': %s"
+msgstr "Fila er ikkje i GIMP-utvidinga «%s» mappe-ID «%s»: %s"
 
 #: app/core/gimp-gradients.c:65
 msgid "Custom"
@@ -13255,11 +13341,11 @@ msgstr "Oppretter mappa «%s» …"
 msgid "Cannot create folder '%s': %s"
 msgstr "Kan ikkje oppretta mappa «%s»: %s"
 
-#: app/core/gimp-utils.c:651 app/core/gimpfilloptions.c:585
+#: app/core/gimp-utils.c:671 app/core/gimpfilloptions.c:585
 msgid "No patterns available for this operation."
 msgstr "Ingen mønsterelement tilgjengelege for denne operasjonen."
 
-#: app/core/gimp-utils.c:1228
+#: app/core/gimp-utils.c:1248
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13267,20 +13353,28 @@ msgstr ""
 "Fatal tolkingsfeil i Photoshop si resursfil: Data for RLE-komprimeringa er "
 "øydelagde."
 
-#: app/core/gimp-utils.c:1899
+#: app/core/gimp-utils.c:2030
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr "Denne tolkaren støttar ikkje overlappa lister."
 
-#: app/core/gimp-utils.c:1922
+#: app/core/gimp-utils.c:2053
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> må vera inni<ol>- eller <ul>-taggar."
 
-#: app/core/gimp-utils.c:1927
+#: app/core/gimp-utils.c:2058
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "Ukjend tagg <%s>."
+
+#: app/core/gimp-utils.c:2271
+msgid "Perhaps you are missing GIO backends and need to install GVFS?"
+msgstr "Kanskje du manglar gio backends og treng å installera GVFS?"
+
+#: app/core/gimp-utils.c:2276
+msgid "Perhaps you are missing GIO backends."
+msgstr "Kanskje du manglar GIO backends."
 
 #: app/core/gimpbrush-load.c:159
 #, c-format
@@ -13808,14 +13902,6 @@ msgstr "Feil ved lasting av «%s»: "
 msgid "Error loading '%s'"
 msgstr "Feil ved lasting av «%s»:"
 
-#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:577
-#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
-#: app/xcf/xcf.c:406
-#, c-format
-msgid "Could not open '%s' for reading: "
-msgstr "Klarte ikkje opna «%s» for lesing: "
-
 #: app/core/gimpdataloaderfactory.c:552
 #, c-format
 msgid ""
@@ -13952,7 +14038,7 @@ msgstr "Kan ikkje gje effektmaskene nytt namn."
 msgid "%s mask"
 msgstr "%s maske"
 
-#: app/core/gimpdynamicsoutput.c:141
+#: app/core/gimpdynamicsoutput.c:148
 msgid "Output type"
 msgstr "Utdatatype"
 
@@ -14941,44 +15027,44 @@ msgstr "Lagmaske til utval"
 msgid "Cannot rename layer masks."
 msgstr "Kan ikkje gje lagmaskene nytt namn."
 
-#: app/core/gimplineart.c:342 app/core/gimplineart.c:343
+#: app/core/gimplineart.c:345 app/core/gimplineart.c:346
 msgid "Select transparent pixels instead of gray ones"
 msgstr "Vel gjennomsiktige pikslar i staden for grå"
 
-#: app/core/gimplineart.c:349 app/tools/gimpbucketfilloptions.c:236
+#: app/core/gimplineart.c:352 app/tools/gimpbucketfilloptions.c:236
 msgid "Line art detection threshold"
 msgstr "Deteksjonsgrense for strekteikningar"
 
-#: app/core/gimplineart.c:350 app/tools/gimpbucketfilloptions.c:237
+#: app/core/gimplineart.c:353 app/tools/gimpbucketfilloptions.c:237
 msgid "Threshold to detect contour (higher values will include more pixels)"
 msgstr ""
 "Terskel for å oppdaga omriss (høgare verdiar vil ta med fleire pikslar)"
 
-#: app/core/gimplineart.c:356 app/tools/gimpbucketfilloptions.c:243
+#: app/core/gimplineart.c:359 app/tools/gimpbucketfilloptions.c:243
 msgid "Maximum growing size"
 msgstr "Maksimum vekststorleik"
 
-#: app/core/gimplineart.c:357 app/tools/gimpbucketfilloptions.c:244
+#: app/core/gimplineart.c:360 app/tools/gimpbucketfilloptions.c:244
 msgid "Maximum number of pixels grown under the line art"
 msgstr "Det høgaste talet på pikslar som veks under strekteikninga"
 
-#: app/core/gimplineart.c:363 app/core/gimplineart.c:364
+#: app/core/gimplineart.c:366 app/core/gimplineart.c:367
 msgid "Whether or not we should perform the closing step"
 msgstr "Om det avsluttande steget skal utføast eller ikkje"
 
-#: app/core/gimplineart.c:370
+#: app/core/gimplineart.c:373
 msgid "Maximum curved closing length"
 msgstr "Maksimal lukkelengd for kurva"
 
-#: app/core/gimplineart.c:371
+#: app/core/gimplineart.c:374
 msgid "Maximum curved length (in pixels) to close the line art"
 msgstr "Maksimal lukkelengd (i pikslar) for kurve i strekteikning"
 
-#: app/core/gimplineart.c:377
+#: app/core/gimplineart.c:380
 msgid "Maximum straight closing length"
 msgstr "Maksimal rett lukkelengd"
 
-#: app/core/gimplineart.c:378
+#: app/core/gimplineart.c:381
 msgid "Maximum straight length (in pixels) to close the line art"
 msgstr "Maksimal rett lukkelengd (i pikslar) for å lukka strekteikninga"
 
@@ -16168,7 +16254,7 @@ msgid ""
 "Are you sure you want to remove '%s' from the list and delete it on disk?"
 msgstr "Er du sikker på at du vil slette «%s» frå lista og frå disken?"
 
-#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
+#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:210
 #: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "GIMP-melding"
@@ -16242,31 +16328,71 @@ msgstr "Forgrunn/bakgrunn"
 msgid "FG/BG Color"
 msgstr "Forgrunns-/bakgrunnsfarge"
 
-#: app/dialogs/extensions-dialog.c:76
+#: app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "Utvidingar"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:111 app/dialogs/extensions-dialog.c:112
+#: app/dialogs/extensions-dialog.c:142 app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "Installera utvidingar"
 
-#: app/dialogs/extensions-dialog.c:127 app/dialogs/extensions-dialog.c:128
+#: app/dialogs/extensions-dialog.c:159 app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "System-utvidingar"
 
-#: app/dialogs/extensions-dialog.c:143 app/dialogs/extensions-dialog.c:144
+#: app/dialogs/extensions-dialog.c:176 app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "Installer utvidingar"
 
-#: app/dialogs/extensions-dialog.c:161
+#: app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "Søk etter utvidingar:"
 
-#: app/dialogs/extensions-dialog.c:177
+#: app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "Søkjer utvidingar som passar desse nøkkelorda"
+
+#: app/dialogs/extensions-dialog.c:269
+#, c-format
+msgid "You just installed: %s (%s)"
+msgstr "Du installerte nettopp GIMP %s (%s)"
+
+#: app/dialogs/extensions-dialog.c:313
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. You are trying to "
+"downgrade to version %s. Proceed anyway?"
+msgstr ""
+"Utvidinga «%s» (versjon %s) er alt installert. Du prøver å nedgradere til "
+"versjon %s. Vil du likevel halda fram?"
+
+#: app/dialogs/extensions-dialog.c:316
+msgid "Downgrade"
+msgstr "Nedgrader"
+
+#: app/dialogs/extensions-dialog.c:320
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. Upgrade to version "
+"%s?"
+msgstr ""
+"Utvidinga «%s» (versjon %s) er alt installert. Vil du oppgradera til versjon "
+"%s?"
+
+#: app/dialogs/extensions-dialog.c:325
+msgid "Upgrade"
+msgstr "Oppgrader"
+
+#: app/dialogs/extensions-dialog.c:329
+#, c-format
+msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
+msgstr "Utvidinga «%s» (versjon %s) er alt installert. Overskriva denne?"
+
+#: app/dialogs/extensions-dialog.c:332
+msgid "Overwrite"
+msgstr "Overskriv"
 
 #: app/dialogs/file-open-dialog.c:142 app/dialogs/file-open-dialog.c:168
 #: app/dialogs/file-open-dialog.c:291
@@ -17546,7 +17672,7 @@ msgid "Item search"
 msgstr "Elementsøk"
 
 #. Keyboard Shortcuts
-#: app/dialogs/preferences-dialog.c:1976 app/menus/menus.c:679
+#: app/dialogs/preferences-dialog.c:1976 app/menus/menus.c:693
 msgid "Keyboard Shortcuts"
 msgstr "Tastatursnarvegar"
 
@@ -18303,7 +18429,7 @@ msgstr "Statuslinjeformat for biletet"
 
 #. Input Devices
 #: app/dialogs/preferences-dialog.c:3402 app/dialogs/preferences-dialog.c:3403
-#: app/menus/menus.c:672
+#: app/menus/menus.c:686
 msgid "Input Devices"
 msgstr "Inndataeiningar"
 
@@ -19290,7 +19416,7 @@ msgid "Y"
 msgstr "Y"
 
 #. Units
-#: app/display/gimpcursorview.c:249 app/menus/menus.c:693
+#: app/display/gimpcursorview.c:249 app/menus/menus.c:707
 msgid "Units"
 msgstr "Einingar"
 
@@ -20103,61 +20229,6 @@ msgstr "«%s» er ikkje gyldig URI-skjema"
 msgid "Invalid character sequence in URI"
 msgstr "Ugyldig teiknsekvens i URI"
 
-#: app/file-data/file-data-gex.c:147
-#, c-format
-msgid "Absolute path are forbidden in GIMP extension '%s': %s"
-msgstr "Absolutt sti er ikkje lov å bruka i GIMP-utvidinga «%s»: %s"
-
-#: app/file-data/file-data-gex.c:162
-#, c-format
-msgid "File not allowed in root of GIMP extension '%s': %s"
-msgstr "Fila er ikkje tillate i rota til GIMP-utvidinga «%s»: %s"
-
-#: app/file-data/file-data-gex.c:175
-#, c-format
-msgid "File not in GIMP extension '%s' folder id '%s': %s"
-msgstr "Fila er ikkje i GIMP-utvidinga «%s» mappe-ID «%s»: %s"
-
-#: app/file-data/file-data-gex.c:266 app/file-data/file-data-gex.c:273
-#, c-format
-msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
-msgstr "Fila «mimetype» skal vera ei vanleg fil med GIMP-utvidinga «%s»."
-
-#: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:495 app/file-data/file-data-gex.c:513
-#: app/file-data/file-data-gex.c:530 app/file-data/file-data-gex.c:544
-#, c-format
-msgid "Fatal error when uncompressing GIMP extension '%s': %s"
-msgstr "Fatal feil ved dekomprimeringa av GIMP-utvidinga «%s»: %s"
-
-#: app/file-data/file-data-gex.c:308
-#, c-format
-msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"image/gimp-x-"
-"gex\"."
-msgstr ""
-"Fila «mimetype» med GIMP-utvidinga «%s» inneheld ikkje «image/gimp-x-Gex»."
-
-#: app/file-data/file-data-gex.c:373
-#, c-format
-msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
-msgstr "Mappa %s for GIMP-utvidinga «%s» er ulik AppStream-ID: %s"
-
-#: app/file-data/file-data-gex.c:387
-#, c-format
-msgid "GIMP extension '%s' requires an AppStream file: %s"
-msgstr "GIMP-utvidinga «%s» treng ei AppStream-fil: %s"
-
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:554
-#, c-format
-msgid "Invalid GIMP extension '%s': %s"
-msgstr "Ugyldig GIMP-utviding «%s»: %s"
-
-#: app/file-data/file-data-gex.c:522
-#, c-format
-msgid "Warning when uncompressing GIMP extension '%s': %s\n"
-msgstr "Åtvaring når du dekomprimerer GIMP-utvidiinga «%s»: %s\n"
-
 #: app/file-data/file-data-gih.c:300
 #, c-format
 msgid "Negative x offset: %d for layer %s corrected."
@@ -20168,19 +20239,19 @@ msgstr "Negativ x-forskyving: %d for laget %s retta."
 msgid "Negative y offset: %d for layer %s corrected."
 msgstr "Negativ y-forskyving: %d for laget %s retta."
 
-#: app/file-data/file-data.c:60 app/file-data/file-data.c:116
+#: app/file-data/file-data.c:61 app/file-data/file-data.c:117
 msgid "GIMP brush"
 msgstr "GIMP-pensel"
 
-#: app/file-data/file-data.c:192 app/file-data/file-data.c:245
+#: app/file-data/file-data.c:193 app/file-data/file-data.c:246
 msgid "GIMP brush (animated)"
 msgstr "GIMP-pensel (animert)"
 
-#: app/file-data/file-data.c:328 app/file-data/file-data.c:380
+#: app/file-data/file-data.c:329 app/file-data/file-data.c:381
 msgid "GIMP pattern"
 msgstr "GIMP-mønster"
 
-#: app/file-data/file-data.c:450
+#: app/file-data/file-data.c:451
 msgid "GIMP extension"
 msgstr "GIMP-utviding"
 
@@ -20190,7 +20261,7 @@ msgstr "GIMP-utviding"
 #: app/gegl/gimp-babl.c:193 app/gegl/gimp-babl.c:194 app/gegl/gimp-babl.c:195
 #: app/gegl/gimp-babl.c:196 app/gegl/gimp-babl.c:197 app/gegl/gimp-babl.c:198
 #: app/gegl/gimp-babl.c:199 app/gegl/gimp-babl.c:200 app/gegl/gimp-babl.c:201
-#: app/plug-in/gimppluginprocedure.c:1166
+#: app/plug-in/gimppluginprocedure.c:1170
 msgid "RGB"
 msgstr "RGB"
 
@@ -20209,7 +20280,7 @@ msgstr "RGB-alfa"
 #: app/gegl/gimp-babl.c:231 app/gegl/gimp-babl.c:232 app/gegl/gimp-babl.c:233
 #: app/gegl/gimp-babl.c:234 app/gegl/gimp-babl.c:235 app/gegl/gimp-babl.c:236
 #: app/gegl/gimp-babl.c:237 app/gegl/gimp-babl.c:238 app/gegl/gimp-babl.c:239
-#: app/plug-in/gimppluginprocedure.c:1184
+#: app/plug-in/gimppluginprocedure.c:1188
 msgid "Grayscale"
 msgstr "Gråtone"
 
@@ -20258,7 +20329,7 @@ msgstr "Alfakomponent"
 msgid "Indexed-alpha"
 msgstr "Indeksert-alfa"
 
-#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1202
+#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1206
 msgid "Indexed"
 msgstr "Indeksert"
 
@@ -21158,19 +21229,19 @@ msgstr "Verdi"
 msgid "The alpha value"
 msgstr "Alfaverdien"
 
-#: app/gui/gui.c:349
+#: app/gui/gui.c:362
 msgid "Image Recovery"
 msgstr "Gjenoppretting av biletet"
 
-#: app/gui/gui.c:351
+#: app/gui/gui.c:364
 msgid "_Discard"
 msgstr "_Forkast"
 
-#: app/gui/gui.c:352
+#: app/gui/gui.c:365
 msgid "_Recover"
 msgstr "_Gjenopprett"
 
-#: app/gui/gui.c:367
+#: app/gui/gui.c:380
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr "OOOBS! Det ser ut til at GIMP vart gjenoppretta etter eit krasj!"
 
@@ -21180,7 +21251,7 @@ msgstr "OOOBS! Det ser ut til at GIMP vart gjenoppretta etter eit krasj!"
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: app/gui/gui.c:376
+#: app/gui/gui.c:389
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -21194,7 +21265,7 @@ msgstr[1] ""
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: app/gui/gui.c:647
+#: app/gui/gui.c:667
 msgid "Documents"
 msgstr "Dokument"
 
@@ -21258,7 +21329,7 @@ msgid "No patterns available for use with this tool."
 msgstr "Ingen mønsterelement er tilgjengelege for bruk med dette verktøyet."
 
 #: app/paint/gimpcloneoptions.c:67 app/tools/gimpbucketfilloptions.c:214
-#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:246
+#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:243
 msgid "Source"
 msgstr "Kjelde"
 
@@ -21656,7 +21727,7 @@ msgstr "Vel først eit kjeldebilete."
 msgid "\"Registered\" alignment cannot paint on multiple drawables."
 msgstr "«Registrert» justering kan ikkje teikna på fleire teikneflater."
 
-#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:301
+#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:298
 #: app/tools/gimphealtool.c:106
 msgid "Alignment"
 msgstr "Innretting"
@@ -21946,7 +22017,7 @@ msgctxt "undo-type"
 msgid "Threshold"
 msgstr "Terskel"
 
-#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:378 app/pdb/edit-cmds.c:461
+#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:380 app/pdb/edit-cmds.c:463
 msgid "All specified drawables must belong to the same image."
 msgstr "Alle dei spesifiserte teikneelementa må høyra til same biletet."
 
@@ -22642,35 +22713,35 @@ msgstr "Klargjer programtillegga"
 msgid "Starting Extensions"
 msgstr "Starter programutvidingar"
 
-#: app/plug-in/gimppluginprocedure.c:1170
+#: app/plug-in/gimppluginprocedure.c:1174
 msgid "RGB without alpha"
 msgstr "RGB utan alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1174
+#: app/plug-in/gimppluginprocedure.c:1178
 msgid "RGB with alpha"
 msgstr "RGB med alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1188
+#: app/plug-in/gimppluginprocedure.c:1192
 msgid "Grayscale without alpha"
 msgstr "Gråtone utan alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1192
+#: app/plug-in/gimppluginprocedure.c:1196
 msgid "Grayscale with alpha"
 msgstr "Gråtone med alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1206
+#: app/plug-in/gimppluginprocedure.c:1210
 msgid "Indexed without alpha"
 msgstr "Indeksert utan alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1210
+#: app/plug-in/gimppluginprocedure.c:1214
 msgid "Indexed with alpha"
 msgstr "Indeksert med alfa"
 
-#: app/plug-in/gimppluginprocedure.c:1221
+#: app/plug-in/gimppluginprocedure.c:1225
 msgid "This plug-in only works on the following layer types:"
 msgstr "Dette programtillegget verkar berre på desse lagtypane:"
 
-#: app/plug-in/gimppluginprocedure.c:1586
+#: app/plug-in/gimppluginprocedure.c:1590
 #, c-format
 msgid ""
 "Calling error for '%s':\n"
@@ -22679,7 +22750,7 @@ msgstr ""
 "Oppkallsfeil for «%s»:\n"
 "%s"
 
-#: app/plug-in/gimppluginprocedure.c:1598
+#: app/plug-in/gimppluginprocedure.c:1602
 #, c-format
 msgid ""
 "Execution error for '%s':\n"
@@ -23662,34 +23733,34 @@ msgstr "Reknar ut koeffisientane for formendringa"
 msgid "Cage transform"
 msgstr "Bur-transformering"
 
-#: app/tools/gimpcloneoptions-gui.c:159 app/tools/gimpcloneoptions-gui.c:267
+#: app/tools/gimpcloneoptions-gui.c:156 app/tools/gimpcloneoptions-gui.c:264
 msgid "No source selected"
 msgstr "Inga kjelde vald"
 
-#: app/tools/gimpcloneoptions-gui.c:175
+#: app/tools/gimpcloneoptions-gui.c:172
 #, c-format
 msgid "Source: %d item to itself"
 msgid_plural "Source: %d items to themselves"
 msgstr[0] "Kjelde: %d element til seg sjølv"
 msgstr[1] "Kjelde: %d element til seg sjølv"
 
-#: app/tools/gimpcloneoptions-gui.c:189
+#: app/tools/gimpcloneoptions-gui.c:186
 msgid "All composited visible layers"
 msgstr "Alle samanslåtte synlege lag"
 
-#: app/tools/gimpcloneoptions-gui.c:191
+#: app/tools/gimpcloneoptions-gui.c:188
 #, c-format
 msgid "All composited visible layers from '%s'"
 msgstr "Alle samanslåtte synlege lag frå «%s»"
 
-#: app/tools/gimpcloneoptions-gui.c:197
+#: app/tools/gimpcloneoptions-gui.c:194
 #, c-format
 msgid "Source: %d item"
 msgid_plural "Source: %d items"
 msgstr[0] "Kjelde: %d element"
 msgstr[1] "Kjelde: %d element"
 
-#: app/tools/gimpcloneoptions-gui.c:202
+#: app/tools/gimpcloneoptions-gui.c:199
 #, c-format
 msgid "Source: %d item from '%s'"
 msgid_plural "Source: %d items from '%s'"
@@ -24208,7 +24279,7 @@ msgstr "Importer «%s»-innstillingane"
 msgid "Export '%s' Settings"
 msgstr "Eksporter «%s»-innstillingane"
 
-#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1389
+#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1388
 #, c-format
 msgid "Editing '%s'..."
 msgstr "Redigerer «%s» …"
@@ -29330,12 +29401,12 @@ msgstr "%s (prøv %s, %s, %s)"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1483
+#: app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "Slå «%s» på"
 
-#: app/widgets/gimpwidgets-utils.c:1485
+#: app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "Slå «%s» av"
@@ -29345,7 +29416,7 @@ msgstr "Slå «%s» av"
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1504
+#: app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "Vel \"%s\""
@@ -29353,27 +29424,27 @@ msgstr "Vel \"%s\""
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: app/widgets/gimpwidgets-utils.c:1535
+#: app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "Slå på «%s»-verktøyet"
 
-#: app/widgets/gimpwidgets-utils.c:2134
+#: app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "Innebygd gråtone (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2141
+#: app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "Innebygd RGB (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2161
+#: app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "Føretrekt gråtone (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2170
+#: app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "Føretrekt RGB (%s)"
@@ -29783,307 +29854,307 @@ msgctxt "edit-action"
 msgid "_Buffer"
 msgstr "_Buffer"
 
-#: menus/image-menu.ui.in.in:153
+#: menus/image-menu.ui.in.in:154
 msgctxt "select-action"
 msgid "_Select"
 msgstr "_Utval"
 
-#: menus/image-menu.ui.in.in:159
+#: menus/image-menu.ui.in.in:160
 msgctxt "view-action"
 msgid "_Float"
 msgstr "_Flytande"
 
-#: menus/image-menu.ui.in.in:186
+#: menus/image-menu.ui.in.in:187
 msgctxt "view-action"
 msgid "_View"
 msgstr "V_is"
 
-#: menus/image-menu.ui.in.in:191
+#: menus/image-menu.ui.in.in:192
 msgctxt "view-action"
 msgid "_Zoom"
 msgstr "_Zoom"
 
-#: menus/image-menu.ui.in.in:216
+#: menus/image-menu.ui.in.in:217
 msgctxt "view-action"
 msgid "_Flip & Rotate"
 msgstr "_Spegelvend og roter"
 
-#: menus/image-menu.ui.in.in:240
+#: menus/image-menu.ui.in.in:241
 msgctxt "view-action"
 msgid "Move to Screen"
 msgstr "Flytt til skjermen"
 
-#: menus/image-menu.ui.in.in:249
+#: menus/image-menu.ui.in.in:250
 msgctxt "view-action"
 msgid "_Color Management"
 msgstr "_Fargestyring"
 
-#: menus/image-menu.ui.in.in:256
+#: menus/image-menu.ui.in.in:257
 msgctxt "view-action"
 msgid "Display _Rendering Intent"
 msgstr "Vis _fargetilpassinga"
 
-#: menus/image-menu.ui.in.in:288
+#: menus/image-menu.ui.in.in:289
 msgctxt "view-action"
 msgid "_Padding Color"
 msgstr "_Lerretfarge"
 
-#: menus/image-menu.ui.in.in:312
+#: menus/image-menu.ui.in.in:313
 msgctxt "image-action"
 msgid "_Image"
 msgstr "_Bilete"
 
-#: menus/image-menu.ui.in.in:319
+#: menus/image-menu.ui.in.in:320
 msgctxt "image-action"
 msgid "_Mode"
 msgstr "_Modus"
 
-#: menus/image-menu.ui.in.in:325
+#: menus/image-menu.ui.in.in:326
 msgctxt "image-action"
 msgid "_Encoding"
 msgstr "_Koding"
 
-#: menus/image-menu.ui.in.in:341
+#: menus/image-menu.ui.in.in:342
 msgctxt "image-action"
 msgid "Color Ma_nagement"
 msgstr "Fargestyring"
 
-#: menus/image-menu.ui.in.in:358
+#: menus/image-menu.ui.in.in:359
 msgctxt "image-action"
 msgid "Soft-Proofing Re_ndering Intent"
 msgstr "_Fargetilpassing for utskriftssimulering"
 
-#: menus/image-menu.ui.in.in:372
+#: menus/image-menu.ui.in.in:373
 msgctxt "image-action"
 msgid "_Transform"
 msgstr "_Transformer"
 
-#: menus/image-menu.ui.in.in:405
+#: menus/image-menu.ui.in.in:406
 msgctxt "image-action"
 msgid "_Guides"
 msgstr "Hjelpe_linjer"
 
-#: menus/image-menu.ui.in.in:413
+#: menus/image-menu.ui.in.in:414
 msgctxt "image-action"
 msgid "Meta_data"
 msgstr "Meta_data"
 
-#: menus/image-menu.ui.in.in:421
+#: menus/image-menu.ui.in.in:422
 msgctxt "layers-action"
 msgid "_Layer"
 msgstr "_Lag"
 
-#: menus/image-menu.ui.in.in:447
+#: menus/image-menu.ui.in.in:448
 msgctxt "layers-action"
 msgid "Stac_k"
 msgstr "Sta_bel"
 
-#: menus/image-menu.ui.in.in:464
+#: menus/image-menu.ui.in.in:465
 msgctxt "layers-action"
 msgid "_Mask"
 msgstr "_Maske"
 
-#: menus/image-menu.ui.in.in:486
+#: menus/image-menu.ui.in.in:487
 msgctxt "layers-action"
 msgid "Tr_ansparency"
 msgstr "_Gjennomsikt"
 
-#: menus/image-menu.ui.in.in:504
+#: menus/image-menu.ui.in.in:505
 msgctxt "layers-action"
 msgid "_Transform"
 msgstr "_Transformer"
 
-#: menus/image-menu.ui.in.in:534
+#: menus/image-menu.ui.in.in:535
 msgctxt "image-action"
 msgid "_Colors"
 msgstr "_Fargar"
 
-#: menus/image-menu.ui.in.in:555
+#: menus/image-menu.ui.in.in:556
 msgctxt "image-action"
 msgid "_Auto"
 msgstr "_Auto"
 
-#: menus/image-menu.ui.in.in:563
+#: menus/image-menu.ui.in.in:564
 msgctxt "image-action"
 msgid "C_omponents"
 msgstr "K_omponentar"
 
-#: menus/image-menu.ui.in.in:569
+#: menus/image-menu.ui.in.in:570
 msgctxt "image-action"
 msgid "D_esaturate"
 msgstr "_Mindre metting"
 
-#: menus/image-menu.ui.in.in:576
+#: menus/image-menu.ui.in.in:577
 msgctxt "image-action"
 msgid "_Map"
 msgstr "Ka_rt"
 
-#: menus/image-menu.ui.in.in:587
+#: menus/image-menu.ui.in.in:588
 msgctxt "image-action"
 msgid "_Tone Mapping"
 msgstr "_Tonetilordning"
 
-#: menus/image-menu.ui.in.in:594
+#: menus/image-menu.ui.in.in:595
 msgctxt "image-action"
 msgid "I_nfo"
 msgstr "I_nfo"
 
-#: menus/image-menu.ui.in.in:612
+#: menus/image-menu.ui.in.in:613
 msgctxt "tools-action"
 msgid "_Tools"
 msgstr "Verk_tøy"
 
-#: menus/image-menu.ui.in.in:615
+#: menus/image-menu.ui.in.in:616
 msgctxt "tools-action"
 msgid "_Selection Tools"
 msgstr "_Utvalsverktøya"
 
-#: menus/image-menu.ui.in.in:628
+#: menus/image-menu.ui.in.in:629
 msgctxt "tools-action"
 msgid "_Paint Tools"
 msgstr "_Teikneverktøya"
 
-#: menus/image-menu.ui.in.in:646
+#: menus/image-menu.ui.in.in:647
 msgctxt "tools-action"
 msgid "_Transform Tools"
 msgstr "_Transformeringsverktøya"
 
-#: menus/image-menu.ui.in.in:685
+#: menus/image-menu.ui.in.in:686
 msgctxt "filters-action"
 msgid "Filte_rs"
 msgstr "Filt_er"
 
-#: menus/image-menu.ui.in.in:690
+#: menus/image-menu.ui.in.in:691
 msgctxt "filters-action"
 msgid "Recently Used"
 msgstr "Tidlegare brukte"
 
-#: menus/image-menu.ui.in.in:699
+#: menus/image-menu.ui.in.in:700
 msgctxt "filters-action"
 msgid "_Blur"
 msgstr "S_løring"
 
-#: menus/image-menu.ui.in.in:714
+#: menus/image-menu.ui.in.in:715
 msgctxt "filters-action"
 msgid "En_hance"
 msgstr "For_betra"
 
-#: menus/image-menu.ui.in.in:724
+#: menus/image-menu.ui.in.in:725
 msgctxt "filters-action"
 msgid "_Distorts"
 msgstr "For_vrengningar"
 
-#: menus/image-menu.ui.in.in:743
+#: menus/image-menu.ui.in.in:744
 msgctxt "filters-action"
 msgid "_Light and Shadow"
 msgstr "_Lys og skugge"
 
-#: menus/image-menu.ui.in.in:758
+#: menus/image-menu.ui.in.in:759
 msgctxt "filters-action"
 msgid "_Noise"
 msgstr "Stø_y"
 
-#: menus/image-menu.ui.in.in:768
+#: menus/image-menu.ui.in.in:769
 msgctxt "filters-action"
 msgid "Edge-De_tect"
 msgstr "Finn _kantar"
 
-#: menus/image-menu.ui.in.in:777
+#: menus/image-menu.ui.in.in:778
 msgctxt "filters-action"
 msgid "_Generic"
 msgstr "_Generiske"
 
-#: menus/image-menu.ui.in.in:788
+#: menus/image-menu.ui.in.in:789
 msgctxt "filters-action"
 msgid "C_ombine"
 msgstr "K_ombiner"
 
-#: menus/image-menu.ui.in.in:791
+#: menus/image-menu.ui.in.in:792
 msgctxt "filters-action"
 msgid "_Artistic"
 msgstr "_Artistisk"
 
-#: menus/image-menu.ui.in.in:803
+#: menus/image-menu.ui.in.in:804
 msgctxt "filters-action"
 msgid "_Decor"
 msgstr "_Dekor"
 
-#: menus/image-menu.ui.in.in:806
+#: menus/image-menu.ui.in.in:807
 msgctxt "filters-action"
 msgid "_Map"
 msgstr "Ka_rt"
 
-#: menus/image-menu.ui.in.in:818
+#: menus/image-menu.ui.in.in:819
 msgctxt "filters-action"
 msgid "_Render"
 msgstr "_Teikning"
 
-#: menus/image-menu.ui.in.in:821
+#: menus/image-menu.ui.in.in:822
 msgctxt "filters-action"
 msgid "_Fractals"
 msgstr "_Fraktalar"
 
-#: menus/image-menu.ui.in.in:824
+#: menus/image-menu.ui.in.in:825
 msgctxt "filters-action"
 msgid "N_oise"
 msgstr "Stø_y"
 
-#: menus/image-menu.ui.in.in:832
+#: menus/image-menu.ui.in.in:833
 msgctxt "filters-action"
 msgid "_Pattern"
 msgstr "_Mønsterelement"
 
-#: menus/image-menu.ui.in.in:845
+#: menus/image-menu.ui.in.in:846
 msgctxt "filters-action"
 msgid "_Web"
 msgstr "_Nettsider"
 
-#: menus/image-menu.ui.in.in:851
+#: menus/image-menu.ui.in.in:852
 msgctxt "filters-action"
 msgid "An_imation"
 msgstr "Ani_masjon"
 
-#: menus/image-menu.ui.in.in:854
+#: menus/image-menu.ui.in.in:855
 msgctxt "filters-action"
 msgid "De_velopment"
 msgstr "_Utvikling"
 
-#: menus/image-menu.ui.in.in:856
+#: menus/image-menu.ui.in.in:857
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
 msgstr "_Eksempel med programtillegg"
 
-#: menus/image-menu.ui.in.in:859
+#: menus/image-menu.ui.in.in:860
 msgctxt "filters-action"
 msgid "_Python-Fu"
 msgstr "_Python-Fu"
 
-#: menus/image-menu.ui.in.in:862
+#: menus/image-menu.ui.in.in:863
 msgctxt "filters-action"
 msgid "_Script-Fu"
 msgstr "_Script-Fu"
 
-#: menus/image-menu.ui.in.in:869
+#: menus/image-menu.ui.in.in:870
 msgctxt "windows-action"
 msgid "_Windows"
 msgstr "Vin_dauge"
 
-#: menus/image-menu.ui.in.in:872
+#: menus/image-menu.ui.in.in:873
 msgctxt "windows-action"
 msgid "_Recently Closed Docks"
 msgstr "_Tidlegare lukka dokkpanel"
 
-#: menus/image-menu.ui.in.in:876
+#: menus/image-menu.ui.in.in:877
 msgctxt "windows-action"
 msgid "_Dockable Dialogs"
 msgstr "_Dokkpanel"
 
-#: menus/image-menu.ui.in.in:908
+#: menus/image-menu.ui.in.in:909
 msgctxt "help-action"
 msgid "_User Manual"
 msgstr "_Brukarhandboka"
 
-#: menus/image-menu.ui.in.in:927
+#: menus/image-menu.ui.in.in:928
 msgctxt "help-action"
 msgid "_GIMP Online"
 msgstr "_GIMP på nettet"
@@ -30546,10 +30617,6 @@ msgstr "Angre angreloggen"
 #~ msgctxt "undo-type"
 #~ msgid "Emboss"
 #~ msgstr "Relieff"
-
-#~ msgctxt "undo-type"
-#~ msgid "Engrave"
-#~ msgstr "Gravyr"
 
 #~ msgctxt "undo-type"
 #~ msgid "Color Exchange"
