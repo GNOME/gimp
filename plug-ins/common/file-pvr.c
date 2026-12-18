@@ -138,6 +138,7 @@ static void             pvr_create_twiddle    (gint                  *twiddle);
 static gboolean         pvr_decode_color      (gint                   pixel_mode,
                                                gint                   color,
                                                guchar                *pixels,
+                                               gint                   n_components,
                                                gint                   index);
 
 static gboolean         pvr_decode_rect       (GimpLayer             *layer,
@@ -622,6 +623,7 @@ static gboolean
 pvr_decode_color (gint    pixel_mode,
                   gint    color,
                   guchar *pixels,
+                  gint    n_components,
                   gint    index)
 {
   switch (pixel_mode)
@@ -672,7 +674,8 @@ pvr_decode_color (gint    pixel_mode,
 
         for (gint i = 0; i < 3; i++)
           pixels[index + i] = (guchar) ((0.5f * xyz[i] + 0.5f) * 255);
-        pixels[3] = 255;
+        if (n_components == 4)
+          pixels[index + 3] = 255;
       }
       break;
 
@@ -724,7 +727,7 @@ pvr_decode_rect (GimpLayer  *layer,
       guint rgb = data[index] | (data[index + 1] << 8);
       gint  i   = (index / 2) * n_components;
 
-      if (! pvr_decode_color (pixel_mode, rgb, pixels, i))
+      if (! pvr_decode_color (pixel_mode, rgb, pixels, n_components, i))
         {
           g_object_unref (buffer);
           g_free (data);
@@ -807,7 +810,8 @@ pvr_decode_twiddle (GimpLayer  *layer,
                 break;
 
               p = data[offset2] | (data[offset2 + 1] << 8);
-              if (! pvr_decode_color (pixel_mode, p, pixels, offset))
+              if (! pvr_decode_color (pixel_mode, p, pixels, n_components,
+                                      offset))
                 {
                   g_object_unref (buffer);
                   return FALSE;
@@ -860,7 +864,7 @@ pvr_decode_compressed (GimpLayer  *layer,
       guint rgb  = code_data[i] | (code_data[i + 1] << 8);
       gint index = (i / 2) * n_components;
 
-      if (! pvr_decode_color (pixel_mode, rgb, codebook, index))
+      if (! pvr_decode_color (pixel_mode, rgb, codebook, n_components, index))
         {
           g_object_unref (buffer);
           g_free (pixels);
