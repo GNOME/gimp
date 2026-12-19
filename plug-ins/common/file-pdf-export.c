@@ -35,9 +35,9 @@
  *    This procedures is more advanced, and it allows the creation of multiple
  *    paged pdf files. It will be located in File/Create/Multiple page PDF...
  *
- * file-pdf-export-multi is currently disabled behind a preprocessor flag
- * because it was suggested it does not match the product vision (GIMP isn't a
- * program for editing multiple paged documents).
+ * It was suggested that file-pdf-export-multi will be removed from the UI as it
+ * does not match the product vision (GIMP isn't a program for editing multiple
+ * paged documents).
  */
 
 /* Known Issues (except for the coding style issues):
@@ -63,7 +63,7 @@
 
 /* Most of the jpeg compression support came from Gimp's file-jpeg plug-in.
  * Check it for reference.
- * */
+ */
 
 /* Changelog
  *
@@ -185,12 +185,7 @@ typedef struct my_jpeg_error_mgr
 {
   struct jpeg_error_mgr pub;
 
-#ifdef __ia64__
-  /* We pad. See bug #138357 on GNOME Bugzilla for details. */
-  long double           dummy;
-#endif
-
-  jmp_buf               setjmp_buffer;
+  jmp_buf               setjmp_buffer __attribute__((aligned(16)));  /* for return to caller */
 } * my_jpeg_error_ptr;
 
 
@@ -289,6 +284,10 @@ static gboolean         draw_layer               (GimpImage            *image,
                                                   gint                  layer_level,
                                                   GError              **error);
 
+static void             jpeg_compress            (GimpDrawable         *drawable,
+                                                  gdouble               quality,
+                                                  cairo_surface_t     **surface,
+                                                  GError              **error);
 
 G_DEFINE_TYPE (Pdf, pdf, GIMP_TYPE_PLUG_IN)
 
@@ -422,13 +421,11 @@ pdf_create_procedure (GimpPlugIn  *plug_in,
                                            G_PARAM_READWRITE);
 
       gimp_procedure_add_boolean_argument (procedure, "jpeg-compress",
-                                           _("Compress images to _JPEG"),
-                                           _("Compress images to JPEG"),
-                                           FALSE,
-                                           G_PARAM_READWRITE);
+                                           _("Use _JPEG compression"),
+                                           NULL, FALSE, G_PARAM_READWRITE);
 
       gimp_procedure_add_double_argument (procedure, "jpeg-quality",
-                                          _("JPEG _Quality"),
+                                          _("_Quality"),
                                           _("Quality of the exported images"),
                                           0.0, 1.0, 0.9,
                                           G_PARAM_READWRITE);
@@ -938,6 +935,12 @@ gui_single (GimpProcedure       *procedure,
                                              GIMP_PROCEDURE_CONFIG (config),
                                              image);
 
+  gimp_procedure_dialog_get_spin_scale (GIMP_PROCEDURE_DIALOG (window),
+                                        "jpeg-quality", 100.0);
+  gimp_procedure_dialog_fill_frame (GIMP_PROCEDURE_DIALOG (window),
+                                    "jpeg-frame", "jpeg-compress", FALSE,
+                                    "jpeg-quality");
+
   gimp_procedure_dialog_fill_box (GIMP_PROCEDURE_DIALOG (window),
                                   "pages-box",
                                   "reverse-order", "root-layers-only", NULL);
@@ -947,8 +950,8 @@ gui_single (GimpProcedure       *procedure,
    * differently, i.e. maybe with an additional label showing the order?
    */
   widget = gimp_procedure_dialog_fill_frame (GIMP_PROCEDURE_DIALOG (window),
-                                            "pages-frame", "layers-as-pages", FALSE,
-                                            "pages-box");
+                                             "pages-frame", "layers-as-pages",
+                                             FALSE, "pages-box");
   /* Enable "layers-as-pages" if more than one layer, or there's a single
    * layer group has more than one layer */
   layers   = gimp_image_get_layers (multi_page.images[0]);
@@ -965,10 +968,6 @@ gui_single (GimpProcedure       *procedure,
   g_free (layers);
 
   gtk_widget_set_sensitive (widget, n_layers > 1);
-
-  dialog_props = g_list_prepend (dialog_props, "jpeg-quality");
-
-  dialog_props = g_list_prepend (dialog_props, "jpeg-compress");
 
   /* Warning for missing fonts (non-embeddable with rasterization
    * possible).
@@ -1032,6 +1031,7 @@ gui_single (GimpProcedure       *procedure,
   dialog_props = g_list_prepend (dialog_props, "vectorize");
   dialog_props = g_list_prepend (dialog_props, "apply-masks");
   dialog_props = g_list_prepend (dialog_props, "pages-frame");
+  dialog_props = g_list_prepend (dialog_props, "jpeg-frame");
   gimp_procedure_dialog_fill_list (GIMP_PROCEDURE_DIALOG (window),
                                    dialog_props);
 
@@ -1063,7 +1063,7 @@ my_error_exit (j_common_ptr cinfo)
   longjmp (myerr->setjmp_buffer, 1);
 }
 
-static gboolean
+static void
 jpeg_compress (GimpDrawable     *drawable,
                gdouble           quality,
                cairo_surface_t **surface,
@@ -1086,12 +1086,13 @@ jpeg_compress (GimpDrawable     *drawable,
   guchar         *data             = NULL;
   guchar         *src              = NULL;
   guchar         *jpeg_buffer      = NULL;
-  guint64         jpeg_buffer_size = 0;
+  gulong          jpeg_buffer_size = 0;
 
   final_quality = (gint) (quality * 100.0 + 0.5);
   drawable_type = gimp_drawable_type (drawable);
   src_buffer    = gimp_drawable_get_buffer (drawable);
-  space         = babl_format_get_space (gimp_drawable_get_format (drawable));
+  format        = gimp_drawable_get_format (drawable);
+  space         = babl_format_get_space (format);
 
   memset (&cinfo, 0, sizeof (cinfo));
   cinfo.err           = jpeg_std_error (&jerr.pub);
@@ -1106,47 +1107,49 @@ error_handler:
       if (src_buffer)
         g_object_unref (src_buffer);
 
-      if (jpeg_buffer)
-        g_free (jpeg_buffer);
-
-      if (data)
-        g_free (data);
+      g_free (jpeg_buffer);
+      g_free (data);
 
       if (*surface)
         cairo_surface_destroy (*surface);
 
-      return FALSE;
+      return;
     }
 
   jpeg_create_compress (&cinfo);
 
   jpeg_buffer_size = 0x1 << 23; /* 8 megabytes */
-  jpeg_buffer = g_try_malloc0 (sizeof(guchar) * jpeg_buffer_size);
-  if (!jpeg_buffer)
-    goto error_handler;
+  if (! (jpeg_buffer = g_try_malloc0 (sizeof (guchar) * jpeg_buffer_size)))
+    {
+      g_set_error (error, G_FILE_ERROR, 0, "Memory could not be allocated.");
+      goto error_handler;
+    }
   jpeg_mem_dest (&cinfo, &jpeg_buffer, &jpeg_buffer_size);
 
   switch (drawable_type)
     {
     case GIMP_RGB_IMAGE:
     case GIMP_RGBA_IMAGE:
+    case GIMP_INDEXED_IMAGE:
+    case GIMP_INDEXEDA_IMAGE:
       cinfo.input_components = 3;
-      cinfo.in_color_space = JCS_RGB;
-      encoding = "R'G'B' u8";
+      cinfo.in_color_space   = JCS_RGB;
+      encoding               = "R'G'B' u8";
       break;
+
     case GIMP_GRAY_IMAGE:
     case GIMP_GRAYA_IMAGE:
       cinfo.input_components = 1;
-      cinfo.in_color_space = JCS_GRAYSCALE;
-      encoding = "Y' u8";
+      cinfo.in_color_space   = JCS_GRAYSCALE;
+      encoding               = "Y' u8";
       break;
-    case GIMP_INDEXED_IMAGE:
+
     default:
-      g_free (jpeg_buffer);
-      return FALSE;
+      g_set_error (error, G_FILE_ERROR, G_FILE_ERROR_FAILED,
+                   _("Unsupported drawable type"));
+      goto error_handler;
       break;
     }
-
   format = babl_format_with_space (encoding, space);
 
   cinfo.image_width  = image_width  = gegl_buffer_get_width (src_buffer);
@@ -1185,10 +1188,7 @@ error_handler:
                            GEGL_RECTANGLE (0, cinfo.next_scanline,
                                            cinfo.image_width,
                                            (yend - cinfo.next_scanline)),
-                           1.0,
-                           format,
-                           data,
-                           GEGL_AUTO_ROWSTRIDE,
+                           1.0, format, data, GEGL_AUTO_ROWSTRIDE,
                            GEGL_ABYSS_NONE);
           src = data;
         }
@@ -1210,8 +1210,8 @@ error_handler:
 
   *surface    = cairo_image_surface_create_for_data (NULL, CAIRO_FORMAT_RGB24,
                                                      image_width, image_height,
-                                                     cairo_format_stride_for_width(
-                                                     CAIRO_FORMAT_RGB24, cinfo.image_width));
+                                                     cairo_format_stride_for_width (CAIRO_FORMAT_RGB24,
+                                                                                    cinfo.image_width));
   status      = cairo_surface_status (*surface);
   if (status != CAIRO_STATUS_SUCCESS)
     {
@@ -1231,11 +1231,9 @@ error_handler:
                    GIMP_PLUGIN_PDF_EXPORT_ERROR_FAILED,
                    "Cairo error: %s",
                    cairo_status_to_string (status));
-      cairo_surface_destroy(*surface);
+      cairo_surface_destroy (*surface);
       goto error_handler;
     }
-
-  return TRUE;
 }
 
 
@@ -2444,16 +2442,11 @@ draw_layer (GimpImage            *image,
               cairo_surface_t *layer_image = NULL;
 
               if (compress)
-                compress = jpeg_compress (GIMP_DRAWABLE (layer), jpeg_quality,
-                                          &layer_image, error);
-
-              /* atm if jpeg compress returns an error, fallback to the uncompressed format */
-              if ( ! compress)
-                {
-                  *error = NULL;
-                  layer_image = get_cairo_surface (GIMP_DRAWABLE (layer), FALSE,
-                                                   error);
-                }
+                jpeg_compress (GIMP_DRAWABLE (layer), jpeg_quality,
+                               &layer_image, error);
+              else
+                layer_image = get_cairo_surface (GIMP_DRAWABLE (layer), FALSE,
+                                                 error);
 
               if (*error)
                 return FALSE;
