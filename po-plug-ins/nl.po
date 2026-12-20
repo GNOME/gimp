@@ -14,8 +14,8 @@
 msgid ""
 msgstr "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-03 22:08+0000\n"
-"PO-Revision-Date: 2026-12-04 11:41+0100\n"
+"POT-Creation-Date: 2026-12-19 16:47+0000\n"
+"PO-Revision-Date: 2026-12-20 13:11+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -45,7 +45,7 @@ msgstr "Plug-in voorbeeld in C"
 #: plug-ins/common/jigsaw.c:537 plug-ins/common/nl-filter.c:215
 #: plug-ins/common/qbist.c:254 plug-ins/common/sample-colorize.c:424
 #: plug-ins/common/smooth-palette.c:192 plug-ins/common/sparkle.c:301
-#: plug-ins/common/sphere-designer.c:3187 plug-ins/common/tile.c:222
+#: plug-ins/common/sphere-designer.c:3192 plug-ins/common/tile.c:222
 #: plug-ins/common/tile-small.c:311 plug-ins/common/van-gogh-lic.c:240
 #: plug-ins/common/warp.c:344 plug-ins/common/wavelet-decompose.c:179
 #: plug-ins/flame/flame.c:295 plug-ins/fractal-explorer/fractal-explorer.c:427
@@ -70,8 +70,8 @@ msgstr "Plug-In Voorbeeld in C"
 #: plug-ins/common/busy-dialog.c:290 plug-ins/common/cml-explorer.c:1374
 #: plug-ins/common/cml-explorer.c:2143 plug-ins/common/cml-explorer.c:2340
 #: plug-ins/common/curve-bend.c:1893 plug-ins/common/curve-bend.c:1915
-#: plug-ins/common/file-gif-export.c:1230 plug-ins/common/file-heif.c:2505
-#: plug-ins/common/file-pdf-export.c:1051 plug-ins/common/file-pdf-load.c:585
+#: plug-ins/common/file-gif-export.c:1230 plug-ins/common/file-heif.c:2514
+#: plug-ins/common/file-pdf-export.c:1284 plug-ins/common/file-pdf-load.c:585
 #: plug-ins/common/qbist.c:840 plug-ins/common/qbist.c:888
 #: plug-ins/common/sphere-designer.c:2295
 #: plug-ins/common/sphere-designer.c:2643 plug-ins/common/unit-editor.c:474
@@ -83,7 +83,7 @@ msgstr "Plug-In Voorbeeld in C"
 #: plug-ins/gfig/gfig-dialog.c:349 plug-ins/gfig/gfig-dialog.c:772
 #: plug-ins/gfig/gfig-dialog.c:811 plug-ins/gimpressionist/brush.c:269
 #: plug-ins/gimpressionist/orientmap.c:528
-#: plug-ins/gimpressionist/presets.c:654 plug-ins/gimpressionist/sizemap.c:401
+#: plug-ins/gimpressionist/presets.c:658 plug-ins/gimpressionist/sizemap.c:401
 #: plug-ins/gradient-flare/gradient-flare.c:3360
 #: plug-ins/gradient-flare/gradient-flare.c:3474
 #: plug-ins/ifs-compose/ifs-compose.c:915
@@ -92,9 +92,9 @@ msgstr "Plug-In Voorbeeld in C"
 #: plug-ins/imagemap/imap_default_dialog.c:106 plug-ins/imagemap/imap_file.c:74
 #: plug-ins/imagemap/imap_file.c:130 plug-ins/lighting/lighting-ui.c:737
 #: plug-ins/lighting/lighting-ui.c:869 plug-ins/metadata/metadata-editor.c:1102
-#: plug-ins/metadata/metadata-editor.c:1558
-#: plug-ins/metadata/metadata-editor.c:3818
-#: plug-ins/metadata/metadata-editor.c:3849 plug-ins/print/print.c:782
+#: plug-ins/metadata/metadata-editor.c:1563
+#: plug-ins/metadata/metadata-editor.c:3824
+#: plug-ins/metadata/metadata-editor.c:3855 plug-ins/print/print.c:782
 msgid "_Cancel"
 msgstr "_Annuleren"
 
@@ -143,13 +143,13 @@ msgstr "Plug-in voorbeeld in Javascript (GJS)"
 #: extensions/goat-exercises/goat-exercise-gjs.js:98
 #: extensions/goat-exercises/goat-exercise-lua.lua:75
 #: extensions/goat-exercises/goat-exercise-py3.py:81
-#: plug-ins/common/cml-explorer.c:1375 plug-ins/common/file-heif.c:2506
+#: plug-ins/common/cml-explorer.c:1375 plug-ins/common/file-heif.c:2515
 #: plug-ins/common/file-pdf-load.c:586 plug-ins/common/sphere-designer.c:2644
 #: plug-ins/common/unit-editor.c:290 plug-ins/file-exr/file-exr.c:457
-#: plug-ins/file-psd/psd-load.c:6312 plug-ins/flame/flame.c:808
+#: plug-ins/file-psd/psd-load.c:6317 plug-ins/flame/flame.c:808
 #: plug-ins/fractal-explorer/fractal-explorer.c:1403
 #: plug-ins/gimpressionist/orientmap.c:529
-#: plug-ins/gimpressionist/presets.c:655 plug-ins/gimpressionist/sizemap.c:402
+#: plug-ins/gimpressionist/presets.c:659 plug-ins/gimpressionist/sizemap.c:402
 #: plug-ins/gradient-flare/gradient-flare.c:3475
 #: plug-ins/ifs-compose/ifs-compose.c:916
 #: plug-ins/imagemap/imap_default_dialog.c:109
@@ -329,7 +329,7 @@ msgstr "_Raster"
 
 #: plug-ins/common/align-layers.c:235 plug-ins/common/grid.c:741
 #: plug-ins/gfig/gfig-dialog.c:1331 plug-ins/gfig/gfig-menu.ui:31
-#: plug-ins/imagemap/imap_main.c:1613 plug-ins/imagemap/imap-menu.ui.in:189
+#: plug-ins/imagemap/imap_main.c:1615 plug-ins/imagemap/imap-menu.ui.in:189
 #: plug-ins/imagemap/imap-menu.ui.in:281
 msgid "Grid"
 msgstr "Raster"
@@ -391,21 +391,39 @@ msgstr "Achtergrond _verwijderen"
 msgid "_Find Backdrop"
 msgstr "Achtergrond _zoeken"
 
-#: plug-ins/common/animation-optimize.c:527
+#: plug-ins/common/animation-optimize.c:531
 msgid "Unoptimizing animation"
 msgstr "Animatie de-optimaliseren"
 
-#: plug-ins/common/animation-optimize.c:530
+#: plug-ins/common/animation-optimize.c:534
 msgid "Removing animation background"
 msgstr "Animatieachtergrond verwijderen"
 
-#: plug-ins/common/animation-optimize.c:533
+#: plug-ins/common/animation-optimize.c:537
 msgid "Finding animation background"
 msgstr "Animatieachtergrond zoeken"
 
-#: plug-ins/common/animation-optimize.c:537
+#: plug-ins/common/animation-optimize.c:541
 msgid "Optimizing animation"
 msgstr "Animatie optimaliseren"
+
+#: plug-ins/common/animation-optimize.c:565
+#: plug-ins/common/animation-optimize.c:579
+#: plug-ins/common/animation-optimize.c:645 plug-ins/common/despeckle.c:364
+#: plug-ins/common/file-cals.c:277 plug-ins/common/file-drhalo.c:249
+#: plug-ins/common/file-farbfeld.c:310 plug-ins/common/file-macpaint.c:258
+#: plug-ins/common/file-xwd.c:1393 plug-ins/common/file-xwd.c:1576
+#: plug-ins/common/file-xwd.c:1688 plug-ins/common/file-xwd.c:1948
+#: plug-ins/common/file-xwd.c:2159 plug-ins/common/file-xwd.c:2430
+#: plug-ins/file-fits/fits.c:499 plug-ins/file-fits/fits.c:571
+#: plug-ins/file-fits/fits.c:590 plug-ins/file-psd/psd-load.c:5872
+#: plug-ins/file-tiff/file-tiff-load.c:2000
+#: plug-ins/file-tiff/file-tiff-load.c:2104
+#: plug-ins/file-tiff/file-tiff-load.c:2126
+#: plug-ins/file-tiff/file-tiff-load.c:2319
+#, c-format
+msgid "There was not enough memory to complete the operation."
+msgstr "Onvoldoende geheugen om de bewerking te voltooien."
 
 #: plug-ins/common/animation-play.c:336
 msgid "_Playback..."
@@ -598,25 +616,25 @@ msgstr "Rolgordijnen"
 #.
 #: plug-ins/common/blinds.c:259 plug-ins/common/compose.c:1247
 #: plug-ins/common/decompose.c:642 plug-ins/common/file-cel.c:475
-#: plug-ins/common/file-cel.c:480 plug-ins/common/file-dicom.c:769
+#: plug-ins/common/file-cel.c:480 plug-ins/common/file-dicom.c:785
 #: plug-ins/common/file-drhalo.c:237 plug-ins/common/file-farbfeld.c:301
-#: plug-ins/common/file-gegl.c:446 plug-ins/common/file-gif-load.c:1237
-#: plug-ins/common/file-iff.c:506 plug-ins/common/file-jp2.c:1626
-#: plug-ins/common/file-macpaint.c:246 plug-ins/common/file-pcx.c:728
-#: plug-ins/common/file-pcx.c:736 plug-ins/common/file-pcx.c:744
+#: plug-ins/common/file-gegl.c:446 plug-ins/common/file-gif-load.c:1238
+#: plug-ins/common/file-iff.c:503 plug-ins/common/file-jp2.c:1626
+#: plug-ins/common/file-macpaint.c:246 plug-ins/common/file-pcx.c:742
+#: plug-ins/common/file-pcx.c:750 plug-ins/common/file-pcx.c:758
 #: plug-ins/common/file-pix.c:427 plug-ins/common/file-png.c:1127
 #: plug-ins/common/file-pnm.c:850 plug-ins/common/file-qoi.c:296
-#: plug-ins/common/file-raw-data.c:833 plug-ins/common/file-raw-data.c:1967
-#: plug-ins/common/file-sunras.c:1060 plug-ins/common/file-tga.c:1101
-#: plug-ins/common/file-tim.c:403 plug-ins/common/file-tim.c:551
-#: plug-ins/common/file-wbmp.c:396 plug-ins/common/file-wbmp.c:473
-#: plug-ins/common/file-xbm.c:891 plug-ins/common/film.c:868
+#: plug-ins/common/file-raw-data.c:833 plug-ins/common/file-raw-data.c:1969
+#: plug-ins/common/file-sunras.c:1060 plug-ins/common/file-tga.c:1105
+#: plug-ins/common/file-tim.c:403 plug-ins/common/file-tim.c:556
+#: plug-ins/common/file-wbmp.c:400 plug-ins/common/file-wbmp.c:477
+#: plug-ins/common/file-xbm.c:892 plug-ins/common/film.c:868
 #: plug-ins/common/smooth-palette.c:300 plug-ins/common/tile.c:398
 #: plug-ins/file-bmp/bmp-load.c:809 plug-ins/file-exr/file-exr.c:301
-#: plug-ins/file-faxg3/faxg3.c:583 plug-ins/file-fits/fits.c:713
+#: plug-ins/file-faxg3/faxg3.c:589 plug-ins/file-fits/fits.c:713
 #: plug-ins/file-jpeg/jpeg-load.c:261
 #: plug-ins/file-psd/psd-image-res-load.c:1130
-#: plug-ins/file-psd/psd-load.c:5470 plug-ins/file-raw/file-libraw.c:465
+#: plug-ins/file-psd/psd-load.c:5474 plug-ins/file-raw/file-libraw.c:465
 #: plug-ins/file-raw/file-libraw.c:576 plug-ins/file-sgi/sgi.c:456
 #: plug-ins/file-tiff/file-tiff-load.c:1679
 #: plug-ins/file-tiff/file-tiff-load.c:2769
@@ -1047,7 +1065,7 @@ msgstr "_Openen"
 #. The Save button
 #: plug-ins/common/cml-explorer.c:1459 plug-ins/common/cml-explorer.c:2143
 #: plug-ins/common/curve-bend.c:1366 plug-ins/common/curve-bend.c:1915
-#: plug-ins/common/file-pdf-export.c:1051 plug-ins/common/qbist.c:888
+#: plug-ins/common/file-pdf-export.c:1284 plug-ins/common/qbist.c:888
 #: plug-ins/common/qbist.c:1009 plug-ins/common/sphere-designer.c:2294
 #: plug-ins/common/sphere-designer.c:2700 plug-ins/flame/flame.c:616
 #: plug-ins/flame/flame.c:1227
@@ -1238,17 +1256,17 @@ msgid "Save CML Explorer Parameters"
 msgstr "CML-verkennerparameters opslaan"
 
 #: plug-ins/common/cml-explorer.c:2197 plug-ins/common/curve-bend.c:755
-#: plug-ins/common/file-dicom.c:1583 plug-ins/common/file-farbfeld.c:366
-#: plug-ins/common/file-mng.c:1279 plug-ins/common/file-mng.c:1629
-#: plug-ins/common/file-pcx.c:1242 plug-ins/common/file-pdf-export.c:683
-#: plug-ins/common/file-png.c:1994 plug-ins/common/file-raw-data.c:1535
-#: plug-ins/common/file-raw-data.c:1564 plug-ins/common/file-sunras.c:615
-#: plug-ins/common/file-tga.c:1223 plug-ins/common/file-tim.c:768
+#: plug-ins/common/file-dicom.c:1599 plug-ins/common/file-farbfeld.c:366
+#: plug-ins/common/file-mng.c:1286 plug-ins/common/file-mng.c:1636
+#: plug-ins/common/file-pcx.c:1257 plug-ins/common/file-pdf-export.c:712
+#: plug-ins/common/file-png.c:1994 plug-ins/common/file-raw-data.c:1537
+#: plug-ins/common/file-raw-data.c:1566 plug-ins/common/file-sunras.c:615
+#: plug-ins/common/file-tga.c:1222 plug-ins/common/file-tim.c:778
 #: plug-ins/common/file-xmc.c:1293 plug-ins/common/sphere-designer.c:2208
-#: plug-ins/file-bmp/bmp-export.c:301 plug-ins/file-fli/fli-gimp.c:823
+#: plug-ins/file-bmp/bmp-export.c:301 plug-ins/file-fli/fli-gimp.c:824
 #: plug-ins/file-icns/file-icns-export.c:442 plug-ins/file-ico/ani-export.c:175
 #: plug-ins/file-ico/ico-export.c:1277 plug-ins/file-jpeg/jpeg-export.c:319
-#: plug-ins/file-psd/psd-export.c:2534 plug-ins/file-psd/psd-export.c:2702
+#: plug-ins/file-psd/psd-export.c:2542 plug-ins/file-psd/psd-export.c:2711
 #: plug-ins/file-tiff/file-tiff-export.c:1112
 #: plug-ins/file-tiff/file-tiff-export.c:1233 plug-ins/flame/flame.c:584
 #: plug-ins/fractal-explorer/fractal-explorer-dialogs.c:1396
@@ -1344,43 +1362,43 @@ msgstr "Index 2"
 msgid "Second (other) index in the colormap"
 msgstr "Tweede index in de kleurenkaart"
 
-#: plug-ins/common/colormap-remap.c:267
+#: plug-ins/common/colormap-remap.c:268
 #, c-format
 msgid "Procedure '%s' only works with indexed images."
 msgstr "Procedure ‘%s’ werkt alleen met geïndexeerde afbeeldingen."
 
-#: plug-ins/common/colormap-remap.c:600
+#: plug-ins/common/colormap-remap.c:601
 msgid "Rearrange Colors"
 msgstr "Kleuren opnieuw ordenen"
 
-#: plug-ins/common/colormap-remap.c:631
+#: plug-ins/common/colormap-remap.c:632
 msgid "Sort on Hue"
 msgstr "Op tint sorteren"
 
-#: plug-ins/common/colormap-remap.c:637
+#: plug-ins/common/colormap-remap.c:638
 msgid "Sort on Saturation"
 msgstr "Op verzadiging sorteren"
 
-#: plug-ins/common/colormap-remap.c:643
+#: plug-ins/common/colormap-remap.c:644
 msgid "Sort on Value"
 msgstr "Op waarde sorteren"
 
-#: plug-ins/common/colormap-remap.c:649
+#: plug-ins/common/colormap-remap.c:650
 msgid "Reverse Order"
 msgstr "Volgorde omkeren"
 
-#: plug-ins/common/colormap-remap.c:655
+#: plug-ins/common/colormap-remap.c:656
 msgid "Reset Order"
 msgstr "Volgorde herstellen"
 
-#: plug-ins/common/colormap-remap.c:664
+#: plug-ins/common/colormap-remap.c:665
 msgid ""
 "Drag and drop colors to rearrange the colormap.\n"
 "The numbers shown are the original indices."
 msgstr "Sleep en zet kleuren neer om de ordening te wijzigen.\n"
 "De weergegeven getallen zijn de originele indices."
 
-#: plug-ins/common/colormap-remap.c:726
+#: plug-ins/common/colormap-remap.c:727
 msgid "Rearranging the colormap"
 msgstr "De kleurenkaart wordt opnieuw geordend"
 
@@ -1807,7 +1825,7 @@ msgstr "Retinex"
 msgid "Retinex Image Enhancement"
 msgstr "Retinex beeldverbetering"
 
-#: plug-ins/common/contrast-retinex.c:651
+#: plug-ins/common/contrast-retinex.c:660
 msgid "Retinex: filtering"
 msgstr "Retinex: filteren"
 
@@ -1976,34 +1994,35 @@ msgstr "Kan niet op lege selecties werken."
 
 #  Do not rely on librsvg setting GError on failure!
 #: plug-ins/common/curve-bend.c:808 plug-ins/common/file-cals.c:203
-#: plug-ins/common/file-cals.c:367 plug-ins/common/file-cel.c:330
+#: plug-ins/common/file-cals.c:368 plug-ins/common/file-cel.c:330
 #: plug-ins/common/file-cel.c:382 plug-ins/common/file-dicom.c:362
 #: plug-ins/common/file-drhalo.c:200 plug-ins/common/file-farbfeld.c:267
 #: plug-ins/common/file-gif-load.c:479 plug-ins/common/file-iff.c:333
 #: plug-ins/common/file-lnk.c:200 plug-ins/common/file-macpaint.c:197
-#: plug-ins/common/file-mng.c:1066 plug-ins/common/file-mng.c:1813
+#: plug-ins/common/file-mng.c:1071 plug-ins/common/file-mng.c:1820
 #: plug-ins/common/file-paa.c:191 plug-ins/common/file-pcx.c:487
 #: plug-ins/common/file-pcx.c:530 plug-ins/common/file-png.c:832
 #: plug-ins/common/file-png.c:1417 plug-ins/common/file-ps.c:1158
-#: plug-ins/common/file-ps.c:3756 plug-ins/common/file-psp.c:2851
-#: plug-ins/common/file-psp.c:2901 plug-ins/common/file-pvr.c:257
+#: plug-ins/common/file-ps.c:3801 plug-ins/common/file-psp.c:2867
+#: plug-ins/common/file-psp.c:2917 plug-ins/common/file-pvr.c:258
 #: plug-ins/common/file-qoi.c:275 plug-ins/common/file-raw-data.c:610
-#: plug-ins/common/file-raw-data.c:809 plug-ins/common/file-raw-data.c:1873
+#: plug-ins/common/file-raw-data.c:809 plug-ins/common/file-raw-data.c:1875
 #: plug-ins/common/file-seattle-filmworks.c:230
 #: plug-ins/common/file-sunras.c:434 plug-ins/common/file-svg.c:780
+#: plug-ins/common/file-svg.c:1495 plug-ins/common/file-svg.c:2284
 #: plug-ins/common/file-tga.c:425 plug-ins/common/file-tim.c:277
 #: plug-ins/common/file-wbmp.c:248 plug-ins/common/file-wbmp.c:327
-#: plug-ins/common/file-xbm.c:729 plug-ins/common/file-xmc.c:658
+#: plug-ins/common/file-xbm.c:730 plug-ins/common/file-xmc.c:658
 #: plug-ins/common/file-xmc.c:910 plug-ins/common/file-xwd.c:465
 #: plug-ins/common/sphere-designer.c:2089 plug-ins/file-bmp/bmp-load.c:276
 #: plug-ins/file-cin/cineon-lib.c:90 plug-ins/file-cin/dpx-lib.c:131
 #: plug-ins/file-dds/ddsread.c:169 plug-ins/file-faxg3/faxg3.c:263
 #: plug-ins/file-fits/fits.c:369 plug-ins/file-fli/fli-gimp.c:447
-#: plug-ins/file-fli/fli-gimp.c:498 plug-ins/file-icns/file-icns-load.c:651
+#: plug-ins/file-fli/fli-gimp.c:501 plug-ins/file-icns/file-icns-load.c:651
 #: plug-ins/file-icns/file-icns-load.c:701 plug-ins/file-ico/ani-load.c:67
 #: plug-ins/file-ico/ico-load.c:767 plug-ins/file-ico/ico-load.c:977
-#: plug-ins/file-jpeg/jpeg-load.c:110 plug-ins/file-jpeg/jpeg-load.c:718
-#: plug-ins/file-psd/psd-export.c:2540 plug-ins/file-psd/psd-export.c:2708
+#: plug-ins/file-jpeg/jpeg-load.c:110 plug-ins/file-jpeg/jpeg-load.c:720
+#: plug-ins/file-psd/psd-export.c:2548 plug-ins/file-psd/psd-export.c:2717
 #: plug-ins/file-psd/psd-load.c:257 plug-ins/file-psd/psd-load.c:262
 #: plug-ins/file-psd/psd-thumb-load.c:82 plug-ins/file-psd/psd-thumb-load.c:87
 #: plug-ins/flame/flame.c:538
@@ -2465,11 +2484,11 @@ msgstr "_Witniveau"
 msgid "White level"
 msgstr "Witniveau"
 
-#: plug-ins/common/despeckle.c:358 plug-ins/common/file-dicom.c:1660
+#: plug-ins/common/despeckle.c:355 plug-ins/common/file-dicom.c:1676
 #: plug-ins/common/file-farbfeld.c:292 plug-ins/common/file-gif-load.c:540
-#: plug-ins/common/file-iff.c:674 plug-ins/common/file-iff.c:726
-#: plug-ins/common/file-mng.c:1120 plug-ins/common/file-pcx.c:720
-#: plug-ins/common/file-pcx.c:857 plug-ins/common/file-raw-data.c:1519
+#: plug-ins/common/file-iff.c:671 plug-ins/common/file-iff.c:723
+#: plug-ins/common/file-mng.c:1125 plug-ins/common/file-pcx.c:734
+#: plug-ins/common/file-pcx.c:872 plug-ins/common/file-raw-data.c:1521
 #: plug-ins/common/file-xmc.c:705 plug-ins/common/file-xmc.c:1036
 #: plug-ins/file-bmp/bmp-load.c:800 plug-ins/file-cin/cineon-lib.c:114
 #: plug-ins/file-cin/dpx-lib.c:185
@@ -2477,19 +2496,7 @@ msgstr "Witniveau"
 msgid "Image dimensions too large: width %d x height %d"
 msgstr "Afbeeldingsafmetingen te groot: breedte %d x hoogte %d"
 
-#: plug-ins/common/despeckle.c:369 plug-ins/common/file-cals.c:276
-#: plug-ins/common/file-drhalo.c:253 plug-ins/common/file-farbfeld.c:310
-#: plug-ins/common/file-macpaint.c:259 plug-ins/file-fits/fits.c:499
-#: plug-ins/file-fits/fits.c:571 plug-ins/file-fits/fits.c:590
-#: plug-ins/file-psd/psd-load.c:5867 plug-ins/file-tiff/file-tiff-load.c:2000
-#: plug-ins/file-tiff/file-tiff-load.c:2104
-#: plug-ins/file-tiff/file-tiff-load.c:2126
-#: plug-ins/file-tiff/file-tiff-load.c:2319
-#, c-format
-msgid "There was not enough memory to complete the operation."
-msgstr "Onvoldoende geheugen om de bewerking te voltooien."
-
-#: plug-ins/common/despeckle.c:414 plug-ins/common/despeckle.c:792
+#: plug-ins/common/despeckle.c:413 plug-ins/common/despeckle.c:787
 msgid "Despeckle"
 msgstr "Ontspikkelen"
 
@@ -2583,18 +2590,18 @@ msgstr "Laad bestand in bestandsindeling CALS"
 #: plug-ins/common/file-cals.c:208 plug-ins/common/file-cel.c:373
 #: plug-ins/common/file-dicom.c:354 plug-ins/common/file-gegl.c:333
 #: plug-ins/common/file-gif-load.c:471 plug-ins/common/file-heif.c:1054
-#: plug-ins/common/file-jp2.c:1376 plug-ins/common/file-mng.c:1058
+#: plug-ins/common/file-jp2.c:1376 plug-ins/common/file-mng.c:1063
 #: plug-ins/common/file-pcx.c:479 plug-ins/common/file-pcx.c:522
 #: plug-ins/common/file-pdf-load.c:780 plug-ins/common/file-pix.c:364
 #: plug-ins/common/file-png.c:824 plug-ins/common/file-pnm.c:688
 #: plug-ins/common/file-ps.c:1148 plug-ins/common/file-raw-data.c:800
-#: plug-ins/common/file-raw-data.c:1865 plug-ins/common/file-sunras.c:426
+#: plug-ins/common/file-raw-data.c:1867 plug-ins/common/file-sunras.c:426
 #: plug-ins/common/file-tga.c:417 plug-ins/common/file-wbmp.c:240
 #: plug-ins/common/file-wbmp.c:319 plug-ins/common/file-wmf.c:616
-#: plug-ins/common/file-xbm.c:721 plug-ins/common/file-xmc.c:648
+#: plug-ins/common/file-xbm.c:722 plug-ins/common/file-xmc.c:648
 #: plug-ins/common/file-xpm.c:360 plug-ins/common/file-xwd.c:457
 #: plug-ins/file-bmp/bmp-load.c:265 plug-ins/file-exr/file-exr.c:197
-#: plug-ins/file-faxg3/faxg3.c:247 plug-ins/file-fli/fli-gimp.c:490
+#: plug-ins/file-faxg3/faxg3.c:247 plug-ins/file-fli/fli-gimp.c:493
 #: plug-ins/file-icns/file-icns-load.c:643 plug-ins/file-ico/ani-load.c:59
 #: plug-ins/file-ico/ico-load.c:759 plug-ins/file-jpeg/jpeg-load.c:101
 #: plug-ins/file-psd/psd-load.c:270
@@ -2606,18 +2613,18 @@ msgstr "Laad bestand in bestandsindeling CALS"
 msgid "Opening '%s'"
 msgstr "Openen van ‘%s’"
 
-#: plug-ins/common/file-cals.c:221 plug-ins/common/file-cals.c:286
+#: plug-ins/common/file-cals.c:221 plug-ins/common/file-cals.c:287
 #: plug-ins/common/file-paa.c:233 plug-ins/common/file-paa.c:270
-#: plug-ins/common/file-paa.c:291 plug-ins/common/file-pcx.c:647
-#: plug-ins/common/file-pvr.c:311 plug-ins/common/file-pvr.c:354
-#: plug-ins/common/file-pvr.c:366 plug-ins/common/file-tim.c:363
-#: plug-ins/common/file-tim.c:391 plug-ins/common/file-tim.c:478
-#: plug-ins/common/file-tim.c:538
+#: plug-ins/common/file-paa.c:291 plug-ins/common/file-pcx.c:661
+#: plug-ins/common/file-pvr.c:312 plug-ins/common/file-pvr.c:355
+#: plug-ins/common/file-pvr.c:367 plug-ins/common/file-tim.c:363
+#: plug-ins/common/file-tim.c:391 plug-ins/common/file-tim.c:483
+#: plug-ins/common/file-tim.c:543
 #, c-format
 msgid "Could not read header from '%s'"
 msgstr "Kan de header niet lezen van ‘%s’"
 
-#: plug-ins/common/file-cals.c:264
+#: plug-ins/common/file-cals.c:265
 #, c-format
 msgid "CALS type %d not yet supported"
 msgstr "CALS type %d wordt nog niet ondersteund"
@@ -2714,18 +2721,18 @@ msgstr "‘%s’: EOF of fout tijdens lezen paletdata"
 #.
 #: plug-ins/common/file-cel.c:825 plug-ins/common/file-farbfeld.c:358
 #: plug-ins/common/file-gif-export.c:945 plug-ins/common/file-html-table.c:358
-#: plug-ins/common/file-jp2.c:1819 plug-ins/common/file-jpegxl.c:1393
-#: plug-ins/common/file-pcx.c:1112 plug-ins/common/file-pix.c:645
+#: plug-ins/common/file-jp2.c:1819 plug-ins/common/file-jpegxl.c:1401
+#: plug-ins/common/file-pcx.c:1127 plug-ins/common/file-pix.c:645
 #: plug-ins/common/file-png.c:1986 plug-ins/common/file-pnm.c:1634
 #: plug-ins/common/file-ps.c:1372 plug-ins/common/file-qoi.c:351
 #: plug-ins/common/file-sunras.c:606 plug-ins/common/file-svg.c:818
-#: plug-ins/common/file-tga.c:1215 plug-ins/common/file-tim.c:760
-#: plug-ins/common/file-xbm.c:1030 plug-ins/common/file-xpm.c:720
+#: plug-ins/common/file-tga.c:1214 plug-ins/common/file-tim.c:770
+#: plug-ins/common/file-xbm.c:1041 plug-ins/common/file-xpm.c:720
 #: plug-ins/common/file-xwd.c:693 plug-ins/file-bmp/bmp-export.c:293
-#: plug-ins/file-fits/fits.c:686 plug-ins/file-fli/fli-gimp.c:787
-#: plug-ins/file-icns/file-icns-export.c:821 plug-ins/file-ico/ani-export.c:167
+#: plug-ins/file-fits/fits.c:686 plug-ins/file-fli/fli-gimp.c:788
+#: plug-ins/file-icns/file-icns-export.c:867 plug-ins/file-ico/ani-export.c:167
 #: plug-ins/file-ico/ico-export.c:1265 plug-ins/file-jpeg/jpeg-export.c:274
-#: plug-ins/file-psd/psd-export.c:2472 plug-ins/file-sgi/sgi.c:631
+#: plug-ins/file-psd/psd-export.c:2478 plug-ins/file-sgi/sgi.c:631
 #: plug-ins/file-tiff/file-tiff-export.c:1102
 #, c-format
 msgid "Exporting '%s'"
@@ -2958,51 +2965,51 @@ msgid ""
 "DICOM tags are filled with default dummy values."
 msgstr "Sla een afbeelding op in de medische standaard indelingen van DICOM. De standaard is gedefinieerd op http://medical.nema.org/. De bestandsindeling wordt gedefinieerd in deel 10 van de standaard. De bestanden worden niet gecomprimeerd opgeslagen en de verplichte tags voor DICOM worden gevuld met standaard dummy-waarden."
 
-#: plug-ins/common/file-dicom.c:388
+#: plug-ins/common/file-dicom.c:374 plug-ins/common/file-dicom.c:397
 #, c-format
 msgid "'%s' is not a DICOM file."
 msgstr "‘%s’ is geen DICOM-bestand."
 
-#: plug-ins/common/file-dicom.c:510
+#: plug-ins/common/file-dicom.c:526
 #, c-format
 msgid "'%s' has an incorrect value for field size. Possibly corrupt image."
 msgstr "'%s' heeft een onjuiste waarde voor de veldgrootte. Mogelijk een corrupte afbeelding."
 
-#: plug-ins/common/file-dicom.c:571
+#: plug-ins/common/file-dicom.c:587
 #, c-format
 msgid "Transfer syntax %s is not supported by GIMP."
 msgstr "Syntaxis voor overdracht %s wordt niet ondersteund door GIMP."
 
-#: plug-ins/common/file-dicom.c:626
+#: plug-ins/common/file-dicom.c:642
 #, c-format
 msgid "%s is not supported by GIMP in combination with samples per pixel: %d"
 msgstr "%s wordt niet ondersteund door GIMP in combinatie met %d monsters per pixel"
 
-#: plug-ins/common/file-dicom.c:709
+#: plug-ins/common/file-dicom.c:725
 #, c-format
 msgid "'%s' has a bpp of %d which GIMP cannot handle."
 msgstr "‘%s’ heeft een bpp van %d dat GIMP niet kan afhandelen."
 
-#: plug-ins/common/file-dicom.c:720 plug-ins/file-fits/fits.c:484
+#: plug-ins/common/file-dicom.c:736 plug-ins/file-fits/fits.c:484
 #, c-format
 msgid "'%s' has a larger image size (%d x %d) than GIMP can handle."
 msgstr "‘%s’ heeft een grotere afbeeldingsgrootte (%d x %d) dan GIMP kan afhandelen."
 
-#: plug-ins/common/file-dicom.c:731
+#: plug-ins/common/file-dicom.c:747
 #, c-format
 msgid "'%s' has samples per pixel of %d which GIMP cannot handle."
 msgstr "‘%s’ heeft monsters per pixel van %d dat GIMP niet kan afhandelen."
 
-#: plug-ins/common/file-dicom.c:745
+#: plug-ins/common/file-dicom.c:761
 #, c-format
 msgid "'%s' has not enough pixel data. Possibly corrupt image."
 msgstr "‘%s’ heeft niet voldoende pixelgegevens. Mogelijk een corrupte afbeelding."
 
-#: plug-ins/common/file-dicom.c:1548
+#: plug-ins/common/file-dicom.c:1564
 msgid "Cannot save images with alpha channel."
 msgstr "Kan afbeeldingen met alfakanaal niet opslaan."
 
-#: plug-ins/common/file-dicom.c:1567 plug-ins/common/file-ps.c:1367
+#: plug-ins/common/file-dicom.c:1583 plug-ins/common/file-ps.c:1367
 #: plug-ins/common/file-xwd.c:688 plug-ins/file-fits/fits.c:681
 #, c-format
 msgid "Cannot operate on unknown image types."
@@ -3027,10 +3034,10 @@ msgstr "Kan bestand niet openen om te lezen: %s\n"
 msgid "Invalid dimensions: %d x %d"
 msgstr "Ongeldige afmetingen: %d x %d"
 
-#: plug-ins/common/file-drhalo.c:277 plug-ins/common/file-drhalo.c:283
-#: plug-ins/common/file-drhalo.c:298 plug-ins/common/file-drhalo.c:304
+#: plug-ins/common/file-drhalo.c:274 plug-ins/common/file-drhalo.c:281
+#: plug-ins/common/file-drhalo.c:296 plug-ins/common/file-drhalo.c:303
 #: plug-ins/common/file-pnm.c:718 plug-ins/file-icns/file-icns-load.c:110
-#: plug-ins/file-jpeg/jpeg-load.c:137 plug-ins/file-jpeg/jpeg-load.c:740
+#: plug-ins/file-jpeg/jpeg-load.c:137 plug-ins/file-jpeg/jpeg-load.c:742
 #: plug-ins/file-raw/file-libraw.c:278 plug-ins/file-raw/file-libraw.c:363
 #: plug-ins/file-raw/file-libraw.c:388 plug-ins/file-raw/file-libraw.c:425
 #: plug-ins/file-raw/file-libraw.c:443 plug-ins/file-raw/file-libraw.c:501
@@ -3040,8 +3047,8 @@ msgstr "Ongeldige afmetingen: %d x %d"
 msgid "Error reading data. Image may be corrupt."
 msgstr "Fout bij het lezen van gegevens. Afbeelding kan beschadigd zijn."
 
-#: plug-ins/common/file-drhalo.c:319 plug-ins/common/file-drhalo.c:335
-#: plug-ins/common/file-drhalo.c:347
+#: plug-ins/common/file-drhalo.c:318 plug-ins/common/file-drhalo.c:334
+#: plug-ins/common/file-drhalo.c:346
 msgid "Invalid data: image may be corrupt."
 msgstr "Ongeldige gegevens: afbeelding zou corrupt kunnen zijn."
 
@@ -3310,7 +3317,7 @@ msgid ""
 msgstr "De indeling GIF ondersteunt alleen 8bit integer precisie.\n"
 "Uw afbeelding zal worden geconverteerd bij exporteren, wat de pixelwaarden zou kunnen wijzigen."
 
-#: plug-ins/common/file-gif-export.c:1381 plug-ins/common/file-mng.c:2050
+#: plug-ins/common/file-gif-export.c:1381 plug-ins/common/file-mng.c:2068
 msgid "milliseconds"
 msgstr "milliseconden"
 
@@ -3356,10 +3363,10 @@ msgstr "schermbeschrijving"
 msgid "global colormap"
 msgstr "globale kleurenkaart"
 
-#: plug-ins/common/file-gif-load.c:564 plug-ins/common/file-gif-load.c:1199
-#: plug-ins/common/file-gif-load.c:1542 plug-ins/common/file-gif-load.c:1559
-#: plug-ins/common/file-gif-load.c:1575 plug-ins/common/file-gif-load.c:1585
-#: plug-ins/common/file-gif-load.c:1595 plug-ins/common/file-gif-load.c:1617
+#: plug-ins/common/file-gif-load.c:564 plug-ins/common/file-gif-load.c:1200
+#: plug-ins/common/file-gif-load.c:1550 plug-ins/common/file-gif-load.c:1567
+#: plug-ins/common/file-gif-load.c:1583 plug-ins/common/file-gif-load.c:1593
+#: plug-ins/common/file-gif-load.c:1603 plug-ins/common/file-gif-load.c:1625
 msgid "image data"
 msgstr "afbeelding data"
 
@@ -3389,8 +3396,9 @@ msgstr "Fout bij lezen van %s. %s"
 #: plug-ins/common/file-gif-load.c:881 plug-ins/common/file-gif-load.c:889
 #: plug-ins/common/file-gif-load.c:920 plug-ins/common/file-gif-load.c:974
 #: plug-ins/common/file-gif-load.c:1064 plug-ins/common/file-gif-load.c:1083
-#: plug-ins/common/file-gif-load.c:1185 plug-ins/common/file-gif-load.c:1189
-#: plug-ins/common/file-gif-load.c:1335
+#: plug-ins/common/file-gif-load.c:1186 plug-ins/common/file-gif-load.c:1190
+#: plug-ins/common/file-gif-load.c:1336 plug-ins/file-ico/ani-load.c:262
+#, c-format
 msgid "Image may be corrupt!"
 msgstr "Afbeelding is mogelijk beschadigd!"
 
@@ -3430,25 +3438,25 @@ msgstr "De afbeelding is beschadigd!"
 msgid "Circular table entry"
 msgstr "Circulaire waarde in de tabel"
 
-#: plug-ins/common/file-gif-load.c:1184
+#: plug-ins/common/file-gif-load.c:1185
 #, c-format
 msgid "%s. %s"
 msgstr "%s. %s"
 
-#: plug-ins/common/file-gif-load.c:1185 plug-ins/common/file-gif-load.c:1189
+#: plug-ins/common/file-gif-load.c:1186 plug-ins/common/file-gif-load.c:1190
 msgid "Invalid frame dimensions"
 msgstr "Ongeldige afmetingen kader"
 
-#: plug-ins/common/file-gif-load.c:1206
+#: plug-ins/common/file-gif-load.c:1207
 msgid "compressed image data"
 msgstr "gecomprimeerde afbeeldingsgegevens"
 
-#: plug-ins/common/file-gif-load.c:1239
+#: plug-ins/common/file-gif-load.c:1240
 #, c-format
 msgid "Background (%d%s)"
 msgstr "Achtergrond (%d%s)"
 
-#: plug-ins/common/file-gif-load.c:1266
+#: plug-ins/common/file-gif-load.c:1267
 #, c-format
 msgid "Opening '%s' (frame %d)"
 msgstr "‘%s’ wordt geopend (frame %d)"
@@ -3457,30 +3465,30 @@ msgstr "‘%s’ wordt geopend (frame %d)"
 # --
 # kader of beeldje in het kader van een animatie; maar frame is correct Nederlands, zie Groene Boekje
 # pm
-#: plug-ins/common/file-gif-load.c:1295
+#: plug-ins/common/file-gif-load.c:1296
 #, c-format
 msgid "Frame %d"
 msgstr "Frame %d"
 
-#: plug-ins/common/file-gif-load.c:1297 plug-ins/common/file-mng.c:1139
+#: plug-ins/common/file-gif-load.c:1298 plug-ins/common/file-mng.c:1144
 #: plug-ins/common/file-png.c:3066 plug-ins/file-webp/file-webp-load.c:227
 #, c-format
 msgid "Frame %d (%d%s)"
 msgstr "Frame %d (%d%s)"
 
-#: plug-ins/common/file-gif-load.c:1328
+#: plug-ins/common/file-gif-load.c:1329
 #, c-format
 msgid ""
 "GIF: Undocumented GIF composite type %d is not handled.  Animation might not "
 "play or re-save perfectly."
 msgstr "GIF: Niet gedocumenteerde GIF composiettype %d wordt niet afgehandeld.  Animatie zou niet af kunnen spelen of niet perfect opnieuw kunnen worden opgeslagen."
 
-#: plug-ins/common/file-gif-load.c:1334
+#: plug-ins/common/file-gif-load.c:1335
 #, c-format
 msgid "Unknown composite type %d. %s"
 msgstr "Onbekend composiettype %d. %s"
 
-#: plug-ins/common/file-gif-load.c:1377
+#: plug-ins/common/file-gif-load.c:1378
 #, c-format
 msgid ""
 "Can't handle non-alpha RGB frames.\n"
@@ -3488,11 +3496,11 @@ msgid ""
 msgstr "Kan geen niet-alfa RGB-frames afhandelen.\n"
 "Dien een bugrapport in op https://gitlab.gnome.org/GNOME/gimp/issues"
 
-#: plug-ins/common/file-gif-load.c:1506
+#: plug-ins/common/file-gif-load.c:1514
 msgid "Too much compressed data, ignoring extra..."
 msgstr "Te veel gecomprimeerde gegevens, negeert extra…."
 
-#: plug-ins/common/file-gif-load.c:1625
+#: plug-ins/common/file-gif-load.c:1633
 msgid "inflate failed"
 msgstr "comprimeren mislukt"
 
@@ -3655,7 +3663,8 @@ msgstr "Afbeelding opslaan in de indeling HEIF (High Efficiency Image File Forma
 
 #: plug-ins/common/file-heif.c:291 plug-ins/common/file-heif.c:412
 #: plug-ins/common/file-heif.c:557 plug-ins/common/file-jp2.c:332
-#: plug-ins/common/file-jp2.c:419 plug-ins/file-jpeg/jpeg.c:243
+#: plug-ins/common/file-jp2.c:419 plug-ins/common/file-pdf-export.c:428
+#: plug-ins/file-jpeg/jpeg.c:243
 msgid "_Quality"
 msgstr "_Kwaliteit"
 
@@ -3824,42 +3833,42 @@ msgstr "Laden van afbeelding HEIF mislukte: invoerbestand bevat geen leesbare af
 msgid "image content"
 msgstr "beeldinhoud"
 
-#: plug-ins/common/file-heif.c:1705
+#: plug-ins/common/file-heif.c:1714
 #, c-format
 msgid "Exporting '%s' using %s encoder"
 msgstr "Exporteren van ‘%s’ met encoder %s"
 
-#: plug-ins/common/file-heif.c:1753 plug-ins/common/file-heif.c:2146
+#: plug-ins/common/file-heif.c:1762 plug-ins/common/file-heif.c:2155
 #, c-format
 msgid "Encoding HEIF image failed: %s"
 msgstr "Coderen van afbeelding HEIF mislukte: %s"
 
-#: plug-ins/common/file-heif.c:2267
+#: plug-ins/common/file-heif.c:2276
 #, c-format
 msgid "Writing HEIF image failed: %s"
 msgstr "Wegschrijven afbeelding HEIF mislukte: %s"
 
-#: plug-ins/common/file-heif.c:2356
+#: plug-ins/common/file-heif.c:2365
 msgid "primary"
 msgstr "primaire"
 
-#: plug-ins/common/file-heif.c:2501
+#: plug-ins/common/file-heif.c:2510
 msgid "Load HEIF Image"
 msgstr "Afbeelding HEIF laden"
 
-#: plug-ins/common/file-heif.c:2522
+#: plug-ins/common/file-heif.c:2531
 msgid "Select Image"
 msgstr "Kies afbeelding"
 
-#: plug-ins/common/file-heif.c:2671 plug-ins/common/file-jpegxl.c:2022
+#: plug-ins/common/file-heif.c:2680 plug-ins/common/file-jpegxl.c:2030
 msgid "8 bit/channel"
 msgstr "8 bit/kanaal"
 
-#: plug-ins/common/file-heif.c:2672
+#: plug-ins/common/file-heif.c:2681
 msgid "10 bit/channel"
 msgstr "10 bit/kanaal"
 
-#: plug-ins/common/file-heif.c:2673
+#: plug-ins/common/file-heif.c:2682
 msgid "12 bit/channel"
 msgstr "12 bit/kanaal"
 
@@ -4010,12 +4019,12 @@ msgstr "Inladen van bestand in de IFF-bestandsindeling"
 msgid "Load IFF file as thumbnail"
 msgstr "Laad IFF-bestand als miniatuur"
 
-#: plug-ins/common/file-iff.c:383 plug-ins/common/file-iff.c:602
+#: plug-ins/common/file-iff.c:383 plug-ins/common/file-iff.c:599
 #, c-format
 msgid "Invalid ILBM colormap size"
 msgstr "Ongeldige grootte ILBM-kleurenkaart"
 
-#: plug-ins/common/file-iff.c:559
+#: plug-ins/common/file-iff.c:556
 #, c-format
 msgid "ILBM contains no image data - likely a palette file"
 msgstr "ILBM bevat geen afbeeldingsgegevens - waarschijnlijk een paletbestand"
@@ -4054,7 +4063,7 @@ msgid "xvYCC"
 msgstr "xvYCC"
 
 #: plug-ins/common/file-jp2.c:249 plug-ins/common/file-jp2.c:295
-#: plug-ins/metadata/metadata-editor.c:2729
+#: plug-ins/metadata/metadata-editor.c:2735
 #: plug-ins/metadata/metadata-tags.c:312 plug-ins/metadata/metadata-tags.c:348
 #: plug-ins/metadata/metadata-tags.c:357 plug-ins/metadata/metadata-tags.c:366
 msgid "Unknown"
@@ -4182,19 +4191,19 @@ msgid "Unsupported JPEG 2000%s '%s' with %d components."
 msgstr "Niet-ondersteunde JPEG 2000%s ‘%s’ met %d componenten."
 
 #: plug-ins/common/file-jp2.c:1298 plug-ins/file-jpeg/jpeg-export.c:940
-#: plug-ins/file-psd/psd-export.c:3022
+#: plug-ins/file-psd/psd-export.c:3031
 #: plug-ins/file-tiff/file-tiff-export.c:1402
 msgid "No soft-proofing profile"
 msgstr "Geen afdrukvoorbeeld-profiel"
 
-#: plug-ins/common/file-jp2.c:1306 plug-ins/common/file-jpegxl.c:2039
-#: plug-ins/file-jpeg/jpeg-export.c:948 plug-ins/file-psd/psd-export.c:3030
+#: plug-ins/common/file-jp2.c:1306 plug-ins/common/file-jpegxl.c:2047
+#: plug-ins/file-jpeg/jpeg-export.c:948 plug-ins/file-psd/psd-export.c:3039
 #: plug-ins/file-tiff/file-tiff-export.c:1411
 msgid "Name of the color profile used for CMYK export."
 msgstr "Naam van het kleurprofiel om te gebruiken voor CMYK export."
 
-#: plug-ins/common/file-jp2.c:1317 plug-ins/common/file-jpegxl.c:2058
-#: plug-ins/file-jpeg/jpeg-export.c:959 plug-ins/file-psd/psd-export.c:3041
+#: plug-ins/common/file-jp2.c:1317 plug-ins/common/file-jpegxl.c:2066
+#: plug-ins/file-jpeg/jpeg-export.c:959 plug-ins/file-psd/psd-export.c:3050
 #: plug-ins/file-tiff/file-tiff-export.c:1433
 #, c-format
 msgid "Profile: %s"
@@ -4341,11 +4350,11 @@ msgstr "Afbeelding als CMY_K exporteren"
 msgid "Create a CMYK JPEG XL image using the soft-proofing color profile"
 msgstr "Een CMYK JPEG XL-afbeelding maken met behulp van het afdrukvoorbeeld-kleurprofiel"
 
-#: plug-ins/common/file-jpegxl.c:2023
+#: plug-ins/common/file-jpegxl.c:2031
 msgid "16 bit/channel"
 msgstr "16 bit/kanaal"
 
-#: plug-ins/common/file-jpegxl.c:2031
+#: plug-ins/common/file-jpegxl.c:2039
 msgid "CMYK profile required for export"
 msgstr "CMYK profiel voor export"
 
@@ -4365,8 +4374,9 @@ msgstr "Opent een bestand .lnk en als dat naar een afbeelding verwijst, vraagt h
 
 #: plug-ins/common/file-lnk.c:210 plug-ins/common/file-lnk.c:225
 #: plug-ins/common/file-lnk.c:234 plug-ins/common/file-lnk.c:247
-#: plug-ins/common/file-lnk.c:262 plug-ins/common/file-lnk.c:272
-#: plug-ins/common/file-pnm.c:730 plug-ins/common/file-raw-data.c:825
+#: plug-ins/common/file-lnk.c:257 plug-ins/common/file-lnk.c:273
+#: plug-ins/common/file-lnk.c:283 plug-ins/common/file-pnm.c:730
+#: plug-ins/common/file-raw-data.c:825
 #: plug-ins/common/file-seattle-filmworks.c:242
 #: plug-ins/common/file-seattle-filmworks.c:283
 #: plug-ins/common/file-seattle-filmworks.c:293
@@ -4538,19 +4548,19 @@ msgstr "Aanmaakdatum-en-tijd opslaan"
 #. Inform the user that we couldn't losslessly save the
 #. * transparency & just use the full palette
 #.
-#: plug-ins/common/file-mng.c:993 plug-ins/common/file-png.c:2855
+#: plug-ins/common/file-mng.c:998 plug-ins/common/file-png.c:2855
 msgid "Couldn't losslessly save transparency, saving opacity instead."
 msgstr "Kon de transparantie niet zonder verlies opslaan, in de plaats daarvan wordt de dekking opgeslagen."
 
-#: plug-ins/common/file-mng.c:2002
+#: plug-ins/common/file-mng.c:2020
 msgid "MNG Options"
 msgstr "MNG-opties"
 
-#: plug-ins/common/file-mng.c:2063
+#: plug-ins/common/file-mng.c:2081
 msgid "Animated MNG Options"
 msgstr "Opties voor geanimeerde MNG's"
 
-#: plug-ins/common/file-mng.c:2073
+#: plug-ins/common/file-mng.c:2091
 msgid ""
 "These options are only available when the exported image has more than one "
 "layer. The image you are exporting only has one layer."
@@ -4574,12 +4584,17 @@ msgid "Currently unsupported PAA format: '%d'"
 msgstr "Momenteel niet ondersteunde indeling PAA: ‘%d’"
 
 #: plug-ins/common/file-paa.c:306 plug-ins/common/file-paa.c:348
-#: plug-ins/common/file-paa.c:360 plug-ins/common/file-tim.c:421
-#: plug-ins/common/file-tim.c:451 plug-ins/common/file-tim.c:498
-#: plug-ins/common/file-tim.c:577 plug-ins/common/file-tim.c:644
-#: plug-ins/file-cin/cineon-lib.c:169 plug-ins/file-cin/dpx-lib.c:280
-#: plug-ins/file-fli/fli-gimp.c:557 plug-ins/file-fli/fli-gimp.c:834
-#: plug-ins/file-tiff/file-tiff-export.c:796
+#: plug-ins/common/file-paa.c:360 plug-ins/common/file-ps.c:2364
+#: plug-ins/common/file-ps.c:3036 plug-ins/common/file-ps.c:3196
+#: plug-ins/common/file-ps.c:3421 plug-ins/common/file-sunras.c:1101
+#: plug-ins/common/file-sunras.c:1231 plug-ins/common/file-sunras.c:1312
+#: plug-ins/common/file-sunras.c:1409 plug-ins/common/file-sunras.c:1527
+#: plug-ins/common/file-sunras.c:1705 plug-ins/common/file-tim.c:421
+#: plug-ins/common/file-tim.c:454 plug-ins/common/file-tim.c:503
+#: plug-ins/common/file-tim.c:582 plug-ins/common/file-tim.c:652
+#: plug-ins/common/file-xbm.c:908 plug-ins/file-cin/cineon-lib.c:169
+#: plug-ins/file-cin/dpx-lib.c:280 plug-ins/file-fli/fli-gimp.c:556
+#: plug-ins/file-fli/fli-gimp.c:835 plug-ins/file-tiff/file-tiff-export.c:796
 #, c-format
 msgid "Memory could not be allocated."
 msgstr "Geheugen kon niet worden toegewezen."
@@ -4674,202 +4689,210 @@ msgstr "Exporteren van bestanden in de Zsoft PCX-bestandsindeling"
 msgid "Could not load PCX image: "
 msgstr "Kan de PCX afbeelding niet openen: "
 
-#: plug-ins/common/file-pcx.c:546
+#: plug-ins/common/file-pcx.c:541 plug-ins/common/file-pcx.c:561
+msgid "Could not load DCX image: "
+msgstr "Kan de DCX afbeelding niet openen: "
+
+#: plug-ins/common/file-pcx.c:550
 #, c-format
 msgid "DCX image offset exceeds the file size"
 msgstr "De DCX-beeldverschuiving overschrijdt de bestandsgrootte"
 
-#: plug-ins/common/file-pcx.c:557
-msgid "Could not load DCX image: "
-msgstr "Kan de DCX afbeelding niet openen: "
-
-#: plug-ins/common/file-pcx.c:579
+#: plug-ins/common/file-pcx.c:585
 #, c-format
 msgid "%s: DCX image offset exceeds the file size: %s\n"
 msgstr "%s: DCX-beeldverschuiving overschrijdt de bestandsgrootte: %s\n"
 
-#: plug-ins/common/file-pcx.c:596
+#: plug-ins/common/file-pcx.c:606
 msgid "Mixed-mode DCX image not loaded"
 msgstr "Mixed-mode DCX afbeelding niet ingeladen"
 
-#: plug-ins/common/file-pcx.c:604
+#: plug-ins/common/file-pcx.c:617
 #, c-format
 msgid "%s: Could not load all DCX images: %s\n"
 msgstr "%s: Kon niet alle DCX afbeeldingen inladen: %s\n"
 
-#: plug-ins/common/file-pcx.c:657
+#: plug-ins/common/file-pcx.c:671
 #, c-format
 msgid "'%s' is not a PCX file"
 msgstr "‘%s’ is geen PCX-bestand"
 
-#: plug-ins/common/file-pcx.c:673 plug-ins/common/file-wbmp.c:462
+#: plug-ins/common/file-pcx.c:687 plug-ins/common/file-wbmp.c:466
 #: plug-ins/common/file-xpm.c:390 plug-ins/file-bmp/bmp-load.c:606
 #: plug-ins/file-psd/psd-load.c:740
 #, c-format
 msgid "Unsupported or invalid image width: %d"
 msgstr "Ongeldige of niet-ondersteunde afbeeldingsbreedte: %d"
 
-#: plug-ins/common/file-pcx.c:680 plug-ins/common/file-wbmp.c:468
+#: plug-ins/common/file-pcx.c:694 plug-ins/common/file-wbmp.c:472
 #: plug-ins/common/file-xpm.c:398 plug-ins/file-bmp/bmp-load.c:615
 #: plug-ins/file-psd/psd-load.c:732
 #, c-format
 msgid "Unsupported or invalid image height: %d"
 msgstr "Ongeldige of niet-ondersteunde afbeeldingshoogte: %d"
 
-#: plug-ins/common/file-pcx.c:690
+#: plug-ins/common/file-pcx.c:704
 #, c-format
 msgid "Unusual PCX flavour, giving up"
 msgstr "Ongebruikelijke PCX-soort, ik geef op"
 
-#: plug-ins/common/file-pcx.c:703
+#: plug-ins/common/file-pcx.c:717
 msgid "Invalid number of bytes per line in PCX header"
 msgstr "Ongeldig aantal bytes per regel in PCX-kop"
 
-#: plug-ins/common/file-pcx.c:710
+#: plug-ins/common/file-pcx.c:724
 msgid "Resolution out of bounds in XCX header, using 72x72"
 msgstr "Resolutie-overloop in XCX-header, gebruik 72x72"
 
-#: plug-ins/common/file-pcx.c:869
+#: plug-ins/common/file-pcx.c:884
 #, c-format
 msgid "Unusual PCX flavor, giving up"
 msgstr "Ongebruikelijke PCX-soort, ik geef op"
 
-#: plug-ins/common/file-pcx.c:894
+#: plug-ins/common/file-pcx.c:909
 msgid "Import from PCX"
 msgstr "Uit PCX importeren"
 
-#: plug-ins/common/file-pcx.c:1180 plug-ins/common/file-pnm.c:1630
+#: plug-ins/common/file-pcx.c:1195 plug-ins/common/file-pnm.c:1630
 msgid "Cannot export images with alpha channel."
 msgstr "Kan geen afbeeldingen met alfakanaal exporteren."
 
-#: plug-ins/common/file-pcx.c:1205
+#: plug-ins/common/file-pcx.c:1220
 #, c-format
 msgid "Invalid X offset: %d"
 msgstr "Ongeldige X-verschuiving: %d"
 
-#: plug-ins/common/file-pcx.c:1213
+#: plug-ins/common/file-pcx.c:1228
 #, c-format
 msgid "Invalid Y offset: %d"
 msgstr "Ongeldige Y-verschuiving: %d"
 
-#: plug-ins/common/file-pcx.c:1221
+#: plug-ins/common/file-pcx.c:1236
 #, c-format
 msgid "Right border out of bounds (must be < %d): %d"
 msgstr "Rechterkant valt buiten grens (moet < %d zijn): %d"
 
-#: plug-ins/common/file-pcx.c:1230
+#: plug-ins/common/file-pcx.c:1245
 #, c-format
 msgid "Bottom border out of bounds (must be < %d): %d"
 msgstr "Onderkant valt buiten grens (moet < %d zijn): %d"
 
-#: plug-ins/common/file-pcx.c:1312 plug-ins/common/file-qoi.c:361
+#: plug-ins/common/file-pcx.c:1327 plug-ins/common/file-qoi.c:361
 #: plug-ins/common/file-qoi.c:378 plug-ins/common/file-svg.c:827
 #: plug-ins/common/file-svg.c:843
 #, c-format
 msgid "Writing to file '%s' failed: %s"
 msgstr "Fout bij schrijven naar bestand ‘%s’: %s"
 
-#: plug-ins/common/file-pdf-export.c:329 plug-ins/common/file-pdf-load.c:198
+#: plug-ins/common/file-pdf-export.c:348 plug-ins/common/file-pdf-load.c:198
 msgid "Portable Document Format"
 msgstr "Portable Document Format"
 
-#: plug-ins/common/file-pdf-export.c:332 plug-ins/common/file-pdf-export.c:418
+#: plug-ins/common/file-pdf-export.c:351 plug-ins/common/file-pdf-export.c:447
 msgid "Exports files in PDF format"
 msgstr "Exporteert bestanden in de indeling PDF"
 
-#: plug-ins/common/file-pdf-export.c:333 plug-ins/common/file-pdf-export.c:419
+#: plug-ins/common/file-pdf-export.c:352 plug-ins/common/file-pdf-export.c:448
 msgid ""
 "Exports files in Adobe's Portable Document Format. PDF is designed to be "
 "easily processed by a variety of different platforms, and is a distant "
 "cousin of PostScript."
 msgstr "Exporteert bestanden in de indeling van Adobe's Portable Document Format. PDF is ontworpen om gemakkelijk te worden verwerkt op een variëteit aan verschillende platformen en is een verre neef van PostScript."
 
-#: plug-ins/common/file-pdf-export.c:345 plug-ins/common/file-pdf-load.c:214
+#: plug-ins/common/file-pdf-export.c:364 plug-ins/common/file-pdf-load.c:214
 msgid "PDF"
 msgstr "PDF"
 
-#: plug-ins/common/file-pdf-export.c:355 plug-ins/common/file-pdf-export.c:445
+#: plug-ins/common/file-pdf-export.c:374 plug-ins/common/file-pdf-export.c:474
 msgid "Convert _bitmaps to vector graphics where possible"
 msgstr "_Bitmaps waar mogelijk naar vectorafbeeldingen converteren"
 
-#: plug-ins/common/file-pdf-export.c:356 plug-ins/common/file-pdf-export.c:446
+#: plug-ins/common/file-pdf-export.c:375 plug-ins/common/file-pdf-export.c:475
 msgid "Convert bitmaps to vector graphics where possible"
 msgstr "Bitmaps waar mogelijk naar vectorafbeeldingen converteren"
 
-#: plug-ins/common/file-pdf-export.c:361 plug-ins/common/file-pdf-export.c:451
+#: plug-ins/common/file-pdf-export.c:380 plug-ins/common/file-pdf-export.c:480
 msgid "O_mit hidden layers and layers with zero opacity"
 msgstr "Laat verb_orgen lagen en lagen met volledige transparantie weg"
 
-#: plug-ins/common/file-pdf-export.c:362 plug-ins/common/file-pdf-export.c:452
+#: plug-ins/common/file-pdf-export.c:381 plug-ins/common/file-pdf-export.c:481
 msgid "Non-visible layers will not be exported"
 msgstr "Onzichtbare lagen worden niet geëxporteerd"
 
-#: plug-ins/common/file-pdf-export.c:367 plug-ins/common/file-pdf-export.c:457
+#: plug-ins/common/file-pdf-export.c:386 plug-ins/common/file-pdf-export.c:486
 msgid "_Apply layer masks"
 msgstr "L_aagmaskers toepassen"
 
-#: plug-ins/common/file-pdf-export.c:368 plug-ins/common/file-pdf-export.c:458
+#: plug-ins/common/file-pdf-export.c:387 plug-ins/common/file-pdf-export.c:487
 msgid ""
 "Apply layer masks before saving (Keeping the mask will not change the "
 "output, only the PDF structure)"
 msgstr "Laagmaskers toepassen alvorens te bewaren (Maskers behouden, zal de uitvoer niet wijzigen, alleen de PDF-structuur)"
 
-#: plug-ins/common/file-pdf-export.c:374
+#: plug-ins/common/file-pdf-export.c:393
 msgid "La_yers as pages"
 msgstr "_Lagen als pagina's"
 
-#: plug-ins/common/file-pdf-export.c:375
+#: plug-ins/common/file-pdf-export.c:394
 msgid "Layers as pages (bottom layers first)."
 msgstr "Lagen als pagina's (onderste lagen eerst)."
 
-#: plug-ins/common/file-pdf-export.c:380
+#: plug-ins/common/file-pdf-export.c:399
 msgid "Re_verse order"
 msgstr "_Volgorde omkeren"
 
-#: plug-ins/common/file-pdf-export.c:381
+#: plug-ins/common/file-pdf-export.c:400
 msgid "Reverse the pages order (top layers first)."
 msgstr "Paginavolgorde omkeren (bovenste lagen eerst)."
 
-#: plug-ins/common/file-pdf-export.c:386
+#: plug-ins/common/file-pdf-export.c:405
 msgid "Roo_t layers only"
 msgstr "Alleen _hoofdlagen"
 
-#: plug-ins/common/file-pdf-export.c:387
+#: plug-ins/common/file-pdf-export.c:406
 msgid "Only the root layers are considered pages"
 msgstr "Alleen de hoofdlagen worden als pagina beschouwd"
 
 # What is the Dutch translation of the term 'Compose'? Dat is Samenstellen
-#: plug-ins/common/file-pdf-export.c:392
+#: plug-ins/common/file-pdf-export.c:411
 msgid "Convert te_xt layers to image"
 msgstr "Tekstlagen naar afbeelding _converteren"
 
 # What is the Dutch translation of the term 'Compose'?
-#: plug-ins/common/file-pdf-export.c:393
+#: plug-ins/common/file-pdf-export.c:412
 msgid "Convert text layers to raster graphics"
 msgstr "Tekstlagen eerst naar gerasterde afbeelding converteren"
 
-#: plug-ins/common/file-pdf-export.c:398 plug-ins/common/file-pdf-export.c:464
+#: plug-ins/common/file-pdf-export.c:417 plug-ins/common/file-pdf-export.c:493
 msgid "_Fill transparent areas with background color"
 msgstr "Tran_sparantie vervangen door de huidige achtergrondkleur"
 
-#: plug-ins/common/file-pdf-export.c:399 plug-ins/common/file-pdf-export.c:465
+#: plug-ins/common/file-pdf-export.c:418 plug-ins/common/file-pdf-export.c:494
 msgid ""
 "Fill transparent areas with background color if layer has an alpha channel"
 msgstr "Alle transparante gebieden opvullen met de huidige achtergrondkleur"
 
-#: plug-ins/common/file-pdf-export.c:412
+#: plug-ins/common/file-pdf-export.c:424
+msgid "Use _JPEG compression"
+msgstr "_JPEG-compressie gebruiken"
+
+#: plug-ins/common/file-pdf-export.c:429
+msgid "Quality of the exported images"
+msgstr "Kwaliteit van de geëxporteerde afbeeldingen"
+
+#: plug-ins/common/file-pdf-export.c:441
 msgid "_Create multipage PDF..."
 msgstr "Aanmaken PDF met _meerdere pagina's…"
 
-#: plug-ins/common/file-pdf-export.c:471
+#: plug-ins/common/file-pdf-export.c:500
 msgid "Export to"
 msgstr "Exporteren naar"
 
-#: plug-ins/common/file-pdf-export.c:472
+#: plug-ins/common/file-pdf-export.c:501
 msgid "The URI of the file to export to"
 msgstr "De URI van het bestand waar naartoe moet worden geëxporteerd"
 
-#: plug-ins/common/file-pdf-export.c:694
+#: plug-ins/common/file-pdf-export.c:723
 #, c-format
 msgid ""
 "An error occurred while creating the PDF file:\n"
@@ -4880,7 +4903,7 @@ msgstr "Er trad een fout op tijdens met aanmaken van het PDF-bestand:\n"
 "%s\n"
 "Wees er zeker van dat u een geldige bestandsnaam hebt opgegeven en dat de gekozen locatie niet beschermd is tegen schrijven!"
 
-#: plug-ins/common/file-pdf-export.c:962
+#: plug-ins/common/file-pdf-export.c:999
 #, c-format
 msgid ""
 "The following fonts cannot be found: %s.\n"
@@ -4889,49 +4912,54 @@ msgid ""
 msgstr "De volgende lettertypen konden niet worden gevonden: %s.\n"
 "Aanbevolen wordt uw tekstlagen om te zetten naar afbeeldingen of om de ontbrekende lettertypen voor het exporteren te installeren, anders zou uw ontwerp er niet correct uit kunnen zien."
 
-#: plug-ins/common/file-pdf-export.c:1033
+#: plug-ins/common/file-pdf-export.c:1149 plug-ins/common/file-xpm.c:710
+#, c-format
+msgid "Unsupported drawable type"
+msgstr "Niet-ondersteund tekentype"
+
+#: plug-ins/common/file-pdf-export.c:1266
 msgid "Export Image as Multi-Page PDF"
 msgstr "Afbeelding exporteren als PDF met meerdere pagina's"
 
-#: plug-ins/common/file-pdf-export.c:1034
-#: plug-ins/metadata/metadata-editor.c:3849
+#: plug-ins/common/file-pdf-export.c:1267
+#: plug-ins/metadata/metadata-editor.c:3855
 msgid "_Export"
 msgstr "_Exporteren"
 
-#: plug-ins/common/file-pdf-export.c:1043
+#: plug-ins/common/file-pdf-export.c:1276
 msgid "Save to:"
 msgstr "Opslaan naar:"
 
 # bladeren/verkennen/browsen
-#: plug-ins/common/file-pdf-export.c:1047
+#: plug-ins/common/file-pdf-export.c:1280
 msgid "Browse..."
 msgstr "Bladeren..."
 
-#: plug-ins/common/file-pdf-export.c:1048
+#: plug-ins/common/file-pdf-export.c:1281
 msgid "Multipage PDF export"
 msgstr "PDF met meerdere pagina‘s exporteren"
 
-#: plug-ins/common/file-pdf-export.c:1090
+#: plug-ins/common/file-pdf-export.c:1323
 msgid "Remove the selected pages"
 msgstr "De geselecteerde pagina‘s verwijderen"
 
-#: plug-ins/common/file-pdf-export.c:1104
+#: plug-ins/common/file-pdf-export.c:1337
 msgid "Add this image"
 msgstr "Deze afbeelding toevoegen"
 
-#: plug-ins/common/file-pdf-export.c:1202
-#: plug-ins/common/file-pdf-export.c:1275
-#: plug-ins/common/file-pdf-export.c:1373 plug-ins/common/file-ps.c:2233
+#: plug-ins/common/file-pdf-export.c:1435
+#: plug-ins/common/file-pdf-export.c:1508
+#: plug-ins/common/file-pdf-export.c:1606 plug-ins/common/file-ps.c:2237
 #: plug-ins/file-tiff/file-tiff-load.c:1681
 #, c-format
 msgid "Page %d"
 msgstr "Pagina %d"
 
-#: plug-ins/common/file-pdf-export.c:1242
+#: plug-ins/common/file-pdf-export.c:1475
 msgid "Error! In order to save the file, at least one image should be added!"
 msgstr "Fout! Om het bestand op te kunnen slaan, zou er ten minste één afbeelding moeten zijn toegevoegd!"
 
-#: plug-ins/common/file-pdf-export.c:1420 plug-ins/print/print-draw-page.c:125
+#: plug-ins/common/file-pdf-export.c:1653 plug-ins/print/print-draw-page.c:125
 msgid "Cannot handle the size (either width or height) of the image."
 msgstr "Afstand van de linkerkant van het papier tot de rechterkant van de afbeelding."
 
@@ -5667,47 +5695,47 @@ msgstr "%s-pagina's"
 msgid "PostScript export cannot handle images with alpha channels"
 msgstr "Exporteren naar PostScript kan geen afbeeldingen afhandelen die alfakanalen bevatten"
 
-#: plug-ins/common/file-ps.c:3844
+#: plug-ins/common/file-ps.c:3890
 msgid "Pages:"
 msgstr "Pagina‘s:"
 
-#: plug-ins/common/file-ps.c:3848
+#: plug-ins/common/file-ps.c:3894
 msgid "Pages to load (e.g.: 1-4 or 1,3,5-7)"
 msgstr "Te laden pagina‘s (bijv. 1-4 of 1,3,5-7)"
 
-#: plug-ins/common/file-ps.c:3854
+#: plug-ins/common/file-ps.c:3900
 msgid "Open as"
 msgstr "Openen als"
 
 # What is the Dutch translation of 'aspect ratio'?
-#: plug-ins/common/file-ps.c:3942
+#: plug-ins/common/file-ps.c:3988
 msgid ""
 "When toggled, the resulting image will be scaled to fit into the given size "
 "without changing the aspect ratio."
 msgstr "Indien geselecteerd zal de resulterende afbeelding geschaald worden om in de opgegeven grootte te passen zonder de verhoudingen te veranderen."
 
-#: plug-ins/common/file-ps.c:3948
+#: plug-ins/common/file-ps.c:3994
 msgid "Image Size"
 msgstr "Afbeeldingsgrootte"
 
 #. Rotation
-#: plug-ins/common/file-ps.c:3965
+#: plug-ins/common/file-ps.c:4011
 msgid "_0"
 msgstr "_0"
 
-#: plug-ins/common/file-ps.c:3966
+#: plug-ins/common/file-ps.c:4012
 msgid "_90"
 msgstr "_90"
 
-#: plug-ins/common/file-ps.c:3967
+#: plug-ins/common/file-ps.c:4013
 msgid "_180"
 msgstr "_180"
 
-#: plug-ins/common/file-ps.c:3968
+#: plug-ins/common/file-ps.c:4014
 msgid "_270"
 msgstr "_270"
 
-#: plug-ins/common/file-ps.c:3975
+#: plug-ins/common/file-ps.c:4021
 msgid "Output"
 msgstr "Uitvoer"
 
@@ -5818,255 +5846,255 @@ msgstr "Fout: niet ondersteunde afmeting van het palet"
 msgid "Error reading color palette"
 msgstr "Fout tijdens lezen kleuren palet"
 
-#: plug-ins/common/file-psp.c:1639 plug-ins/common/file-psp.c:1662
-#: plug-ins/file-psd/psd-util.c:293
+#: plug-ins/common/file-psp.c:1640 plug-ins/common/file-psp.c:1663
+#: plug-ins/file-psd/psd-util.c:294
 #, c-format
 msgid "Error reading data. Most likely unexpected end of file."
 msgstr "Fout bij het lezen van gegevens. Hoogst waarschijnlijk onverwacht einde van bestand."
 
-#: plug-ins/common/file-psp.c:1754 plug-ins/common/file-psp.c:1768
+#: plug-ins/common/file-psp.c:1759 plug-ins/common/file-psp.c:1773
 #, c-format
 msgid "zlib error"
 msgstr "zlib-fout"
 
 # What is the Dutch translation of header?
-#: plug-ins/common/file-psp.c:1831 plug-ins/common/file-psp.c:1865
-#: plug-ins/common/file-psp.c:1875
+#: plug-ins/common/file-psp.c:1838 plug-ins/common/file-psp.c:1872
+#: plug-ins/common/file-psp.c:1882
 #, c-format
 msgid "Error reading layer extension information"
 msgstr "Fout tijdens lezen van laaginformatie"
 
 # What is the Dutch translation of header?
-#: plug-ins/common/file-psp.c:1852
+#: plug-ins/common/file-psp.c:1859
 #, c-format
 msgid "Error reading block information"
 msgstr "Fout tijdens lezen van blokinformatie"
 
-#: plug-ins/common/file-psp.c:1934
+#: plug-ins/common/file-psp.c:1941
 #, c-format
 msgid "Invalid layer sub-block %s, should be LAYER"
 msgstr "Ongeldige laag sub-blok %s, moet zijn LAYER"
 
 # What is the Dutch translation of header?
-#: plug-ins/common/file-psp.c:1967 plug-ins/common/file-psp.c:2033
+#: plug-ins/common/file-psp.c:1974 plug-ins/common/file-psp.c:2040
 #, c-format
 msgid "Error reading layer information chunk"
 msgstr "Fout tijdens lezen van laaginformatie"
 
-#: plug-ins/common/file-psp.c:2076
+#: plug-ins/common/file-psp.c:2083
 #, c-format
 msgid "Invalid layer dimensions: %dx%d"
 msgstr "Ongeldige laagdimensies: %dx%d"
 
-#: plug-ins/common/file-psp.c:2146
+#: plug-ins/common/file-psp.c:2153
 #, c-format
 msgid "Error creating layer"
 msgstr "Fout tijdens aanmaken laag"
 
-#: plug-ins/common/file-psp.c:2186 plug-ins/common/file-psp.c:2233
-#: plug-ins/common/file-psp.c:2578 plug-ins/common/file-psp.c:2605
-#: plug-ins/common/file-psp.c:2620
+#: plug-ins/common/file-psp.c:2193 plug-ins/common/file-psp.c:2240
+#: plug-ins/common/file-psp.c:2585 plug-ins/common/file-psp.c:2612
+#: plug-ins/common/file-psp.c:2623 plug-ins/common/file-psp.c:2635
 #, c-format
 msgid "Error reading channel information chunk"
 msgstr "Fout tijdens lezen van kanaalinformatie-deel"
 
-#: plug-ins/common/file-psp.c:2217
+#: plug-ins/common/file-psp.c:2224
 #, c-format
 msgid "Invalid layer sub-block %s, should be CHANNEL"
 msgstr "Ongeldig laag sub-blok %s, moet zijn CHANNEL"
 
-#: plug-ins/common/file-psp.c:2257
+#: plug-ins/common/file-psp.c:2264
 #, c-format
 msgid "Invalid channel type %d in channel information chunk"
 msgstr "Ongeldig kanaaltype %d in kanaalinfo-deel"
 
 # Een tube is in PSP een penseel die uit een reeks afbeeldingen bestaat
-#: plug-ins/common/file-psp.c:2377 plug-ins/common/file-psp.c:2394
+#: plug-ins/common/file-psp.c:2384 plug-ins/common/file-psp.c:2401
 #, c-format
 msgid "Error reading tube data chunk"
 msgstr "Fout tijdens lezen dynamisch penseel"
 
-#: plug-ins/common/file-psp.c:2501 plug-ins/common/file-psp.c:2518
-#: plug-ins/common/file-psp.c:2540 plug-ins/common/file-psp.c:2548
+#: plug-ins/common/file-psp.c:2508 plug-ins/common/file-psp.c:2525
+#: plug-ins/common/file-psp.c:2547 plug-ins/common/file-psp.c:2555
 #, c-format
 msgid "Error reading selection chunk"
 msgstr "Fout tijdens lezen van het selectie pakket"
 
-#: plug-ins/common/file-psp.c:2510
+#: plug-ins/common/file-psp.c:2517
 #, c-format
 msgid "Invalid selection chunk size"
 msgstr "Ongeldige grootte van het geselecteerde gedeelte"
 
-#: plug-ins/common/file-psp.c:2532 plug-ins/common/file-psp.c:2556
-#: plug-ins/common/file-psp.c:2590 plug-ins/common/file-psp.c:2636
+#: plug-ins/common/file-psp.c:2539 plug-ins/common/file-psp.c:2563
+#: plug-ins/common/file-psp.c:2597 plug-ins/common/file-psp.c:2652
 #, c-format
 msgid "Error reading end of selection chunk"
 msgstr "Fout tijdens lezen van het eind van selectie pakket"
 
-#: plug-ins/common/file-psp.c:2565
+#: plug-ins/common/file-psp.c:2572
 #, c-format
 msgid "Invalid selection sub-block %s, should be CHANNEL"
 msgstr "Ongeldige selectie sub-blok %s, zou CHANNEL moeten zijn"
 
 # Een header is een technische term, laten we onvertaald
-#: plug-ins/common/file-psp.c:2661
+#: plug-ins/common/file-psp.c:2677
 #, c-format
 msgid "Error reading extended block chunk header"
 msgstr "Fout tijdens lezen blok-pakket header"
 
-#: plug-ins/common/file-psp.c:2668
+#: plug-ins/common/file-psp.c:2684
 #, c-format
 msgid "Invalid extended block chunk header"
 msgstr "Ongeldige blok-pakket header"
 
-#: plug-ins/common/file-psp.c:2679
+#: plug-ins/common/file-psp.c:2695
 #, c-format
 msgid "Invalid extended block chunk size"
 msgstr "Ongeldige blok-pakket grootte"
 
-#: plug-ins/common/file-psp.c:2700
+#: plug-ins/common/file-psp.c:2716
 #, c-format
 msgid "Error reading extended chunk grid data"
 msgstr "Fout tijdens lezen van raster-data"
 
 # Huh?
 # pm
-#: plug-ins/common/file-psp.c:2728
+#: plug-ins/common/file-psp.c:2744
 #, c-format
 msgid "Error reading extended chunk guide data"
 msgstr "Fout tijdens lezen hulpllijn-gegevens"
 
-#: plug-ins/common/file-psp.c:2746
+#: plug-ins/common/file-psp.c:2762
 #, c-format
 msgid "Invalid guide orientation"
 msgstr "Ongeldige oriëntatie van hulplijn"
 
 # Huh?
 # pm
-#: plug-ins/common/file-psp.c:2760
+#: plug-ins/common/file-psp.c:2776
 #, c-format
 msgid "Error reading extended block chunk"
 msgstr "Fout tijdens lezen dynamisch penseel-gegevens"
 
-#: plug-ins/common/file-psp.c:2786 plug-ins/common/file-psp.c:2798
-#: plug-ins/common/file-psp.c:2809
+#: plug-ins/common/file-psp.c:2802 plug-ins/common/file-psp.c:2814
+#: plug-ins/common/file-psp.c:2825
 #, c-format
 msgid "Error reading colorprofile chunk"
 msgstr "Fout tijdens lezen kleurenprofiel pakket"
 
-#: plug-ins/common/file-psp.c:2862 plug-ins/file-icns/file-icns-load.c:124
+#: plug-ins/common/file-psp.c:2878 plug-ins/file-icns/file-icns-load.c:124
 #, c-format
 msgid "Error reading file header."
 msgstr "Fout tijdens lezen bestands-header."
 
-#: plug-ins/common/file-psp.c:2869
+#: plug-ins/common/file-psp.c:2885
 #, c-format
 msgid "Incorrect file signature."
 msgstr "Incorrecte bestandsondertekening."
 
-#: plug-ins/common/file-psp.c:2883
+#: plug-ins/common/file-psp.c:2899
 #, c-format
 msgid "Unsupported PSP file format version %d.%d."
 msgstr "Niet-ondersteunde versie van PSP-bestandsformaat %d.%d."
 
-#: plug-ins/common/file-psp.c:2903
+#: plug-ins/common/file-psp.c:2919
 msgid "invalid block size"
 msgstr "ongeldige blokgrootte"
 
-#: plug-ins/common/file-psp.c:2912
+#: plug-ins/common/file-psp.c:2928
 #, c-format
 msgid "Duplicate General Image Attributes block."
 msgstr "Dubbel General Image Attributes-blok."
 
-#: plug-ins/common/file-psp.c:2940
+#: plug-ins/common/file-psp.c:2956
 #, c-format
 msgid "Missing General Image Attributes block."
 msgstr "General Image Attributes-blok ontbreekt."
 
-#: plug-ins/common/file-psp.c:3065
+#: plug-ins/common/file-psp.c:3081
 #, c-format
 msgid "Exporting not implemented yet."
 msgstr "Exporteren nog niet geïmplementeerd."
 
 # What is the Dutch translation of header?
-#: plug-ins/common/file-psp.c:3092 plug-ins/common/file-psp.c:3111
-#: plug-ins/common/file-psp.c:3120 plug-ins/common/file-psp.c:3144
-#: plug-ins/common/file-psp.c:3217 plug-ins/common/file-psp.c:3259
-#: plug-ins/common/file-psp.c:3278 plug-ins/common/file-psp.c:3310
-#: plug-ins/common/file-psp.c:3366 plug-ins/common/file-psp.c:3445
-#: plug-ins/common/file-psp.c:3507 plug-ins/common/file-psp.c:3533
+#: plug-ins/common/file-psp.c:3108 plug-ins/common/file-psp.c:3127
+#: plug-ins/common/file-psp.c:3136 plug-ins/common/file-psp.c:3160
+#: plug-ins/common/file-psp.c:3233 plug-ins/common/file-psp.c:3275
+#: plug-ins/common/file-psp.c:3294 plug-ins/common/file-psp.c:3326
+#: plug-ins/common/file-psp.c:3382 plug-ins/common/file-psp.c:3461
+#: plug-ins/common/file-psp.c:3523 plug-ins/common/file-psp.c:3549
 #, c-format
 msgid "Error reading adjustment layer extension information"
 msgstr "Fout bij lezen van informatie over plug-in Adjustment Layer"
 
-#: plug-ins/common/file-psp.c:3101
+#: plug-ins/common/file-psp.c:3117
 #, c-format
 msgid "Invalid layer sub-block %s, should be ADJUSTMENT EXTENSION"
 msgstr "Ongeldig subblok laag %s, zou ADJUSTMENT EXTENSION moeten zijn"
 
-#: plug-ins/common/file-psp.c:3552
+#: plug-ins/common/file-psp.c:3568
 #, c-format
 msgid "Unsupported adjustment layer type %d"
 msgstr "Niet-ondersteund laagtype %d voor aanpassingslaag"
 
-#: plug-ins/common/file-pvr.c:215
+#: plug-ins/common/file-pvr.c:216
 msgid "PVR Image"
 msgstr "Afbeelding PVR"
 
-#: plug-ins/common/file-pvr.c:218
+#: plug-ins/common/file-pvr.c:219
 msgid "Load file in the PVR file format"
 msgstr "Laad bestand in bestandsindeling PVR"
 
-#: plug-ins/common/file-pvr.c:219
+#: plug-ins/common/file-pvr.c:220
 msgid "Load file in the PowerVR texture file format"
 msgstr "Laad bestand in de bestandsindeling PowerVR texture"
 
-#: plug-ins/common/file-pvr.c:325 plug-ins/common/file-pvr.c:335
+#: plug-ins/common/file-pvr.c:326 plug-ins/common/file-pvr.c:336
 #, c-format
 msgid "Could not read GBIX header from '%s'"
 msgstr "Kon de GBIX-header van ‘%s’ niet lezen"
 
-#: plug-ins/common/file-pvr.c:344
+#: plug-ins/common/file-pvr.c:345
 #, c-format
 msgid "Unsupported PVR format: %s"
 msgstr "Niet ondersteunde indeling PVR: %s"
 
-#: plug-ins/common/file-pvr.c:409
+#: plug-ins/common/file-pvr.c:410
 #, c-format
 msgid "Incomplete PVR header data."
 msgstr "Onvolledige gegevens voor PVR-header."
 
-#: plug-ins/common/file-pvr.c:437 plug-ins/common/file-pvr.c:572
+#: plug-ins/common/file-pvr.c:438 plug-ins/common/file-pvr.c:573
 #, c-format
 msgid "Dimensions exceed maximum twiddled size of %d"
 msgstr "Dimensies overschrijden de maximale getwiste grootte van %d"
 
-#: plug-ins/common/file-pvr.c:455
+#: plug-ins/common/file-pvr.c:456
 #, c-format
 msgid "Unable to decode twiddled PVR texture"
 msgstr "Kan de getwiste PVR texture niet decoderen"
 
-#: plug-ins/common/file-pvr.c:480 plug-ins/common/file-pvr.c:540
+#: plug-ins/common/file-pvr.c:481 plug-ins/common/file-pvr.c:541
 #, c-format
 msgid "Unable to decode PVR texture"
 msgstr "Kan de PVR texture niet decoderen"
 
-#: plug-ins/common/file-pvr.c:511
+#: plug-ins/common/file-pvr.c:512
 #, c-format
 msgid "Incomplete PVR codebook data."
 msgstr "Onvolledige gegevens PVR codeboek."
 
-#: plug-ins/common/file-pvr.c:563
+#: plug-ins/common/file-pvr.c:564
 #, c-format
 msgid "Incomplete PVR data."
 msgstr "Onvolledige gegevens PVR."
 
-#: plug-ins/common/file-pvr.c:584
+#: plug-ins/common/file-pvr.c:585
 #, c-format
 msgid "Unable to decode compressed PVR texture"
 msgstr "Kan de gecomprimeerde PVR texture niet decoderen"
 
-#: plug-ins/common/file-pvr.c:602
+#: plug-ins/common/file-pvr.c:603
 #, c-format
 msgid "Unsupported PVR texture format: %d"
 msgstr "Niet ondersteunde indeling PVR texture: %d"
@@ -6289,7 +6317,7 @@ msgstr "_Paletbestand"
 msgid "The file containing palette data"
 msgstr "Het bestand dat het palet bevat"
 
-#: plug-ins/common/file-raw-data.c:459 plug-ins/common/file-raw-data.c:2988
+#: plug-ins/common/file-raw-data.c:459 plug-ins/common/file-raw-data.c:3004
 msgid "Digital Elevation Model data"
 msgstr "Digital Elevation Model-data"
 
@@ -6338,7 +6366,7 @@ msgstr "Vlakke configuratie"
 msgid "Raw Data"
 msgstr "Ruwe gegevens"
 
-#: plug-ins/common/file-raw-data.c:622 plug-ins/file-psd/psd-util.c:316
+#: plug-ins/common/file-raw-data.c:622 plug-ins/file-psd/psd-util.c:317
 #, c-format
 msgid "Unexpected end of file"
 msgstr "Onverwacht einde bestand"
@@ -6357,12 +6385,12 @@ msgid ""
 "SRTM-1 and SRTM-3. If you know the variant, run with argument 1 or 3."
 msgstr "Automatisch detecteren van afstand voor monsters mislukt. ‘%s’ lijkt geen geldig bestand HGT te zijn of deze variant wordt nog niet ondersteund. Ondersteunde bestanden HGT zijn: SRTM-1 en SRTM-3. Als u de variant weet, voer het met argument 1 of 3 uit."
 
-#: plug-ins/common/file-raw-data.c:1749
+#: plug-ins/common/file-raw-data.c:1751
 #, c-format
 msgid "Could not open '%s' for size verification: %s"
 msgstr "Kon ‘%s’ niet openen om grootte te verifiëren: %s"
 
-#: plug-ins/common/file-raw-data.c:2867
+#: plug-ins/common/file-raw-data.c:2883
 msgid "Load Image from Raw Data"
 msgstr "Afbeelding laden van ruwe gegevens"
 
@@ -6370,31 +6398,31 @@ msgstr "Afbeelding laden van ruwe gegevens"
 #. * used for 3D surface modeling or relief maps; so it must be
 #. * translated by the proper technical term in your language.
 #.
-#: plug-ins/common/file-raw-data.c:2982
+#: plug-ins/common/file-raw-data.c:2998
 msgid "Digital Elevation Model data (1 arc-second)"
 msgstr "Digital Elevation Model-gegevens (1 boogseconde)"
 
-#: plug-ins/common/file-raw-data.c:2985
+#: plug-ins/common/file-raw-data.c:3001
 msgid "Digital Elevation Model data (3 arc-seconds)"
 msgstr "Digital Elevation Model-gegevens (3 boogseconden)"
 
-#: plug-ins/common/file-raw-data.c:2992
+#: plug-ins/common/file-raw-data.c:3008
 msgid "Image"
 msgstr "Afbeelding"
 
-#: plug-ins/common/file-raw-data.c:3004
+#: plug-ins/common/file-raw-data.c:3020
 msgid "Palette"
 msgstr "Palet"
 
 #. TRANSLATORS: %s is a sample to describe the planar configuration
 #. * (e.g. RGB,RGB,RGB vs RRR,GGG,BBB).
 #.
-#: plug-ins/common/file-raw-data.c:3094
+#: plug-ins/common/file-raw-data.c:3110
 #, c-format
 msgid "_Contiguous (%s)"
 msgstr "_Aaneengesloten (%s)"
 
-#: plug-ins/common/file-raw-data.c:3096
+#: plug-ins/common/file-raw-data.c:3112
 msgid "_Contiguous"
 msgstr "_Aaneengesloten"
 
@@ -6402,13 +6430,13 @@ msgstr "_Aaneengesloten"
 #. TRANSLATORS: %s is a sample to describe the planar configuration
 #. * (e.g. RGB,RGB,RGB vs RRR,GGG,BBB).
 #.
-#: plug-ins/common/file-raw-data.c:3102
+#: plug-ins/common/file-raw-data.c:3118
 #, c-format
 msgid "_Planar (%s)"
 msgstr "Planair RGB (%s)"
 
 # gelaagd RGB
-#: plug-ins/common/file-raw-data.c:3104
+#: plug-ins/common/file-raw-data.c:3120
 msgid "_Planar"
 msgstr "_Planair"
 
@@ -6487,7 +6515,7 @@ msgstr "Kan kleuringangen niet lezen uit ‘%s’"
 msgid "Type of colormap not supported"
 msgstr "Type kleurenkaart niet ondersteund"
 
-#: plug-ins/common/file-sunras.c:502 plug-ins/common/file-xbm.c:817
+#: plug-ins/common/file-sunras.c:502 plug-ins/common/file-xbm.c:818
 #: plug-ins/common/file-xwd.c:569
 #, c-format
 msgid ""
@@ -6495,7 +6523,7 @@ msgid ""
 "No image width specified"
 msgstr "‘%s’: Geen afbeeldingsbreedte opgegeven"
 
-#: plug-ins/common/file-sunras.c:510 plug-ins/common/file-xbm.c:825
+#: plug-ins/common/file-sunras.c:510 plug-ins/common/file-xbm.c:826
 #: plug-ins/common/file-xwd.c:578
 #, c-format
 msgid ""
@@ -6504,7 +6532,7 @@ msgid ""
 msgstr "‘%s’:\n"
 "Afbeeldingsbreedte is groter dan dat GIMP aankan"
 
-#: plug-ins/common/file-sunras.c:518 plug-ins/common/file-xbm.c:833
+#: plug-ins/common/file-sunras.c:518 plug-ins/common/file-xbm.c:834
 #: plug-ins/common/file-xwd.c:586
 #, c-format
 msgid ""
@@ -6513,7 +6541,7 @@ msgid ""
 msgstr "‘%s’:\n"
 " Geen afbeeldingshoogte opgegeven"
 
-#: plug-ins/common/file-sunras.c:526 plug-ins/common/file-xbm.c:841
+#: plug-ins/common/file-sunras.c:526 plug-ins/common/file-xbm.c:842
 #: plug-ins/common/file-xwd.c:594
 #, c-format
 msgid ""
@@ -6535,16 +6563,16 @@ msgstr "Afbeeldingen in SUNRAS-formaat kunnen geen alfakanalen bevatten"
 msgid "Can't operate on unknown image types"
 msgstr "Kan niet werken op onbekende afbeeldingstypen"
 
-#: plug-ins/common/file-sunras.c:1170 plug-ins/common/file-sunras.c:1265
-#: plug-ins/common/file-sunras.c:1349 plug-ins/common/file-sunras.c:1449
-#: plug-ins/common/file-xwd.c:1512 plug-ins/common/file-xwd.c:1626
-#: plug-ins/common/file-xwd.c:1816 plug-ins/common/file-xwd.c:2058
-#: plug-ins/common/file-xwd.c:2247 plug-ins/common/file-xwd.c:2564
+#: plug-ins/common/file-sunras.c:1177 plug-ins/common/file-sunras.c:1278
+#: plug-ins/common/file-sunras.c:1369 plug-ins/common/file-sunras.c:1476
+#: plug-ins/common/file-xwd.c:1521 plug-ins/common/file-xwd.c:1643
+#: plug-ins/common/file-xwd.c:1854 plug-ins/common/file-xwd.c:2105
+#: plug-ins/common/file-xwd.c:2303 plug-ins/common/file-xwd.c:2627
 #, c-format
 msgid "EOF encountered on reading"
 msgstr "Bestandseinde (EOF) tegenkomen bij lezen"
 
-#: plug-ins/common/file-sunras.c:1628 plug-ins/common/file-sunras.c:1749
+#: plug-ins/common/file-sunras.c:1667 plug-ins/common/file-sunras.c:1799
 msgid "Write error occurred"
 msgstr "Er was een schrijffout"
 
@@ -6822,23 +6850,23 @@ msgstr "Palet coördinaat Y"
 msgid "Unsupported TIM image type: %d"
 msgstr "Niet ondersteund type TIM-afbeelding: %d"
 
-#: plug-ins/common/file-tim.c:519
+#: plug-ins/common/file-tim.c:524
 #, c-format
 msgid "Could not read palette from '%s'"
 msgstr "Kon palet niet lezen van ‘%s’"
 
-#: plug-ins/common/file-tim.c:752
+#: plug-ins/common/file-tim.c:762
 #, c-format
 msgid ""
 "Unable to export '%s'.  The TIM file format does not support images that are "
 "more than %d pixels wide or tall."
 msgstr "Kan ‘%s’ niet exporteren.  De bestandsindeling TIM ondersteunt geen afbeeldingen die meer dan %d pixels breed of hoog zijn."
 
-#: plug-ins/common/file-tim.c:970
+#: plug-ins/common/file-tim.c:982
 msgid "Image Origin"
 msgstr "Oorsprong afbeelding"
 
-#: plug-ins/common/file-tim.c:985
+#: plug-ins/common/file-tim.c:997
 msgid "Palette Origin"
 msgstr "Oorsprong palet"
 
@@ -6884,12 +6912,12 @@ msgstr "‘%s’: Geen geldige waarde type OTA"
 msgid "'%s': Invalid OTA header value"
 msgstr "‘%s’: Geen geldige waarde kop OTA"
 
-#: plug-ins/common/file-wbmp.c:389
+#: plug-ins/common/file-wbmp.c:393
 #, c-format
 msgid "'%s': Invalid dimensions %u x %u"
 msgstr "‘%s’: Ongeldige dimensies %u x %u"
 
-#: plug-ins/common/file-wbmp.c:515
+#: plug-ins/common/file-wbmp.c:519
 #, c-format
 msgid "Read failure at position %u. Possibly corrupt image."
 msgstr "Leesfout op positie %u. Mogelijk een corrupte afbeelding."
@@ -7011,14 +7039,14 @@ msgid "Suffix of the mask file"
 msgstr "Achtervoegsel van de naam van het maskerbestand"
 
 # Is there an accepted Dutch phrase for 'header'?
-#: plug-ins/common/file-xbm.c:809
+#: plug-ins/common/file-xbm.c:810
 #, c-format
 msgid ""
 "'%s':\n"
 "Could not read header (ftell == %ld)"
 msgstr "‘%s’: kon header niet lezen (ftell == %ld)"
 
-#: plug-ins/common/file-xbm.c:849
+#: plug-ins/common/file-xbm.c:850
 #, c-format
 msgid ""
 "'%s':\n"
@@ -7027,7 +7055,7 @@ msgstr "‘%s’:\n"
 "Geen gegevenstype afbeelding opgegeven"
 
 #. The image is not black-and-white.
-#: plug-ins/common/file-xbm.c:994
+#: plug-ins/common/file-xbm.c:1005
 msgid ""
 "The image which you are trying to export as an XBM contains more than two "
 "colors.\n"
@@ -7037,14 +7065,14 @@ msgstr "De afbeelding, die u probeert te exporteren als een XBM, bevat meer dan 
 "\n"
 "Zet hem om naar een zwart/wit (1-bit) geïndexeerde afbeelding en probeer het opnieuw."
 
-#: plug-ins/common/file-xbm.c:1006
+#: plug-ins/common/file-xbm.c:1017
 msgid ""
 "You cannot save a cursor mask for an image\n"
 "which has no alpha channel."
 msgstr "U kunt een cursormasker niet opslaan voor\n"
 "een afbeelding zonder alfakanaal."
 
-#: plug-ins/common/file-xbm.c:1238
+#: plug-ins/common/file-xbm.c:1254
 msgid ""
 "Writing a comment will make the XBM file unreadable by some applications.\n"
 "The comment will not affect embedding the XBM in C source code."
@@ -7346,11 +7374,6 @@ msgstr "Fout bij het openen van bestand ‘%s’"
 msgid "XPM file invalid"
 msgstr "XPM-bestand ongeldig"
 
-#: plug-ins/common/file-xpm.c:710
-#, c-format
-msgid "Unsupported drawable type"
-msgstr "Niet-ondersteund tekentype"
-
 #: plug-ins/common/file-xwd.c:326 plug-ins/common/file-xwd.c:356
 msgid "X window dump"
 msgstr "X Window-schermfoto"
@@ -7415,18 +7438,18 @@ msgstr "Fout bij het exporteren van ‘%s’: "
 msgid "Seek error"
 msgstr "Zoekfout"
 
-#: plug-ins/common/file-xwd.c:1711 plug-ins/common/file-xwd.c:1739
+#: plug-ins/common/file-xwd.c:1749 plug-ins/common/file-xwd.c:1777
 #, c-format
 msgid "Invalid colormap offset. Possibly corrupt image."
 msgstr "Foutieve verschuiving kleurenkaart. Mogelijk een corrupte afbeelding."
 
-#: plug-ins/common/file-xwd.c:1898 plug-ins/common/file-xwd.c:2149
-#: plug-ins/common/file-xwd.c:2354
+#: plug-ins/common/file-xwd.c:1937 plug-ins/common/file-xwd.c:2205
+#: plug-ins/common/file-xwd.c:2410
 #, c-format
 msgid "XWD-file %s is corrupt."
 msgstr "XWD-bestand %s is beschadigd."
 
-#: plug-ins/common/file-xwd.c:2097
+#: plug-ins/common/file-xwd.c:2145
 #, c-format
 msgid ""
 "'%s':\n"
@@ -7583,7 +7606,7 @@ msgstr "Op film:"
 msgid "_Add"
 msgstr "_Toevoegen"
 
-#: plug-ins/common/film.c:1046 plug-ins/imagemap/imap_polygon.c:531
+#: plug-ins/common/film.c:1046 plug-ins/imagemap/imap_polygon.c:537
 msgid "_Remove"
 msgstr "Ver_wijderen"
 
@@ -7779,6 +7802,11 @@ msgstr "Een nieuwe laag aanmaken"
 #: plug-ins/common/hot.c:465 plug-ins/common/hot.c:671
 msgid "Hot"
 msgstr "Heet"
+
+#: plug-ins/common/ikscanner.c:163 plug-ins/common/ikscanner.c:365
+#: plug-ins/common/wia.c:124 plug-ins/twain/twain.c:206
+msgid "_Scanner/Camera..."
+msgstr "_Scanner/camera…"
 
 #: plug-ins/common/jigsaw.c:468
 msgid "_Jigsaw..."
@@ -8284,11 +8312,11 @@ msgstr "Uitvoerniveaus:"
 msgid "Get _Sample Colors"
 msgstr "_Kleurmonsters ophalen"
 
-#: plug-ins/common/sample-colorize.c:2589
+#: plug-ins/common/sample-colorize.c:2586
 msgid "Sample analyze"
 msgstr "Monsteranalyse"
 
-#: plug-ins/common/sample-colorize.c:3000
+#: plug-ins/common/sample-colorize.c:2997
 msgid "Remap colorized"
 msgstr "Kleurenkaart bijwerken"
 
@@ -8590,7 +8618,7 @@ msgstr "D_upliceren"
 #: plug-ins/fractal-explorer/fractal-explorer.c:887
 #: plug-ins/fractal-explorer/fractal-explorer.c:1369
 #: plug-ins/gimpressionist/orientmap.c:623
-#: plug-ins/gimpressionist/presets.c:1079 plug-ins/gimpressionist/sizemap.c:499
+#: plug-ins/gimpressionist/presets.c:1083 plug-ins/gimpressionist/sizemap.c:499
 #: plug-ins/gradient-flare/gradient-flare.c:3077
 #: plug-ins/gradient-flare/gradient-flare.c:3360
 msgid "_Delete"
@@ -8684,11 +8712,11 @@ msgstr "Positie Y"
 msgid "Position Z"
 msgstr "Positie Z"
 
-#: plug-ins/common/sphere-designer.c:3082
+#: plug-ins/common/sphere-designer.c:3087
 msgid "Rendering sphere"
 msgstr "Bol wordt gegenereerd"
 
-#: plug-ins/common/sphere-designer.c:3201
+#: plug-ins/common/sphere-designer.c:3206
 msgid "Region selected for plug-in is empty"
 msgstr "Gebied geselecteerd voor plug-in is leeg"
 
@@ -8794,7 +8822,7 @@ msgstr "_Kolom:"
 #: plug-ins/common/tile-small.c:618
 #: plug-ins/fractal-explorer/fractal-explorer.c:1358
 #: plug-ins/gimpressionist/orientmap.c:527
-#: plug-ins/gimpressionist/presets.c:1072 plug-ins/gimpressionist/sizemap.c:400
+#: plug-ins/gimpressionist/presets.c:1076 plug-ins/gimpressionist/sizemap.c:400
 #: plug-ins/imagemap/imap_default_dialog.c:103
 msgid "_Apply"
 msgstr "Toep_assen"
@@ -8878,7 +8906,7 @@ msgstr "_Hulp"
 #. Put buttons in
 #: plug-ins/common/unit-editor.c:282
 #: plug-ins/fractal-explorer/fractal-explorer.c:1347
-#: plug-ins/gimpressionist/presets.c:1085
+#: plug-ins/gimpressionist/presets.c:1089
 msgid "_Refresh"
 msgstr "Ve_rnieuwen"
 
@@ -9266,10 +9294,6 @@ msgstr "Leg een afbeelding vast uit een WIA-gegevensbron"
 #: plug-ins/common/wia.c:39
 msgid "This plug-in will capture an image from a WIA datasource"
 msgstr "Deze plug-in legt een afbeelding uit een WIA -gegevensbron vast"
-
-#: plug-ins/common/wia.c:124 plug-ins/twain/twain.c:206
-msgid "_Scanner/Camera..."
-msgstr "_Scanner/camera…"
 
 #: plug-ins/common/wia.c:258
 #, c-format
@@ -9825,73 +9849,73 @@ msgstr "Kan geen nieuwe afbeelding aanmaken (geheugentekort)."
 msgid "Error reading palette."
 msgstr "Fout bij het lezen kleurenpalet."
 
-#: plug-ins/file-dds/ddsread.c:874
+#: plug-ins/file-dds/ddsread.c:876
 #, c-format
 msgid "Invalid DDS format magic number."
 msgstr "Ongeldig magisch getal van DDS-indeling."
 
-#: plug-ins/file-dds/ddsread.c:890
+#: plug-ins/file-dds/ddsread.c:892
 msgid ""
 "File lacks expected pixel format flags! Image may not be decoded correctly."
 msgstr "In het bestand ontbreken verwachte vlaggen voor pixelindelingen! Afbeelding zou niet juist gedecodeerd kunnen worden."
 
-#: plug-ins/file-dds/ddsread.c:925
+#: plug-ins/file-dds/ddsread.c:927
 #, c-format
 msgid "Invalid pixel format."
 msgstr "Ongeldige pixelindeling."
 
-#: plug-ins/file-dds/ddsread.c:954
+#: plug-ins/file-dds/ddsread.c:956
 #, c-format
 msgid "Unsupported format (FourCC hex: %08x)"
 msgstr "Niet-ondersteunde indeling (FourCC hex: %08x)"
 
-#: plug-ins/file-dds/ddsread.c:958
+#: plug-ins/file-dds/ddsread.c:960
 #, c-format
 msgid "Unsupported format (FourCC: %c%c%c%c, hex: %08x)"
 msgstr "Niet-ondersteunde indeling (FourCC: %c%c%c%c, hex: %08x)"
 
-#: plug-ins/file-dds/ddsread.c:980
+#: plug-ins/file-dds/ddsread.c:982
 #, c-format
 msgid "Invalid bpp value for RGB data: %d"
 msgstr "Ongeldige bpp waarde voor RGB data: %d"
 
-#: plug-ins/file-dds/ddsread.c:991
+#: plug-ins/file-dds/ddsread.c:993
 #, c-format
 msgid "Invalid bpp value for luminance data: %d"
 msgstr "Ongeldige bpp waarde voor helderheid data: %d"
 
-#: plug-ins/file-dds/ddsread.c:1001 plug-ins/file-faxg3/faxg3.c:569
+#: plug-ins/file-dds/ddsread.c:1003 plug-ins/file-faxg3/faxg3.c:575
 #, c-format
 msgid "Invalid image dimensions (%d x %d). Image may be corrupt."
 msgstr "Ongeldige afmetingen afbeelding (%d x %d). Afbeelding kan beschadigd zijn."
 
-#: plug-ins/file-dds/ddsread.c:1025
+#: plug-ins/file-dds/ddsread.c:1027
 #, c-format
 msgid "Invalid DX10 header"
 msgstr "Ongeldige DX10-header"
 
-#: plug-ins/file-dds/ddsread.c:1063
+#: plug-ins/file-dds/ddsread.c:1065
 #, c-format
 msgid "Unsupported DXGI Format: %u"
 msgstr "Niet-ondersteunde DXGI-indeling: %u"
 
-#: plug-ins/file-dds/ddsread.c:1081
+#: plug-ins/file-dds/ddsread.c:1083
 #, c-format
 msgid "Invalid bpp value %d for pixel format %d"
 msgstr "Ongeldige waarde bpp %d voor pixelformaat %d"
 
-#: plug-ins/file-dds/ddsread.c:1268 plug-ins/file-dds/ddsread.c:1333
-#: plug-ins/file-dds/ddsread.c:1353
+#: plug-ins/file-dds/ddsread.c:1270 plug-ins/file-dds/ddsread.c:1335
+#: plug-ins/file-dds/ddsread.c:1355
 #, c-format
 msgid "Requested data exceeds size of file.\n"
 msgstr "Gevraagde gegevens groter dan de grootte van het bestand.\n"
 
-#: plug-ins/file-dds/ddsread.c:1276 plug-ins/file-dds/ddsread.c:1360
+#: plug-ins/file-dds/ddsread.c:1278 plug-ins/file-dds/ddsread.c:1362
 #, c-format
 msgid "Unexpected EOF.\n"
 msgstr "Onverwacht bestandseinde.\n"
 
-#: plug-ins/file-dds/ddsread.c:1690
+#: plug-ins/file-dds/ddsread.c:1692
 msgid "Open DDS"
 msgstr "DDS openen"
 
@@ -9905,16 +9929,16 @@ msgid "Mipmap Options"
 msgstr "Mipmap-opties"
 
 #. Translators: Do not translate YCoCg, it's the name of a colorspace
-#: plug-ins/file-dds/misc.c:70
+#: plug-ins/file-dds/misc.c:73
 msgid "Decoding YCoCg pixels..."
 msgstr "Decoderen YCoCg pixels..."
 
 #. Translators: Do not translate YCoCg, it's the name of a colorspace
-#: plug-ins/file-dds/misc.c:137
+#: plug-ins/file-dds/misc.c:143
 msgid "Decoding YCoCg (scaled) pixels..."
 msgstr "Decoderen YCoCg (geschaalde) pixels..."
 
-#: plug-ins/file-dds/misc.c:204
+#: plug-ins/file-dds/misc.c:213
 msgid "Decoding Alpha-exponent pixels..."
 msgstr "Alfa-exponentpixels decoderen..."
 
@@ -9974,13 +9998,13 @@ msgid "G3 fax image"
 msgstr "G3 fax-afbeelding"
 
 # What is the Dutch translation of the term 'Compose'?
-#: plug-ins/file-faxg3/faxg3.c:304 plug-ins/file-faxg3/faxg3.c:602
+#: plug-ins/file-faxg3/faxg3.c:304 plug-ins/file-faxg3/faxg3.c:608
 #, c-format
 msgid "Could not create buffer to process image data."
 msgstr "Kon geen buffergeheugen krijgen om gegevens te bewerken."
 
 # afsluiten/sluiten
-#: plug-ins/file-faxg3/faxg3.c:579
+#: plug-ins/file-faxg3/faxg3.c:585
 #, c-format
 msgid "Could not create image."
 msgstr "Kon geen afbeelding maken."
@@ -10040,8 +10064,8 @@ msgid "Open FITS File"
 msgstr "FITS-bestand openen"
 
 #: plug-ins/file-fli/fli.c:45 plug-ins/file-fli/fli.c:59
-#: plug-ins/file-fli/fli.c:75 plug-ins/file-fli/fli.c:933
-#: plug-ins/file-fli/fli.c:1254 plug-ins/file-fli/fli.c:1535
+#: plug-ins/file-fli/fli.c:75 plug-ins/file-fli/fli.c:934
+#: plug-ins/file-fli/fli.c:1255 plug-ins/file-fli/fli.c:1536
 #, c-format
 msgid "Error reading from file."
 msgstr "Fout bij het lezen bestand."
@@ -10081,72 +10105,72 @@ msgstr "Fout tijdens schrijven van de header. "
 msgid "Invalid header: unrecognized magic number!"
 msgstr "Fout in de header: Ongeldig magisch getal!"
 
-#: plug-ins/file-fli/fli.c:322 plug-ins/file-fli/fli.c:354
+#: plug-ins/file-fli/fli.c:323 plug-ins/file-fli/fli.c:355
 msgid "Error reading frame. "
 msgstr "Fout bij het lezen frame. "
 
-#: plug-ins/file-fli/fli.c:332
+#: plug-ins/file-fli/fli.c:333
 #, c-format
 msgid "Invalid frame size points past end of file!"
 msgstr "Ongeldige afmeting van frame wijst voorbij het einde van het bestand!"
 
-#: plug-ins/file-fli/fli.c:362
+#: plug-ins/file-fli/fli.c:363
 #, c-format
 msgid "Invalid chunk size points past end of file!"
 msgstr "Ongeldige afmeting van datablok wijst voorbij het einde van het bestand!"
 
-#: plug-ins/file-fli/fli.c:485
+#: plug-ins/file-fli/fli.c:486
 #, c-format
 msgid "Invalid header: magic number is wrong!"
 msgstr "Fout in header: ongeldig magisch getal!"
 
-#: plug-ins/file-fli/fli.c:522
+#: plug-ins/file-fli/fli.c:523
 msgid "Error writing frame header. "
 msgstr "Fout tijdens opslaan frame-header. "
 
-#: plug-ins/file-fli/fli.c:546 plug-ins/file-fli/fli.c:556
-#: plug-ins/file-fli/fli.c:565 plug-ins/file-fli/fli.c:584
-#: plug-ins/file-fli/fli.c:724 plug-ins/file-fli/fli.c:735
-#: plug-ins/file-fli/fli.c:744 plug-ins/file-fli/fli.c:765
+#: plug-ins/file-fli/fli.c:547 plug-ins/file-fli/fli.c:557
+#: plug-ins/file-fli/fli.c:566 plug-ins/file-fli/fli.c:585
+#: plug-ins/file-fli/fli.c:725 plug-ins/file-fli/fli.c:736
+#: plug-ins/file-fli/fli.c:745 plug-ins/file-fli/fli.c:766
 msgid "Error reading palette. "
 msgstr "Fout bij het lezen kleurenpalet. "
 
-#: plug-ins/file-fli/fli.c:620 plug-ins/file-fli/fli.c:628
-#: plug-ins/file-fli/fli.c:666 plug-ins/file-fli/fli.c:675
-#: plug-ins/file-fli/fli.c:694 plug-ins/file-fli/fli.c:798
-#: plug-ins/file-fli/fli.c:806 plug-ins/file-fli/fli.c:841
-#: plug-ins/file-fli/fli.c:851 plug-ins/file-fli/fli.c:871
+#: plug-ins/file-fli/fli.c:621 plug-ins/file-fli/fli.c:629
+#: plug-ins/file-fli/fli.c:667 plug-ins/file-fli/fli.c:676
+#: plug-ins/file-fli/fli.c:695 plug-ins/file-fli/fli.c:799
+#: plug-ins/file-fli/fli.c:807 plug-ins/file-fli/fli.c:842
+#: plug-ins/file-fli/fli.c:852 plug-ins/file-fli/fli.c:872
 msgid "Error writing color map. "
 msgstr "Fout tijdens opslaan kleurenpalet. "
 
-#: plug-ins/file-fli/fli.c:914
+#: plug-ins/file-fli/fli.c:915
 msgid "Error writing black. "
 msgstr "Fout tijdens opslaan zwart. "
 
-#: plug-ins/file-fli/fli.c:953 plug-ins/file-fli/fli.c:964
-#: plug-ins/file-fli/fli.c:974 plug-ins/file-fli/fli.c:1094
-#: plug-ins/file-fli/fli.c:1103 plug-ins/file-fli/fli.c:1117
-#: plug-ins/file-fli/fli.c:1132 plug-ins/file-fli/fli.c:1141
-#: plug-ins/file-fli/fli.c:1155 plug-ins/file-fli/fli.c:1165
-#: plug-ins/file-fli/fli.c:1310 plug-ins/file-fli/fli.c:1337
-#: plug-ins/file-fli/fli.c:1353 plug-ins/file-fli/fli.c:1385
-#: plug-ins/file-fli/fli.c:1395 plug-ins/file-fli/fli.c:1409
-#: plug-ins/file-fli/fli.c:1419
+#: plug-ins/file-fli/fli.c:954 plug-ins/file-fli/fli.c:965
+#: plug-ins/file-fli/fli.c:975 plug-ins/file-fli/fli.c:1095
+#: plug-ins/file-fli/fli.c:1104 plug-ins/file-fli/fli.c:1118
+#: plug-ins/file-fli/fli.c:1133 plug-ins/file-fli/fli.c:1142
+#: plug-ins/file-fli/fli.c:1156 plug-ins/file-fli/fli.c:1166
+#: plug-ins/file-fli/fli.c:1311 plug-ins/file-fli/fli.c:1338
+#: plug-ins/file-fli/fli.c:1354 plug-ins/file-fli/fli.c:1386
+#: plug-ins/file-fli/fli.c:1396 plug-ins/file-fli/fli.c:1410
+#: plug-ins/file-fli/fli.c:1420
 msgid "Error writing frame. "
 msgstr "Fout bij het schrijven frame. "
 
-#: plug-ins/file-fli/fli.c:1001 plug-ins/file-fli/fli.c:1013
-#: plug-ins/file-fli/fli.c:1024 plug-ins/file-fli/fli.c:1043
-#: plug-ins/file-fli/fli.c:1196 plug-ins/file-fli/fli.c:1210
-#: plug-ins/file-fli/fli.c:1223 plug-ins/file-fli/fli.c:1236
-#: plug-ins/file-fli/fli.c:1255 plug-ins/file-fli/fli.c:1451
-#: plug-ins/file-fli/fli.c:1467 plug-ins/file-fli/fli.c:1486
-#: plug-ins/file-fli/fli.c:1501 plug-ins/file-fli/fli.c:1514
-#: plug-ins/file-fli/fli.c:1536
+#: plug-ins/file-fli/fli.c:1002 plug-ins/file-fli/fli.c:1014
+#: plug-ins/file-fli/fli.c:1025 plug-ins/file-fli/fli.c:1044
+#: plug-ins/file-fli/fli.c:1197 plug-ins/file-fli/fli.c:1211
+#: plug-ins/file-fli/fli.c:1224 plug-ins/file-fli/fli.c:1237
+#: plug-ins/file-fli/fli.c:1256 plug-ins/file-fli/fli.c:1452
+#: plug-ins/file-fli/fli.c:1468 plug-ins/file-fli/fli.c:1487
+#: plug-ins/file-fli/fli.c:1502 plug-ins/file-fli/fli.c:1515
+#: plug-ins/file-fli/fli.c:1537
 msgid "Error reading compressed data. "
 msgstr "Fout tijdens lezen van gecomprimeerde gegevens. "
 
-#: plug-ins/file-fli/fli.c:1031
+#: plug-ins/file-fli/fli.c:1032
 #, c-format
 msgid "Overflow reading compressed data. Possibly corrupt file."
 msgstr "Overstroming bij lezen van gecomprimeerde gegevens. Mogelijk corrupt bestand."
@@ -10200,17 +10224,17 @@ msgstr "Begin met exporteren vanaf dit frame"
 msgid "End exporting with this frame (or -1 for all frames)"
 msgstr "Exporteren beëindigen na dit frame (of -1 om alle beelden te exporteren)"
 
-#: plug-ins/file-fli/fli-gimp.c:584
+#: plug-ins/file-fli/fli-gimp.c:585
 #, c-format
 msgid "Frame %d (%ums)"
 msgstr "Frame %d (%ums)"
 
-#: plug-ins/file-fli/fli-gimp.c:611
+#: plug-ins/file-fli/fli-gimp.c:612
 #, c-format
 msgid "Failed to read frame %d. Possibly corrupt animation.\n"
 msgstr "Lezen van frame %d mislukt. Mogelijk corrupte animatie.\n"
 
-#: plug-ins/file-fli/fli-gimp.c:960
+#: plug-ins/file-fli/fli-gimp.c:961
 msgid "Open FLIC Animation"
 msgstr "FLIC-animatie openen"
 
@@ -10246,21 +10270,23 @@ msgstr "Geldige grootten voor pictogrammen ICNS zijn:\n"
 msgid "Export Icons"
 msgstr "Pictogrammen exporteren"
 
-#: plug-ins/file-icns/file-icns-export.c:521
-#: plug-ins/file-icns/file-icns-export.c:539
-#: plug-ins/file-icns/file-icns-export.c:632
+#: plug-ins/file-icns/file-icns-export.c:504
+#: plug-ins/file-icns/file-icns-export.c:535
+#: plug-ins/file-icns/file-icns-export.c:556
+#: plug-ins/file-icns/file-icns-export.c:659
+#: plug-ins/file-icns/file-icns-export.c:672
 #, c-format
 msgid "Error writing icns: %s"
 msgstr "Fout bij het exporteren van icns: %s"
 
-#: plug-ins/file-icns/file-icns-export.c:791
+#: plug-ins/file-icns/file-icns-export.c:837
 #, c-format
 msgid ""
 "No valid sized layers. Only valid layer sizes are 16x12, 16x16, 18x18, "
 "24x24, 32x32, 36x36, 48x48, 64x64, 128x128, 256x256, 512x512, or 1024x1024."
 msgstr "Geen lagen met geldige grootte. Geldige grootten voor lagen zijn alleen 16x12, 16x16, 18x18, 24x24, 32x32, 36x36, 48x48, 64x64, 128x128, 256x256, 512x512 of 1024x1024."
 
-#: plug-ins/file-icns/file-icns-export.c:809
+#: plug-ins/file-icns/file-icns-export.c:855
 #, c-format
 msgid ""
 "Invalid layer size(s). Only valid layer sizes are 16x12, 16x16, 18x18, "
@@ -10279,7 +10305,7 @@ msgid "Error trying to open temporary %s file '%s' for icns loading: %s"
 msgstr "Fout bij openen tijdelijk %s bestand ‘%s’ voor laden icns: %s"
 
 #. ----- Open PSD file -----
-#: plug-ins/file-icns/file-icns-load.c:693 plug-ins/file-jpeg/jpeg-load.c:704
+#: plug-ins/file-icns/file-icns-load.c:693 plug-ins/file-jpeg/jpeg-load.c:706
 #: plug-ins/file-psd/psd-thumb-load.c:72
 #: plug-ins/file-raw/file-another-rawtherapee.c:469
 #: plug-ins/file-raw/file-darktable.c:623
@@ -10309,8 +10335,8 @@ msgstr "Laad bestanden Apple Icon Image."
 msgid "Apple Icon Image"
 msgstr "Apple pictogram"
 
-#: plug-ins/file-ico/ani-load.c:113 plug-ins/file-ico/ani-load.c:125
-#: plug-ins/file-ico/ani-load.c:169 plug-ins/file-ico/ani-load.c:181
+#: plug-ins/file-ico/ani-load.c:118 plug-ins/file-ico/ani-load.c:130
+#: plug-ins/file-ico/ani-load.c:174 plug-ins/file-ico/ani-load.c:186
 #, c-format
 msgid "Invalid ANI metadata"
 msgstr "Ongeldige ANI metagegevens"
@@ -10451,7 +10477,7 @@ msgid "JPEG preview"
 msgstr "JPEG-voorbeeld"
 
 #  Do not rely on librsvg setting GError on failure!
-#: plug-ins/file-jpeg/jpeg-load.c:591
+#: plug-ins/file-jpeg/jpeg-load.c:593
 #, c-format
 msgid ""
 "Error trying to open temporary %s file '%s' for jpeg metadata loading: %s"
@@ -10636,63 +10662,63 @@ msgstr "Photoshop afbeeldingsbronnen (paden, hulplijnen, …) opslaan in JPEG-ta
 msgid "Error: Can't convert GIMP base imagetype to PSD mode"
 msgstr "Fout: kan GIMP basisafbeeldingstype niet omzetten naar PSD-modus"
 
-#: plug-ins/file-psd/psd-export.c:2459 plug-ins/file-psd/psd-export.c:2629
+#: plug-ins/file-psd/psd-export.c:2465 plug-ins/file-psd/psd-export.c:2637
 #, c-format
 msgid ""
 "Unable to export '%s'.  The PSD file format does not support images that are "
 "more than 30,000 pixels wide or tall."
 msgstr "Kan ‘%s’ niet exporteren.  De bestandsindeling PSD ondersteunt geen afbeeldingen die meer dan 30.000 pixels breed of hoog zijn."
 
-#: plug-ins/file-psd/psd-export.c:2465 plug-ins/file-psd/psd-export.c:2635
+#: plug-ins/file-psd/psd-export.c:2471 plug-ins/file-psd/psd-export.c:2643
 #, c-format
 msgid ""
 "Unable to export '%s'.  The PSB file format does not support images that are "
 "more than 300,000 pixels wide or tall."
 msgstr "Kan ‘%s’ niet exporteren.  De bestandsindeling PSB ondersteunt geen afbeeldingen die meer dan 300.000 pixels breed of hoog zijn."
 
-#: plug-ins/file-psd/psd-export.c:2507 plug-ins/file-psd/psd-export.c:2675
+#: plug-ins/file-psd/psd-export.c:2513 plug-ins/file-psd/psd-export.c:2683
 #, c-format
 msgid ""
 "Unable to export '%s'.  The PSD file format does not support images with "
 "layers that are more than 30,000 pixels wide or tall."
 msgstr "Kan ‘%s’ niet exporteren.  De bestandsindeling PSD ondersteunt geen afbeeldingen met lagen die meer dan 30.000 pixels breed of hoog zijn."
 
-#: plug-ins/file-psd/psd-export.c:2513 plug-ins/file-psd/psd-export.c:2681
+#: plug-ins/file-psd/psd-export.c:2519 plug-ins/file-psd/psd-export.c:2689
 #, c-format
 msgid ""
 "Unable to export '%s'.  The PSB file format does not support images with "
 "layers that are more than 300,000 pixels wide or tall."
 msgstr "Kan ‘%s’ niet exporteren.  De bestandsindeling PSB ondersteunt geen afbeeldingen met lagen die meer dan 300.000 pixels breed of hoog zijn."
 
-#: plug-ins/file-psd/psd-export.c:3065
+#: plug-ins/file-psd/psd-export.c:3074
 msgid ""
 "Duotone color space information from the original\n"
 "imported image will be used."
 msgstr "Duotoon kleurruimte informatie uit de originele\n"
 "geïmporteerde afbeelding zal worden gebruikt."
 
-#: plug-ins/file-psd/psd-export.c:3134
+#: plug-ins/file-psd/psd-export.c:3143
 msgid ""
 "PSD files can store up to 998 paths. \n"
 "The rest will be discarded."
 msgstr "PSD-bestanden kunnen maximaal 998 paden opslaan. \n"
 "De rest zal worden genegeerd."
 
-#: plug-ins/file-psd/psd-export.c:3244
+#: plug-ins/file-psd/psd-export.c:3253
 msgid "Indexed Image Warning"
 msgstr "Waarschuwing geïndexeerd bestand"
 
-#: plug-ins/file-psd/psd-export.c:3245
+#: plug-ins/file-psd/psd-export.c:3254
 msgid ""
 "Photoshop does not support indexed images that have more than one layer. "
 "Layers will be merged on export."
 msgstr "Photoshop ondersteunt geen geïndexeerde afbeeldingen die meer dan een laag hebben. Lagen zullen bij exporteren worden samengevoegd."
 
-#: plug-ins/file-psd/psd-export.c:3266 plug-ins/file-psd/psd-load.c:6351
+#: plug-ins/file-psd/psd-export.c:3275 plug-ins/file-psd/psd-load.c:6356
 msgid "Compatibility Notice"
 msgstr "Melding compatibiliteit"
 
-#: plug-ins/file-psd/psd-export.c:3267
+#: plug-ins/file-psd/psd-export.c:3276
 msgid ""
 "Legacy layer modes have better compatibility with Photoshop, but do not "
 "support Clip to Backdrop, which is needed for using Photoshop's 'Blend "
@@ -10726,8 +10752,8 @@ msgid "Too many channels in file: %d"
 msgstr "Te veel kanalen in bestand: %d"
 
 #: plug-ins/file-psd/psd-load.c:710 plug-ins/file-psd/psd-load.c:718
-#: plug-ins/file-psd/psd-load.c:725 plug-ins/file-psd/psd-load.c:5297
-#: plug-ins/file-psd/psd-load.c:5311 plug-ins/file-psd/psd-load.c:5324
+#: plug-ins/file-psd/psd-load.c:725 plug-ins/file-psd/psd-load.c:5301
+#: plug-ins/file-psd/psd-load.c:5315 plug-ins/file-psd/psd-load.c:5328
 #, c-format
 msgid "Not enough channels: %d"
 msgstr "Niet voldoende kanalen: %d"
@@ -10804,7 +10830,7 @@ msgstr "Niet-ondersteunde of ongeldige grootte laagmasker: %dx%d"
 msgid "Invalid block size."
 msgstr "Ongeldige blokgrootte"
 
-#: plug-ins/file-psd/psd-load.c:1986 plug-ins/file-psd/psd-load.c:5859
+#: plug-ins/file-psd/psd-load.c:1986 plug-ins/file-psd/psd-load.c:5864
 #, c-format
 msgid "Unsupported or invalid channel size"
 msgstr "Ongeldige of niet-ondersteunde kanaalgrootte"
@@ -10814,7 +10840,7 @@ msgstr "Ongeldige of niet-ondersteunde kanaalgrootte"
 msgid "Invalid channel dimensions %u x %u"
 msgstr "Ongeldige dimensies kanaal %u x %u"
 
-#: plug-ins/file-psd/psd-load.c:2811 plug-ins/file-psd/psd-load.c:5437
+#: plug-ins/file-psd/psd-load.c:2811 plug-ins/file-psd/psd-load.c:5441
 #, c-format
 msgid "Unsupported compression mode: %d"
 msgstr "Niet-ondersteunde compressiemethode: %d"
@@ -10840,20 +10866,20 @@ msgstr "Lijn"
 msgid "Unhandled Stroke type: expect incorrect rendering."
 msgstr "Niet afgehandeld type Streek: verwacht onjuist renderen."
 
-#: plug-ins/file-psd/psd-load.c:5624
+#: plug-ins/file-psd/psd-load.c:5629
 msgid "Extra"
 msgstr "Extra"
 
-#: plug-ins/file-psd/psd-load.c:5936
+#: plug-ins/file-psd/psd-load.c:5941
 #, c-format
 msgid "Failed to decompress data"
 msgstr "Kon gegevens niet decomprimeren"
 
-#: plug-ins/file-psd/psd-load.c:6328
+#: plug-ins/file-psd/psd-load.c:6333
 msgid "Duotone Import"
 msgstr "Duotone Import"
 
-#: plug-ins/file-psd/psd-load.c:6329
+#: plug-ins/file-psd/psd-load.c:6334
 msgid ""
 "Image will be imported as Grayscale.\n"
 "Duotone color space data has been saved\n"
@@ -10861,23 +10887,23 @@ msgid ""
 msgstr "Afbeelding zal worden geïmporteerd als Grijswaarden.\n"
 "Duotoon kleurruimte informatie is opgeslagen en kan bij exporteren opnieuw worden gebruikt."
 
-#: plug-ins/file-psd/psd-load.c:6352
+#: plug-ins/file-psd/psd-load.c:6357
 msgid ""
 "This PSD file contains features that\n"
 "are not yet fully supported in GIMP:"
 msgstr "Dit PSD-bestand bevat functies die\n"
 "nog niet volledig worden ondersteund in GIMP:"
 
-#: plug-ins/file-psd/psd-util.c:1128
+#: plug-ins/file-psd/psd-util.c:1125
 #, c-format
 msgid "Error creating json node."
 msgstr "Fout bij maken knoop JSON.in"
 
-#: plug-ins/file-psd/psd-util.c:1385
+#: plug-ins/file-psd/psd-util.c:1383
 msgid "Invalid root node!"
 msgstr "Ongeldige bronknoop!"
 
-#: plug-ins/file-psd/psd-util.c:2284
+#: plug-ins/file-psd/psd-util.c:2282
 msgid "Could not read enough bytes!"
 msgstr "Kon niet voldoende bytes lezen!"
 
@@ -12658,7 +12684,7 @@ msgid "Create line"
 msgstr "Lijn maken"
 
 #: plug-ins/gfig/gfig-dialog.c:382 plug-ins/gfig/gfig-dialog.c:1408
-#: plug-ins/gfig/gfig-menu.ui:49 plug-ins/imagemap/imap_main.c:1630
+#: plug-ins/gfig/gfig-menu.ui:49 plug-ins/imagemap/imap_main.c:1632
 #: plug-ins/imagemap/imap-menu.ui.in:163 plug-ins/imagemap/imap-menu.ui.in:251
 msgid "Rectangle"
 msgstr "Rechthoek"
@@ -12669,7 +12695,7 @@ msgstr "Rechthoek maken"
 
 #: plug-ins/gfig/gfig-dialog.c:384 plug-ins/gfig/gfig-menu.ui:54
 #: plug-ins/gradient-flare/gradient-flare.c:4013
-#: plug-ins/imagemap/imap_main.c:1632 plug-ins/imagemap/imap-menu.ui.in:168
+#: plug-ins/imagemap/imap_main.c:1634 plug-ins/imagemap/imap-menu.ui.in:168
 #: plug-ins/imagemap/imap-menu.ui.in:256
 msgid "Circle"
 msgstr "Cirkel"
@@ -12696,7 +12722,7 @@ msgstr "Boog maken"
 
 #: plug-ins/gfig/gfig-dialog.c:390 plug-ins/gfig/gfig-menu.ui:69
 #: plug-ins/gradient-flare/gradient-flare.c:4030
-#: plug-ins/imagemap/imap_main.c:1634 plug-ins/imagemap/imap-menu.ui.in:173
+#: plug-ins/imagemap/imap_main.c:1636 plug-ins/imagemap/imap-menu.ui.in:173
 #: plug-ins/imagemap/imap-menu.ui.in:261
 msgid "Polygon"
 msgstr "Veelhoek"
@@ -12744,7 +12770,7 @@ msgstr "Een enkel punt verplaatsen"
 #: plug-ins/gfig/gfig-dialog.c:403 plug-ins/gfig/gfig-dialog.c:1265
 #: plug-ins/gfig/gfig-menu.ui:99 plug-ins/imagemap/imap_cmd_copy.c:53
 #: plug-ins/imagemap/imap_cmd_copy_object.c:54
-#: plug-ins/imagemap/imap_main.c:1595 plug-ins/imagemap/imap-menu.ui.in:44
+#: plug-ins/imagemap/imap_main.c:1597 plug-ins/imagemap/imap-menu.ui.in:44
 #: plug-ins/imagemap/imap-menu.ui.in:322 plug-ins/imagemap/imap-menu.ui.in:359
 msgid "Copy"
 msgstr "Kopiëren"
@@ -13055,11 +13081,11 @@ msgstr "Fout bij openen tijdelijk bestand ‘%s’ om parasieten te laden: %s"
 msgid "File"
 msgstr "Bestand"
 
-#: plug-ins/gfig/gfig-menu.ui:8 plug-ins/imagemap/imap_main.c:1579
+#: plug-ins/gfig/gfig-menu.ui:8 plug-ins/imagemap/imap_main.c:1581
 msgid "Open"
 msgstr "Openen"
 
-#: plug-ins/gfig/gfig-menu.ui:12 plug-ins/imagemap/imap_main.c:1582
+#: plug-ins/gfig/gfig-menu.ui:12 plug-ins/imagemap/imap_main.c:1584
 #: plug-ins/imagemap/imap-menu.ui.in:9
 msgid "Save"
 msgstr "Opslaan"
@@ -13073,7 +13099,7 @@ msgid "Edit"
 msgstr "Bewerken"
 
 #: plug-ins/gfig/gfig-menu.ui:23 plug-ins/ifs-compose/ifs-compose.c:963
-#: plug-ins/ifs-compose/ifs-menus.ui:31 plug-ins/imagemap/imap_main.c:1588
+#: plug-ins/ifs-compose/ifs-menus.ui:31 plug-ins/imagemap/imap_main.c:1590
 #: plug-ins/imagemap/imap-menu.ui.in:32
 msgid "Undo"
 msgstr "Ongedaan maken"
@@ -13083,7 +13109,7 @@ msgstr "Ongedaan maken"
 msgid "Clear"
 msgstr "Leeg maken"
 
-#: plug-ins/gfig/gfig-menu.ui:35 plug-ins/imagemap/imap_main.c:1585
+#: plug-ins/gfig/gfig-menu.ui:35 plug-ins/imagemap/imap_main.c:1587
 #: plug-ins/imagemap/imap-menu.ui.in:74
 msgid "Preferences"
 msgstr "Voorkeuren"
@@ -13555,49 +13581,49 @@ msgstr "De relatieve dichtheid van de penseelstreken"
 #. * gimp_filename_to_utf8 () and g_strerror () return temporary strings
 #. * that need not and should not be freed. So this call is OK.
 #. *
-#: plug-ins/gimpressionist/ppmtool.c:648
+#: plug-ins/gimpressionist/ppmtool.c:690
 #, c-format
 msgid "Failed to save PPM file '%s': %s"
 msgstr "Kon PPM-bestand ‘%s’ niet opslaan: %s"
 
-#: plug-ins/gimpressionist/presets.c:650
+#: plug-ins/gimpressionist/presets.c:654
 msgid "Save Current"
 msgstr "Huidige opslaan"
 
-#: plug-ins/gimpressionist/presets.c:677
+#: plug-ins/gimpressionist/presets.c:681
 msgid "Description:"
 msgstr "Omschrijving:"
 
-#: plug-ins/gimpressionist/presets.c:905
+#: plug-ins/gimpressionist/presets.c:909
 msgid "Gimpressionist Defaults"
 msgstr "Standaardwaarden GIMPressionist"
 
-#: plug-ins/gimpressionist/presets.c:1026
+#: plug-ins/gimpressionist/presets.c:1030
 msgid "_Presets"
 msgstr "Inste_llingen"
 
-#: plug-ins/gimpressionist/presets.c:1041
+#: plug-ins/gimpressionist/presets.c:1045
 msgid "Save Current..."
 msgstr "Huidige instelling wordt opgeslagen..."
 
-#: plug-ins/gimpressionist/presets.c:1049
+#: plug-ins/gimpressionist/presets.c:1053
 msgid "Save the current settings to the specified file"
 msgstr "De huidige instellingen opslaan in het aangegeven bestand"
 
-#: plug-ins/gimpressionist/presets.c:1077
+#: plug-ins/gimpressionist/presets.c:1081
 msgid "Reads the selected Preset into memory"
 msgstr "De geselecteerde instellingen inlezen in het geheugen"
 
-#: plug-ins/gimpressionist/presets.c:1083
+#: plug-ins/gimpressionist/presets.c:1087
 msgid "Deletes the selected Preset"
 msgstr "De geselecteerde instelling wissen"
 
-#: plug-ins/gimpressionist/presets.c:1089
+#: plug-ins/gimpressionist/presets.c:1093
 msgid "Reread the folder of Presets"
 msgstr "De map met instellingen opnieuw inlezen"
 
 #: plug-ins/gimpressionist/preview.c:174 plug-ins/gimpressionist/repaint.c:1196
-#: plug-ins/imagemap/imap_polygon.c:513 plug-ins/lighting/lighting-ui.c:240
+#: plug-ins/imagemap/imap_polygon.c:519 plug-ins/lighting/lighting-ui.c:240
 msgid "_Update"
 msgstr "_Vernieuwen"
 
@@ -14134,7 +14160,7 @@ msgid "New"
 msgstr "Nieuw"
 
 #: plug-ins/ifs-compose/ifs-compose.c:965 plug-ins/ifs-compose/ifs-menus.ui:35
-#: plug-ins/imagemap/imap_main.c:1590 plug-ins/imagemap/imap-menu.ui.in:36
+#: plug-ins/imagemap/imap_main.c:1592 plug-ins/imagemap/imap-menu.ui.in:36
 msgid "Redo"
 msgstr "Opnieuw uitvoeren"
 
@@ -14238,8 +14264,8 @@ msgstr "Midden _x:"
 
 #: plug-ins/imagemap/imap_circle.c:266 plug-ins/imagemap/imap_circle.c:273
 #: plug-ins/imagemap/imap_circle.c:279 plug-ins/imagemap/imap_grid.c:262
-#: plug-ins/imagemap/imap_grid.c:268 plug-ins/imagemap/imap_polygon.c:503
-#: plug-ins/imagemap/imap_polygon.c:511 plug-ins/imagemap/imap_rectangle.c:389
+#: plug-ins/imagemap/imap_grid.c:268 plug-ins/imagemap/imap_polygon.c:509
+#: plug-ins/imagemap/imap_polygon.c:517 plug-ins/imagemap/imap_rectangle.c:389
 #: plug-ins/imagemap/imap_rectangle.c:396
 #: plug-ins/imagemap/imap_rectangle.c:403
 #: plug-ins/imagemap/imap_rectangle.c:410
@@ -14261,7 +14287,7 @@ msgstr "Aanmaken"
 
 #: plug-ins/imagemap/imap_cmd_cut.c:54
 #: plug-ins/imagemap/imap_cmd_cut_object.c:50
-#: plug-ins/imagemap/imap_main.c:1593 plug-ins/imagemap/imap-menu.ui.in:40
+#: plug-ins/imagemap/imap_main.c:1595 plug-ins/imagemap/imap-menu.ui.in:40
 #: plug-ins/imagemap/imap-menu.ui.in:318 plug-ins/imagemap/imap-menu.ui.in:355
 msgid "Cut"
 msgstr "Knippen"
@@ -14405,7 +14431,7 @@ msgstr "Naar voren halen"
 msgid "Move Up"
 msgstr "Naar boven"
 
-#: plug-ins/imagemap/imap_cmd_paste.c:50 plug-ins/imagemap/imap_main.c:1597
+#: plug-ins/imagemap/imap_cmd_paste.c:50 plug-ins/imagemap/imap_main.c:1599
 #: plug-ins/imagemap/imap-menu.ui.in:48 plug-ins/imagemap/imap-menu.ui.in:293
 msgid "Paste"
 msgstr "Plakken"
@@ -14591,89 +14617,89 @@ msgstr "Een klikbare beeldkaart aanmaken"
 msgid "<Untitled>"
 msgstr "<Naamloos>"
 
-#: plug-ins/imagemap/imap_main.c:806
+#: plug-ins/imagemap/imap_main.c:807
 msgid "Some data has been changed!"
 msgstr "Sommige gegevens zijn veranderd!"
 
-#: plug-ins/imagemap/imap_main.c:814
+#: plug-ins/imagemap/imap_main.c:815
 msgid "Do you really want to discard your changes?"
 msgstr "Wilt u uw veranderingen werkelijk wegdoen?"
 
-#: plug-ins/imagemap/imap_main.c:1079
+#: plug-ins/imagemap/imap_main.c:1080
 #, c-format
 msgid "File \"%s\" saved."
 msgstr "Bestand ‘%s’ opgeslagen."
 
-#: plug-ins/imagemap/imap_main.c:1083
+#: plug-ins/imagemap/imap_main.c:1084
 msgid "Couldn't save file:"
 msgstr "Kon bestand niet opslaan:"
 
-#: plug-ins/imagemap/imap_main.c:1098
+#: plug-ins/imagemap/imap_main.c:1100
 msgid "Image size has changed."
 msgstr "Afbeeldingsgrootte is veranderd."
 
-#: plug-ins/imagemap/imap_main.c:1099
+#: plug-ins/imagemap/imap_main.c:1101
 msgid "Resize area's?"
 msgstr "Gebieden herschalen?"
 
-#: plug-ins/imagemap/imap_main.c:1151
+#: plug-ins/imagemap/imap_main.c:1153
 msgid "Couldn't read file:"
 msgstr "Kon bestand niet lezen:"
 
-#: plug-ins/imagemap/imap_main.c:1204
+#: plug-ins/imagemap/imap_main.c:1206
 #, c-format
 msgid "URL: %s"
 msgstr "URL: %s"
 
-#: plug-ins/imagemap/imap_main.c:1600 plug-ins/imagemap/imap-menu.ui.in:105
+#: plug-ins/imagemap/imap_main.c:1602 plug-ins/imagemap/imap-menu.ui.in:105
 #: plug-ins/imagemap/imap-menu.ui.in:271
 msgid "Zoom In"
 msgstr "Inzoomen"
 
-#: plug-ins/imagemap/imap_main.c:1602 plug-ins/imagemap/imap-menu.ui.in:109
+#: plug-ins/imagemap/imap_main.c:1604 plug-ins/imagemap/imap-menu.ui.in:109
 #: plug-ins/imagemap/imap-menu.ui.in:275
 msgid "Zoom Out"
 msgstr "Uitzoomen"
 
-#: plug-ins/imagemap/imap_main.c:1605
+#: plug-ins/imagemap/imap_main.c:1607
 msgid "Edit Map Info"
 msgstr "Kaartinformatie bewerken"
 
-#: plug-ins/imagemap/imap_main.c:1608
+#: plug-ins/imagemap/imap_main.c:1610
 msgid "Move Area to Front"
 msgstr "Gebied naar voren bewegen"
 
-#: plug-ins/imagemap/imap_main.c:1610
+#: plug-ins/imagemap/imap_main.c:1612
 msgid "Move Area to Bottom"
 msgstr "Gebied naar beneden bewegen"
 
-#: plug-ins/imagemap/imap_main.c:1628 plug-ins/imagemap/imap-menu.ui.in:158
+#: plug-ins/imagemap/imap_main.c:1630 plug-ins/imagemap/imap-menu.ui.in:158
 #: plug-ins/imagemap/imap-menu.ui.in:246
 msgid "Arrow"
 msgstr "Pijl"
 
-#: plug-ins/imagemap/imap_main.c:1628
+#: plug-ins/imagemap/imap_main.c:1630
 msgid "Select Existing Area"
 msgstr "Bestaand gebied selecteren"
 
-#: plug-ins/imagemap/imap_main.c:1630
+#: plug-ins/imagemap/imap_main.c:1632
 msgid "Define Rectangle area"
 msgstr "Een rechthoekig gebied definiëren"
 
-#: plug-ins/imagemap/imap_main.c:1632
+#: plug-ins/imagemap/imap_main.c:1634
 msgid "Define Circle/Oval area"
 msgstr "Een rond/ovaal gebied definiëren"
 
-#: plug-ins/imagemap/imap_main.c:1634
+#: plug-ins/imagemap/imap_main.c:1636
 msgid "Define Polygon area"
 msgstr "Een veelhoekig gebied definiëren"
 
-#: plug-ins/imagemap/imap_main.c:1637 plug-ins/imagemap/imap_menu.c:180
+#: plug-ins/imagemap/imap_main.c:1639 plug-ins/imagemap/imap_menu.c:180
 #: plug-ins/imagemap/imap-menu.ui.in:302 plug-ins/imagemap/imap-menu.ui.in:339
 msgid "Edit Area Info..."
 msgstr "Gebiedsinformatie bewerken..."
 
-#: plug-ins/imagemap/imap_main.c:1637 plug-ins/imagemap/imap_menu.c:180
+#: plug-ins/imagemap/imap_main.c:1639 plug-ins/imagemap/imap_menu.c:180
 msgid "Edit selected area info"
 msgstr "Info van geselecteerd gebied bewerken"
 
@@ -14691,19 +14717,19 @@ msgstr "%s op_nieuw uitvoeren"
 msgid "_Polygon"
 msgstr "_Veelhoek"
 
-#: plug-ins/imagemap/imap_polygon.c:472
+#: plug-ins/imagemap/imap_polygon.c:478
 msgid "x (pixels)"
 msgstr "x (beeldpunten)"
 
-#: plug-ins/imagemap/imap_polygon.c:481
+#: plug-ins/imagemap/imap_polygon.c:487
 msgid "y (pixels)"
 msgstr "y (beeldpunten)"
 
-#: plug-ins/imagemap/imap_polygon.c:519
+#: plug-ins/imagemap/imap_polygon.c:525
 msgid "_Insert"
 msgstr "_Invoegen"
 
-#: plug-ins/imagemap/imap_polygon.c:525
+#: plug-ins/imagemap/imap_polygon.c:531
 msgid "A_ppend"
 msgstr "Toe_voegen"
 
@@ -14861,7 +14887,7 @@ msgstr "_Beschrijving:"
 msgid "Map File Format"
 msgstr "Bestandsindeling voor beeldkaart"
 
-#: plug-ins/imagemap/imap_source.c:68
+#: plug-ins/imagemap/imap_source.c:72
 msgid "View Source"
 msgstr "Broncode bekijken"
 
@@ -16190,15 +16216,15 @@ msgstr "Metagegevens importeren…"
 msgid "Export Metadata..."
 msgstr "Metagegevens exporteren…"
 
-#: plug-ins/metadata/metadata-editor.c:1554
+#: plug-ins/metadata/metadata-editor.c:1559
 msgid "Choose Date"
 msgstr "Kies datum"
 
-#: plug-ins/metadata/metadata-editor.c:1559
+#: plug-ins/metadata/metadata-editor.c:1564
 msgid "Set Date"
 msgstr "Datum instellen"
 
-#: plug-ins/metadata/metadata-editor.c:2086
+#: plug-ins/metadata/metadata-editor.c:2092
 msgid ""
 "Enter or edit GPS value here.\n"
 "Valid values consist of 1, 2 or 3 numbers (degrees, minutes, seconds), see "
@@ -16211,7 +16237,7 @@ msgstr "Voer hier GPS-waarde in of bewerk die.\n"
 "10deg 15' 20\", of 10° 15' 20\", of 10:15:20.45, of 10 15 20, of 10 15.30, of 10.45\n"
 "Wis alle tekst om de huidige waarde te verwijderen."
 
-#: plug-ins/metadata/metadata-editor.c:2092
+#: plug-ins/metadata/metadata-editor.c:2098
 msgid ""
 "Enter or edit GPS altitude value here.\n"
 "A valid value consists of one number:\n"
@@ -16225,42 +16251,42 @@ msgstr "Voer hier GPS-waarde voor de hoogte in of bewerk die.\n"
 "Afhankelijk van het geselecteerde type maateenheid zou de waarde moeten worden ingevoerd in meter (m) of feet (ft)\n"
 "Wis alle tekst om de huidige waarde te verwijderen."
 
-#: plug-ins/metadata/metadata-editor.c:2897
+#: plug-ins/metadata/metadata-editor.c:2903
 #, c-format
 msgid "Failed to set metadata tag %s: %s"
 msgstr "Kon metagegevens-tag niet instellen %s: %s"
 
-#: plug-ins/metadata/metadata-editor.c:3411
+#: plug-ins/metadata/metadata-editor.c:3417
 #, c-format
 msgid "GPS Longitude Reference not set. Selected choice: %s"
 msgstr "GPS referentie lengtegraad niet ingesteld. Geselecteerde keuze: %s"
 
-#: plug-ins/metadata/metadata-editor.c:3438
+#: plug-ins/metadata/metadata-editor.c:3444
 #, c-format
 msgid "GPS Latitude Reference not set. Selected choice: %s"
 msgstr "GPS referentie breedtegraad niet ingesteld. Geselecteerde keuze: %s"
 
-#: plug-ins/metadata/metadata-editor.c:3488
+#: plug-ins/metadata/metadata-editor.c:3494
 #, c-format
 msgid ""
 "GPS Altitude Reference inconsistent with negative value. Changed choice to: "
 "%s"
 msgstr "GPS referentie voor hoogte niet-consistent met negatieve waarde. Keuze gewijzigd naar: %s"
 
-#: plug-ins/metadata/metadata-editor.c:3512
+#: plug-ins/metadata/metadata-editor.c:3518
 #, c-format
 msgid "GPS Altitude Reference not set. Selected choice: %s"
 msgstr "GPS referentie hoogte niet ingesteld. Geselecteerde keuze: %s"
 
-#: plug-ins/metadata/metadata-editor.c:3815
+#: plug-ins/metadata/metadata-editor.c:3821
 msgid "Import Metadata File"
 msgstr "Bestand met metagegevens importeren"
 
-#: plug-ins/metadata/metadata-editor.c:3818
+#: plug-ins/metadata/metadata-editor.c:3824
 msgid "_Import"
 msgstr "_Importeren"
 
-#: plug-ins/metadata/metadata-editor.c:3846
+#: plug-ins/metadata/metadata-editor.c:3852
 msgid "Export Metadata File"
 msgstr "Bestand met metagegevens exporteren"
 
