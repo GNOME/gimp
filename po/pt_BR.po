@@ -17,25 +17,25 @@
 # Víttor Paulo Vieira da Costa <vittorpaulovc@gmail.com>, 2023.
 # Hugo Fortini <hugofortinipbi@gmail.com>, 2024.
 # Jhonata Fernandes <fjhonata14@gmail.com>, 2024.
-# Juliano de Souza Camargo <julianosc@pm.me>, 2024.
 # João Pedro Salmazo Pitarelo <joao.pitarelo@proton.me>, 2026.
 # Vanessa Miranda <mvsmirs@gmail.com>, 2026.
 # Mateus Cruzatto Ramos <cruzatto@proton.me>, 2026.
+# Juliano de Souza Camargo <julianosc@pm.me>, 2024-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gimp\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-15 21:36+0000\n"
-"PO-Revision-Date: 2026-12-14 18:00-0300\n"
-"Last-Translator: Mateus Cruzatto Ramos <cruzatto@proton.me>\n"
-"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
+"POT-Creation-Date: 2026-12-18 16:32+0000\n"
+"PO-Revision-Date: 2026-12-21 08:46-0300\n"
+"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
+"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-DL-VCS-Web: https://gitlab.gnome.org/GNOME/gimp/\n"
 "X-DL-Lang: pt_BR\n"
 "X-DL-Module: gimp\n"
@@ -208,16 +208,7 @@ msgstr ""
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "Se preferir sair imediatamente, chame o GIMP com --quit."
 
-#: app/gimp-update.c:434
-msgid "Perhaps you are missing GIO backends and need to install GVFS?"
-msgstr ""
-"Talvez estejam faltando backends GIO e seja necessário instalar o GVFS?"
-
-#: app/gimp-update.c:439
-msgid "Perhaps you are missing GIO backends."
-msgstr "Talvez estejam faltando backends GIO."
-
-#: app/gimp-update.c:476
+#: app/gimp-update.c:418
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -226,17 +217,17 @@ msgstr ""
 "Uma nova versão do GIMP (%s) foi lançada.\n"
 "É recomendado atualizar."
 
-#: app/gimp-version.c:72
+#: app/gimp-version.c:75
 #, c-format
 msgid "%s version %s"
 msgstr "%s versão %s"
 
-#: app/gimp-version.c:170 app/gimp-version.c:289
+#: app/gimp-version.c:181 app/gimp-version.c:300
 #, c-format
 msgid "using %s version %s (compiled against version %s)"
 msgstr "usando %s na versão %s (compilado com a versão %s)"
 
-#: app/gimp-version.c:311
+#: app/gimp-version.c:322
 #, c-format
 msgid "using %s version %s"
 msgstr "usando %s versão %s"
@@ -2502,7 +2493,6 @@ msgid "240 Seconds"
 msgstr "240 segundos"
 
 #: app/actions/dashboard-commands.c:107
-#, fuzzy
 msgid "Record Performance Log"
 msgstr "Gravar registro de desempenho"
 
@@ -3837,20 +3827,15 @@ msgid "Paste the content of the clipboard at its original position"
 msgstr "Cola o conteúdo da área de transferência na sua posição original"
 
 #: app/actions/edit-actions.c:179
-#, fuzzy
-#| msgctxt "edit-action"
-#| msgid "_Paste as Single Layer"
 msgctxt "edit-action"
 msgid "Paste as _Single Layer"
 msgstr "_Colar como camada única"
 
 #. TRANSLATORS: variant of "Paste as _Single Layer" when inside "Paste _as" menu.
 #: app/actions/edit-actions.c:181
-#, fuzzy
-#| msgid "Scale Layer"
 msgctxt "edit-action"
 msgid "_Single Layer"
-msgstr "Redimensionar camada"
+msgstr "_Camada única"
 
 #: app/actions/edit-actions.c:183
 msgctxt "edit-action"
@@ -3864,12 +3849,9 @@ msgstr "Cola buffer como camada única no _local"
 
 #. TRANSLATORS: variant of "Paste as Single Layer in P_lace" when inside "Paste _as" menu.
 #: app/actions/edit-actions.c:190
-#, fuzzy
-#| msgctxt "edit-action"
-#| msgid "Paste as Single Layer In P_lace"
 msgctxt "edit-action"
 msgid "Single Layer In P_lace"
-msgstr "Cola buffer como camada única no _local"
+msgstr "Camada única man_tendo posição"
 
 #: app/actions/edit-actions.c:193
 msgctxt "edit-action"
@@ -3886,12 +3868,9 @@ msgstr "Colar como Dados Flutuantes no _Interior da Seleção"
 
 #. TRANSLATORS: variant of "Paste as Floating Data _Into Selection" when inside "Paste _as" menu.
 #: app/actions/edit-actions.c:200
-#, fuzzy
-#| msgctxt "edit-action"
-#| msgid "Paste as Floating Data _Into Selection"
 msgctxt "edit-action"
 msgid "Floating Data _Into Selection"
-msgstr "Colar como Dados Flutuantes no _Interior da Seleção"
+msgstr "Dados Flutuantes no _Interior da Seleção"
 
 #: app/actions/edit-actions.c:203
 msgctxt "edit-action"
@@ -3899,21 +3878,15 @@ msgid "Paste the content of the clipboard into the current selection"
 msgstr "Cola o conteúdo da área de transferência na seleção atual"
 
 #: app/actions/edit-actions.c:208
-#, fuzzy
-#| msgctxt "edit-action"
-#| msgid "Paste as Floating Data Int_o Selection In Place"
 msgctxt "edit-action"
 msgid "Paste as Floating Data Int_o Selection in Place"
-msgstr "Colar como Dados Flutuantes no Interi_or da Seleção Mantendo Posição"
+msgstr "Colar como dados flutuantes no interi_or da seleção mantendo posição"
 
 #. TRANSLATORS: variant of "Paste as Floating Data Int_o Selection in Place" when inside "Paste _as" menu.
 #: app/actions/edit-actions.c:210
-#, fuzzy
-#| msgctxt "edit-action"
-#| msgid "Paste as Floating Data Int_o Selection In Place"
 msgctxt "edit-action"
 msgid "Floating Data Int_o Selection in Place"
-msgstr "Colar como Dados Flutuantes no Interi_or da Seleção Mantendo Posição"
+msgstr "Dados flutuantes no interi_or da seleção mantendo posição"
 
 #: app/actions/edit-actions.c:213
 msgctxt "edit-action"
@@ -3931,12 +3904,9 @@ msgstr "Colar como Dados _Flutuantes"
 
 #. TRANSLATORS: variant of "Paste as _Floating Data" when inside "Paste _as" menu.
 #: app/actions/edit-actions.c:221
-#, fuzzy
-#| msgctxt "edit-action"
-#| msgid "Paste as _Floating Data"
 msgctxt "edit-action"
 msgid "_Floating Data"
-msgstr "Colar como Dados _Flutuantes"
+msgstr "Dados _Flutuantes"
 
 #: app/actions/edit-actions.c:223
 msgctxt "edit-action"
@@ -3944,21 +3914,15 @@ msgid "Paste the content of the clipboard as Floating Data"
 msgstr "Cola o conteúdo da área de transferência como Dados Flutuantes"
 
 #: app/actions/edit-actions.c:228
-#, fuzzy
-#| msgctxt "edit-action"
-#| msgid "Paste as Floa_ting Data In Place"
 msgctxt "edit-action"
 msgid "Paste as Floa_ting Data in Place"
-msgstr "Colar como Dados Flu_tuantes Mantendo Posição"
+msgstr "Colar como dados flu_tuantes mantendo posição"
 
 #. TRANSLATORS: variant of "Paste as Floa_ting Data in Place" when inside "Paste _as" menu.
 #: app/actions/edit-actions.c:230
-#, fuzzy
-#| msgctxt "edit-action"
-#| msgid "Paste as Floa_ting Data In Place"
 msgctxt "edit-action"
 msgid "Floa_ting Data in Place"
-msgstr "Colar como Dados Flu_tuantes Mantendo Posição"
+msgstr "Dados flu_tuantes mantendo posição"
 
 #: app/actions/edit-actions.c:232
 msgctxt "edit-action"
@@ -5187,16 +5151,14 @@ msgid "%s..."
 msgstr "%s..."
 
 #: app/actions/filters-actions.c:1422
-#, fuzzy
-#| msgid "This plug-in only works on the following layer types:"
 msgid "This filter only works on color layers, not grayscale items"
-msgstr "Este plug-in só funciona com os seguintes tipos de camada:"
+msgstr ""
+"Este plug-in só funciona com camadas coloridas, não em itens de escala de "
+"cinza"
 
 #: app/actions/filters-actions.c:1424
-#, fuzzy
-#| msgid "This plug-in only works on the following layer types:"
 msgid "This filter only works on color layers, not channels"
-msgstr "Este plug-in só funciona com os seguintes tipos de camada:"
+msgstr "Este plug-in só funciona com camadas coloridas. não em canais"
 
 #: app/actions/filters-actions.c:1437
 msgid ""
@@ -10404,7 +10366,7 @@ msgstr "Move esta janela para a tela %s"
 msgid "Open Display"
 msgstr "Abrir tela"
 
-#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:88
+#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:90
 #: app/dialogs/file-save-dialog.c:682 app/dialogs/grid-dialog.c:103
 #: app/dialogs/image-new-dialog.c:107 app/dialogs/image-new-dialog.c:327
 #: app/dialogs/input-devices-dialog.c:67 app/dialogs/item-options-dialog.c:148
@@ -13302,6 +13264,8 @@ msgid ""
 "The extension file was swapped during installation. We expected to install "
 "\"%s\" version %s, but '%s' contains \"%s\" version %s."
 msgstr ""
+"O arquivo de extensão foi trocado durante a instalação. Esperávamos instalar "
+"\"%s\" na versão %s, mas '%s' contém \"%s\" versão %s."
 
 #: app/core/gimpextensionmanager.c:1034
 #, c-format
@@ -13311,17 +13275,17 @@ msgstr "Extensões do sistema não podem ser desinstaladas."
 #: app/core/gimpextensionmanager.c:1179
 #, c-format
 msgid "The extension \"%s\" is already installed with a newer version."
-msgstr ""
+msgstr "A extensão \"%s\" já está instalada numa nova versão."
 
 #: app/core/gimpextensionmanager.c:1183
 #, c-format
 msgid "The extension \"%s\" is already installed with an older version."
-msgstr ""
+msgstr "A extensão \"%s\" já está instalada numa antiga versão."
 
 #: app/core/gimpextensionmanager.c:1187
 #, c-format
 msgid "The extension \"%s\" is already installed with the same version."
-msgstr ""
+msgstr "A extensão \"%s\" já está instalada com a mesma versão."
 
 #: app/core/gimpextensionmanager.c:1379
 #, c-format
@@ -13515,11 +13479,11 @@ msgstr "Criando pasta '%s'..."
 msgid "Cannot create folder '%s': %s"
 msgstr "Impossível criar pasta '%s': %s"
 
-#: app/core/gimp-utils.c:652 app/core/gimpfilloptions.c:585
+#: app/core/gimp-utils.c:671 app/core/gimpfilloptions.c:585
 msgid "No patterns available for this operation."
 msgstr "Nenhuma textura disponível para esta operação."
 
-#: app/core/gimp-utils.c:1229
+#: app/core/gimp-utils.c:1248
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13527,20 +13491,29 @@ msgstr ""
 "Erro fatal de análise no arquivo de recursos do Photoshop: os dados "
 "comprimidos em RLE estão corrompidos."
 
-#: app/core/gimp-utils.c:1939
+#: app/core/gimp-utils.c:2030
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr "Este analisador não suporta listas aninhadas."
 
-#: app/core/gimp-utils.c:1962
+#: app/core/gimp-utils.c:2053
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> deve estar dentro de marcadores <ol> ou <ul>."
 
-#: app/core/gimp-utils.c:1967
+#: app/core/gimp-utils.c:2058
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "Marcador <%s> desconhecido."
+
+#: app/core/gimp-utils.c:2271
+msgid "Perhaps you are missing GIO backends and need to install GVFS?"
+msgstr ""
+"Talvez estejam faltando backends GIO e seja necessário instalar o GVFS?"
+
+#: app/core/gimp-utils.c:2276
+msgid "Perhaps you are missing GIO backends."
+msgstr "Talvez estejam faltando backends GIO."
 
 #: app/core/gimpbrush-load.c:159
 #, c-format
@@ -14516,10 +14489,9 @@ msgid "Link layers were added in %s"
 msgstr "Camadas conectadas foram adicionadas em %s"
 
 #: app/core/gimpimage.c:3273
-#, fuzzy, c-format
-#| msgid "Vector layers were added in %s"
+#, c-format
 msgid "Transformed text layers were added in %s"
-msgstr "Camadas vetoriais foram adicionadas em %s"
+msgstr "Camadas de texto transformadas foram adicionadas em %s"
 
 #: app/core/gimpimage.c:3307
 #, c-format
@@ -16036,7 +16008,8 @@ msgstr ""
 "Bruno Lopes da Silva\n"
 "Ricardo Silva Veloso\n"
 "Víttor Paulo Vieira da Costa\n"
-"Jhonata Fernandes"
+"Jhonata Fernandes\n"
+"Juliano de Souza Camargo"
 
 #: app/dialogs/about-dialog.c:364 app/widgets/gimpfiledialog.c:361
 msgid "_Help"
@@ -16091,24 +16064,12 @@ msgid "GIMP is brought to you by"
 msgstr "O GIMP é trazido até você por"
 
 #: app/dialogs/about-dialog.c:977
-#, fuzzy
-#| msgid ""
-#| "This is a development build\n"
-#| "commit %s"
 msgid "This is a test release build"
-msgstr ""
-"Esta é uma versão instável de desenvolvimento\n"
-"Commit %s"
+msgstr "Este é uma compilação de lançamento em teste"
 
 #: app/dialogs/about-dialog.c:979
-#, fuzzy
-#| msgid ""
-#| "This is a development build\n"
-#| "commit %s"
 msgid "This is a development build"
-msgstr ""
-"Esta é uma versão instável de desenvolvimento\n"
-"Commit %s"
+msgstr "Esta é uma compilação em desenvolvimento"
 
 #: app/dialogs/about-dialog.c:985 app/display/gimpdisplayshell-callbacks.c:688
 #, c-format
@@ -16121,6 +16082,8 @@ msgid ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 msgstr ""
+"%s\n"
+"<a href='%s/-/merge_requests/%d'>%s</a>"
 
 #: app/dialogs/about-dialog.c:990 app/display/gimpdisplayshell-callbacks.c:691
 #, c-format
@@ -16550,67 +16513,69 @@ msgstr "Frente/Fundo"
 msgid "FG/BG Color"
 msgstr "Cor de frente/Fundo"
 
-#: app/dialogs/extensions-dialog.c:85
+#: app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "Extensões"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:140 app/dialogs/extensions-dialog.c:141
+#: app/dialogs/extensions-dialog.c:142 app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "Extensões instaladas"
 
-#: app/dialogs/extensions-dialog.c:157 app/dialogs/extensions-dialog.c:158
+#: app/dialogs/extensions-dialog.c:159 app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "Extensões do sistema"
 
-#: app/dialogs/extensions-dialog.c:174 app/dialogs/extensions-dialog.c:175
+#: app/dialogs/extensions-dialog.c:176 app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "Instalar extensões"
 
-#: app/dialogs/extensions-dialog.c:192
+#: app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "Procurar extensão:"
 
-#: app/dialogs/extensions-dialog.c:208
+#: app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "Procura extensões identificando estas palavras-chave"
 
-#: app/dialogs/extensions-dialog.c:285
+#: app/dialogs/extensions-dialog.c:269
+#, c-format
+msgid "You just installed: %s (%s)"
+msgstr "Você acabou de instalar: %s (%s)"
+
+#: app/dialogs/extensions-dialog.c:313
 #, c-format
 msgid ""
 "The extension \"%s\" (version %s) is already installed. You are trying to "
 "downgrade to version %s. Proceed anyway?"
 msgstr ""
+"A extensão \"%s\" (versão %s) já está instalada. Você está tentando instalar "
+"a versão anterior %s. Proceder assim mesmo?"
 
-#: app/dialogs/extensions-dialog.c:288
-#, fuzzy
-#| msgctxt "undo-type"
-#| msgid "Engrave"
+#: app/dialogs/extensions-dialog.c:316
 msgid "Downgrade"
-msgstr "Gravura"
+msgstr "Desatualizar"
 
-#: app/dialogs/extensions-dialog.c:292
-#, fuzzy, c-format
-#| msgid "using %s version %s (compiled against version %s)"
+#: app/dialogs/extensions-dialog.c:320
+#, c-format
 msgid ""
 "The extension \"%s\" (version %s) is already installed. Upgrade to version "
 "%s?"
-msgstr "usando %s na versão %s (compilado com a versão %s)"
-
-#: app/dialogs/extensions-dialog.c:297
-msgid "Upgrade"
 msgstr ""
+"A extensão \"%s\" (versão %s) já está instalada. Deseja atualizar para a "
+"versão %s?"
 
-#: app/dialogs/extensions-dialog.c:301
+#: app/dialogs/extensions-dialog.c:325
+msgid "Upgrade"
+msgstr "Atualizar"
+
+#: app/dialogs/extensions-dialog.c:329
 #, c-format
 msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
-msgstr ""
+msgstr "A extensão \"%s\" (versão %s) já está instalada. Sobrescrever?"
 
-#: app/dialogs/extensions-dialog.c:304
-#, fuzzy
-#| msgctxt "layer-mode"
-#| msgid "Overwrite"
+#: app/dialogs/extensions-dialog.c:332
 msgid "Overwrite"
 msgstr "Sobrescrever"
 
@@ -19691,26 +19656,14 @@ msgstr "Arraste arquivos de imagem para cá para abri-las"
 
 #: app/display/gimpdisplayshell-callbacks.c:681
 msgid "Unstable Development Version"
-msgstr ""
+msgstr "Versão de desenvolvimento instável"
 
 #: app/display/gimpdisplayshell-callbacks.c:682
-#, fuzzy
-#| msgid ""
-#| "<big>Unstable Development Version</big>\n"
-#| "\n"
-#| "<small>commit <tt>%s</tt></small>\n"
-#| "\n"
-#| "<small>Please test bugs against latest git master branch\n"
-#| "before reporting them.</small>"
 msgid ""
 "Please test bugs against latest git master branch before reporting them."
 msgstr ""
-"<big>Versão instável de desenvolvimento</big>\n"
-"\n"
-"<small>cometimento <tt>%s</tt></small>\n"
-"\n"
-"<small>Por favor, teste os bugs na versão mais recente\n"
-"do ramo mestre do Git antes de relatá-los.</small>"
+"Por favor, teste erros contra a última versão do ramo principal do git antes "
+"de reportá-los."
 
 #: app/display/gimpdisplayshell-close.c:170
 #: app/display/gimpdisplayshell-close.c:268
@@ -25069,9 +25022,9 @@ msgid "Click to set a new heal source"
 msgstr "Clique para criar uma referência para a restauração"
 
 #: app/tools/gimphealtool.c:85
-#, fuzzy, c-format
+#, c-format
 msgid "%s-click to set a new heal source"
-msgstr "%s para definir uma nova fonte de cura"
+msgstr "%s-click para definir uma nova fonte de cura"
 
 #: app/tools/gimphistogramoptions.c:64
 msgid "Histogram Scale"
@@ -26037,11 +25990,8 @@ msgid "Cannot intersect with an empty selection."
 msgstr "Não pode fazer interseção com uma seleção vazia."
 
 #: app/tools/gimpshapeoptions.c:133
-#, fuzzy
-#| msgctxt "layers-action"
-#| msgid "Delete selected layers"
 msgid "Draw directly on selected layers"
-msgstr "Remove a camada selecionada"
+msgstr "Desenhar diretamente nas camadas selecionadas"
 
 #: app/tools/gimpshapeoptions.c:134
 msgid ""
@@ -26052,30 +26002,20 @@ msgstr ""
 "qualquer item raster selecionado, em vez de como uma camada vetorial"
 
 #: app/tools/gimpshapeoptions.c:142
-#, fuzzy
-#| msgctxt "rect-select-mode"
-#| msgid "Fixed aspect ratio"
 msgid "Fixed aspect ratio"
 msgstr "Proporção fixa"
 
 #: app/tools/gimpshapeoptions.c:154
-#, fuzzy
-#| msgctxt "guides-type"
-#| msgid "Number of lines"
 msgid "Number of sides"
-msgstr "Número de linhas da guia"
+msgstr "Número de lados"
 
 #: app/tools/gimpshapeoptions.c:162
-#, fuzzy
-#| msgid "Direction"
 msgid "Spiral Direction"
-msgstr "Direção"
+msgstr "Direção espiral"
 
 #: app/tools/gimpshapeoptions.c:170
-#, fuzzy
-#| msgid "_Fill"
 msgid "Fill"
-msgstr "_Preencher"
+msgstr "Preencher"
 
 #. the stroke frame
 #: app/tools/gimpshapeoptions.c:201 app/tools/gimpwarpoptions.c:350
@@ -26107,31 +26047,24 @@ msgid "Shape specific settings"
 msgstr "Configurações específicas da forma"
 
 #: app/tools/gimpshapeoptions.c:678
-#, fuzzy
-#| msgid "Guides"
 msgid "Sides"
-msgstr "Guias"
+msgstr "Lados"
 
 #: app/tools/gimpshapeoptions.c:696
-#, fuzzy
-#| msgctxt "warp-behavior"
-#| msgid "Swirl counter-clockwise"
 msgid "Counter-clockwise"
-msgstr "Torcer no sentido anti-horário"
+msgstr "Anti-horário"
 
 #: app/tools/gimpshapetool.c:134
 msgid "Shape Creator"
 msgstr "Criador de Formas"
 
 #: app/tools/gimpshapetool.c:135
-#, fuzzy
-#| msgid "Text Tool: Create or edit text layers"
 msgid "Shape Tool: Create vector and raster shapes"
-msgstr "Ferramenta de Texto: Cria ou edita camadas de texto"
+msgstr "Ferramenta de formas: Cria vetor e formas raster"
 
 #: app/tools/gimpshapetool.c:136
 msgid "Sh_ape"
-msgstr ""
+msgstr "Forma_s"
 
 #: app/tools/gimpshapetool.c:276
 #, c-format
@@ -28236,16 +28169,12 @@ msgid "N/A"
 msgstr "N/D"
 
 #: app/widgets/gimpdashboard.c:4487
-#, fuzzy
-#| msgid "Blending Options"
 msgid "Recording Options"
-msgstr "Opções de mistura"
+msgstr "Opções de registro"
 
 #: app/widgets/gimpdashboard.c:4496
-#, fuzzy
-#| msgid "Selection"
 msgid "Select options"
-msgstr "Seleção"
+msgstr "Opções de seleção"
 
 #: app/widgets/gimpdashboard.c:4548
 msgid "_Backtrace"
@@ -29725,12 +29654,12 @@ msgstr "%s (tente %s, %s, %s)"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1483
+#: app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "Ativar \"%s\""
 
-#: app/widgets/gimpwidgets-utils.c:1485
+#: app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "Desativar \"%s\""
@@ -29740,7 +29669,7 @@ msgstr "Desativar \"%s\""
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1504
+#: app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "Selecionar \"%s\""
@@ -29748,27 +29677,27 @@ msgstr "Selecionar \"%s\""
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: app/widgets/gimpwidgets-utils.c:1535
+#: app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "Ativar a ferramenta \"%s\""
 
-#: app/widgets/gimpwidgets-utils.c:2134
+#: app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "Tons de cinza embutido (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2141
+#: app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "RGB embutido (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2161
+#: app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "Tons de cinza preferido (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2170
+#: app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "RGB preferido (%s)"
