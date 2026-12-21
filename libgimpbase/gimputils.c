@@ -1318,7 +1318,14 @@ gimp_stack_trace_print (const gchar   *prog_name,
   if (fork_pid == 0)
     {
       /* Child process. */
-      gchar *args[9] = { "gdb", "-batch",
+      gchar *args[]  = { "gdb", "-batch",
+#ifdef ENABLE_RELOCATABLE_RESOURCES
+                         /* https://developer.gimp.org/core/debug/debugging-tips/#debugging-on-appimage */
+                         "-iex",
+                         getenv ("DEBUGINFOD_URLS") &&
+                         strstr (getenv ("DEBUGINFOD_URLS"), "https://debuginfod.debian.net") ?
+                         "set debuginfod enabled on" : "",
+#endif
                          "-ex", "info threads",
                          /* A bug, possibly in gdb, could lock the whole
                           * GIMP process with a full thread backtrace in
@@ -1329,9 +1336,9 @@ gimp_stack_trace_print (const gchar   *prog_name,
                          (gchar *) prog_name, NULL, NULL };
 
       if (prog_name == NULL)
-        args[6] = "-p";
+        args[G_N_ELEMENTS (args) - 3] = "-p";
 
-      args[7] = gimp_pid;
+      args[G_N_ELEMENTS (args) - 2] = gimp_pid;
 
       /* Wait until the parent enabled us to ptrace it. */
       {
