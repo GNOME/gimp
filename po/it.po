@@ -50,8 +50,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp 2.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 13:37+0100\n"
-"PO-Revision-Date: 2026-11-26 13:37+0100\n"
+"POT-Creation-Date: 2026-12-21 11:00+0100\n"
+"PO-Revision-Date: 2026-12-21 11:11+0100\n"
 "Last-Translator: Marco Ciampa <ciampix@posteo.net>\n"
 "Language-Team: gimp@erlug.linux.it\n"
 "Language: it\n"
@@ -129,15 +129,7 @@ msgstr ""
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "Se invece si desidera uscire immediatamente, chiamare GIMP con --quit."
 
-#: ../app/gimp-update.c:435
-msgid "Perhaps you are missing GIO backends and need to install GVFS?"
-msgstr "Forse mancano i backend GIO e bisogna installare GVFS?"
-
-#: ../app/gimp-update.c:440
-msgid "Perhaps you are missing GIO backends."
-msgstr "Forse mancano i backend GIO."
-
-#: ../app/gimp-update.c:477
+#: ../app/gimp-update.c:418
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -146,17 +138,17 @@ msgstr ""
 "Una nuova versione di GIMP (%s) è stata rilasciata.\n"
 "Si consiglia di aggiornare."
 
-#: ../app/gimp-version.c:72
+#: ../app/gimp-version.c:75
 #, c-format
 msgid "%s version %s"
 msgstr "%s versione %s"
 
-#: ../app/gimp-version.c:170 ../app/gimp-version.c:289
+#: ../app/gimp-version.c:181 ../app/gimp-version.c:300
 #, c-format
 msgid "using %s version %s (compiled against version %s)"
 msgstr "uso di %s in versione %s (compilato con versione %s)"
 
-#: ../app/gimp-version.c:311
+#: ../app/gimp-version.c:322
 #, c-format
 msgid "using %s version %s"
 msgstr "uso di %s versione %s"
@@ -274,11 +266,11 @@ msgstr "Mostra una pagina di preferenze con caratteristiche sperimentali"
 msgid "Show an image submenu with debug actions"
 msgstr "Mostra un sottomenu immagine con azioni di debug"
 
-#: ../app/main.c:896
+#: ../app/main.c:890
 msgid "[FILE|URI...]"
 msgstr "[FILE|URI...]"
 
-#: ../app/main.c:926
+#: ../app/main.c:920
 msgid ""
 "GIMP could not initialize the graphical user interface.\n"
 "Make sure a proper setup for your display environment exists."
@@ -286,11 +278,11 @@ msgstr ""
 "GIMP non può inizializzare l'interfaccia grafica.\n"
 "Controllare l'esistenza di una corretta impostazione dell'ambiente grafico."
 
-#: ../app/main.c:1030
+#: ../app/main.c:1024
 msgid "Another GIMP instance is already running."
 msgstr "Un'altra istanza di GIMP è già in esecuzione."
 
-#: ../app/main.c:1114
+#: ../app/main.c:1108
 #, c-format
 msgid "(Type any character to close this window)\n"
 msgstr "(premere un tasto qualsiasi per chiudere questa finestra)\n"
@@ -444,7 +436,7 @@ msgstr "Modifica preimpostazioni strumento"
 
 #. Help
 #. fix native search bar not appearing on non-Enligsh locales
-#: ../app/actions/actions.c:189 ../app/menus/menus.c:722
+#: ../app/actions/actions.c:189 ../app/menus/menus.c:736
 msgid "Help"
 msgstr "Aiuto"
 
@@ -520,7 +512,7 @@ msgid "Text Editor"
 msgstr "Modifica del testo"
 
 #: ../app/actions/actions.c:234 ../app/dialogs/dialogs.c:316
-#: ../app/gui/gui.c:621
+#: ../app/gui/gui.c:634
 msgid "Tool Options"
 msgstr "Opzioni strumento"
 
@@ -543,7 +535,7 @@ msgstr "Visualizza"
 
 #. Windows
 #. fix native windows list not appearing on dock. See: #428
-#: ../app/actions/actions.c:249 ../app/menus/menus.c:711
+#: ../app/actions/actions.c:249 ../app/menus/menus.c:725
 msgid "Windows"
 msgstr "Finestre"
 
@@ -1065,7 +1057,7 @@ msgstr[0] "Abbassa il canale fino in fondo"
 msgstr[1] "Abbassa i canali fino in fondo"
 
 #: ../app/actions/channels-commands.c:401 ../app/core/gimpimage-new.c:535
-#: ../app/display/gimpdisplayshell-dnd.c:784
+#: ../app/display/gimpdisplayshell-dnd.c:787
 #: ../app/widgets/gimpchanneltreeview.c:260
 #: ../app/widgets/gimplayertreeview.c:906
 #, c-format
@@ -2494,7 +2486,7 @@ msgstr "_Registra"
 #: ../app/widgets/gimpdeviceinfoeditor.c:837 ../app/widgets/gimpdnd-xds.c:228
 #: ../app/widgets/gimpfiledialog.c:338 ../app/widgets/gimphelp.c:594
 #: ../app/widgets/gimpiconpicker.c:484 ../app/widgets/gimpmodifierseditor.c:690
-#: ../app/widgets/gimppdbdialog.c:148 ../app/widgets/gimpprogressdialog.c:91
+#: ../app/widgets/gimppdbdialog.c:146 ../app/widgets/gimpprogressdialog.c:91
 #: ../app/widgets/gimpsettingsbox.c:705
 msgid "_Cancel"
 msgstr "A_nnulla"
@@ -2518,14 +2510,14 @@ msgid "Enter a description for the marker"
 msgstr "Inserire una descrizione per il marcatore"
 
 #: ../app/actions/data-commands.c:90 ../app/actions/documents-commands.c:418
-#: ../app/actions/edit-commands.c:790 ../app/actions/edit-commands.c:812
+#: ../app/actions/edit-commands.c:794 ../app/actions/edit-commands.c:820
 #: ../app/actions/file-commands.c:234 ../app/dialogs/file-open-dialog.c:254
 #: ../app/dialogs/file-open-dialog.c:300
 #: ../app/dialogs/file-open-location-dialog.c:219
 #: ../app/dialogs/file-open-location-dialog.c:235
 #: ../app/dialogs/welcome-dialog.c:1266
 #: ../app/display/gimpdisplayshell-dnd.c:726
-#: ../app/display/gimpimagewindow.c:2537 ../app/widgets/gimplayertreeview.c:864
+#: ../app/display/gimpimagewindow.c:2555 ../app/widgets/gimplayertreeview.c:864
 #: ../app/widgets/gimptoolbox.c:852 ../app/widgets/gimptoolbox-dnd.c:170
 #: ../app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -2539,7 +2531,7 @@ msgstr ""
 "%s"
 
 #: ../app/actions/data-commands.c:115 ../app/actions/tool-options-commands.c:75
-#: ../app/core/gimpbrushgenerated-load.c:121 ../app/core/gimpimage.c:2571
+#: ../app/core/gimpbrushgenerated-load.c:121 ../app/core/gimpimage.c:2570
 #: ../app/core/gimppalette.c:647 ../app/core/gimppalette-import.c:223
 #: ../app/dialogs/palette-import-dialog.c:776 ../app/widgets/gimpdnd-xds.c:87
 msgid "Untitled"
@@ -3105,7 +3097,7 @@ msgid "Show some helpful tips on using GIMP"
 msgstr "Mostra alcuni utili suggerimenti sull'uso di GIMP"
 
 #. Welcome Dialog
-#: ../app/actions/dialogs-actions.c:353 ../app/menus/menus.c:660
+#: ../app/actions/dialogs-actions.c:353 ../app/menus/menus.c:667
 msgctxt "dialogs-action"
 msgid "Welcome Dialog"
 msgstr "Finestra di benvenuto"
@@ -3135,29 +3127,30 @@ msgctxt "dialogs-action"
 msgid "Search commands by keyword, and run them"
 msgstr "Cerca comandi per parola-chiave e li esegue"
 
-#: ../app/actions/dialogs-actions.c:379
+#. Extensions
+#: ../app/actions/dialogs-actions.c:378 ../app/menus/menus.c:679
 msgctxt "dialogs-action"
 msgid "Manage _Extensions"
 msgstr "Gestione _estensioni"
 
-#: ../app/actions/dialogs-actions.c:381
+#: ../app/actions/dialogs-actions.c:380
 msgctxt "dialogs-action"
 msgid "Manage Extensions: search, install, uninstall, update."
 msgstr "Gestione estensioni: cerca, installa, disinstalla, aggiorna."
 
-#: ../app/actions/dialogs-actions.c:445
+#: ../app/actions/dialogs-actions.c:443
 msgid "Tool_box"
 msgstr "Pannello strumenti"
 
-#: ../app/actions/dialogs-actions.c:446
+#: ../app/actions/dialogs-actions.c:444
 msgid "Raise the toolbox"
 msgstr "Alza il pannello strumenti"
 
-#: ../app/actions/dialogs-actions.c:450
+#: ../app/actions/dialogs-actions.c:448
 msgid "New Tool_box"
 msgstr "Nuovo pannello strum_enti"
 
-#: ../app/actions/dialogs-actions.c:451
+#: ../app/actions/dialogs-actions.c:449
 msgid "Create a new toolbox"
 msgstr "Crea un nuovo pennello strumenti"
 
@@ -3972,7 +3965,7 @@ msgstr "Copia livello negli appunti."
 msgid "Copied pixels to the clipboard."
 msgstr "Pixel copiati negli appunti."
 
-#: ../app/actions/edit-commands.c:479 ../app/actions/edit-commands.c:927
+#: ../app/actions/edit-commands.c:479 ../app/actions/edit-commands.c:935
 #: ../app/tools/gimpseamlessclonetool.c:304
 msgid "There is no image data in the clipboard to paste."
 msgstr "Negli appunti non ci sono dati di tipo immagine da incollare."
@@ -4008,34 +4001,34 @@ msgstr "Il canale alfa di un livello selezionato è bloccato."
 msgid "Drop layers"
 msgstr "Rilascia i livelli"
 
-#: ../app/actions/edit-commands.c:884
+#: ../app/actions/edit-commands.c:892
 msgid ""
 "Pasted as new layer because the target is not a single layer or layer mask."
 msgstr ""
 "Incollato come nuovo livello dato che l'obiettivo non è un singolo livello o "
 "maschera."
 
-#: ../app/actions/edit-commands.c:891
+#: ../app/actions/edit-commands.c:899
 msgid "Pasted as new layer because the target is a layer group."
 msgstr ""
 "Incollato come nuovo livello dato che l'obiettivo è un gruppo di livelli."
 
-#: ../app/actions/edit-commands.c:898
+#: ../app/actions/edit-commands.c:906
 msgid "Pasted as new layer because the target's pixels are locked."
 msgstr ""
 "Incollato come nuovo livello perché i pixel del livello obiettivo sono "
 "bloccati."
 
-#: ../app/actions/edit-commands.c:944
+#: ../app/actions/edit-commands.c:952
 msgid "There are no selected layers or channels to cut from."
 msgstr "Non c'è un livello o un canale selezionati da cui tagliare."
 
-#: ../app/actions/edit-commands.c:949 ../app/actions/edit-commands.c:982
-#: ../app/actions/edit-commands.c:1007
+#: ../app/actions/edit-commands.c:957 ../app/actions/edit-commands.c:990
+#: ../app/actions/edit-commands.c:1015
 msgid "(Unnamed Buffer)"
 msgstr "(buffer senza nome)"
 
-#: ../app/actions/edit-commands.c:977
+#: ../app/actions/edit-commands.c:985
 msgid "There are no selected layers or channels to copy from."
 msgstr "Non c'è un livello o un canale selezionato da cui copiare."
 
@@ -4411,695 +4404,695 @@ msgstr ""
 "\n"
 "%s"
 
-#: ../app/actions/filters-actions.c:78
+#: ../app/actions/filters-actions.c:81
 msgctxt "filters-action"
 msgid "_Antialias"
 msgstr "_Antialias"
 
-#: ../app/actions/filters-actions.c:83
+#: ../app/actions/filters-actions.c:86
 msgctxt "filters-action"
 msgid "_Color Enhance"
 msgstr "Aumento _colore"
 
-#: ../app/actions/filters-actions.c:88
+#: ../app/actions/filters-actions.c:91
 msgctxt "filters-action"
 msgid "L_inear Invert"
 msgstr "Inverti _lineare"
 
-#: ../app/actions/filters-actions.c:93
+#: ../app/actions/filters-actions.c:96
 msgctxt "filters-action"
 msgid "In_vert"
 msgstr "In_verti"
 
-#: ../app/actions/filters-actions.c:98
+#: ../app/actions/filters-actions.c:101
 msgctxt "filters-action"
 msgid "_Value Invert"
 msgstr "Inverti _valore"
 
-#: ../app/actions/filters-actions.c:103
+#: ../app/actions/filters-actions.c:106
 msgctxt "filters-action"
 msgid "_Stretch Contrast HSV"
 msgstr "Ampliamento contra_sto HSV"
 
-#: ../app/actions/filters-actions.c:111
+#: ../app/actions/filters-actions.c:114
 msgctxt "filters-action"
 msgid "_Dilate"
 msgstr "_Dilata"
 
-#: ../app/actions/filters-actions.c:112
+#: ../app/actions/filters-actions.c:115
 msgctxt "filters-action"
 msgid "Grow lighter areas of the image"
 msgstr "Ingrandisce le aree più chiare dell'immagine"
 
-#: ../app/actions/filters-actions.c:127
+#: ../app/actions/filters-actions.c:130
 msgctxt "filters-action"
 msgid "_Erode"
 msgstr "_Erodi"
 
-#: ../app/actions/filters-actions.c:128
+#: ../app/actions/filters-actions.c:131
 msgctxt "filters-action"
 msgid "Grow darker areas of the image"
 msgstr "Ingrandisce le aree più scure dell'immagine"
 
-#: ../app/actions/filters-actions.c:146
+#: ../app/actions/filters-actions.c:149
 msgctxt "filters-action"
 msgid "_Alien Map..."
 msgstr "Mappa _aliena..."
 
-#: ../app/actions/filters-actions.c:151
+#: ../app/actions/filters-actions.c:154
 msgctxt "filters-action"
 msgid "_Apply Canvas..."
 msgstr "_Applica tela..."
 
-#: ../app/actions/filters-actions.c:156
+#: ../app/actions/filters-actions.c:159
 msgctxt "filters-action"
 msgid "Apply _Lens..."
 msgstr "Applica _lente..."
 
-#: ../app/actions/filters-actions.c:161
+#: ../app/actions/filters-actions.c:164
 msgctxt "filters-action"
 msgid "_Bayer Matrix..."
 msgstr "Matrice _Bayer..."
 
-#: ../app/actions/filters-actions.c:166
+#: ../app/actions/filters-actions.c:169
 msgctxt "filters-action"
 msgid "_Bloom..."
 msgstr "_Bloom..."
 
-#: ../app/actions/filters-actions.c:171
+#: ../app/actions/filters-actions.c:174
 msgctxt "filters-action"
 msgid "B_rightness-Contrast..."
 msgstr "Luminosità-cont_rasto..."
 
-#: ../app/actions/filters-actions.c:176
+#: ../app/actions/filters-actions.c:179
 msgctxt "filters-action"
 msgid "_Bump Map..."
 msgstr "Mappa a s_balzo..."
 
-#: ../app/actions/filters-actions.c:181
+#: ../app/actions/filters-actions.c:184
 msgctxt "filters-action"
 msgid "_Color to Gray..."
 msgstr "Da _colore a grigio..."
 
-#: ../app/actions/filters-actions.c:186
+#: ../app/actions/filters-actions.c:189
 msgctxt "filters-action"
 msgid "Ca_rtoon..."
 msgstr "F_umetto..."
 
-#: ../app/actions/filters-actions.c:191
+#: ../app/actions/filters-actions.c:194
 msgctxt "filters-action"
 msgid "_Channel Mixer..."
 msgstr "_Mixer dei canali..."
 
-#: ../app/actions/filters-actions.c:196
+#: ../app/actions/filters-actions.c:199
 msgctxt "filters-action"
 msgid "_Checkerboard..."
 msgstr "S_cacchiera..."
 
-#: ../app/actions/filters-actions.c:201
+#: ../app/actions/filters-actions.c:204
 msgctxt "filters-action"
 msgid "Color _Balance..."
 msgstr "_Bilanciamento colore..."
 
-#: ../app/actions/filters-actions.c:206
+#: ../app/actions/filters-actions.c:209
 msgctxt "filters-action"
 msgid "_Color Exchange..."
 msgstr "Scambio _colore..."
 
-#: ../app/actions/filters-actions.c:211
+#: ../app/actions/filters-actions.c:214
 msgctxt "filters-action"
 msgid "Colori_ze..."
 msgstr "Colori_zza..."
 
-#: ../app/actions/filters-actions.c:216
+#: ../app/actions/filters-actions.c:219
 msgctxt "filters-action"
 msgid "Dithe_r..."
 msgstr "Dithe_r..."
 
-#: ../app/actions/filters-actions.c:221
+#: ../app/actions/filters-actions.c:224
 msgctxt "filters-action"
 msgid "_Rotate Colors..."
 msgstr "_Ruota colori..."
 
-#: ../app/actions/filters-actions.c:226
+#: ../app/actions/filters-actions.c:229
 msgctxt "filters-action"
 msgid "Color T_emperature..."
 msgstr "T_emperatura colore..."
 
-#: ../app/actions/filters-actions.c:231
+#: ../app/actions/filters-actions.c:234
 msgctxt "filters-action"
 msgid "Color to _Alpha..."
 msgstr "Colore ad _alfa..."
 
-#: ../app/actions/filters-actions.c:236
+#: ../app/actions/filters-actions.c:239
 msgctxt "filters-action"
 msgid "_Extract Component..."
 msgstr "_Estrai componente..."
 
-#: ../app/actions/filters-actions.c:241
+#: ../app/actions/filters-actions.c:244
 msgctxt "filters-action"
 msgid "_Convolution Matrix..."
 msgstr "Matrice di _convoluzione..."
 
-#: ../app/actions/filters-actions.c:246
+#: ../app/actions/filters-actions.c:249
 msgctxt "filters-action"
 msgid "_Cubism..."
 msgstr "_Cubismo..."
 
-#: ../app/actions/filters-actions.c:251
+#: ../app/actions/filters-actions.c:254
 msgctxt "filters-action"
 msgid "_Curves..."
 msgstr "_Curve..."
 
-#: ../app/actions/filters-actions.c:256
+#: ../app/actions/filters-actions.c:259
 msgctxt "filters-action"
 msgid "_Deinterlace..."
 msgstr "_Deinterlaccia..."
 
-#: ../app/actions/filters-actions.c:261
+#: ../app/actions/filters-actions.c:264
 msgctxt "filters-action"
 msgid "_Desaturate..."
 msgstr "_Desatura..."
 
-#: ../app/actions/filters-actions.c:266
+#: ../app/actions/filters-actions.c:269
 msgctxt "filters-action"
 msgid "Difference of _Gaussians..."
 msgstr "Differenze di _gaussiane..."
 
-#: ../app/actions/filters-actions.c:271
+#: ../app/actions/filters-actions.c:274
 msgctxt "filters-action"
 msgid "D_iffraction Patterns..."
 msgstr "Motivi di d_iffrazione..."
 
-#: ../app/actions/filters-actions.c:276
+#: ../app/actions/filters-actions.c:279
 msgctxt "filters-action"
 msgid "_Displace..."
 msgstr "_Sposta..."
 
-#: ../app/actions/filters-actions.c:281
+#: ../app/actions/filters-actions.c:284
 msgctxt "filters-action"
 msgid "Distance _Map..."
 msgstr "_Mappa distanza..."
 
-#: ../app/actions/filters-actions.c:286
+#: ../app/actions/filters-actions.c:289
 msgctxt "filters-action"
 msgid "_Drop Shadow..."
 msgstr "Proietta _ombra..."
 
-#: ../app/actions/filters-actions.c:291
+#: ../app/actions/filters-actions.c:294
 msgctxt "filters-action"
 msgid "_Edge..."
 msgstr "_Contorni..."
 
-#: ../app/actions/filters-actions.c:296
+#: ../app/actions/filters-actions.c:299
 msgctxt "filters-action"
 msgid "_Laplace..."
 msgstr "_Laplace..."
 
-#: ../app/actions/filters-actions.c:301
+#: ../app/actions/filters-actions.c:304
 msgctxt "filters-action"
 msgid "_Neon..."
 msgstr "_Neon..."
 
-#: ../app/actions/filters-actions.c:306
+#: ../app/actions/filters-actions.c:309
 msgctxt "filters-action"
 msgid "_Sobel..."
 msgstr "_Sobel..."
 
-#: ../app/actions/filters-actions.c:311
+#: ../app/actions/filters-actions.c:314
 msgctxt "filters-action"
 msgid "_Emboss..."
 msgstr "Rili_evo..."
 
-#: ../app/actions/filters-actions.c:316
+#: ../app/actions/filters-actions.c:319
 msgctxt "filters-action"
 msgid "En_grave..."
 msgstr "_Incisione..."
 
-#: ../app/actions/filters-actions.c:321
+#: ../app/actions/filters-actions.c:324
 msgctxt "filters-action"
 msgid "E_xposure..."
 msgstr "Esposi_zione..."
 
-#: ../app/actions/filters-actions.c:326
+#: ../app/actions/filters-actions.c:329
 msgctxt "filters-action"
 msgid "_Fattal et al. 2002..."
 msgstr "_Fattal et al. 2002..."
 
-#: ../app/actions/filters-actions.c:331
+#: ../app/actions/filters-actions.c:334
 msgctxt "filters-action"
 msgid "_Focus Blur..."
 msgstr "Sfocatura _fuoco..."
 
-#: ../app/actions/filters-actions.c:336
+#: ../app/actions/filters-actions.c:339
 msgctxt "filters-action"
 msgid "_Fractal Trace..."
 msgstr "_Traccia frattale..."
 
-#: ../app/actions/filters-actions.c:341
+#: ../app/actions/filters-actions.c:344
 msgctxt "filters-action"
 msgid "_Gaussian Blur..."
 msgstr "Sfocatura _gaussiana..."
 
-#: ../app/actions/filters-actions.c:346
+#: ../app/actions/filters-actions.c:349
 msgctxt "filters-action"
 msgid "_Selective Gaussian Blur..."
 msgstr "Sfocatura gaussiana _selettiva..."
 
-#: ../app/actions/filters-actions.c:351
+#: ../app/actions/filters-actions.c:354
 msgctxt "filters-action"
 msgid "_GEGL Graph..."
 msgstr "_Grafo GEGL..."
 
-#: ../app/actions/filters-actions.c:356
+#: ../app/actions/filters-actions.c:359
 msgctxt "filters-action"
 msgid "_Grid..."
 msgstr "_Griglia..."
 
-#: ../app/actions/filters-actions.c:361
+#: ../app/actions/filters-actions.c:364
 msgctxt "filters-action"
 msgid "_High Pass..."
 msgstr "_Passa alto..."
 
-#: ../app/actions/filters-actions.c:366
+#: ../app/actions/filters-actions.c:369
 msgctxt "filters-action"
 msgid "Hue-_Chroma..."
 msgstr "Tonalità-_crominanza..."
 
-#: ../app/actions/filters-actions.c:371
+#: ../app/actions/filters-actions.c:374
 msgctxt "filters-action"
 msgid "Hue-_Saturation..."
 msgstr "Tonalità-_saturazione..."
 
-#: ../app/actions/filters-actions.c:376
+#: ../app/actions/filters-actions.c:379
 msgctxt "filters-action"
 msgid "_Illusion..."
 msgstr "_Illusione..."
 
-#: ../app/actions/filters-actions.c:381
+#: ../app/actions/filters-actions.c:384
 msgctxt "filters-action"
 msgid "_Image Gradient..."
 msgstr "Gradiente _immagine..."
 
-#: ../app/actions/filters-actions.c:386
+#: ../app/actions/filters-actions.c:389
 msgctxt "filters-action"
 msgid "_Kaleidoscope..."
 msgstr "_Caleidoscopio..."
 
-#: ../app/actions/filters-actions.c:391
+#: ../app/actions/filters-actions.c:394
 msgctxt "filters-action"
 msgid "Le_ns Blur..."
 msgstr "Sfocatura Le_nte..."
 
-#: ../app/actions/filters-actions.c:396
+#: ../app/actions/filters-actions.c:399
 msgctxt "filters-action"
 msgid "Le_ns Distortion..."
 msgstr "Distorsion_e lente..."
 
-#: ../app/actions/filters-actions.c:401
+#: ../app/actions/filters-actions.c:404
 msgctxt "filters-action"
 msgid "Lens _Flare..."
 msgstr "Riflesso lente..."
 
-#: ../app/actions/filters-actions.c:406
+#: ../app/actions/filters-actions.c:409
 msgctxt "filters-action"
 msgid "_Levels..."
 msgstr "_Livelli..."
 
-#: ../app/actions/filters-actions.c:411
+#: ../app/actions/filters-actions.c:414
 msgctxt "filters-action"
 msgid "_Linear Sinusoid..."
 msgstr "Sinusoide _lineare..."
 
-#: ../app/actions/filters-actions.c:416
+#: ../app/actions/filters-actions.c:419
 msgctxt "filters-action"
 msgid "_Little Planet..."
 msgstr "Picco_lo pianeta..."
 
-#: ../app/actions/filters-actions.c:421
+#: ../app/actions/filters-actions.c:424
 msgctxt "filters-action"
 msgid "_Long Shadow..."
 msgstr "Ombra _lunga..."
 
-#: ../app/actions/filters-actions.c:426
+#: ../app/actions/filters-actions.c:429
 msgctxt "filters-action"
 msgid "_Mantiuk 2006..."
 msgstr "_Mantiuk 2006..."
 
-#: ../app/actions/filters-actions.c:431
+#: ../app/actions/filters-actions.c:434
 msgctxt "filters-action"
 msgid "_Maze..."
 msgstr "_Labirinto..."
 
-#: ../app/actions/filters-actions.c:436
+#: ../app/actions/filters-actions.c:439
 msgctxt "filters-action"
 msgid "Mean C_urvature Blur..."
 msgstr "Sfocatura c_urvatura mediana..."
 
-#: ../app/actions/filters-actions.c:441
+#: ../app/actions/filters-actions.c:444
 msgctxt "filters-action"
 msgid "_Median Blur..."
 msgstr "Sfocatura _mediana..."
 
-#: ../app/actions/filters-actions.c:446
+#: ../app/actions/filters-actions.c:449
 msgctxt "filters-action"
 msgid "_Mono Mixer..."
 msgstr "_Mixer mono..."
 
-#: ../app/actions/filters-actions.c:451
+#: ../app/actions/filters-actions.c:454
 msgctxt "filters-action"
 msgid "_Mosaic..."
 msgstr "_Mosaico..."
 
-#: ../app/actions/filters-actions.c:456
+#: ../app/actions/filters-actions.c:459
 msgctxt "filters-action"
 msgid "_Circular Motion Blur..."
 msgstr "_Sfocatura di movimento _circolare..."
 
-#: ../app/actions/filters-actions.c:461
+#: ../app/actions/filters-actions.c:464
 msgctxt "filters-action"
 msgid "_Linear Motion Blur..."
 msgstr "Sfocatura di movimento _lineare..."
 
-#: ../app/actions/filters-actions.c:466
+#: ../app/actions/filters-actions.c:469
 msgctxt "filters-action"
 msgid "_Zoom Motion Blur..."
 msgstr "Sfocatura di movimento _zoom..."
 
-#: ../app/actions/filters-actions.c:471
+#: ../app/actions/filters-actions.c:474
 msgctxt "filters-action"
 msgid "_Cell Noise..."
 msgstr "Rumore _cella..."
 
-#: ../app/actions/filters-actions.c:476
+#: ../app/actions/filters-actions.c:479
 msgctxt "filters-action"
 msgid "_Newsprint..."
 msgstr "Effetto gior_nale..."
 
-#: ../app/actions/filters-actions.c:481
+#: ../app/actions/filters-actions.c:484
 msgctxt "filters-action"
 msgid "_CIE lch Noise..."
 msgstr "Rumore _CIE lch..."
 
-#: ../app/actions/filters-actions.c:486
+#: ../app/actions/filters-actions.c:489
 msgctxt "filters-action"
 msgid "HS_V Noise..."
 msgstr "Rumore HS_V..."
 
-#: ../app/actions/filters-actions.c:491
+#: ../app/actions/filters-actions.c:494
 msgctxt "filters-action"
 msgid "_Hurl..."
 msgstr "_Casuale..."
 
-#: ../app/actions/filters-actions.c:496
+#: ../app/actions/filters-actions.c:499
 msgctxt "filters-action"
 msgid "Perlin _Noise..."
 msgstr "Rumore _Perlin..."
 
-#: ../app/actions/filters-actions.c:501
+#: ../app/actions/filters-actions.c:504
 msgctxt "filters-action"
 msgid "_Pick..."
 msgstr "_Prelievo..."
 
-#: ../app/actions/filters-actions.c:506
+#: ../app/actions/filters-actions.c:509
 msgctxt "filters-action"
 msgid "_RGB Noise..."
 msgstr "Rumore _RGB..."
 
-#: ../app/actions/filters-actions.c:511
+#: ../app/actions/filters-actions.c:514
 msgctxt "filters-action"
 msgid "Noise R_eduction..."
 msgstr "Riduzion_e del rumore..."
 
-#: ../app/actions/filters-actions.c:516
+#: ../app/actions/filters-actions.c:519
 msgctxt "filters-action"
 msgid "_Simplex Noise..."
 msgstr "Rumore _simplex..."
 
-#: ../app/actions/filters-actions.c:521
+#: ../app/actions/filters-actions.c:524
 msgctxt "filters-action"
 msgid "_Slur..."
 msgstr "_Macchia..."
 
-#: ../app/actions/filters-actions.c:526
+#: ../app/actions/filters-actions.c:529
 msgctxt "filters-action"
 msgid "_Solid Noise..."
 msgstr "Rumo_re continuo..."
 
-#: ../app/actions/filters-actions.c:531
+#: ../app/actions/filters-actions.c:534
 msgctxt "filters-action"
 msgid "Sp_read..."
 msgstr "Dispe_rsione..."
 
-#: ../app/actions/filters-actions.c:536
+#: ../app/actions/filters-actions.c:539
 msgctxt "filters-action"
 msgid "_Normal Map..."
 msgstr "Mappa _normale..."
 
-#: ../app/actions/filters-actions.c:541
+#: ../app/actions/filters-actions.c:544
 msgctxt "filters-action"
 msgid "_Offset..."
 msgstr "Sc_ostamento..."
 
-#: ../app/actions/filters-actions.c:546
+#: ../app/actions/filters-actions.c:549
 msgctxt "filters-action"
 msgid "Oili_fy..."
 msgstr "A _olio..."
 
-#: ../app/actions/filters-actions.c:551
+#: ../app/actions/filters-actions.c:554
 msgctxt "filters-action"
 msgid "_Panorama Projection..."
 msgstr "_Proiezione panorama..."
 
-#: ../app/actions/filters-actions.c:556
+#: ../app/actions/filters-actions.c:559
 msgctxt "filters-action"
 msgid "_Photocopy..."
 msgstr "_Fotocopia..."
 
-#: ../app/actions/filters-actions.c:561
+#: ../app/actions/filters-actions.c:564
 msgctxt "filters-action"
 msgid "_Pixelize..."
 msgstr "Effetto _pixel..."
 
-#: ../app/actions/filters-actions.c:566
+#: ../app/actions/filters-actions.c:569
 msgctxt "filters-action"
 msgid "_Plasma..."
 msgstr "_Plasma..."
 
-#: ../app/actions/filters-actions.c:571
+#: ../app/actions/filters-actions.c:574
 msgctxt "filters-action"
 msgid "P_olar Coordinates..."
 msgstr "Coordinate p_olari..."
 
-#: ../app/actions/filters-actions.c:576
+#: ../app/actions/filters-actions.c:579
 msgctxt "filters-action"
 msgid "_Posterize..."
 msgstr "_Posterizza..."
 
-#: ../app/actions/filters-actions.c:581
+#: ../app/actions/filters-actions.c:584
 msgctxt "filters-action"
 msgid "_Recursive Transform..."
 msgstr "Trasformazione _ricorsiva..."
 
-#: ../app/actions/filters-actions.c:586
+#: ../app/actions/filters-actions.c:589
 msgctxt "filters-action"
 msgid "_Red Eye Removal..."
 msgstr "_Rimozione occhi rossi..."
 
-#: ../app/actions/filters-actions.c:591
+#: ../app/actions/filters-actions.c:594
 msgctxt "filters-action"
 msgid "_Reinhard 2005..."
 msgstr "_Reinhard 2005..."
 
-#: ../app/actions/filters-actions.c:596
+#: ../app/actions/filters-actions.c:599
 msgctxt "filters-action"
 msgid "RGB _Clip..."
 msgstr "Ri_taglio RGB..."
 
-#: ../app/actions/filters-actions.c:601
+#: ../app/actions/filters-actions.c:604
 msgctxt "filters-action"
 msgid "_Ripple..."
 msgstr "Inc_respature..."
 
-#: ../app/actions/filters-actions.c:606
+#: ../app/actions/filters-actions.c:609
 msgctxt "filters-action"
 msgid "Sat_uration..."
 msgstr "Sat_urazione..."
 
-#: ../app/actions/filters-actions.c:611
+#: ../app/actions/filters-actions.c:614
 msgctxt "filters-action"
 msgid "_Semi-Flatten..."
 msgstr "_Semi-appiattisci..."
 
-#: ../app/actions/filters-actions.c:616
+#: ../app/actions/filters-actions.c:619
 msgctxt "filters-action"
 msgid "_Sepia..."
 msgstr "_Seppia..."
 
-#: ../app/actions/filters-actions.c:621
+#: ../app/actions/filters-actions.c:624
 msgctxt "filters-action"
 msgid "S_hadows-Highlights..."
 msgstr "Ombre-Alteluci..."
 
-#: ../app/actions/filters-actions.c:626
+#: ../app/actions/filters-actions.c:629
 msgctxt "filters-action"
 msgid "_Shift..."
 msgstr "_Spostamento..."
 
-#: ../app/actions/filters-actions.c:631
+#: ../app/actions/filters-actions.c:634
 msgctxt "filters-action"
 msgid "_Sinus..."
 msgstr "_Sinusoide..."
 
-#: ../app/actions/filters-actions.c:636
+#: ../app/actions/filters-actions.c:639
 msgctxt "filters-action"
 msgid "_Simple Linear Iterative Clustering..."
 msgstr "Clustering iterativo lineare _semplice..."
 
-#: ../app/actions/filters-actions.c:641
+#: ../app/actions/filters-actions.c:644
 msgctxt "filters-action"
 msgid "_Symmetric Nearest Neighbor..."
 msgstr "_Simmetrico più vicino..."
 
-#: ../app/actions/filters-actions.c:646
+#: ../app/actions/filters-actions.c:649
 msgctxt "filters-action"
 msgid "_Softglow..."
 msgstr "_Chiarore sfumato..."
 
-#: ../app/actions/filters-actions.c:651
+#: ../app/actions/filters-actions.c:654
 msgctxt "filters-action"
 msgid "Spheri_ze..."
 msgstr "Sferici_zza..."
 
-#: ../app/actions/filters-actions.c:656
+#: ../app/actions/filters-actions.c:659
 msgctxt "filters-action"
 msgid "S_piral..."
 msgstr "S_pirale..."
 
-#: ../app/actions/filters-actions.c:661
+#: ../app/actions/filters-actions.c:664
 msgctxt "filters-action"
 msgid "_Stretch Contrast..."
 msgstr "Ampliamento contra_sto..."
 
-#: ../app/actions/filters-actions.c:666
+#: ../app/actions/filters-actions.c:669
 msgctxt "filters-action"
 msgid "_Stress..."
 msgstr "_Stress..."
 
-#: ../app/actions/filters-actions.c:671
+#: ../app/actions/filters-actions.c:674
 msgctxt "filters-action"
 msgid "Super_nova..."
 msgstr "Super_nova..."
 
-#: ../app/actions/filters-actions.c:676
+#: ../app/actions/filters-actions.c:679
 msgctxt "filters-action"
 msgid "_Threshold..."
 msgstr "_Soglia..."
 
-#: ../app/actions/filters-actions.c:681
+#: ../app/actions/filters-actions.c:684
 msgctxt "filters-action"
 msgid "_Threshold Alpha..."
 msgstr "_Soglia alfa..."
 
-#: ../app/actions/filters-actions.c:686
+#: ../app/actions/filters-actions.c:689
 msgctxt "filters-action"
 msgid "_Glass Tile..."
 msgstr "_Piastrelle di vetro..."
 
-#: ../app/actions/filters-actions.c:691
+#: ../app/actions/filters-actions.c:694
 msgctxt "filters-action"
 msgid "_Paper Tile..."
 msgstr "_Piastrelle di carta..."
 
-#: ../app/actions/filters-actions.c:696
+#: ../app/actions/filters-actions.c:699
 msgctxt "filters-action"
 msgid "_Tile Seamless..."
 msgstr "Pias_trella senza giunte..."
 
-#: ../app/actions/filters-actions.c:701
+#: ../app/actions/filters-actions.c:704
 msgctxt "filters-action"
 msgid "Sharpen (_Unsharp Mask)..."
 msgstr "Nitidizza (_maschera di contrasto)..."
 
-#: ../app/actions/filters-actions.c:706
+#: ../app/actions/filters-actions.c:709
 msgctxt "filters-action"
 msgid "_Value Propagate..."
 msgstr "Propagazione _valore..."
 
-#: ../app/actions/filters-actions.c:711
+#: ../app/actions/filters-actions.c:714
 msgctxt "filters-action"
 msgid "_Variable Blur..."
 msgstr "Sfocatura _variabile..."
 
-#: ../app/actions/filters-actions.c:716
+#: ../app/actions/filters-actions.c:719
 msgctxt "filters-action"
 msgid "Vi_deo Degradation..."
 msgstr "Degradazione Vi_deo... "
 
-#: ../app/actions/filters-actions.c:721
+#: ../app/actions/filters-actions.c:724
 msgctxt "filters-action"
 msgid "_Vignette..."
 msgstr "_Vignettatura..."
 
-#: ../app/actions/filters-actions.c:726
+#: ../app/actions/filters-actions.c:729
 msgctxt "filters-action"
 msgid "_Waterpixels..."
 msgstr "Pixelac_quarellati..."
 
-#: ../app/actions/filters-actions.c:731
+#: ../app/actions/filters-actions.c:734
 msgctxt "filters-action"
 msgid "_Waves..."
 msgstr "_Onde..."
 
-#: ../app/actions/filters-actions.c:736
+#: ../app/actions/filters-actions.c:739
 msgctxt "filters-action"
 msgid "W_hirl and Pinch..."
 msgstr "_Vortice e pizzico..."
 
-#: ../app/actions/filters-actions.c:741
+#: ../app/actions/filters-actions.c:744
 msgctxt "filters-action"
 msgid "W_ind..."
 msgstr "V_ento..."
 
-#: ../app/actions/filters-actions.c:749
+#: ../app/actions/filters-actions.c:752
 msgctxt "filters-action"
 msgid "Re_peat Last"
 msgstr "Ri_peti l'ultimo"
 
-#: ../app/actions/filters-actions.c:751
+#: ../app/actions/filters-actions.c:754
 msgctxt "filters-action"
 msgid "Rerun the last used filter using the same settings"
 msgstr "Riesegui l'ultimo filtro usato, con le stesse impostazioni"
 
-#: ../app/actions/filters-actions.c:756
+#: ../app/actions/filters-actions.c:759
 msgctxt "filters-action"
 msgid "R_e-Show Last"
 msgstr "R_i-mostra l'ultimo"
 
-#: ../app/actions/filters-actions.c:757
+#: ../app/actions/filters-actions.c:760
 msgctxt "filters-action"
 msgid "Show the last used filter dialog again"
 msgstr "Mostra ancora la finestra dell'ultimo filtro usato"
 
-#: ../app/actions/filters-actions.c:1117
+#: ../app/actions/filters-actions.c:1122
 #, c-format
 msgid "Re_peat \"%s\""
 msgstr "Ri_peti \"%s\""
 
-#: ../app/actions/filters-actions.c:1118
+#: ../app/actions/filters-actions.c:1123
 #, c-format
 msgid "R_e-Show \"%s\""
 msgstr "R_i-mostra \"%s\""
 
-#: ../app/actions/filters-actions.c:1156
+#: ../app/actions/filters-actions.c:1161
 msgid "Repeat Last"
 msgstr "Ripeti l'ultimo"
 
-#: ../app/actions/filters-actions.c:1158
+#: ../app/actions/filters-actions.c:1163
 msgid "Re-Show Last"
 msgstr "Ri-mostra l'ultimo"
 
-#: ../app/actions/filters-actions.c:1161 ../app/actions/filters-actions.c:1163
+#: ../app/actions/filters-actions.c:1166 ../app/actions/filters-actions.c:1168
 msgid "No last used filters"
 msgstr "Nessun ultimo filtro usato"
 
@@ -5107,14 +5100,34 @@ msgstr "Nessun ultimo filtro usato"
 #. * which we append "..." as the standardized labelling to indicate
 #. * that this action raises a dialog.
 #.
-#: ../app/actions/filters-actions.c:1352
+#: ../app/actions/filters-actions.c:1357
 #, c-format
 msgid "%s..."
 msgstr "%s..."
 
+#: ../app/actions/filters-actions.c:1422
+msgid "This filter only works on color layers, not grayscale items"
+msgstr "Questo filtro funziona solo sui livelli a colori, non in scala di grigi"
+
+#: ../app/actions/filters-actions.c:1424
+msgid "This filter only works on color layers, not channels"
+msgstr "Questo filtro funziona solo sui livelli colore, non sui canali"
+
+#: ../app/actions/filters-actions.c:1437
+msgid ""
+"This filter only works on items with transparency.\n"
+"Add an alpha channel first"
+msgstr ""
+"Questo filtro funziona solo su elementi con trasparenza.\n"
+"Aggiungere prima un canale alfa"
+
+#: ../app/actions/filters-actions.c:1440
+msgid "This filter only works on layers with transparency"
+msgstr "Questo filtro funziona solo sui livelli con trasparenza"
+
 #: ../app/actions/filters-commands.c:282
 #: ../app/display/gimpdisplayshell-dnd.c:393 ../app/tools/gimpfiltertool.c:335
-#: ../app/tools/gimppainttool.c:355 ../app/tools/gimptransformtool.c:739
+#: ../app/tools/gimppainttool.c:355 ../app/tools/gimptransformtool.c:740
 #: ../app/widgets/gimpdrawabletreeview-filters.c:824
 msgid "A selected layer is not visible."
 msgstr "Il livello selezionato non è visibile."
@@ -5599,7 +5612,7 @@ msgstr "Modifica questo gradiente"
 msgid "Save '%s' as POV-Ray"
 msgstr "Salva \"%s\" come _POV-Ray"
 
-#: ../app/actions/help-actions.c:39 ../menus/image-menu.ui.in.in:903
+#: ../app/actions/help-actions.c:39 ../menus/image-menu.ui.in.in:904
 msgctxt "help-action"
 msgid "_Help"
 msgstr "_Aiuto"
@@ -10296,7 +10309,7 @@ msgstr "Sposta questa finestra sullo schermo %s"
 msgid "Open Display"
 msgstr "Apri schermo"
 
-#: ../app/actions/window-commands.c:78 ../app/dialogs/extensions-dialog.c:79
+#: ../app/actions/window-commands.c:78 ../app/dialogs/extensions-dialog.c:90
 #: ../app/dialogs/file-save-dialog.c:682 ../app/dialogs/grid-dialog.c:103
 #: ../app/dialogs/image-new-dialog.c:107 ../app/dialogs/image-new-dialog.c:327
 #: ../app/dialogs/input-devices-dialog.c:67
@@ -10308,12 +10321,12 @@ msgstr "Apri schermo"
 #: ../app/dialogs/template-options-dialog.c:119
 #: ../app/display/gimpdisplayshell-filter-dialog.c:88
 #: ../app/display/gimpdisplayshell-rotate-dialog.c:124
-#: ../app/display/gimpdisplayshell-scale-dialog.c:132 ../app/gui/gui.c:200
+#: ../app/display/gimpdisplayshell-scale-dialog.c:132 ../app/gui/gui.c:213
 #: ../app/tools/gimpfiltertool.c:372 ../app/widgets/gimpcolordialog.c:493
 #: ../app/widgets/gimpcontrollereditor.c:666
 #: ../app/widgets/gimpdeviceinfoeditor.c:838
 #: ../app/widgets/gimperrordialog.c:76 ../app/widgets/gimpfiledialog.c:181
-#: ../app/widgets/gimpmodifierseditor.c:691 ../app/widgets/gimppdbdialog.c:146
+#: ../app/widgets/gimpmodifierseditor.c:691 ../app/widgets/gimppdbdialog.c:148
 msgid "_OK"
 msgstr "_OK"
 
@@ -10354,7 +10367,7 @@ msgctxt "windows-action"
 msgid "Switch to the previous image"
 msgstr "Passa all'immagine precedente"
 
-#: ../app/actions/windows-actions.c:124 ../menus/image-menu.ui.in.in:892
+#: ../app/actions/windows-actions.c:124 ../menus/image-menu.ui.in.in:893
 msgctxt "windows-action"
 msgid "_Tabs Position"
 msgstr "Posizione _schede"
@@ -10692,7 +10705,7 @@ msgstr ""
 "predefiniti. È stata fatta una copia di salvataggio della configurazione su "
 "\"%s\"."
 
-#: ../app/config/gimpcoreconfig.c:835 ../app/dialogs/preferences-dialog.c:1972
+#: ../app/config/gimpcoreconfig.c:843 ../app/dialogs/preferences-dialog.c:1972
 msgid "Pattern syntax for searching and selecting items:"
 msgstr "Sintassi del testo di ricerca e selezione elementi:"
 
@@ -13067,7 +13080,7 @@ msgstr "Parasites"
 #. initialize the module list
 #. Modules
 #: ../app/core/gimp.c:879 ../app/dialogs/preferences-dialog.c:3654
-#: ../app/menus/menus.c:686
+#: ../app/menus/menus.c:700
 msgid "Modules"
 msgstr "Moduli"
 
@@ -13165,7 +13178,7 @@ msgstr "Livello incollato"
 msgid "Global Buffer"
 msgstr "Buffer globale"
 
-#: ../app/core/gimpextension.c:285
+#: ../app/core/gimpextension.c:293
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
@@ -13174,43 +13187,43 @@ msgstr ""
 "Metadati AppStream non validi: impossibile trovare lo screenshot predefinito "
 "per l'estensione \"%s\""
 
-#: ../app/core/gimpextension.c:311
+#: ../app/core/gimpextension.c:319
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr ""
 "Metadati AppStream non validi: errore durante il caricamento dell'immagine: "
 "\"%s\""
 
-#: ../app/core/gimpextension.c:438
+#: ../app/core/gimpextension.c:446
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr ""
 "L'estensione AppData deve essere del tipo \"addon\", trovato invece \"%s\"."
 
-#: ../app/core/gimpextension.c:454
+#: ../app/core/gimpextension.c:462
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "L'estensione dell'estensione AppData deve essere \"org.gimp.GIMP\"."
 
-#: ../app/core/gimpextension.c:468
+#: ../app/core/gimpextension.c:476
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr ""
 "L'ID AppData dell'estensione (\"%s\") e la cartella (\"%s\") devono essere "
 "uguali."
 
-#: ../app/core/gimpextension.c:496
+#: ../app/core/gimpextension.c:504
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr ""
 "L'estensione AppData deve mostrare una versione in un marcatore <release>."
 
-#: ../app/core/gimpextension.c:522
+#: ../app/core/gimpextension.c:530
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "Non supportata <relation> \"%s\" (tipo %s)."
 
-#: ../app/core/gimpextension.c:537
+#: ../app/core/gimpextension.c:545
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
@@ -13219,40 +13232,137 @@ msgstr ""
 "<requires><id>org.gimp.GIMP</id></requires> per il confronto di versione è "
 "obbligatorio."
 
-#: ../app/core/gimpextension.c:863
+#: ../app/core/gimpextension.c:871
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "\"%s\" non è un percorso relativo."
 
-#: ../app/core/gimpextension.c:879
+#: ../app/core/gimpextension.c:887
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "\"%s\" non è un figlio dell'estensione."
 
-#: ../app/core/gimpextension.c:895
+#: ../app/core/gimpextension.c:903
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "\"%s\" non è una cartella."
 
-#: ../app/core/gimpextension.c:909
+#: ../app/core/gimpextension.c:917
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "\"%s\" non è un file valido."
 
-#: ../app/core/gimpextensionmanager.c:880
+#: ../app/core/gimpextensionmanager.c:949
+#, c-format
+msgid ""
+"The extension file was swapped during installation. We expected to install "
+"\"%s\" version %s, but '%s' contains \"%s\" version %s."
+msgstr "Il file di estensione è stato scambiato durante l'installazione. Ci si aspettava di installare la versione %s di \"%s\", ma '%s' contiene la versione %s di \"%s\"."
+
+#: ../app/core/gimpextensionmanager.c:1034
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "Le estensioni di sistema non possono essere disinstallate."
 
-#: ../app/core/gimpextensionmanager.c:1131
+#: ../app/core/gimpextensionmanager.c:1179
+#, c-format
+msgid "The extension \"%s\" is already installed with a newer version."
+msgstr "L'estensione \"%s\" è già installata con una versione più recente."
+
+#: ../app/core/gimpextensionmanager.c:1183
+#, c-format
+msgid "The extension \"%s\" is already installed with an older version."
+msgstr "L'estensione \"%s\" è già installata con una versione precedente."
+
+#: ../app/core/gimpextensionmanager.c:1187
+#, c-format
+msgid "The extension \"%s\" is already installed with the same version."
+msgstr "L'estensione \"%s\" è già installata con la stessa versione."
+
+#: ../app/core/gimpextensionmanager.c:1379
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "Estensione \"%s\" ignorata: %s\n"
 
-#: ../app/core/gimpextensionmanager.c:1139
+#: ../app/core/gimpextensionmanager.c:1387
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "File sconosciuto \"%s\" ignorato nella cartella dell'estensione.\n"
+
+#: ../app/core/gimpextensionmanager.c:1491
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr ""
+"Il file \"mimetype\" deve essere un file normale con estensione '%s' in GIMP."
+
+#: ../app/core/gimpextensionmanager.c:1498
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
+msgstr "Il file \"mimetype\" con estensione '%s' di GIMP contiene %llu byte (dimensione prevista del file: %llu byte)."
+
+#: ../app/core/gimpextensionmanager.c:1516
+#: ../app/core/gimpextensionmanager.c:1557
+#: ../app/core/gimpextensionmanager.c:1727
+#: ../app/core/gimpextensionmanager.c:1745
+#: ../app/core/gimpextensionmanager.c:1762
+#: ../app/core/gimpextensionmanager.c:1776
+#, c-format
+msgid "Fatal error when uncompressing GIMP extension '%s': %s"
+msgstr ""
+"Errore fatale durante la decompressione dell'estensione GIMP \"%s\": %s"
+
+#: ../app/core/gimpextensionmanager.c:1535
+#, c-format
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr "Il file \"mimetype\" nell'estensione '%s' di GIMP non contiene \"%s\"."
+
+#: ../app/core/gimpextensionmanager.c:1601
+#, c-format
+msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
+msgstr ""
+"Nell'estensione GIMP \"%s\" la cartella (%s) è diversa dall'id AppStream: %s"
+
+#: ../app/core/gimpextensionmanager.c:1618
+#, c-format
+msgid "GIMP extension '%s' requires an AppStream file: %s"
+msgstr "L'estensione GIMP \"%s\" richiede un file AppStream: %s"
+
+#: ../app/core/gimpextensionmanager.c:1631
+#: ../app/core/gimpextensionmanager.c:1786
+#, c-format
+msgid "Invalid GIMP extension '%s': %s"
+msgstr "Estensione GIMP non valida \"%s\": %s"
+
+#: ../app/core/gimpextensionmanager.c:1649
+#: ../app/core/gimpextensionmanager.c:1809
+#: ../app/core/gimpdataloaderfactory.c:492 ../app/file-data/file-data-gbr.c:101
+#: ../app/file-data/file-data-gih.c:99 ../app/file-data/file-data-pat.c:102
+#: ../app/xcf/xcf.c:406
+#, c-format
+msgid "Could not open '%s' for reading: "
+msgstr "Impossibile aprire \"%s\" in lettura: "
+
+#: ../app/core/gimpextensionmanager.c:1754
+#, c-format
+msgid "Warning when uncompressing GIMP extension '%s': %s\n"
+msgstr "Avvertimento durante la decompressione dell'estensione GIMP '%s': %s\n"
+
+#: ../app/core/gimpextensionmanager.c:1928
+#, c-format
+msgid "Absolute path are forbidden in GIMP extension '%s': %s"
+msgstr "Percorsi assoluti vietati nell'estensione GIMP \"%s\": %s"
+
+#: ../app/core/gimpextensionmanager.c:1943
+#, c-format
+msgid "File not allowed in root of GIMP extension '%s': %s"
+msgstr "File non permesso nella radice dell'estensione GIMP \"%s\": %s"
+
+#: ../app/core/gimpextensionmanager.c:1956
+#, c-format
+msgid "File not in GIMP extension '%s' folder id '%s': %s"
+msgstr "File non nell'estensione GIMP \"%s\" id cartella \"%s\": %s"
 
 #: ../app/core/gimp-gradients.c:65
 msgid "Custom"
@@ -13365,11 +13475,11 @@ msgstr "Creazione cartella '%s'..."
 msgid "Cannot create folder '%s': %s"
 msgstr "Impossibile creare la cartella '%s': %s"
 
-#: ../app/core/gimp-utils.c:651 ../app/core/gimpfilloptions.c:585
+#: ../app/core/gimp-utils.c:671 ../app/core/gimpfilloptions.c:585
 msgid "No patterns available for this operation."
 msgstr "Nessun motivo disponibile per questa operazione."
 
-#: ../app/core/gimp-utils.c:1228
+#: ../app/core/gimp-utils.c:1248
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13377,20 +13487,28 @@ msgstr ""
 "Errore fatale di analisi file risorsa Photoshop: dati compressi RLE "
 "danneggiati."
 
-#: ../app/core/gimp-utils.c:1899
+#: ../app/core/gimp-utils.c:2030
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr "Questo parser non supporta le liste incrociate."
 
-#: ../app/core/gimp-utils.c:1922
+#: ../app/core/gimp-utils.c:2053
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> deve essere dentro i marcatori <ol> o <ul>."
 
-#: ../app/core/gimp-utils.c:1927
+#: ../app/core/gimp-utils.c:2058
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "Marcatore sconosciuto <%s>."
+
+#: ../app/core/gimp-utils.c:2271
+msgid "Perhaps you are missing GIO backends and need to install GVFS?"
+msgstr "Forse mancano i backend GIO e bisogna installare GVFS?"
+
+#: ../app/core/gimp-utils.c:2276
+msgid "Perhaps you are missing GIO backends."
+msgstr "Forse mancano i backend GIO."
 
 #: ../app/core/gimpbrush-load.c:159
 #, c-format
@@ -13929,14 +14047,6 @@ msgstr "Errore durante il caricamento di \"%s\": "
 msgid "Error loading '%s'"
 msgstr "Errore durante il caricamento di \"%s\""
 
-#: ../app/core/gimpdataloaderfactory.c:492 ../app/file-data/file-data-gbr.c:101
-#: ../app/file-data/file-data-gex.c:418 ../app/file-data/file-data-gex.c:573
-#: ../app/file-data/file-data-gih.c:99 ../app/file-data/file-data-pat.c:102
-#: ../app/xcf/xcf.c:406
-#, c-format
-msgid "Could not open '%s' for reading: "
-msgstr "Impossibile aprire \"%s\" in lettura: "
-
 #: ../app/core/gimpdataloaderfactory.c:552
 #, c-format
 msgid ""
@@ -13995,7 +14105,7 @@ msgstr "Riordina filtro"
 msgid "Rasterize filters"
 msgstr "Rasterizza filtri"
 
-#: ../app/core/gimpdrawable-filters.c:357
+#: ../app/core/gimpdrawable-filters.c:376
 msgid "Merge filter"
 msgstr "Fondi filtro"
 
@@ -14076,7 +14186,7 @@ msgstr "Impossibile rinominare le maschere effetti."
 msgid "%s mask"
 msgstr "%s maschera"
 
-#: ../app/core/gimpdynamicsoutput.c:141
+#: ../app/core/gimpdynamicsoutput.c:148
 msgid "Output type"
 msgstr "Tipo di uscita"
 
@@ -14106,7 +14216,7 @@ msgstr "Abilita la sfumatura dei bordi del riempimento"
 #: ../app/core/gimpfilloptions.c:168 ../app/paint/gimpmybrushoptions.c:108
 #: ../app/tools/gimpbucketfilloptions.c:200 ../app/tools/gimpcoloroptions.c:86
 #: ../app/tools/gimprectangleselectoptions.c:101
-#: ../app/tools/gimpselectionoptions.c:105 ../app/widgets/gimpbrusheditor.c:160
+#: ../app/tools/gimpselectionoptions.c:105 ../app/widgets/gimpbrusheditor.c:172
 msgid "Radius"
 msgstr "Raggio"
 
@@ -14294,156 +14404,156 @@ msgstr "Trasforma gruppo di livelli"
 msgid "Symmetry"
 msgstr "Simmetria"
 
-#: ../app/core/gimpimage.c:2207 ../app/pdb/drawable-filter-cmds.c:667
+#: ../app/core/gimpimage.c:2206 ../app/pdb/drawable-filter-cmds.c:667
 #: ../app/widgets/gimpdrawabletreeview-filters.c:1033
 msgid "Remove filter"
 msgstr "Rimuovi filtro"
 
-#: ../app/core/gimpimage.c:2816
+#: ../app/core/gimpimage.c:2815
 msgid " (exported)"
 msgstr " (esportata)"
 
-#: ../app/core/gimpimage.c:2820
+#: ../app/core/gimpimage.c:2819
 msgid " (overwritten)"
 msgstr " (sovrascritta)"
 
-#: ../app/core/gimpimage.c:2829
+#: ../app/core/gimpimage.c:2828
 msgid " (imported)"
 msgstr " (importata)"
 
-#: ../app/core/gimpimage.c:3077 ../app/core/gimpimage.c:3091
-#: ../app/core/gimpimage.c:3134
+#: ../app/core/gimpimage.c:3076 ../app/core/gimpimage.c:3090
+#: ../app/core/gimpimage.c:3133
 #, c-format
 msgid "Layer mode '%s' was added in %s"
 msgstr "Modalità di livello '%s' aggiunta in %s"
 
-#: ../app/core/gimpimage.c:3159 ../app/core/gimpimage.c:3299
+#: ../app/core/gimpimage.c:3158 ../app/core/gimpimage.c:3298
 #, c-format
 msgid "Channel effects were saved in %s"
 msgstr "Livelli effetto salvati in %s"
 
-#: ../app/core/gimpimage.c:3168
+#: ../app/core/gimpimage.c:3167
 #, c-format
 msgid "Layer groups were added in %s"
 msgstr "Gruppi livello aggiunti in %s"
 
-#: ../app/core/gimpimage.c:3175
+#: ../app/core/gimpimage.c:3174
 #, c-format
 msgid "Masks on layer groups were added in %s"
 msgstr "Maschere su gruppi livello aggiunte in %s"
 
-#: ../app/core/gimpimage.c:3182
+#: ../app/core/gimpimage.c:3181
 #, c-format
 msgid "Position locks on layer groups were added in %s"
 msgstr "Blocchi posizionali su gruppi livello aggiunti in %s"
 
-#: ../app/core/gimpimage.c:3189
+#: ../app/core/gimpimage.c:3188
 #, c-format
 msgid "Alpha channel locks on layer groups were added in %s"
 msgstr "Blocchi canale alfa su gruppi livello aggiunti in %s"
 
-#: ../app/core/gimpimage.c:3197 ../app/core/gimpimage.c:3291
+#: ../app/core/gimpimage.c:3196 ../app/core/gimpimage.c:3290
 #, c-format
 msgid "Visibility locks were added in %s"
 msgstr "Blocchi di visibilità aggiunti in %s"
 
-#: ../app/core/gimpimage.c:3208
+#: ../app/core/gimpimage.c:3207
 #, c-format
 msgid "Format of font information in text layer was changed in %s"
 msgstr "Formato informazioni del font nel livello testo cambiate in %s"
 
-#: ../app/core/gimpimage.c:3216
+#: ../app/core/gimpimage.c:3215
 #, c-format
 msgid "Layer effects were added in %s"
 msgstr "Livelli effetto aggiunti in %s"
 
-#: ../app/core/gimpimage.c:3228
+#: ../app/core/gimpimage.c:3227
 #, c-format
 msgid "A new perceptual blending space was added in %s"
 msgstr "Nuovo spazio di fusione percettivo aggiunto in %s"
 
-#: ../app/core/gimpimage.c:3242
+#: ../app/core/gimpimage.c:3241
 #, c-format
 msgid "Vector layers were added in %s"
 msgstr "Livelli vettoriali aggiunti in %s"
 
-#: ../app/core/gimpimage.c:3250
+#: ../app/core/gimpimage.c:3249
 #, c-format
 msgid "Link layers were added in %s"
 msgstr "Gruppi livello aggiunti in %s"
 
-#: ../app/core/gimpimage.c:3274
+#: ../app/core/gimpimage.c:3273
 #, c-format
 msgid "Transformed text layers were added in %s"
 msgstr "Livelli testo trasformati aggiunti in %s"
 
-#: ../app/core/gimpimage.c:3308
+#: ../app/core/gimpimage.c:3307
 #, c-format
 msgid "Multiple path selection was added in %s"
 msgstr "Selezione di tracciati multipli aggiunta in %s"
 
-#: ../app/core/gimpimage.c:3320
+#: ../app/core/gimpimage.c:3319
 #, c-format
 msgid "Storing color tags in path was added in %s"
 msgstr "Memorizzazione marcature colore nei tracciati aggiunta in %s"
 
-#: ../app/core/gimpimage.c:3327
+#: ../app/core/gimpimage.c:3326
 #, c-format
 msgid "Storing locks in path was added in %s"
 msgstr "Memorizzazione blocchi nei tracciati aggiunta in %s"
 
-#: ../app/core/gimpimage.c:3341
+#: ../app/core/gimpimage.c:3340
 #, c-format
 msgid "High bit-depth images were added in %s"
 msgstr "Immagini ad alta profondità di colore aggiunte in %s"
 
-#: ../app/core/gimpimage.c:3349
+#: ../app/core/gimpimage.c:3348
 #, c-format
 msgid "Encoding of high bit-depth images was fixed in %s"
 msgstr "Codifica immagini ad alta profondità di colore sistemata in %s"
 
-#: ../app/core/gimpimage.c:3357
+#: ../app/core/gimpimage.c:3356
 #, c-format
 msgid "Internal zlib compression was added in %s"
 msgstr "La compressione interna zlib è stata aggiunta in %s"
 
-#: ../app/core/gimpimage.c:3374
+#: ../app/core/gimpimage.c:3373
 #, c-format
 msgid "Support for image files larger than 4GB was added in %s"
 msgstr "Supporto per file immagine più grandi di 4GB aggiunto in %s"
 
-#: ../app/core/gimpimage.c:3381
+#: ../app/core/gimpimage.c:3380
 #, c-format
 msgid "Multiple layer selection was added in %s"
 msgstr "Selezione di livelli multipli aggiunta in %s"
 
-#: ../app/core/gimpimage.c:3398
+#: ../app/core/gimpimage.c:3397
 #, c-format
 msgid "Off-canvas guides added in %s"
 msgstr "Guide fuori area di disegno aggiunte in %s"
 
-#: ../app/core/gimpimage.c:3409
+#: ../app/core/gimpimage.c:3408
 #, c-format
 msgid "Item set and pattern search in item's name were added in %s"
 msgstr ""
 "Set elementi e ricerca del modello del nome dell'elemento aggiunti in %s"
 
-#: ../app/core/gimpimage.c:3415
+#: ../app/core/gimpimage.c:3414
 #, c-format
 msgid "Multiple channel selection was added in %s"
 msgstr "Selezione di canali multipli aggiunta in %s"
 
-#: ../app/core/gimpimage.c:3550
+#: ../app/core/gimpimage.c:3549
 msgctxt "undo-type"
 msgid "Change Image Resolution"
 msgstr "Cambia risoluzione immagine"
 
-#: ../app/core/gimpimage.c:3602
+#: ../app/core/gimpimage.c:3601
 msgctxt "undo-type"
 msgid "Change Image Unit"
 msgstr "Cambia unità immagine"
 
-#: ../app/core/gimpimage.c:4649
+#: ../app/core/gimpimage.c:4648
 #, c-format
 msgid ""
 "'gimp-comment' parasite validation failed: comment contains invalid UTF-8"
@@ -14451,47 +14561,47 @@ msgstr ""
 "validazione parassita 'gimp-comment' fallita: il commento contiene UTF-8 non "
 "valido"
 
-#: ../app/core/gimpimage.c:4711
+#: ../app/core/gimpimage.c:4710
 msgctxt "undo-type"
 msgid "Attach Parasite to Image"
 msgstr "Allega parassita all'immagine"
 
-#: ../app/core/gimpimage.c:4756
+#: ../app/core/gimpimage.c:4755
 msgctxt "undo-type"
 msgid "Remove Parasite from Image"
 msgstr "Rimuovi parassita dall'immagine"
 
-#: ../app/core/gimpimage.c:5729
+#: ../app/core/gimpimage.c:5728
 msgctxt "undo-type"
 msgid "Add Layer"
 msgstr "Aggiungi livello"
 
-#: ../app/core/gimpimage.c:5789 ../app/core/gimpimage.c:5820
+#: ../app/core/gimpimage.c:5788 ../app/core/gimpimage.c:5819
 msgctxt "undo-type"
 msgid "Remove Layer"
 msgstr "Rimuovi livello"
 
-#: ../app/core/gimpimage.c:5814
+#: ../app/core/gimpimage.c:5813
 msgctxt "undo-type"
 msgid "Remove Floating Selection"
 msgstr "Rimuovi selezione fluttuante"
 
-#: ../app/core/gimpimage.c:5977
+#: ../app/core/gimpimage.c:5976
 msgctxt "undo-type"
 msgid "Add Channel"
 msgstr "Aggiungi canale"
 
-#: ../app/core/gimpimage.c:6007 ../app/core/gimpimage.c:6035
+#: ../app/core/gimpimage.c:6006 ../app/core/gimpimage.c:6034
 msgctxt "undo-type"
 msgid "Remove Channel"
 msgstr "Rimuovi canale"
 
-#: ../app/core/gimpimage.c:6097
+#: ../app/core/gimpimage.c:6096
 msgctxt "undo-type"
 msgid "Add Path"
 msgstr "Aggiungi tracciato"
 
-#: ../app/core/gimpimage.c:6132 ../app/core/gimpimage.c:6140
+#: ../app/core/gimpimage.c:6131 ../app/core/gimpimage.c:6139
 msgctxt "undo-type"
 msgid "Remove Path"
 msgstr "Rimuovi tracciato"
@@ -14855,7 +14965,7 @@ msgstr "Impossibile aprire la miniatura '%s': %s."
 
 #: ../app/core/gimpitem.c:2015 ../app/core/gimpitem.c:2082
 #: ../app/display/gimpdisplayshell-dnd.c:383
-#: ../app/tools/gimptransformtool.c:730
+#: ../app/tools/gimptransformtool.c:731
 #: ../app/widgets/gimpdrawabletreeview-filters.c:831
 msgid "A selected layer's pixels are locked."
 msgstr "I pixel di un livello selezionato sono bloccati."
@@ -15074,43 +15184,43 @@ msgstr "Maschera di livello a selezione"
 msgid "Cannot rename layer masks."
 msgstr "Impossibile rinominare le maschere di livello."
 
-#: ../app/core/gimplineart.c:342 ../app/core/gimplineart.c:343
+#: ../app/core/gimplineart.c:345 ../app/core/gimplineart.c:346
 msgid "Select transparent pixels instead of gray ones"
 msgstr "Seleziona i pixel trasparenti invece di quelli grigi"
 
-#: ../app/core/gimplineart.c:349 ../app/tools/gimpbucketfilloptions.c:236
+#: ../app/core/gimplineart.c:352 ../app/tools/gimpbucketfilloptions.c:236
 msgid "Line art detection threshold"
 msgstr "Soglia rilevamento tratteggio"
 
-#: ../app/core/gimplineart.c:350 ../app/tools/gimpbucketfilloptions.c:237
+#: ../app/core/gimplineart.c:353 ../app/tools/gimpbucketfilloptions.c:237
 msgid "Threshold to detect contour (higher values will include more pixels)"
 msgstr "Soglia di rilevamento contorno (valori alti includeranno più pixel)"
 
-#: ../app/core/gimplineart.c:356 ../app/tools/gimpbucketfilloptions.c:243
+#: ../app/core/gimplineart.c:359 ../app/tools/gimpbucketfilloptions.c:243
 msgid "Maximum growing size"
 msgstr "Massima dimensione crescita"
 
-#: ../app/core/gimplineart.c:357 ../app/tools/gimpbucketfilloptions.c:244
+#: ../app/core/gimplineart.c:360 ../app/tools/gimpbucketfilloptions.c:244
 msgid "Maximum number of pixels grown under the line art"
 msgstr "Numero massimo di crescita pixel sotto il tratteggio"
 
-#: ../app/core/gimplineart.c:363 ../app/core/gimplineart.c:364
+#: ../app/core/gimplineart.c:366 ../app/core/gimplineart.c:367
 msgid "Whether or not we should perform the closing step"
 msgstr "Se dobbiamo o meno eseguire la fase di chiusura"
 
-#: ../app/core/gimplineart.c:370
+#: ../app/core/gimplineart.c:373
 msgid "Maximum curved closing length"
 msgstr "Lunghezza massima chiusura curva"
 
-#: ../app/core/gimplineart.c:371
+#: ../app/core/gimplineart.c:374
 msgid "Maximum curved length (in pixels) to close the line art"
 msgstr "Lunghezza massima curva (in pixel) per chiudere il tratteggio"
 
-#: ../app/core/gimplineart.c:377
+#: ../app/core/gimplineart.c:380
 msgid "Maximum straight closing length"
 msgstr "Lunghezza massima chiusura diritta"
 
-#: ../app/core/gimplineart.c:378
+#: ../app/core/gimplineart.c:381
 msgid "Maximum straight length (in pixels) to close the line art"
 msgstr "Lunghezza massima retta (in pixel) per chiudere il tratteggio"
 
@@ -15885,29 +15995,29 @@ msgstr ""
 msgid "_Help"
 msgstr "_Aiuto"
 
-#: ../app/dialogs/about-dialog.c:565
+#: ../app/dialogs/about-dialog.c:556
 msgid "Update available!"
 msgstr "Aggiornamento disponibile!"
 
 #. This is actually a new revision of current version.
-#: ../app/dialogs/about-dialog.c:595
+#: ../app/dialogs/about-dialog.c:586
 #, c-format
 msgid "Download GIMP %s revision %d (released on %s)\n"
 msgstr "Scarica GIMP %s versione %d (pubblicato il %s)\n"
 
 #. Translators: <> tags are Pango markup. Please keep these
 #. * markups in your translation.
-#: ../app/dialogs/about-dialog.c:605
+#: ../app/dialogs/about-dialog.c:596
 #, c-format
 msgid "<u>Release comment</u>: <i>%s</i>"
 msgstr "<u>Commento della versione</u>: <i>%s</i>"
 
-#: ../app/dialogs/about-dialog.c:610
+#: ../app/dialogs/about-dialog.c:601
 #, c-format
 msgid "Download GIMP %s (released on %s)\n"
 msgstr "Scarica GIMP %s (pubblicato il %s)\n"
 
-#: ../app/dialogs/about-dialog.c:635 ../app/dialogs/about-dialog.c:658
+#: ../app/dialogs/about-dialog.c:626 ../app/dialogs/about-dialog.c:649
 msgid "Check for updates"
 msgstr "Controlla gli aggiornamenti"
 
@@ -15915,7 +16025,7 @@ msgstr "Controlla gli aggiornamenti"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: ../app/dialogs/about-dialog.c:679
+#: ../app/dialogs/about-dialog.c:670
 #, c-format
 msgid "Last checked on %s at %s"
 msgstr "Ultimo controllo su %s il %s"
@@ -15924,30 +16034,30 @@ msgstr "Ultimo controllo su %s il %s"
 #. * representation (e.g., 12/31/99), second is the time in the
 #. * locale's time representation (e.g., 23:13:48).
 #.
-#: ../app/dialogs/about-dialog.c:685
+#: ../app/dialogs/about-dialog.c:676
 #, c-format
 msgid "Up to date as of %s at %s"
 msgstr "Aggiornato al %s alle %s"
 
-#: ../app/dialogs/about-dialog.c:913
+#: ../app/dialogs/about-dialog.c:904
 msgid "GIMP is brought to you by"
 msgstr "GIMP è stato realizzato da"
 
-#: ../app/dialogs/about-dialog.c:986
+#: ../app/dialogs/about-dialog.c:977
 msgid "This is a test release build"
 msgstr "Questa è una versione in sviluppo di prova"
 
-#: ../app/dialogs/about-dialog.c:988
+#: ../app/dialogs/about-dialog.c:979
 msgid "This is a development build"
 msgstr "Questa è una versione in sviluppo"
 
-#: ../app/dialogs/about-dialog.c:994
-#: ../app/display/gimpdisplayshell-callbacks.c:667
+#: ../app/dialogs/about-dialog.c:985
+#: ../app/display/gimpdisplayshell-callbacks.c:688
 #, c-format
 msgid "Merge Request !%d - Commit %s"
 msgstr "Richiesta di merge !%d - Commit %s"
 
-#: ../app/dialogs/about-dialog.c:996
+#: ../app/dialogs/about-dialog.c:987
 #, c-format
 msgid ""
 "%s\n"
@@ -15956,13 +16066,13 @@ msgstr ""
 "%s\n"
 "<a href='%s/-/merge_requests/%d'>%s</a>"
 
-#: ../app/dialogs/about-dialog.c:999
-#: ../app/display/gimpdisplayshell-callbacks.c:670
+#: ../app/dialogs/about-dialog.c:990
+#: ../app/display/gimpdisplayshell-callbacks.c:691
 #, c-format
 msgid "Commit %s"
 msgstr "Commit %s"
 
-#: ../app/dialogs/about-dialog.c:1000
+#: ../app/dialogs/about-dialog.c:991
 #, c-format
 msgid ""
 "%s\n"
@@ -15971,65 +16081,65 @@ msgstr ""
 "%s\n"
 "%s"
 
-#: ../app/dialogs/about-dialog.c:1111
+#: ../app/dialogs/about-dialog.c:1130
 msgid "built from source"
 msgstr "creato da sorgente"
 
 #. Translators: build id, revision number
-#: ../app/dialogs/about-dialog.c:1114
+#: ../app/dialogs/about-dialog.c:1133
 #, c-format
 msgid "%s revision %d"
 msgstr "%s revisione %d"
 
-#: ../app/dialogs/about-dialog.c:1121 ../app/dialogs/module-dialog.c:366
+#: ../app/dialogs/about-dialog.c:1140 ../app/dialogs/module-dialog.c:366
 msgid "Version:"
 msgstr "Versione:"
 
-#: ../app/dialogs/about-dialog.c:1123
+#: ../app/dialogs/about-dialog.c:1149
 msgid "OS:"
 msgstr "SO:"
 
-#: ../app/dialogs/about-dialog.c:1125 ../app/dialogs/about-dialog.c:1156
+#: ../app/dialogs/about-dialog.c:1151 ../app/dialogs/about-dialog.c:1184
 msgid "unknown"
 msgstr "sconosciuto"
 
 #. Translators: total RAM, then how much of it is free
-#: ../app/dialogs/about-dialog.c:1142 ../app/dialogs/about-dialog.c:1149
-#: ../app/dialogs/about-dialog.c:1156
+#: ../app/dialogs/about-dialog.c:1168 ../app/dialogs/about-dialog.c:1175
+#: ../app/dialogs/about-dialog.c:1183
 msgid "Memory:"
 msgstr "Memoria:"
 
-#: ../app/dialogs/about-dialog.c:1143
+#: ../app/dialogs/about-dialog.c:1169
 #, c-format
 msgid "%s (%s free)"
 msgstr "%s (%s libera)"
 
-#: ../app/dialogs/about-dialog.c:1178
+#: ../app/dialogs/about-dialog.c:1206
 msgid "Swap:"
 msgstr "Swap:"
 
-#: ../app/dialogs/about-dialog.c:1179
+#: ../app/dialogs/about-dialog.c:1207
 #, c-format
 msgid "%s free on partition"
 msgstr "%s libera sulla partizione"
 
-#: ../app/dialogs/about-dialog.c:1189
+#: ../app/dialogs/about-dialog.c:1217
 msgid "Library Versions:"
 msgstr "Versioni libreria:"
 
-#: ../app/dialogs/about-dialog.c:1263 ../app/dialogs/about-dialog.c:1321
+#: ../app/dialogs/about-dialog.c:1295 ../app/dialogs/about-dialog.c:1357
 msgid "Copy Version Information"
 msgstr "Copia informazioni sulla versione"
 
-#: ../app/dialogs/about-dialog.c:1318
+#: ../app/dialogs/about-dialog.c:1354
 msgid "Version Information"
 msgstr "Informazioni sulla versione"
 
-#: ../app/dialogs/about-dialog.c:1320
+#: ../app/dialogs/about-dialog.c:1356
 msgid "_Copy"
 msgstr "_Copia"
 
-#: ../app/dialogs/about-dialog.c:1376
+#: ../app/dialogs/about-dialog.c:1412
 msgid "Copied Version Information"
 msgstr "Informazioni sulla versione copiate"
 
@@ -16312,8 +16422,8 @@ msgid ""
 "Are you sure you want to remove '%s' from the list and delete it on disk?"
 msgstr "Sicuri di voler eliminare \"%s\" dall'elenco e dal disco?"
 
-#: ../app/dialogs/dialogs-constructors.c:238 ../app/gui/gui.c:197
-#: ../app/gui/gui-message.c:275
+#: ../app/dialogs/dialogs-constructors.c:238 ../app/gui/gui.c:210
+#: ../app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "Messaggio GIMP"
 
@@ -16386,34 +16496,70 @@ msgstr "PP/SF"
 msgid "FG/BG Color"
 msgstr "Colore PP/SF"
 
-#: ../app/dialogs/extensions-dialog.c:76
+#: ../app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "Estensioni"
 
 #. "gimp-extensions-installed",
-#: ../app/dialogs/extensions-dialog.c:111
-#: ../app/dialogs/extensions-dialog.c:112
+#: ../app/dialogs/extensions-dialog.c:142
+#: ../app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "Estensioni installate"
 
-#: ../app/dialogs/extensions-dialog.c:127
-#: ../app/dialogs/extensions-dialog.c:128
+#: ../app/dialogs/extensions-dialog.c:159
+#: ../app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "Estensione di sistema"
 
-#: ../app/dialogs/extensions-dialog.c:143
-#: ../app/dialogs/extensions-dialog.c:144
+#: ../app/dialogs/extensions-dialog.c:176
+#: ../app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "Installa estensioni"
 
-#: ../app/dialogs/extensions-dialog.c:161
+#: ../app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "Cerca estensioni:"
 
-#: ../app/dialogs/extensions-dialog.c:177
+#: ../app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "Cerca le estensioni che corrispondono a queste parole chiave"
+
+#: ../app/dialogs/extensions-dialog.c:269
+#, c-format
+msgid "You just installed: %s (%s)"
+msgstr "È stato installato: %s (%s)"
+
+#: ../app/dialogs/extensions-dialog.c:313
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. You are trying to "
+"downgrade to version %s. Proceed anyway?"
+msgstr "L'estensione \"%s\" (versione %s) è già installata. Si sta effettuando la retrocessione alla versione %s. Procedere comunque?"
+
+#: ../app/dialogs/extensions-dialog.c:316
+msgid "Downgrade"
+msgstr "Retrocedi"
+
+#: ../app/dialogs/extensions-dialog.c:320
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. Upgrade to version "
+"%s?"
+msgstr "L'estensione \"%s\" (versione %s) è già installata. Aggiornare alla versione %s?"
+
+#: ../app/dialogs/extensions-dialog.c:325
+msgid "Upgrade"
+msgstr "Aggiorna"
+
+#: ../app/dialogs/extensions-dialog.c:329
+#, c-format
+msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
+msgstr "L'estensione \"%s\" (versione %s) è già installata. Sovrascrivere?"
+
+#: ../app/dialogs/extensions-dialog.c:332
+msgid "Overwrite"
+msgstr "Sovrascrivi"
 
 #: ../app/dialogs/file-open-dialog.c:142 ../app/dialogs/file-open-dialog.c:168
 #: ../app/dialogs/file-open-dialog.c:291
@@ -17713,7 +17859,7 @@ msgid "Item search"
 msgstr "Ricerca elementi"
 
 #. Keyboard Shortcuts
-#: ../app/dialogs/preferences-dialog.c:1976 ../app/menus/menus.c:679
+#: ../app/dialogs/preferences-dialog.c:1976 ../app/menus/menus.c:693
 msgid "Keyboard Shortcuts"
 msgstr "Tasti scorciatoia"
 
@@ -18482,7 +18628,7 @@ msgstr "Formato della barra di stato dell'immagine"
 
 #. Input Devices
 #: ../app/dialogs/preferences-dialog.c:3402
-#: ../app/dialogs/preferences-dialog.c:3403 ../app/menus/menus.c:672
+#: ../app/dialogs/preferences-dialog.c:3403 ../app/menus/menus.c:686
 msgid "Input Devices"
 msgstr "Dispositivi di ingresso"
 
@@ -19475,7 +19621,7 @@ msgid "Y"
 msgstr "Y"
 
 #. Units
-#: ../app/display/gimpcursorview.c:249 ../app/menus/menus.c:693
+#: ../app/display/gimpcursorview.c:249 ../app/menus/menus.c:707
 msgid "Units"
 msgstr "Unità"
 
@@ -19497,32 +19643,32 @@ msgstr "A"
 msgid "_Sample Merged"
 msgstr "Campione fu_so"
 
-#: ../app/display/gimpdisplayshell.c:557
+#: ../app/display/gimpdisplayshell.c:565
 msgid "Access the image menu"
 msgstr "Accedi al menu immagine"
 
-#: ../app/display/gimpdisplayshell.c:720
+#: ../app/display/gimpdisplayshell.c:728
 msgid "Zoom image when window size changes"
 msgstr "Zooma l'immagine quando cambia la dimensione della finestra"
 
-#: ../app/display/gimpdisplayshell.c:749
+#: ../app/display/gimpdisplayshell.c:757
 msgid "Toggle Quick Mask"
 msgstr "Commuta maschera veloce"
 
-#: ../app/display/gimpdisplayshell.c:764
+#: ../app/display/gimpdisplayshell.c:772
 msgid "Navigate the image display"
 msgstr "Naviga nella finestra immagine"
 
-#: ../app/display/gimpdisplayshell.c:818 ../app/display/gimpdisplayshell.c:1608
+#: ../app/display/gimpdisplayshell.c:826 ../app/display/gimpdisplayshell.c:1616
 #: ../app/widgets/gimptoolbox.c:273
 msgid "Drop image files here to open them"
 msgstr "Trascina e rilascia qui i file immagine per aprirli"
 
-#: ../app/display/gimpdisplayshell-callbacks.c:660
+#: ../app/display/gimpdisplayshell-callbacks.c:681
 msgid "Unstable Development Version"
 msgstr "Versione in sviluppo instabile"
 
-#: ../app/display/gimpdisplayshell-callbacks.c:661
+#: ../app/display/gimpdisplayshell-callbacks.c:682
 msgid ""
 "Please test bugs against latest git master branch before reporting them."
 msgstr ""
@@ -19594,8 +19740,8 @@ msgid "The image has been exported to '%s'."
 msgstr "L'immagine è stata esportata su \"%s\"."
 
 #: ../app/display/gimpdisplayshell-dnd.c:257
-#: ../app/display/gimpdisplayshell-dnd.c:787
-#: ../app/display/gimpdisplayshell-dnd.c:846
+#: ../app/display/gimpdisplayshell-dnd.c:790
+#: ../app/display/gimpdisplayshell-dnd.c:849
 msgid "Drop New Layer"
 msgstr "Nuovo livello"
 
@@ -19645,9 +19791,9 @@ msgctxt "undo-type"
 msgid "Drop color to layer"
 msgstr "Rilascia il colore sul livello"
 
-#: ../app/display/gimpdisplayshell-dnd.c:820
-#: ../app/display/gimpdisplayshell-dnd.c:837
-#: ../app/widgets/gimplayertreeview.c:932 ../app/widgets/gimptoolbox-dnd.c:296
+#: ../app/display/gimpdisplayshell-dnd.c:823
+#: ../app/display/gimpdisplayshell-dnd.c:840
+#: ../app/widgets/gimplayertreeview.c:932 ../app/widgets/gimptoolbox-dnd.c:298
 msgid "Dropped Buffer"
 msgstr "Buffer rilasciato"
 
@@ -19734,14 +19880,14 @@ msgstr "(pulito)"
 
 #: ../app/display/gimpdisplayshell-title.c:410
 #: ../app/display/gimpdisplayshell-title.c:419
-#: ../app/widgets/gimpactiongroup.c:1205
+#: ../app/widgets/gimpactiongroup.c:1219
 #: ../app/widgets/gimpbuffersourcebox.c:166
 #: ../app/widgets/gimpbuffersourcebox.c:296
 #: ../app/widgets/gimpdeviceinfo.c:1150 ../app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
 msgstr "(nessuna)"
 
-#: ../app/display/gimpdisplayshell-tool-events.c:1860
+#: ../app/display/gimpdisplayshell-tool-events.c:1866
 #, c-format
 msgid "Layer picked: '%s'"
 msgstr "Livello prelevato: \"%s\""
@@ -20296,65 +20442,6 @@ msgstr "\"%s:\" non è uno schema URI valido"
 msgid "Invalid character sequence in URI"
 msgstr "Carattere non valido in sequenza URI"
 
-#: ../app/file-data/file-data-gex.c:147
-#, c-format
-msgid "Absolute path are forbidden in GIMP extension '%s': %s"
-msgstr "Percorsi assoluti vietati nell'estensione GIMP \"%s\": %s"
-
-#: ../app/file-data/file-data-gex.c:162
-#, c-format
-msgid "File not allowed in root of GIMP extension '%s': %s"
-msgstr "File non permesso nella radice dell'estensione GIMP \"%s\": %s"
-
-#: ../app/file-data/file-data-gex.c:175
-#, c-format
-msgid "File not in GIMP extension '%s' folder id '%s': %s"
-msgstr "File non nell'estensione GIMP \"%s\" id cartella \"%s\": %s"
-
-#: ../app/file-data/file-data-gex.c:266 ../app/file-data/file-data-gex.c:273
-#, c-format
-msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
-msgstr ""
-"Il file \"mimetype\" deve essere un file normale con estensione '%s' in GIMP."
-
-#: ../app/file-data/file-data-gex.c:289 ../app/file-data/file-data-gex.c:330
-#: ../app/file-data/file-data-gex.c:491 ../app/file-data/file-data-gex.c:509
-#: ../app/file-data/file-data-gex.c:526 ../app/file-data/file-data-gex.c:540
-#, c-format
-msgid "Fatal error when uncompressing GIMP extension '%s': %s"
-msgstr ""
-"Errore fatale durante la decompressione dell'estensione GIMP \"%s\": %s"
-
-#: ../app/file-data/file-data-gex.c:308
-#, c-format
-msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"image/gimp-x-"
-"gex\"."
-msgstr ""
-"Il file \"mimetype\" nell'estensione '%s' di GIMP non contiene \"image/gimp-"
-"x-gex\"."
-
-#: ../app/file-data/file-data-gex.c:373
-#, c-format
-msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
-msgstr ""
-"Nell'estensione GIMP \"%s\" la cartella (%s) è diversa dall'id AppStream: %s"
-
-#: ../app/file-data/file-data-gex.c:387
-#, c-format
-msgid "GIMP extension '%s' requires an AppStream file: %s"
-msgstr "L'estensione GIMP \"%s\" richiede un file AppStream: %s"
-
-#: ../app/file-data/file-data-gex.c:400 ../app/file-data/file-data-gex.c:550
-#, c-format
-msgid "Invalid GIMP extension '%s': %s"
-msgstr "Estensione GIMP non valida \"%s\": %s"
-
-#: ../app/file-data/file-data-gex.c:518
-#, c-format
-msgid "Warning when uncompressing GIMP extension '%s': %s\n"
-msgstr "Avvertimento durante la decompressione dell'estensione GIMP '%s': %s\n"
-
 #: ../app/file-data/file-data-gih.c:300
 #, c-format
 msgid "Negative x offset: %d for layer %s corrected."
@@ -20365,19 +20452,19 @@ msgstr "Spostamento X negativo: %d per il livello %s corretto."
 msgid "Negative y offset: %d for layer %s corrected."
 msgstr "Spostamento Y negativo: %d per il livello %s corretto."
 
-#: ../app/file-data/file-data.c:60 ../app/file-data/file-data.c:116
+#: ../app/file-data/file-data.c:61 ../app/file-data/file-data.c:117
 msgid "GIMP brush"
 msgstr "Pennello GIMP"
 
-#: ../app/file-data/file-data.c:192 ../app/file-data/file-data.c:245
+#: ../app/file-data/file-data.c:193 ../app/file-data/file-data.c:246
 msgid "GIMP brush (animated)"
 msgstr "Pennello GIMP (animato)"
 
-#: ../app/file-data/file-data.c:328 ../app/file-data/file-data.c:380
+#: ../app/file-data/file-data.c:329 ../app/file-data/file-data.c:381
 msgid "GIMP pattern"
 msgstr "Motivo GIMP"
 
-#: ../app/file-data/file-data.c:450
+#: ../app/file-data/file-data.c:451
 msgid "GIMP extension"
 msgstr "Estensione GIMP"
 
@@ -20390,7 +20477,7 @@ msgstr "Estensione GIMP"
 #: ../app/gegl/gimp-babl.c:196 ../app/gegl/gimp-babl.c:197
 #: ../app/gegl/gimp-babl.c:198 ../app/gegl/gimp-babl.c:199
 #: ../app/gegl/gimp-babl.c:200 ../app/gegl/gimp-babl.c:201
-#: ../app/plug-in/gimppluginprocedure.c:1166
+#: ../app/plug-in/gimppluginprocedure.c:1170
 msgid "RGB"
 msgstr "RGB"
 
@@ -20415,7 +20502,7 @@ msgstr "RGB-alpha"
 #: ../app/gegl/gimp-babl.c:234 ../app/gegl/gimp-babl.c:235
 #: ../app/gegl/gimp-babl.c:236 ../app/gegl/gimp-babl.c:237
 #: ../app/gegl/gimp-babl.c:238 ../app/gegl/gimp-babl.c:239
-#: ../app/plug-in/gimppluginprocedure.c:1184
+#: ../app/plug-in/gimppluginprocedure.c:1188
 msgid "Grayscale"
 msgstr "Scala di grigi"
 
@@ -20477,7 +20564,7 @@ msgstr "Componente alfa"
 msgid "Indexed-alpha"
 msgstr "Alfa indicizzata"
 
-#: ../app/gegl/gimp-babl.c:352 ../app/plug-in/gimppluginprocedure.c:1202
+#: ../app/gegl/gimp-babl.c:352 ../app/plug-in/gimppluginprocedure.c:1206
 msgid "Indexed"
 msgstr "Indicizzata"
 
@@ -21393,19 +21480,19 @@ msgstr "Valore"
 msgid "The alpha value"
 msgstr "Il valore alfa"
 
-#: ../app/gui/gui.c:349
+#: ../app/gui/gui.c:362
 msgid "Image Recovery"
 msgstr "Recupero immagine"
 
-#: ../app/gui/gui.c:351
+#: ../app/gui/gui.c:364
 msgid "_Discard"
 msgstr "Abban_dona"
 
-#: ../app/gui/gui.c:352
+#: ../app/gui/gui.c:365
 msgid "_Recover"
 msgstr "_Recupera"
 
-#: ../app/gui/gui.c:367
+#: ../app/gui/gui.c:380
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr "Eeek! Sembra che GIMP sia ripartito dopo un crash!"
 
@@ -21415,7 +21502,7 @@ msgstr "Eeek! Sembra che GIMP sia ripartito dopo un crash!"
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: ../app/gui/gui.c:376
+#: ../app/gui/gui.c:389
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -21428,7 +21515,7 @@ msgstr[1] ""
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: ../app/gui/gui.c:647
+#: ../app/gui/gui.c:667
 msgid "Documents"
 msgstr "Documenti"
 
@@ -21493,7 +21580,7 @@ msgstr "Nessun motivo disponibile con questo strumento."
 
 #: ../app/paint/gimpcloneoptions.c:67 ../app/tools/gimpbucketfilloptions.c:214
 #: ../app/tools/gimpbucketfilloptions.c:760
-#: ../app/tools/gimpcloneoptions-gui.c:246
+#: ../app/tools/gimpcloneoptions-gui.c:243
 msgid "Source"
 msgstr "Sorgente"
 
@@ -21554,11 +21641,11 @@ msgstr "Dimensione macchia stilo"
 #. angle frame
 #: ../app/paint/gimpinkoptions.c:81 ../app/paint/gimpinkoptions.c:120
 #: ../app/paint/gimppaintoptions.c:227 ../app/tools/gimptransform3dtool.c:321
-#: ../app/tools/gimptransform3dtool.c:422 ../app/widgets/gimpbrusheditor.c:200
+#: ../app/tools/gimptransform3dtool.c:422 ../app/widgets/gimpbrusheditor.c:212
 msgid "Angle"
 msgstr "Angolo"
 
-#: ../app/paint/gimpinkoptions.c:100 ../app/widgets/gimpdynamicseditor.c:164
+#: ../app/paint/gimpinkoptions.c:100 ../app/widgets/gimpdynamicseditor.c:172
 #: ../app/widgets/gimpdynamicsoutputeditor.c:73
 msgid "Tilt"
 msgstr "Inclinazione"
@@ -21571,7 +21658,7 @@ msgstr "Inclinazione"
 msgid "Shape"
 msgstr "Forma"
 
-#: ../app/paint/gimpinkoptions.c:114 ../app/widgets/gimpbrusheditor.c:190
+#: ../app/paint/gimpinkoptions.c:114 ../app/widgets/gimpbrusheditor.c:202
 msgid "Aspect ratio"
 msgstr "Rapporto proporzioni"
 
@@ -21604,7 +21691,7 @@ msgid "Base Opacity"
 msgstr "Opacità base"
 
 #: ../app/paint/gimpmybrushoptions.c:122 ../app/paint/gimppaintoptions.c:241
-#: ../app/tools/gimpwarpoptions.c:99 ../app/widgets/gimpbrusheditor.c:180
+#: ../app/tools/gimpwarpoptions.c:99 ../app/widgets/gimpbrusheditor.c:192
 msgid "Hardness"
 msgstr "Durezza"
 
@@ -21661,7 +21748,7 @@ msgid "Aspect Ratio"
 msgstr "Rapporto proporzioni"
 
 #: ../app/paint/gimppaintoptions.c:234 ../app/tools/gimpwarpoptions.c:113
-#: ../app/widgets/gimpbrusheditor.c:210
+#: ../app/widgets/gimpbrusheditor.c:222
 #: ../app/widgets/gimpbrushfactoryview.c:102
 #: ../app/widgets/gimpgrideditor.c:181
 msgid "Spacing"
@@ -21894,7 +21981,7 @@ msgid "\"Registered\" alignment cannot paint on multiple drawables."
 msgstr ""
 "L'allineamento \"Registrato\" non può disegnare su più aree disegnabili."
 
-#: ../app/paint/gimpsourceoptions.c:102 ../app/tools/gimpcloneoptions-gui.c:301
+#: ../app/paint/gimpsourceoptions.c:102 ../app/tools/gimpcloneoptions-gui.c:298
 #: ../app/tools/gimphealtool.c:106
 msgid "Alignment"
 msgstr "Allineamento"
@@ -22185,8 +22272,8 @@ msgctxt "undo-type"
 msgid "Threshold"
 msgstr "Soglia"
 
-#: ../app/pdb/edit-cmds.c:93 ../app/pdb/edit-cmds.c:378
-#: ../app/pdb/edit-cmds.c:461
+#: ../app/pdb/edit-cmds.c:93 ../app/pdb/edit-cmds.c:380
+#: ../app/pdb/edit-cmds.c:463
 msgid "All specified drawables must belong to the same image."
 msgstr ""
 "Tutte le aree disegnabili specificate devono appartenere alla stessa "
@@ -22901,35 +22988,35 @@ msgstr "Inizializzazione plug-in"
 msgid "Starting Extensions"
 msgstr "Avvio estensioni"
 
-#: ../app/plug-in/gimppluginprocedure.c:1170
+#: ../app/plug-in/gimppluginprocedure.c:1174
 msgid "RGB without alpha"
 msgstr "RGB senza alfa"
 
-#: ../app/plug-in/gimppluginprocedure.c:1174
+#: ../app/plug-in/gimppluginprocedure.c:1178
 msgid "RGB with alpha"
 msgstr "RGB con alfa"
 
-#: ../app/plug-in/gimppluginprocedure.c:1188
+#: ../app/plug-in/gimppluginprocedure.c:1192
 msgid "Grayscale without alpha"
 msgstr "Scala di grigi senza alfa"
 
-#: ../app/plug-in/gimppluginprocedure.c:1192
+#: ../app/plug-in/gimppluginprocedure.c:1196
 msgid "Grayscale with alpha"
 msgstr "Scala di grigi con alfa"
 
-#: ../app/plug-in/gimppluginprocedure.c:1206
+#: ../app/plug-in/gimppluginprocedure.c:1210
 msgid "Indexed without alpha"
 msgstr "Indicizzata senza alfa"
 
-#: ../app/plug-in/gimppluginprocedure.c:1210
+#: ../app/plug-in/gimppluginprocedure.c:1214
 msgid "Indexed with alpha"
 msgstr "Indicizzata con alfa"
 
-#: ../app/plug-in/gimppluginprocedure.c:1221
+#: ../app/plug-in/gimppluginprocedure.c:1225
 msgid "This plug-in only works on the following layer types:"
 msgstr "Questo plug-in funziona solamente nei seguenti tipi di livelli:"
 
-#: ../app/plug-in/gimppluginprocedure.c:1586
+#: ../app/plug-in/gimppluginprocedure.c:1590
 #, c-format
 msgid ""
 "Calling error for '%s':\n"
@@ -22938,7 +23025,7 @@ msgstr ""
 "Errore di chiamata per \"%s\":\n"
 "%s"
 
-#: ../app/plug-in/gimppluginprocedure.c:1598
+#: ../app/plug-in/gimppluginprocedure.c:1602
 #, c-format
 msgid ""
 "Execution error for '%s':\n"
@@ -23905,7 +23992,7 @@ msgstr ""
 "Riempie la posizione originale\n"
 "della gabbia con un colore"
 
-#: ../app/tools/gimpcagetool.c:164 ../app/tools/gimpcagetool.c:1258
+#: ../app/tools/gimpcagetool.c:164 ../app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "Trasformazione gabbia"
 
@@ -23934,43 +24021,43 @@ msgstr "L'oggetto attivo non è visibile."
 msgid "Press ENTER to commit the transform"
 msgstr "Premere INVIO per confermare la trasformazione"
 
-#: ../app/tools/gimpcagetool.c:1172
+#: ../app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "Calcolo coefficienti gabbia"
 
-#: ../app/tools/gimpcagetool.c:1301
+#: ../app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "Trasformazione gabbia"
 
-#: ../app/tools/gimpcloneoptions-gui.c:159
-#: ../app/tools/gimpcloneoptions-gui.c:267
+#: ../app/tools/gimpcloneoptions-gui.c:156
+#: ../app/tools/gimpcloneoptions-gui.c:264
 msgid "No source selected"
 msgstr "Nessuna sorgente selezionata"
 
-#: ../app/tools/gimpcloneoptions-gui.c:175
+#: ../app/tools/gimpcloneoptions-gui.c:172
 #, c-format
 msgid "Source: %d item to itself"
 msgid_plural "Source: %d items to themselves"
 msgstr[0] "Sorgente: %d elemento a se stesso"
 msgstr[1] "Sorgente: %d elementi a loro stessi"
 
-#: ../app/tools/gimpcloneoptions-gui.c:189
+#: ../app/tools/gimpcloneoptions-gui.c:186
 msgid "All composited visible layers"
 msgstr "Tutti i livelli visibili compositi"
 
-#: ../app/tools/gimpcloneoptions-gui.c:191
+#: ../app/tools/gimpcloneoptions-gui.c:188
 #, c-format
 msgid "All composited visible layers from '%s'"
 msgstr "Tutti i livelli visibili compositi da '%s'"
 
-#: ../app/tools/gimpcloneoptions-gui.c:197
+#: ../app/tools/gimpcloneoptions-gui.c:194
 #, c-format
 msgid "Source: %d item"
 msgid_plural "Source: %d items"
 msgstr[0] "Sorgente: %d elemento"
 msgstr[1] "Sorgente: %d elementi"
 
-#: ../app/tools/gimpcloneoptions-gui.c:202
+#: ../app/tools/gimpcloneoptions-gui.c:199
 #, c-format
 msgid "Source: %d item from '%s'"
 msgid_plural "Source: %d items from '%s'"
@@ -24501,7 +24588,7 @@ msgstr "Importa impostazioni '%s'"
 msgid "Export '%s' Settings"
 msgstr "Esporta impostazioni '%s'"
 
-#: ../app/tools/gimpfiltertool.c:2242 ../app/tools/gimpgradienttool.c:1389
+#: ../app/tools/gimpfiltertool.c:2242 ../app/tools/gimpgradienttool.c:1388
 #, c-format
 msgid "Editing '%s'..."
 msgstr "Modifica di '%s'..."
@@ -25199,7 +25286,7 @@ msgstr ""
 
 #: ../app/tools/gimpmagnifyoptions.c:92 ../app/tools/gimpshapeoptions.c:689
 #: ../app/tools/gimptransformoptions.c:97
-#: ../app/widgets/gimpdynamicseditor.c:163
+#: ../app/widgets/gimpdynamicseditor.c:171
 #: ../app/widgets/gimpdynamicsoutputeditor.c:72
 msgid "Direction"
 msgstr "Direzione"
@@ -26340,7 +26427,7 @@ msgstr "Nessun livello."
 msgid "Exactly one path must be selected."
 msgstr "Esattamente un tracciato deve essere selezionato."
 
-#: ../app/tools/gimptexttool-editor.c:1563
+#: ../app/tools/gimptexttool-editor.c:1565
 msgid "GIMP Text Editor"
 msgstr "Modifica del testo di GIMP"
 
@@ -26705,39 +26792,39 @@ msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr ""
 "Applicando la trasformazione si ingrandirà l'immagine di un fattore %g."
 
-#: ../app/tools/gimptransformtool.c:723
+#: ../app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "Nessun livello da trasformare."
 
-#: ../app/tools/gimptransformtool.c:732
+#: ../app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "La posizione e la dimensione di un livello selezionato sono bloccate."
 
-#: ../app/tools/gimptransformtool.c:746
+#: ../app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "La selezione non si interseca con un livello selezionato."
 
-#: ../app/tools/gimptransformtool.c:753
+#: ../app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "Nessuna selezione da trasformare."
 
-#: ../app/tools/gimptransformtool.c:768
+#: ../app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "Nessun tracciato da trasformare."
 
-#: ../app/tools/gimptransformtool.c:775
+#: ../app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "Le delineature del tracciato selezionato sono bloccate."
 
-#: ../app/tools/gimptransformtool.c:777
+#: ../app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "La posizone del tracciato selezionato è bloccata."
 
-#: ../app/tools/gimptransformtool.c:779
+#: ../app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "Il tracciato selezionato non ha tratti."
 
-#: ../app/tools/gimptransformtool.c:859
+#: ../app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "La trasformazione corrente non è valida"
 
@@ -27074,7 +27161,7 @@ msgstr "Smussa il warping"
 msgid "_Search:"
 msgstr "_Cerca:"
 
-#: ../app/widgets/gimpactiongroup.c:1200
+#: ../app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
@@ -27126,15 +27213,15 @@ msgstr ""
 msgid "Changing shortcut failed."
 msgstr "Fallito il cambiamento della scorciatoia."
 
-#: ../app/widgets/gimpbrusheditor.c:142
+#: ../app/widgets/gimpbrusheditor.c:154
 msgid "Shape:"
 msgstr "Forma:"
 
-#: ../app/widgets/gimpbrusheditor.c:170
+#: ../app/widgets/gimpbrusheditor.c:182
 msgid "Spikes"
 msgstr "Vertici"
 
-#: ../app/widgets/gimpbrusheditor.c:215
+#: ../app/widgets/gimpbrusheditor.c:227
 #: ../app/widgets/gimpbrushfactoryview.c:106
 msgid "Percentage of width of brush"
 msgstr "Percentuale di larghezza del pennello"
@@ -28275,7 +28362,7 @@ msgstr ""
 "La prossima volta che si connetterà questo dispositivo, verranno usate le "
 "impostazioni predefinite."
 
-#: ../app/widgets/gimpdeviceinfo.c:58 ../app/widgets/gimpdynamicseditor.c:161
+#: ../app/widgets/gimpdeviceinfo.c:58 ../app/widgets/gimpdynamicseditor.c:169
 #: ../app/widgets/gimpdynamicsoutputeditor.c:70
 msgid "Pressure"
 msgstr "Pressione"
@@ -28295,7 +28382,7 @@ msgstr "Inclinazione Y"
 #. * TODO: this should be actually tested with a device having such
 #. * feature.
 #.
-#: ../app/widgets/gimpdeviceinfo.c:68 ../app/widgets/gimpdynamicseditor.c:165
+#: ../app/widgets/gimpdeviceinfo.c:68 ../app/widgets/gimpdynamicseditor.c:173
 #: ../app/widgets/gimpdynamicsoutputeditor.c:74
 msgid "Wheel"
 msgstr "Rotellina"
@@ -28304,7 +28391,7 @@ msgstr "Rotellina"
 msgid "Distance"
 msgstr "Distanza"
 
-#: ../app/widgets/gimpdeviceinfo.c:70 ../app/widgets/gimpdynamicseditor.c:166
+#: ../app/widgets/gimpdeviceinfo.c:70 ../app/widgets/gimpdynamicseditor.c:174
 #: ../app/widgets/gimpdynamicsoutputeditor.c:75
 msgid "Rotation"
 msgstr "Rotazione"
@@ -28393,26 +28480,26 @@ msgstr "Striscia %d"
 msgid "Select Pad Event Action"
 msgstr "Seleziona l'azione evento del controllore"
 
-#: ../app/widgets/gimpdevicestatus.c:164
+#: ../app/widgets/gimpdevicestatus.c:173
 msgid "Save device status"
 msgstr "Salva lo stato dispositivo"
 
-#: ../app/widgets/gimpdevicestatus.c:632
+#: ../app/widgets/gimpdevicestatus.c:641
 #, c-format
 msgid "Foreground: %d, %d, %d (in color space of \"%s\")"
 msgstr "Primo piano: %d, %d, %d (nello spazio colore \"%s\")"
 
-#: ../app/widgets/gimpdevicestatus.c:636
+#: ../app/widgets/gimpdevicestatus.c:645
 #, c-format
 msgid "Foreground: %d, %d, %d (in sRGB)"
 msgstr "Primo piano: %d, %d, %d (in sRGB)"
 
-#: ../app/widgets/gimpdevicestatus.c:643
+#: ../app/widgets/gimpdevicestatus.c:652
 #, c-format
 msgid "Background: %d, %d, %d (in color space of \"%s\")"
 msgstr "Sfondo: %d, %d, %d (nello spazio colore \"%s\")"
 
-#: ../app/widgets/gimpdevicestatus.c:647
+#: ../app/widgets/gimpdevicestatus.c:656
 #, c-format
 msgid "Background: %d, %d, %d (in sRGB)"
 msgstr "Sfondo: %d, %d, %d (in sRGB)"
@@ -28465,11 +28552,11 @@ msgid "Configure this tab"
 msgstr "Configura questa scheda"
 
 #. Auto button
-#: ../app/widgets/gimpdockwindow.c:410
+#: ../app/widgets/gimpdockwindow.c:411
 msgid "Auto"
 msgstr "Auto"
 
-#: ../app/widgets/gimpdockwindow.c:421
+#: ../app/widgets/gimpdockwindow.c:422
 msgid ""
 "When enabled, the dialog automatically follows the image you are working on."
 msgstr ""
@@ -28531,27 +28618,27 @@ msgstr ""
 msgid "Cannot reorder a filter that is being edited."
 msgstr "Impossibile riordinare un filtro in fase di modifica."
 
-#: ../app/widgets/gimpdynamicseditor.c:162
+#: ../app/widgets/gimpdynamicseditor.c:170
 #: ../app/widgets/gimpdynamicsoutputeditor.c:71
 msgid "Velocity"
 msgstr "Velocità"
 
-#: ../app/widgets/gimpdynamicseditor.c:167
+#: ../app/widgets/gimpdynamicseditor.c:175
 #: ../app/widgets/gimpdynamicsoutputeditor.c:76
 msgid "Random"
 msgstr "Casualità"
 
-#: ../app/widgets/gimpdynamicseditor.c:168
+#: ../app/widgets/gimpdynamicseditor.c:176
 #: ../app/widgets/gimpdynamicsoutputeditor.c:77
 msgid "Fade"
 msgstr "Dissolvenza"
 
-#: ../app/widgets/gimpdynamicseditor.c:181
+#: ../app/widgets/gimpdynamicseditor.c:189
 msgid "Mapping matrix"
 msgstr "Matrice di mappatura"
 
-#: ../app/widgets/gimpdynamicseditor.c:314
-#: ../app/widgets/gimptoolpreseteditor.c:152
+#: ../app/widgets/gimpdynamicseditor.c:322
+#: ../app/widgets/gimptoolpreseteditor.c:165
 msgid "Icon:"
 msgstr "Icona:"
 
@@ -29114,11 +29201,11 @@ msgstr "Modifica colore tavolozza"
 msgid "Edit Color Palette Entry"
 msgstr "Modifica voce di colore tavolozza"
 
-#: ../app/widgets/gimppdbdialog.c:317
+#: ../app/widgets/gimppdbdialog.c:322
 msgid "The corresponding plug-in may have crashed."
 msgstr "Può essere andato in crash il plug-in corrispondente."
 
-#: ../app/widgets/gimppdbdialog.c:321
+#: ../app/widgets/gimppdbdialog.c:326
 #, c-format
 msgid ""
 "Unable to run %s callback.\n"
@@ -29648,7 +29735,7 @@ msgstr "Ricarica preimpostazioni strumento..."
 msgid "Delete Tool Preset..."
 msgstr "Cancella preimpostazioni strumento..."
 
-#: ../app/widgets/gimptoolpreseteditor.c:322
+#: ../app/widgets/gimptoolpreseteditor.c:335
 #, c-format
 msgid "%s Preset"
 msgstr "Preimpostazioni %s"
@@ -29722,12 +29809,12 @@ msgstr "%s (provare %s, %s, %s)"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: ../app/widgets/gimpwidgets-utils.c:1483
+#: ../app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "Interruttore \"%s\" acceso"
 
-#: ../app/widgets/gimpwidgets-utils.c:1485
+#: ../app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "Interruttore \"%s\" spento"
@@ -29737,7 +29824,7 @@ msgstr "Interruttore \"%s\" spento"
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: ../app/widgets/gimpwidgets-utils.c:1504
+#: ../app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "Selezionare \"%s\""
@@ -29745,27 +29832,27 @@ msgstr "Selezionare \"%s\""
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: ../app/widgets/gimpwidgets-utils.c:1535
+#: ../app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "Attiva lo strumento \"%s\""
 
-#: ../app/widgets/gimpwidgets-utils.c:2134
+#: ../app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "Scala di grigi incorporata (%s)"
 
-#: ../app/widgets/gimpwidgets-utils.c:2141
+#: ../app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "RGB incorporato (%s)"
 
-#: ../app/widgets/gimpwidgets-utils.c:2161
+#: ../app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "Scala di grigi preferita (%s)"
 
-#: ../app/widgets/gimpwidgets-utils.c:2170
+#: ../app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "RGB preferito (%s)"
@@ -30100,307 +30187,307 @@ msgctxt "edit-action"
 msgid "_Buffer"
 msgstr "_Buffer"
 
-#: ../menus/image-menu.ui.in.in:153
+#: ../menus/image-menu.ui.in.in:154
 msgctxt "select-action"
 msgid "_Select"
 msgstr "_Seleziona"
 
-#: ../menus/image-menu.ui.in.in:159
+#: ../menus/image-menu.ui.in.in:160
 msgctxt "view-action"
 msgid "_Float"
 msgstr "_Fluttuante"
 
-#: ../menus/image-menu.ui.in.in:186
+#: ../menus/image-menu.ui.in.in:187
 msgctxt "view-action"
 msgid "_View"
 msgstr "_Visualizza"
 
-#: ../menus/image-menu.ui.in.in:191
+#: ../menus/image-menu.ui.in.in:192
 msgctxt "view-action"
 msgid "_Zoom"
 msgstr "_Zoom"
 
-#: ../menus/image-menu.ui.in.in:216
+#: ../menus/image-menu.ui.in.in:217
 msgctxt "view-action"
 msgid "_Flip & Rotate"
 msgstr "Ri_fletti e ruota"
 
-#: ../menus/image-menu.ui.in.in:240
+#: ../menus/image-menu.ui.in.in:241
 msgctxt "view-action"
 msgid "Move to Screen"
 msgstr "Sposta sullo schermo"
 
-#: ../menus/image-menu.ui.in.in:249
+#: ../menus/image-menu.ui.in.in:250
 msgctxt "view-action"
 msgid "_Color Management"
 msgstr "Gestione del _colore"
 
-#: ../menus/image-menu.ui.in.in:256
+#: ../menus/image-menu.ui.in.in:257
 msgctxt "view-action"
 msgid "Display _Rendering Intent"
 msgstr "Intento di _rendering dello schermo"
 
-#: ../menus/image-menu.ui.in.in:288
+#: ../menus/image-menu.ui.in.in:289
 msgctxt "view-action"
 msgid "_Padding Color"
 msgstr "Colore di riem_pimento"
 
-#: ../menus/image-menu.ui.in.in:312
+#: ../menus/image-menu.ui.in.in:313
 msgctxt "image-action"
 msgid "_Image"
 msgstr "_Immagine"
 
-#: ../menus/image-menu.ui.in.in:319
+#: ../menus/image-menu.ui.in.in:320
 msgctxt "image-action"
 msgid "_Mode"
 msgstr "_Modalità"
 
-#: ../menus/image-menu.ui.in.in:325
+#: ../menus/image-menu.ui.in.in:326
 msgctxt "image-action"
 msgid "_Encoding"
 msgstr "_Codifica"
 
-#: ../menus/image-menu.ui.in.in:341
+#: ../menus/image-menu.ui.in.in:342
 msgctxt "image-action"
 msgid "Color Ma_nagement"
 msgstr "Gestio_ne del colore"
 
-#: ../menus/image-menu.ui.in.in:358
+#: ../menus/image-menu.ui.in.in:359
 msgctxt "image-action"
 msgid "Soft-Proofing Re_ndering Intent"
 msgstr "Intento di re_ndering provino video"
 
-#: ../menus/image-menu.ui.in.in:372
+#: ../menus/image-menu.ui.in.in:373
 msgctxt "image-action"
 msgid "_Transform"
 msgstr "_Trasforma"
 
-#: ../menus/image-menu.ui.in.in:405
+#: ../menus/image-menu.ui.in.in:406
 msgctxt "image-action"
 msgid "_Guides"
 msgstr "_Guide"
 
-#: ../menus/image-menu.ui.in.in:413
+#: ../menus/image-menu.ui.in.in:414
 msgctxt "image-action"
 msgid "Meta_data"
 msgstr "Meta_dati"
 
-#: ../menus/image-menu.ui.in.in:421
+#: ../menus/image-menu.ui.in.in:422
 msgctxt "layers-action"
 msgid "_Layer"
 msgstr "_Livelli"
 
-#: ../menus/image-menu.ui.in.in:447
+#: ../menus/image-menu.ui.in.in:448
 msgctxt "layers-action"
 msgid "Stac_k"
 msgstr "_Pila"
 
-#: ../menus/image-menu.ui.in.in:464
+#: ../menus/image-menu.ui.in.in:465
 msgctxt "layers-action"
 msgid "_Mask"
 msgstr "_Maschera"
 
-#: ../menus/image-menu.ui.in.in:486
+#: ../menus/image-menu.ui.in.in:487
 msgctxt "layers-action"
 msgid "Tr_ansparency"
 msgstr "Tr_asparenza"
 
-#: ../menus/image-menu.ui.in.in:504
+#: ../menus/image-menu.ui.in.in:505
 msgctxt "layers-action"
 msgid "_Transform"
 msgstr "_Trasforma"
 
-#: ../menus/image-menu.ui.in.in:534
+#: ../menus/image-menu.ui.in.in:535
 msgctxt "image-action"
 msgid "_Colors"
 msgstr "_Colori"
 
-#: ../menus/image-menu.ui.in.in:555
+#: ../menus/image-menu.ui.in.in:556
 msgctxt "image-action"
 msgid "_Auto"
 msgstr "_Auto"
 
-#: ../menus/image-menu.ui.in.in:563
+#: ../menus/image-menu.ui.in.in:564
 msgctxt "image-action"
 msgid "C_omponents"
 msgstr "C_omponenti"
 
-#: ../menus/image-menu.ui.in.in:569
+#: ../menus/image-menu.ui.in.in:570
 msgctxt "image-action"
 msgid "D_esaturate"
 msgstr "D_esatura"
 
-#: ../menus/image-menu.ui.in.in:576
+#: ../menus/image-menu.ui.in.in:577
 msgctxt "image-action"
 msgid "_Map"
 msgstr "_Mappa"
 
-#: ../menus/image-menu.ui.in.in:587
+#: ../menus/image-menu.ui.in.in:588
 msgctxt "image-action"
 msgid "_Tone Mapping"
 msgstr "Mappatura _tonale"
 
-#: ../menus/image-menu.ui.in.in:594
+#: ../menus/image-menu.ui.in.in:595
 msgctxt "image-action"
 msgid "I_nfo"
 msgstr "I_nfo"
 
-#: ../menus/image-menu.ui.in.in:612
+#: ../menus/image-menu.ui.in.in:613
 msgctxt "tools-action"
 msgid "_Tools"
 msgstr "S_trumenti"
 
-#: ../menus/image-menu.ui.in.in:615
+#: ../menus/image-menu.ui.in.in:616
 msgctxt "tools-action"
 msgid "_Selection Tools"
 msgstr "Strumenti di _selezione"
 
-#: ../menus/image-menu.ui.in.in:628
+#: ../menus/image-menu.ui.in.in:629
 msgctxt "tools-action"
 msgid "_Paint Tools"
 msgstr "Strumenti di _disegno"
 
-#: ../menus/image-menu.ui.in.in:646
+#: ../menus/image-menu.ui.in.in:647
 msgctxt "tools-action"
 msgid "_Transform Tools"
 msgstr "Strumenti di _trasformazione"
 
-#: ../menus/image-menu.ui.in.in:685
+#: ../menus/image-menu.ui.in.in:686
 msgctxt "filters-action"
 msgid "Filte_rs"
 msgstr "Filt_ri"
 
-#: ../menus/image-menu.ui.in.in:690
+#: ../menus/image-menu.ui.in.in:691
 msgctxt "filters-action"
 msgid "Recently Used"
 msgstr "Usati recentemente"
 
-#: ../menus/image-menu.ui.in.in:699
+#: ../menus/image-menu.ui.in.in:700
 msgctxt "filters-action"
 msgid "_Blur"
 msgstr "_Sfocature"
 
-#: ../menus/image-menu.ui.in.in:714
+#: ../menus/image-menu.ui.in.in:715
 msgctxt "filters-action"
 msgid "En_hance"
 msgstr "_Miglioramento"
 
-#: ../menus/image-menu.ui.in.in:724
+#: ../menus/image-menu.ui.in.in:725
 msgctxt "filters-action"
 msgid "_Distorts"
 msgstr "_Distorsioni"
 
-#: ../menus/image-menu.ui.in.in:743
+#: ../menus/image-menu.ui.in.in:744
 msgctxt "filters-action"
 msgid "_Light and Shadow"
 msgstr "Ombre e _luci"
 
-#: ../menus/image-menu.ui.in.in:758
+#: ../menus/image-menu.ui.in.in:759
 msgctxt "filters-action"
 msgid "_Noise"
 msgstr "_Rumore"
 
-#: ../menus/image-menu.ui.in.in:768
+#: ../menus/image-menu.ui.in.in:769
 msgctxt "filters-action"
 msgid "Edge-De_tect"
 msgstr "Rilevamento con_torni"
 
-#: ../menus/image-menu.ui.in.in:777
+#: ../menus/image-menu.ui.in.in:778
 msgctxt "filters-action"
 msgid "_Generic"
 msgstr "_Generici"
 
-#: ../menus/image-menu.ui.in.in:788
+#: ../menus/image-menu.ui.in.in:789
 msgctxt "filters-action"
 msgid "C_ombine"
 msgstr "C_ombinazione"
 
-#: ../menus/image-menu.ui.in.in:791
+#: ../menus/image-menu.ui.in.in:792
 msgctxt "filters-action"
 msgid "_Artistic"
 msgstr "_Artistici"
 
-#: ../menus/image-menu.ui.in.in:803
+#: ../menus/image-menu.ui.in.in:804
 msgctxt "filters-action"
 msgid "_Decor"
 msgstr "_Decorazione"
 
-#: ../menus/image-menu.ui.in.in:806
+#: ../menus/image-menu.ui.in.in:807
 msgctxt "filters-action"
 msgid "_Map"
 msgstr "_Mappa"
 
-#: ../menus/image-menu.ui.in.in:818
+#: ../menus/image-menu.ui.in.in:819
 msgctxt "filters-action"
 msgid "_Render"
 msgstr "_Render"
 
-#: ../menus/image-menu.ui.in.in:821
+#: ../menus/image-menu.ui.in.in:822
 msgctxt "filters-action"
 msgid "_Fractals"
 msgstr "_Frattali"
 
-#: ../menus/image-menu.ui.in.in:824
+#: ../menus/image-menu.ui.in.in:825
 msgctxt "filters-action"
 msgid "N_oise"
 msgstr "Rum_ore"
 
-#: ../menus/image-menu.ui.in.in:832
+#: ../menus/image-menu.ui.in.in:833
 msgctxt "filters-action"
 msgid "_Pattern"
 msgstr "_Motivo"
 
-#: ../menus/image-menu.ui.in.in:845
+#: ../menus/image-menu.ui.in.in:846
 msgctxt "filters-action"
 msgid "_Web"
 msgstr "_Web"
 
-#: ../menus/image-menu.ui.in.in:851
+#: ../menus/image-menu.ui.in.in:852
 msgctxt "filters-action"
 msgid "An_imation"
 msgstr "An_imazione"
 
-#: ../menus/image-menu.ui.in.in:854
+#: ../menus/image-menu.ui.in.in:855
 msgctxt "filters-action"
 msgid "De_velopment"
 msgstr "S_viluppo"
 
-#: ../menus/image-menu.ui.in.in:856
+#: ../menus/image-menu.ui.in.in:857
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
 msgstr "_Esempi di plugin"
 
-#: ../menus/image-menu.ui.in.in:859
+#: ../menus/image-menu.ui.in.in:860
 msgctxt "filters-action"
 msgid "_Python-Fu"
 msgstr "_Python-Fu"
 
-#: ../menus/image-menu.ui.in.in:862
+#: ../menus/image-menu.ui.in.in:863
 msgctxt "filters-action"
 msgid "_Script-Fu"
 msgstr "_Script-Fu"
 
-#: ../menus/image-menu.ui.in.in:869
+#: ../menus/image-menu.ui.in.in:870
 msgctxt "windows-action"
 msgid "_Windows"
 msgstr "_Finestre"
 
-#: ../menus/image-menu.ui.in.in:872
+#: ../menus/image-menu.ui.in.in:873
 msgctxt "windows-action"
 msgid "_Recently Closed Docks"
 msgstr "Schede chiuse _recentemente"
 
-#: ../menus/image-menu.ui.in.in:876
+#: ../menus/image-menu.ui.in.in:877
 msgctxt "windows-action"
 msgid "_Dockable Dialogs"
 msgstr "Finestre a_gganciabili"
 
-#: ../menus/image-menu.ui.in.in:908
+#: ../menus/image-menu.ui.in.in:909
 msgctxt "help-action"
 msgid "_User Manual"
 msgstr "Manuale _utente"
 
-#: ../menus/image-menu.ui.in.in:927
+#: ../menus/image-menu.ui.in.in:928
 msgctxt "help-action"
 msgid "_GIMP Online"
 msgstr "_GIMP Online"
