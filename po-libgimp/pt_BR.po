@@ -16,8 +16,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp-libgimp master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-10 23:38+0000\n"
-"PO-Revision-Date: 2026-12-21 04:10-0300\n"
+"POT-Creation-Date: 2026-12-16 22:04+0000\n"
+"PO-Revision-Date: 2026-12-21 08:54-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
@@ -234,20 +234,29 @@ msgstr "Comentários"
 msgid "Image comment"
 msgstr "Comentário de imagem"
 
-#: libgimp/gimpexportproceduredialog.c:155
+#: libgimp/gimpexportproceduredialog.c:156
 msgid "Metadata"
 msgstr "Metadados"
 
-#: libgimp/gimpexportproceduredialog.c:164
+#: libgimp/gimpexportproceduredialog.c:165
 msgid "Edit Metadata"
 msgstr "Editar metadados"
 
-#: libgimp/gimpexportproceduredialog.c:164
+#: libgimp/gimpexportproceduredialog.c:165
 msgid "(edit)"
 msgstr "(editar)"
 
+#: libgimp/gimpexportproceduredialog.c:330
+msgid "Transparency will be lost"
+msgstr "Transparência será perdida"
+
+#: libgimp/gimpexportproceduredialog.c:335
+#, c-format
+msgid "This format does not support transparency: %s"
+msgstr "Este formato não suporta transparência: %s"
+
 #. TRANSLATORS: %s will be a format name, e.g. "PNG" or "JPEG".
-#: libgimp/gimpexportproceduredialog.c:460
+#: libgimp/gimpexportproceduredialog.c:502
 #, c-format
 msgid "Export Image as %s"
 msgstr "Exportar imagem como %s"
@@ -382,12 +391,12 @@ msgid_plural "%d procedures match your query"
 msgstr[0] "%d procedimento foi encontrado"
 msgstr[1] "%d procedimentos foram encontrados"
 
-#: libgimp/gimpprocedure.c:2209
+#: libgimp/gimpprocedure.c:2292
 #, c-format
 msgid "Procedure '%s' returned no return values"
 msgstr "Procedimento '%s' retornou nenhum valor de retorno"
 
-#: libgimp/gimpprocedure.c:2415
+#: libgimp/gimpprocedure.c:2498
 #, c-format
 msgid ""
 "Procedure '%s' returned a wrong value type for return value '%s' (#%d). "
@@ -396,7 +405,7 @@ msgstr ""
 "Procedimento '%s' retornou um tipo de valor inválido para valor de retorno "
 "'%s' (#%d). Esperava-se %s, obteve-se %s."
 
-#: libgimp/gimpprocedure.c:2427
+#: libgimp/gimpprocedure.c:2510
 #, c-format
 msgid ""
 "Procedure '%s' has been called with a wrong value type for argument '%s' "
@@ -405,7 +414,7 @@ msgstr ""
 "Procedimento '%s' foi chamado com um tipo de valor inválido para o argumento "
 "'%s' (#%d). Esperava-se %s, obteve-se %s."
 
-#: libgimp/gimpprocedure.c:2462
+#: libgimp/gimpprocedure.c:2545
 #, c-format
 msgid ""
 "Procedure '%s' returned '%s' as return value '%s' (#%d, type %s). This value "
@@ -414,7 +423,7 @@ msgstr ""
 "Procedimento '%s' retornou '%s' como valor de retorno '%s' (#%d, tipo %s). "
 "Esse valor está fora do limite."
 
-#: libgimp/gimpprocedure.c:2476
+#: libgimp/gimpprocedure.c:2559
 #, c-format
 msgid ""
 "Procedure '%s' has been called with value '%s' for argument '%s' (#%d, type "
@@ -423,13 +432,13 @@ msgstr ""
 "Procedimento '%s' foi chamado com o valor '%s' para o argumento '%s' (#%d, "
 "tipo %s). Esse valor está fora do limite."
 
-#: libgimp/gimpprocedure.c:2520
+#: libgimp/gimpprocedure.c:2603
 #, c-format
 msgid "Procedure '%s' returned an invalid UTF-8 string for argument '%s'."
 msgstr ""
 "Procedimento '%s' retornou uma string UTF-8 inválida para o argumento '%s'."
 
-#: libgimp/gimpprocedure.c:2530
+#: libgimp/gimpprocedure.c:2613
 #, c-format
 msgid ""
 "Procedure '%s' has been called with an invalid UTF-8 string for argument "
@@ -438,77 +447,77 @@ msgstr ""
 "Procedimento '%s' foi chamado com uma string UTF-8 inválida para o argumento "
 "'%s'."
 
-#: libgimp/gimpproceduredialog.c:343 libgimp/gimpproceduredialog.c:643
+#: libgimp/gimpproceduredialog.c:345 libgimp/gimpproceduredialog.c:651
 #: libgimpwidgets/gimpcolorprofilechooserdialog.c:183
 msgid "_Open"
 msgstr "_Abrir"
 
-#: libgimp/gimpproceduredialog.c:345 libgimp/gimpproceduredialog.c:645
+#: libgimp/gimpproceduredialog.c:347 libgimp/gimpproceduredialog.c:653
 msgid "_Export"
 msgstr "_Exportar"
 
-#: libgimp/gimpproceduredialog.c:347 libgimp/gimpproceduredialog.c:647
+#: libgimp/gimpproceduredialog.c:349 libgimp/gimpproceduredialog.c:655
 #: libgimpwidgets/gimpcolorbutton.c:553 libgimpwidgets/gimpfilechooser.c:713
-#: libgimpwidgets/gimpfileentry.c:466 libgimpwidgets/gimpquerybox.c:276
+#: libgimpwidgets/gimpfileentry.c:464 libgimpwidgets/gimpquerybox.c:276
 #: libgimpwidgets/gimpquerybox.c:339 libgimpwidgets/gimpquerybox.c:405
 #: libgimpwidgets/gimpquerybox.c:481
 msgid "_OK"
 msgstr "_OK"
 
-#: libgimp/gimpproceduredialog.c:355 libgimpwidgets/gimpcolorbutton.c:551
+#: libgimp/gimpproceduredialog.c:357 libgimpwidgets/gimpcolorbutton.c:551
 msgid "_Reset"
 msgstr "_Restaurar"
 
-#: libgimp/gimpproceduredialog.c:373 libgimpwidgets/gimpcolorbutton.c:552
+#: libgimp/gimpproceduredialog.c:375 libgimpwidgets/gimpcolorbutton.c:552
 #: libgimpwidgets/gimpcolorprofilechooserdialog.c:172
 #: libgimpwidgets/gimpcolorprofilechooserdialog.c:182
-#: libgimpwidgets/gimpfilechooser.c:714 libgimpwidgets/gimpfileentry.c:465
+#: libgimpwidgets/gimpfilechooser.c:713 libgimpwidgets/gimpfileentry.c:464
 #: libgimpwidgets/gimpquerybox.c:276 libgimpwidgets/gimpquerybox.c:339
 #: libgimpwidgets/gimpquerybox.c:405 libgimpwidgets/gimpquerybox.c:481
 msgid "_Cancel"
 msgstr "_Cancelar"
 
-#: libgimp/gimpproceduredialog.c:409
+#: libgimp/gimpproceduredialog.c:417
 msgid "_Load Saved Settings"
 msgstr "Ca_rregar configurações salvas"
 
-#: libgimp/gimpproceduredialog.c:410
+#: libgimp/gimpproceduredialog.c:418
 msgid "Load settings saved with \"Save Settings\" button"
 msgstr "Carrega configurações salvas com o botão \"Salvar configurações\""
 
-#: libgimp/gimpproceduredialog.c:422
+#: libgimp/gimpproceduredialog.c:430
 msgid "_Save Settings"
 msgstr "_Salvar configurações"
 
-#: libgimp/gimpproceduredialog.c:423
+#: libgimp/gimpproceduredialog.c:431
 msgid "Store current settings for later reuse"
 msgstr "Armazena configurações atuais para reutilização posterior"
 
-#: libgimp/gimpproceduredialog.c:938
+#: libgimp/gimpproceduredialog.c:1024
 msgid "Brush Chooser"
 msgstr "Seletor de pincel"
 
-#: libgimp/gimpproceduredialog.c:942
+#: libgimp/gimpproceduredialog.c:1028
 msgid "Font Chooser"
 msgstr "Seletor de fonte"
 
-#: libgimp/gimpproceduredialog.c:946
+#: libgimp/gimpproceduredialog.c:1032
 msgid "Gradient Chooser"
 msgstr "Seletor de degradê"
 
-#: libgimp/gimpproceduredialog.c:950
+#: libgimp/gimpproceduredialog.c:1036
 msgid "Palette Chooser"
 msgstr "Seletor de paleta"
 
-#: libgimp/gimpproceduredialog.c:954
+#: libgimp/gimpproceduredialog.c:1040
 msgid "Pattern Chooser"
 msgstr "Seletor de textura"
 
-#: libgimp/gimpproceduredialog.c:2871
+#: libgimp/gimpproceduredialog.c:2955
 msgid "Reset to _Initial Values"
 msgstr "Redefinir para os valores _iniciais"
 
-#: libgimp/gimpproceduredialog.c:2880
+#: libgimp/gimpproceduredialog.c:2964
 msgid "Reset to _Factory Defaults"
 msgstr "Redefinir para os padrões de _fábrica"
 
@@ -2222,19 +2231,19 @@ msgstr "Erro ao analisar '%s' na linha %d: %s"
 msgid "Module '%s' load error: %s"
 msgstr "Erro ao carregar módulo '%s': %s"
 
-#: libgimpmodule/gimpmoduledb.c:458
+#: libgimpmodule/gimpmoduledb.c:460
 msgid "Module error"
 msgstr "Erro do módulo"
 
-#: libgimpmodule/gimpmoduledb.c:459
+#: libgimpmodule/gimpmoduledb.c:461
 msgid "Loaded"
 msgstr "Carregado"
 
-#: libgimpmodule/gimpmoduledb.c:460
+#: libgimpmodule/gimpmoduledb.c:462
 msgid "Load failed"
 msgstr "Carregamento falhou"
 
-#: libgimpmodule/gimpmoduledb.c:461
+#: libgimpmodule/gimpmoduledb.c:463
 msgid "Not loaded"
 msgstr "Não carregado"
 
@@ -2356,7 +2365,7 @@ msgid "HSV"
 msgstr "HSV"
 
 #: libgimpwidgets/gimpcolorscales.c:708 libgimpwidgets/gimpcolorselect.c:2124
-#: modules/color-selector-cmyk.c:321 modules/color-selector-cmyk.c:405
+#: modules/color-selector-cmyk.c:326 modules/color-selector-cmyk.c:410
 #: modules/color-selector-water.c:258 modules/color-selector-wheel.c:191
 #, c-format
 msgid "Profile: %s"
@@ -2401,7 +2410,7 @@ msgstr "O nome do controlador"
 msgid "The controller's state, as human-readable string"
 msgstr "O estado do controlador, como uma cadeia legível por humanos"
 
-#: libgimpwidgets/gimpdialog.c:218
+#: libgimpwidgets/gimpdialog.c:270
 msgid "_Help"
 msgstr "_Ajuda"
 
@@ -2761,55 +2770,55 @@ msgctxt "zoom-type"
 msgid "Zoom out"
 msgstr "Reduzir"
 
-#: modules/color-selector-cmyk.c:87
+#: modules/color-selector-cmyk.c:89
 msgid "CMYK color selector (using color profile)"
 msgstr "Seletor de cores CMYK (usando perfil de cor)"
 
-#: modules/color-selector-cmyk.c:121
+#: modules/color-selector-cmyk.c:123
 msgid "CMYK"
 msgstr "CMYK"
 
 #. Cyan
-#: modules/color-selector-cmyk.c:145
+#: modules/color-selector-cmyk.c:147
 msgid "_C"
 msgstr "_C"
 
 #. Magenta
-#: modules/color-selector-cmyk.c:147
+#: modules/color-selector-cmyk.c:149
 msgid "_M"
 msgstr "_M"
 
 #. Yellow
-#: modules/color-selector-cmyk.c:149
+#: modules/color-selector-cmyk.c:151
 msgid "_Y"
 msgstr "_Y"
 
 #. Key (Black)
-#: modules/color-selector-cmyk.c:151
+#: modules/color-selector-cmyk.c:153
 msgid "_K"
 msgstr "_K"
 
-#: modules/color-selector-cmyk.c:155
+#: modules/color-selector-cmyk.c:157
 msgid "Cyan"
 msgstr "Ciano"
 
-#: modules/color-selector-cmyk.c:156
+#: modules/color-selector-cmyk.c:158
 msgid "Magenta"
 msgstr "Magenta"
 
-#: modules/color-selector-cmyk.c:157
+#: modules/color-selector-cmyk.c:159
 msgid "Yellow"
 msgstr "Amarelo"
 
-#: modules/color-selector-cmyk.c:158
+#: modules/color-selector-cmyk.c:160
 msgid "Black"
 msgstr "Preto"
 
-#: modules/color-selector-cmyk.c:265
+#: modules/color-selector-cmyk.c:270
 msgid "Total Ink Coverage"
 msgstr "Cobertura total da tinta"
 
-#: modules/color-selector-cmyk.c:308 modules/color-selector-cmyk.c:387
+#: modules/color-selector-cmyk.c:313 modules/color-selector-cmyk.c:392
 msgid "Profile: (none)"
 msgstr "Perfil: (nenhum)"
 
