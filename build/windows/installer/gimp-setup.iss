@@ -514,7 +514,9 @@ Type: filesandordirs; Name: "{app}\lib\python{#PYTHON_VERSION}\*"
 #define PyMajor Copy(PYTHON_VERSION, 1, DotPos - 1)
 #define PyMinor Int(Copy(PYTHON_VERSION, DotPos + 1, Len(PYTHON_VERSION) - DotPos))
 #define PREVIOUS_PYTHON_VERSION PyMajor + "." + Str(PyMinor - 1)
+#define EVEN_PREVIOUS_PYTHON_VERSION PyMajor + "." + Str(PyMinor - 2)
 Type: filesandordirs; Name: "{app}\lib\python{#PREVIOUS_PYTHON_VERSION}\*"
+Type: filesandordirs; Name: "{app}\lib\python{#EVEN_PREVIOUS_PYTHON_VERSION}\*"
 ;Wintel support was dropped in 3.2.2
 Type: filesandordirs; Name: "{app}\32\*"
 Type: filesandordirs; Name: "{app}\lib\gimp\{#GIMP_PKGCONFIG_VERSION}\plug-ins\twain\*"
