@@ -23,8 +23,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-16 19:57+0000\n"
-"PO-Revision-Date: 2026-12-17 13:01+0800\n"
+"POT-Creation-Date: 2026-12-18 16:32+0000\n"
+"PO-Revision-Date: 2026-12-21 11:53+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -15390,7 +15390,7 @@ msgstr "水平轴线位置"
 
 #: app/core/gimpsymmetry-tiling.c:99
 msgid "Tiling"
-msgstr "贴片"
+msgstr "平铺"
 
 #: app/core/gimpsymmetry-tiling.c:104
 msgid "Interval X"
