@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
 "POT-Creation-Date: 2026-12-16 21:58+0000\n"
-"PO-Revision-Date: 2026-12-17 12:58+0800\n"
+"PO-Revision-Date: 2026-12-21 12:00+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -4930,7 +4930,7 @@ msgstr "阴影-高光(_H)…"
 #: app/actions/filters-actions.c:624
 msgctxt "filters-action"
 msgid "_Shift..."
-msgstr "偏移(_S)…"
+msgstr "位移(_S)…"
 
 #: app/actions/filters-actions.c:629
 msgctxt "filters-action"
@@ -8598,7 +8598,7 @@ msgstr "删除锚点(_D)"
 #: app/actions/tool-path-actions.c:49
 msgctxt "tool-path-action"
 msgid "Shift S_tart"
-msgstr "偏移起点(_T)"
+msgstr "位移起点(_T)"
 
 #: app/actions/tool-path-actions.c:54
 msgctxt "tool-path-action"
@@ -15222,11 +15222,11 @@ msgstr "水平轴线位置"
 
 #: app/core/gimpsymmetry-tiling.c:99
 msgid "Tiling"
-msgstr "贴片"
+msgstr "平铺"
 
 #: app/core/gimpsymmetry-tiling.c:104
 msgid "Interval X"
-msgstr "间隔 X"
+msgstr "X 间隔"
 
 #: app/core/gimpsymmetry-tiling.c:105
 msgid "Interval on the X axis (pixels)"
@@ -15234,7 +15234,7 @@ msgstr "在 X 轴上的间隔（像素）"
 
 #: app/core/gimpsymmetry-tiling.c:116
 msgid "Interval Y"
-msgstr "间隔 Y"
+msgstr "Y 间隔"
 
 #: app/core/gimpsymmetry-tiling.c:117
 msgid "Interval on the Y axis (pixels)"
@@ -15242,11 +15242,11 @@ msgstr "在 Y 轴上的间隔（像素）"
 
 #: app/core/gimpsymmetry-tiling.c:128
 msgid "Shift"
-msgstr "偏移"
+msgstr "位移"
 
 #: app/core/gimpsymmetry-tiling.c:129
 msgid "X-shift between lines (pixels)"
-msgstr "线条之间的 X-偏移（像素）"
+msgstr "线条之间的 X-位移（像素）"
 
 #: app/core/gimpsymmetry-tiling.c:140
 msgid "Max strokes X"
@@ -19619,7 +19619,7 @@ msgstr "删除多个锚点"
 
 #: app/display/gimptoolpath.c:2055
 msgid "Shift start"
-msgstr "偏移起点"
+msgstr "位移起点"
 
 #: app/display/gimptoolpolygon.c:890
 msgid "Click to close shape"
@@ -20664,7 +20664,7 @@ msgstr "调整颜色色阶"
 
 #: app/operations/gimpoperationoffset.c:121 app/tools/gimpoffsettool.c:131
 msgid "Shift the pixels, optionally wrapping them at the borders"
-msgstr "偏移像素，可选择在边界处回卷像素"
+msgstr "位移像素，可选择在边界处回卷像素"
 
 #: app/operations/gimpoperationoffset.c:126
 #: app/operations/gimpoperationoffset.c:127 app/tools/gimpoffsettool.c:579
