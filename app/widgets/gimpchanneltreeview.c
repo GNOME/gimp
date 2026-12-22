@@ -163,8 +163,12 @@ gimp_channel_tree_view_constructed (GObject *object)
   modify_mask = gtk_widget_get_modifier_mask (GTK_WIDGET (object),
                                               GDK_MODIFIER_INTENT_MODIFY_SELECTION);
 
+  gimp_dnd_viewable_list_dest_add (GTK_WIDGET (tree_view->view),
+                                   GIMP_TYPE_LAYER, NULL, tree_view);
   gimp_dnd_viewable_dest_add  (GTK_WIDGET (tree_view->view), GIMP_TYPE_LAYER,
                                NULL, tree_view);
+  gimp_dnd_viewable_list_dest_add (GTK_WIDGET (tree_view->view),
+                                   GIMP_TYPE_LAYER_MASK, NULL, tree_view);
   gimp_dnd_viewable_dest_add  (GTK_WIDGET (tree_view->view), GIMP_TYPE_LAYER_MASK,
                                NULL, tree_view);
   gimp_dnd_component_dest_add (GTK_WIDGET (tree_view->view),
