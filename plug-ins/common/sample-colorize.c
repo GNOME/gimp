@@ -82,19 +82,19 @@ typedef struct
   gint32        sample_id;
   GimpDrawable *sample;
 
-  gint32 guess_missing;    /* TRUE or FALSE */
-  gint32 lvl_in_min;       /* 0 up to 254 */
-  gint32 lvl_in_max;       /* 1 up to 255 */
-  float  lvl_in_gamma;     /* 0.1 up to 10.0  (1.0 == linear) */
-  gint32 lvl_out_min;      /* 0 up to 254 */
-  gint32 lvl_out_max;      /* 1 up to 255 */
+  gint32        guess_missing;  /* TRUE or FALSE */
+  gint32        lvl_in_min;     /* 0 up to 254 */
+  gint32        lvl_in_max;     /* 1 up to 255 */
+  gdouble       lvl_in_gamma;   /* 0.1 up to 10.0  (1.0 == linear) */
+  gint32        lvl_out_min;    /* 0 up to 254 */
+  gint32        lvl_out_max;    /* 1 up to 255 */
 
-  float  tol_col_err;      /* 0.0% up to 100.0%
-                            * this is used to find out colors of the same
-                            * colortone, while analyzing sample colors,
-                            * It does not make much sense for the user to adjust this
-                            * value. (I used a param file to find out a suitable value)
-                            */
+  float         tol_col_err;    /* 0.0% up to 100.0%
+                                 * this is used to find out colors of the same
+                                 * colortone, while analyzing sample colors,
+                                 * It does not make much sense for the user to adjust this
+                                 * value. (I used a param file to find out a suitable value)
+                                 */
 } t_values;
 
 typedef struct
@@ -198,7 +198,8 @@ static gboolean         smp_dialog                (GimpProcedure        *procedu
 
 static void             refresh_dst_preview       (GtkWidget    *preview,
                                                    guchar       *src_buffer);
-static void             update_preview            (GimpDrawable *drawable);
+static void             update_preview            (GimpDrawable *drawable,
+                                                   gboolean      is_source);
 static void             clear_tables              (void);
 static void             free_colors               (void);
 static void             levels_update             (gint          update);
@@ -541,14 +542,14 @@ smp_toggle_callback (GtkWidget *widget,
   if ((data == &g_di.sample_show_selection) ||
       (data == &g_di.sample_show_color))
     {
-      update_preview (gimp_drawable_get_by_id (g_values.sample_id));
+      update_preview (gimp_drawable_get_by_id (g_values.sample_id), TRUE);
       return;
     }
 
   if ((data == &g_di.dst_show_selection) ||
       (data == &g_di.dst_show_color))
     {
-       update_preview (g_values.dst);
+       update_preview (g_values.dst, FALSE);
        return;
     }
 
@@ -590,7 +591,7 @@ smp_sample_combo_callback (GtkWidget *widget)
     }
   else
     {
-      update_preview (gimp_drawable_get_by_id (g_values.sample_id));
+      update_preview (gimp_drawable_get_by_id (g_values.sample_id), TRUE);
 
       if (g_di.sample_button)
         gtk_widget_set_sensitive (g_di.sample_button, TRUE);
@@ -606,7 +607,7 @@ smp_dest_combo_callback (GtkWidget *widget)
 
   g_values.dst = gimp_drawable_get_by_id (id);
 
-  update_preview (g_values.dst);
+  update_preview (g_values.dst, FALSE);
 
   if (g_di.sample_button)
     gtk_widget_set_sensitive (g_di.sample_button, TRUE);
@@ -970,15 +971,16 @@ update_pv (GtkWidget *preview,
 }
 
 static void
-update_preview (GimpDrawable *drawable)
+update_preview (GimpDrawable *drawable,
+                gboolean      is_source)
 {
   t_GDRW   gdrw;
   gboolean is_drawable = FALSE;
 
-  if (! drawable || !g_di.enable_preview_update)
+  if (! drawable || ! g_di.enable_preview_update)
     return;
 
-  if (gimp_item_get_id (GIMP_ITEM (drawable)) == g_values.sample_id)
+  if (is_source)
     {
       is_drawable = TRUE;
 
@@ -1025,7 +1027,7 @@ smp_get_colors (GtkWidget *dialog)
   gint   i;
   guchar buffer[3 * DA_WIDTH * GRADIENT_HEIGHT];
 
-  update_preview (gimp_drawable_get_by_id (g_values.sample_id));
+  update_preview (gimp_drawable_get_by_id (g_values.sample_id), TRUE);
 
   /* do not colorize, just analyze sample colors */
   if (dialog)
@@ -1034,7 +1036,7 @@ smp_get_colors (GtkWidget *dialog)
   for (i = 0; i < GRADIENT_HEIGHT; i++)
     memcpy (buffer + i * 3 * DA_WIDTH, g_sample_color_tab, 3 * DA_WIDTH);
 
-  update_preview (g_values.dst);
+  update_preview (g_values.dst, FALSE);
 
   gimp_preview_area_draw (GIMP_PREVIEW_AREA (g_di.sample_colortab_preview),
                           0, 0, DA_WIDTH, GRADIENT_HEIGHT,
@@ -1745,7 +1747,7 @@ smp_dialog (GimpProcedure       *procedure,
   /* set old_id's different (to force updates of the previews) */
   g_di.enable_preview_update = TRUE;
   smp_get_colors (NULL);
-  update_preview (g_values.dst);
+  update_preview (g_values.dst, FALSE);
   levels_update (INPUT_SLIDERS | INPUT_LEVELS | DRAW);
 
   run = gimp_procedure_dialog_run (GIMP_PROCEDURE_DIALOG (dialog));
