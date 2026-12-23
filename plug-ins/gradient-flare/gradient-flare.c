@@ -2156,25 +2156,26 @@ calc_deinit (void)
  *      guchar  pix[4]
  */
 static void
-calc_get_gradient (guchar *pix, guchar *gradient, gdouble pos)
+calc_get_gradient (guchar *pix,
+                   guchar *gradient,
+                   gdouble pos)
 {
-  gint          ipos;
+  guint         ipos;
   gdouble       frac;
   gint          i;
 
-  if (isnan (pos) || pos < 0.0001 || pos > 1)
+  if (isnan (pos) || pos < 0 || pos > 1)
     {
       pix[0] = pix[1] = pix[2] = pix[3] = 0;
       return;
     }
-  pos *= GRADIENT_RESOLUTION - 1.0001;
-  ipos = (gint) pos;    frac = pos - ipos;
+  pos      *= GRADIENT_RESOLUTION - 1.0001;
+  ipos      = (guint) pos;
+  frac      = pos - ipos;
   gradient += ipos * 4;
 
   for (i = 0; i < 4; i++)
-    {
-      pix[i] = gradient[i] * (1 - frac) + gradient[i+4] * frac;
-    }
+    pix[i] = gradient[i] * (1 - frac) + gradient[i + 4] * frac;
 }
 
 /* I need fmod to return always positive value */
