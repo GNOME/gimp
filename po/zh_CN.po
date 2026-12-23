@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: GIMP-master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
 "POT-Creation-Date: 2026-12-18 16:32+0000\n"
-"PO-Revision-Date: 2026-12-21 11:53+0800\n"
+"PO-Revision-Date: 2026-12-23 09:50+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -15418,7 +15418,7 @@ msgstr "线条之间的 X-位移（像素）"
 
 #: app/core/gimpsymmetry-tiling.c:140
 msgid "Max strokes X"
-msgstr "最大笔触 X"
+msgstr "X 最多笔触"
 
 #: app/core/gimpsymmetry-tiling.c:141
 msgid "Maximum number of strokes on the X axis"
@@ -15426,7 +15426,7 @@ msgstr "X 轴上的最大笔触数量"
 
 #: app/core/gimpsymmetry-tiling.c:148
 msgid "Max strokes Y"
-msgstr "最大笔触 Y"
+msgstr "Y 最多笔触"
 
 #: app/core/gimpsymmetry-tiling.c:149
 msgid "Maximum number of strokes on the Y axis"
