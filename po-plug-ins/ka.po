@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp-plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-15 21:37+0000\n"
-"PO-Revision-Date: 2026-11-18 10:08+0100\n"
+"POT-Creation-Date: 2026-12-10 17:50+0000\n"
+"PO-Revision-Date: 2026-12-11 07:28+0100\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
 "Language: ka\n"
@@ -36,9 +36,9 @@ msgstr "დამატების მაგალითი C-ში"
 #: plug-ins/common/destripe.c:173 plug-ins/common/gradient-map.c:214
 #: plug-ins/common/grid.c:310 plug-ins/common/hot.c:312
 #: plug-ins/common/jigsaw.c:537 plug-ins/common/nl-filter.c:215
-#: plug-ins/common/qbist.c:254 plug-ins/common/sample-colorize.c:425
+#: plug-ins/common/qbist.c:254 plug-ins/common/sample-colorize.c:424
 #: plug-ins/common/smooth-palette.c:192 plug-ins/common/sparkle.c:301
-#: plug-ins/common/sphere-designer.c:3187 plug-ins/common/tile.c:222
+#: plug-ins/common/sphere-designer.c:3192 plug-ins/common/tile.c:222
 #: plug-ins/common/tile-small.c:311 plug-ins/common/van-gogh-lic.c:240
 #: plug-ins/common/warp.c:344 plug-ins/common/wavelet-decompose.c:179
 #: plug-ins/flame/flame.c:295 plug-ins/fractal-explorer/fractal-explorer.c:427
@@ -63,8 +63,8 @@ msgstr "დამატების მაგალითი C-ში"
 #: plug-ins/common/busy-dialog.c:290 plug-ins/common/cml-explorer.c:1374
 #: plug-ins/common/cml-explorer.c:2143 plug-ins/common/cml-explorer.c:2340
 #: plug-ins/common/curve-bend.c:1893 plug-ins/common/curve-bend.c:1915
-#: plug-ins/common/file-gif-export.c:1230 plug-ins/common/file-heif.c:2505
-#: plug-ins/common/file-pdf-export.c:1051 plug-ins/common/file-pdf-load.c:585
+#: plug-ins/common/file-gif-export.c:1230 plug-ins/common/file-heif.c:2513
+#: plug-ins/common/file-pdf-export.c:1053 plug-ins/common/file-pdf-load.c:585
 #: plug-ins/common/qbist.c:840 plug-ins/common/qbist.c:888
 #: plug-ins/common/sphere-designer.c:2295
 #: plug-ins/common/sphere-designer.c:2643 plug-ins/common/unit-editor.c:474
@@ -76,18 +76,18 @@ msgstr "დამატების მაგალითი C-ში"
 #: plug-ins/gfig/gfig-dialog.c:349 plug-ins/gfig/gfig-dialog.c:772
 #: plug-ins/gfig/gfig-dialog.c:811 plug-ins/gimpressionist/brush.c:269
 #: plug-ins/gimpressionist/orientmap.c:528
-#: plug-ins/gimpressionist/presets.c:654 plug-ins/gimpressionist/sizemap.c:401
+#: plug-ins/gimpressionist/presets.c:658 plug-ins/gimpressionist/sizemap.c:401
 #: plug-ins/gradient-flare/gradient-flare.c:3360
 #: plug-ins/gradient-flare/gradient-flare.c:3474
 #: plug-ins/ifs-compose/ifs-compose.c:915
-#: plug-ins/ifs-compose/ifs-compose.c:2636
-#: plug-ins/ifs-compose/ifs-compose.c:2660 plug-ins/imagemap/imap_browse.c:79
+#: plug-ins/ifs-compose/ifs-compose.c:2632
+#: plug-ins/ifs-compose/ifs-compose.c:2656 plug-ins/imagemap/imap_browse.c:79
 #: plug-ins/imagemap/imap_default_dialog.c:106 plug-ins/imagemap/imap_file.c:74
 #: plug-ins/imagemap/imap_file.c:130 plug-ins/lighting/lighting-ui.c:737
 #: plug-ins/lighting/lighting-ui.c:869 plug-ins/metadata/metadata-editor.c:1102
-#: plug-ins/metadata/metadata-editor.c:1558
-#: plug-ins/metadata/metadata-editor.c:3818
-#: plug-ins/metadata/metadata-editor.c:3849 plug-ins/print/print.c:501
+#: plug-ins/metadata/metadata-editor.c:1563
+#: plug-ins/metadata/metadata-editor.c:3824
+#: plug-ins/metadata/metadata-editor.c:3855 plug-ins/print/print.c:782
 msgid "_Cancel"
 msgstr "_შეწყვეტა"
 
@@ -135,13 +135,13 @@ msgstr "დამატების მაგალითი JavaScript-ში (
 #: extensions/goat-exercises/goat-exercise-gjs.js:98
 #: extensions/goat-exercises/goat-exercise-lua.lua:75
 #: extensions/goat-exercises/goat-exercise-py3.py:81
-#: plug-ins/common/cml-explorer.c:1375 plug-ins/common/file-heif.c:2506
+#: plug-ins/common/cml-explorer.c:1375 plug-ins/common/file-heif.c:2514
 #: plug-ins/common/file-pdf-load.c:586 plug-ins/common/sphere-designer.c:2644
 #: plug-ins/common/unit-editor.c:290 plug-ins/file-exr/file-exr.c:457
-#: plug-ins/file-psd/psd-load.c:6292 plug-ins/flame/flame.c:808
+#: plug-ins/file-psd/psd-load.c:6317 plug-ins/flame/flame.c:808
 #: plug-ins/fractal-explorer/fractal-explorer.c:1403
 #: plug-ins/gimpressionist/orientmap.c:529
-#: plug-ins/gimpressionist/presets.c:655 plug-ins/gimpressionist/sizemap.c:402
+#: plug-ins/gimpressionist/presets.c:659 plug-ins/gimpressionist/sizemap.c:402
 #: plug-ins/gradient-flare/gradient-flare.c:3475
 #: plug-ins/ifs-compose/ifs-compose.c:916
 #: plug-ins/imagemap/imap_default_dialog.c:109
@@ -321,7 +321,7 @@ msgstr "_ბადე"
 
 #: plug-ins/common/align-layers.c:235 plug-ins/common/grid.c:741
 #: plug-ins/gfig/gfig-dialog.c:1331 plug-ins/gfig/gfig-menu.ui:31
-#: plug-ins/imagemap/imap_main.c:1613 plug-ins/imagemap/imap-menu.ui.in:189
+#: plug-ins/imagemap/imap_main.c:1615 plug-ins/imagemap/imap-menu.ui.in:189
 #: plug-ins/imagemap/imap-menu.ui.in:281
 msgid "Grid"
 msgstr "ბადე"
@@ -383,21 +383,39 @@ msgstr "ფო_ნის მოცილება"
 msgid "_Find Backdrop"
 msgstr "_ფონის პოვნა"
 
-#: plug-ins/common/animation-optimize.c:527
+#: plug-ins/common/animation-optimize.c:531
 msgid "Unoptimizing animation"
 msgstr "ანიმაციის ოპტიმიზაციის გაუქმება"
 
-#: plug-ins/common/animation-optimize.c:530
+#: plug-ins/common/animation-optimize.c:534
 msgid "Removing animation background"
 msgstr "ანიმაციის ფონის წაშლა"
 
-#: plug-ins/common/animation-optimize.c:533
+#: plug-ins/common/animation-optimize.c:537
 msgid "Finding animation background"
 msgstr "ანიმაციის ფონის ძებნა"
 
-#: plug-ins/common/animation-optimize.c:537
+#: plug-ins/common/animation-optimize.c:541
 msgid "Optimizing animation"
 msgstr "ანიმაციის ოპტიმიზაცია"
+
+#: plug-ins/common/animation-optimize.c:565
+#: plug-ins/common/animation-optimize.c:579
+#: plug-ins/common/animation-optimize.c:645 plug-ins/common/despeckle.c:364
+#: plug-ins/common/file-cals.c:277 plug-ins/common/file-drhalo.c:249
+#: plug-ins/common/file-farbfeld.c:310 plug-ins/common/file-macpaint.c:258
+#: plug-ins/common/file-xwd.c:1393 plug-ins/common/file-xwd.c:1576
+#: plug-ins/common/file-xwd.c:1688 plug-ins/common/file-xwd.c:1948
+#: plug-ins/common/file-xwd.c:2159 plug-ins/common/file-xwd.c:2430
+#: plug-ins/file-fits/fits.c:499 plug-ins/file-fits/fits.c:571
+#: plug-ins/file-fits/fits.c:590 plug-ins/file-psd/psd-load.c:5872
+#: plug-ins/file-tiff/file-tiff-load.c:2000
+#: plug-ins/file-tiff/file-tiff-load.c:2104
+#: plug-ins/file-tiff/file-tiff-load.c:2126
+#: plug-ins/file-tiff/file-tiff-load.c:2319
+#, c-format
+msgid "There was not enough memory to complete the operation."
+msgstr "ოპერაციის დასასრულებლად მეხსიერება საკმარისი არაა."
 
 #: plug-ins/common/animation-play.c:336
 msgid "_Playback..."
@@ -590,25 +608,25 @@ msgstr "ჟალუზები"
 #.
 #: plug-ins/common/blinds.c:259 plug-ins/common/compose.c:1247
 #: plug-ins/common/decompose.c:642 plug-ins/common/file-cel.c:475
-#: plug-ins/common/file-cel.c:480 plug-ins/common/file-dicom.c:765
+#: plug-ins/common/file-cel.c:480 plug-ins/common/file-dicom.c:785
 #: plug-ins/common/file-drhalo.c:237 plug-ins/common/file-farbfeld.c:301
-#: plug-ins/common/file-gegl.c:446 plug-ins/common/file-gif-load.c:1227
-#: plug-ins/common/file-iff.c:505 plug-ins/common/file-jp2.c:1626
-#: plug-ins/common/file-macpaint.c:246 plug-ins/common/file-pcx.c:728
-#: plug-ins/common/file-pcx.c:736 plug-ins/common/file-pcx.c:744
+#: plug-ins/common/file-gegl.c:446 plug-ins/common/file-gif-load.c:1238
+#: plug-ins/common/file-iff.c:503 plug-ins/common/file-jp2.c:1626
+#: plug-ins/common/file-macpaint.c:246 plug-ins/common/file-pcx.c:742
+#: plug-ins/common/file-pcx.c:750 plug-ins/common/file-pcx.c:758
 #: plug-ins/common/file-pix.c:427 plug-ins/common/file-png.c:1127
 #: plug-ins/common/file-pnm.c:850 plug-ins/common/file-qoi.c:296
-#: plug-ins/common/file-raw-data.c:833 plug-ins/common/file-raw-data.c:1967
+#: plug-ins/common/file-raw-data.c:833 plug-ins/common/file-raw-data.c:1969
 #: plug-ins/common/file-sunras.c:1060 plug-ins/common/file-tga.c:1101
-#: plug-ins/common/file-tim.c:403 plug-ins/common/file-tim.c:551
-#: plug-ins/common/file-wbmp.c:396 plug-ins/common/file-wbmp.c:473
-#: plug-ins/common/file-xbm.c:891 plug-ins/common/film.c:868
+#: plug-ins/common/file-tim.c:403 plug-ins/common/file-tim.c:556
+#: plug-ins/common/file-wbmp.c:400 plug-ins/common/file-wbmp.c:477
+#: plug-ins/common/file-xbm.c:892 plug-ins/common/film.c:868
 #: plug-ins/common/smooth-palette.c:300 plug-ins/common/tile.c:398
 #: plug-ins/file-bmp/bmp-load.c:809 plug-ins/file-exr/file-exr.c:301
-#: plug-ins/file-faxg3/faxg3.c:583 plug-ins/file-fits/fits.c:706
+#: plug-ins/file-faxg3/faxg3.c:583 plug-ins/file-fits/fits.c:713
 #: plug-ins/file-jpeg/jpeg-load.c:261
 #: plug-ins/file-psd/psd-image-res-load.c:1130
-#: plug-ins/file-psd/psd-load.c:5468 plug-ins/file-raw/file-libraw.c:465
+#: plug-ins/file-psd/psd-load.c:5474 plug-ins/file-raw/file-libraw.c:465
 #: plug-ins/file-raw/file-libraw.c:576 plug-ins/file-sgi/sgi.c:456
 #: plug-ins/file-tiff/file-tiff-load.c:1679
 #: plug-ins/file-tiff/file-tiff-load.c:2769
@@ -715,7 +733,7 @@ msgstr "გთხოვთ, მოითმინოთ"
 msgid "Please wait for the operation to complete"
 msgstr "დაელოდეთ ოპერაციის დასრულებას"
 
-#: plug-ins/common/busy-dialog.c:389
+#: plug-ins/common/busy-dialog.c:385
 msgid "Canceling..."
 msgstr "გაუქმება..."
 
@@ -1021,7 +1039,7 @@ msgstr "შემთხვევითი მარცვალი"
 #: plug-ins/fractal-explorer/fractal-explorer-dialogs.c:784
 #: plug-ins/fractal-explorer/fractal-explorer-dialogs.c:1491
 #: plug-ins/gfig/gfig-dialog.c:772 plug-ins/ifs-compose/ifs-compose.c:912
-#: plug-ins/ifs-compose/ifs-compose.c:2660 plug-ins/imagemap/imap_browse.c:79
+#: plug-ins/ifs-compose/ifs-compose.c:2656 plug-ins/imagemap/imap_browse.c:79
 #: plug-ins/imagemap/imap_file.c:74 plug-ins/lighting/lighting-ui.c:492
 #: plug-ins/lighting/lighting-ui.c:869
 msgid "_Open"
@@ -1030,7 +1048,7 @@ msgstr "_გახსნა"
 #. The Save button
 #: plug-ins/common/cml-explorer.c:1459 plug-ins/common/cml-explorer.c:2143
 #: plug-ins/common/curve-bend.c:1366 plug-ins/common/curve-bend.c:1915
-#: plug-ins/common/file-pdf-export.c:1051 plug-ins/common/qbist.c:888
+#: plug-ins/common/file-pdf-export.c:1053 plug-ins/common/qbist.c:888
 #: plug-ins/common/qbist.c:1009 plug-ins/common/sphere-designer.c:2294
 #: plug-ins/common/sphere-designer.c:2700 plug-ins/flame/flame.c:616
 #: plug-ins/flame/flame.c:1227
@@ -1038,7 +1056,7 @@ msgstr "_გახსნა"
 #: plug-ins/fractal-explorer/fractal-explorer-dialogs.c:1515
 #: plug-ins/gfig/gfig-dialog.c:811 plug-ins/gimpressionist/brush.c:269
 #: plug-ins/ifs-compose/ifs-compose.c:913
-#: plug-ins/ifs-compose/ifs-compose.c:2636 plug-ins/imagemap/imap_file.c:130
+#: plug-ins/ifs-compose/ifs-compose.c:2632 plug-ins/imagemap/imap_file.c:130
 #: plug-ins/lighting/lighting-ui.c:486 plug-ins/lighting/lighting-ui.c:737
 msgid "_Save"
 msgstr "_შენახვა"
@@ -1213,21 +1231,21 @@ msgid "Save CML Explorer Parameters"
 msgstr ""
 
 #: plug-ins/common/cml-explorer.c:2197 plug-ins/common/curve-bend.c:755
-#: plug-ins/common/file-dicom.c:1579 plug-ins/common/file-farbfeld.c:366
-#: plug-ins/common/file-mng.c:1279 plug-ins/common/file-mng.c:1629
-#: plug-ins/common/file-pcx.c:1242 plug-ins/common/file-pdf-export.c:683
-#: plug-ins/common/file-png.c:1993 plug-ins/common/file-raw-data.c:1535
-#: plug-ins/common/file-raw-data.c:1564 plug-ins/common/file-sunras.c:615
-#: plug-ins/common/file-tga.c:1223 plug-ins/common/file-tim.c:768
+#: plug-ins/common/file-dicom.c:1599 plug-ins/common/file-farbfeld.c:366
+#: plug-ins/common/file-mng.c:1286 plug-ins/common/file-mng.c:1636
+#: plug-ins/common/file-pcx.c:1257 plug-ins/common/file-pdf-export.c:683
+#: plug-ins/common/file-png.c:1994 plug-ins/common/file-raw-data.c:1537
+#: plug-ins/common/file-raw-data.c:1566 plug-ins/common/file-sunras.c:615
+#: plug-ins/common/file-tga.c:1216 plug-ins/common/file-tim.c:778
 #: plug-ins/common/file-xmc.c:1293 plug-ins/common/sphere-designer.c:2208
-#: plug-ins/file-bmp/bmp-export.c:301 plug-ins/file-fli/fli-gimp.c:823
-#: plug-ins/file-icns/file-icns-export.c:442 plug-ins/file-ico/ani-export.c:167
+#: plug-ins/file-bmp/bmp-export.c:301 plug-ins/file-fli/fli-gimp.c:824
+#: plug-ins/file-icns/file-icns-export.c:442 plug-ins/file-ico/ani-export.c:175
 #: plug-ins/file-ico/ico-export.c:1277 plug-ins/file-jpeg/jpeg-export.c:319
-#: plug-ins/file-psd/psd-export.c:2534 plug-ins/file-psd/psd-export.c:2702
+#: plug-ins/file-psd/psd-export.c:2542 plug-ins/file-psd/psd-export.c:2711
 #: plug-ins/file-tiff/file-tiff-export.c:1112
 #: plug-ins/file-tiff/file-tiff-export.c:1233 plug-ins/flame/flame.c:584
 #: plug-ins/fractal-explorer/fractal-explorer-dialogs.c:1396
-#: plug-ins/gfig/gfig.c:915 plug-ins/ifs-compose/ifs-compose.c:2494
+#: plug-ins/gfig/gfig.c:915 plug-ins/ifs-compose/ifs-compose.c:2490
 #: plug-ins/lighting/lighting-ui.c:796
 #, c-format
 msgid "Could not open '%s' for writing: %s"
@@ -1319,42 +1337,42 @@ msgstr "ინდექსი 2"
 msgid "Second (other) index in the colormap"
 msgstr ""
 
-#: plug-ins/common/colormap-remap.c:267
+#: plug-ins/common/colormap-remap.c:268
 #, c-format
 msgid "Procedure '%s' only works with indexed images."
 msgstr ""
 
-#: plug-ins/common/colormap-remap.c:600
+#: plug-ins/common/colormap-remap.c:601
 msgid "Rearrange Colors"
 msgstr "ფერების გადალაგება"
 
-#: plug-ins/common/colormap-remap.c:631
+#: plug-ins/common/colormap-remap.c:632
 msgid "Sort on Hue"
 msgstr ""
 
-#: plug-ins/common/colormap-remap.c:637
+#: plug-ins/common/colormap-remap.c:638
 msgid "Sort on Saturation"
 msgstr "გაჯერებულობაზე დალაგება"
 
-#: plug-ins/common/colormap-remap.c:643
+#: plug-ins/common/colormap-remap.c:644
 msgid "Sort on Value"
 msgstr ""
 
-#: plug-ins/common/colormap-remap.c:649
+#: plug-ins/common/colormap-remap.c:650
 msgid "Reverse Order"
 msgstr "შებრუნებული მიმდევრობით"
 
-#: plug-ins/common/colormap-remap.c:655
+#: plug-ins/common/colormap-remap.c:656
 msgid "Reset Order"
 msgstr "შებრუნებული მიმდევრობით"
 
-#: plug-ins/common/colormap-remap.c:664
+#: plug-ins/common/colormap-remap.c:665
 msgid ""
 "Drag and drop colors to rearrange the colormap.\n"
 "The numbers shown are the original indices."
 msgstr ""
 
-#: plug-ins/common/colormap-remap.c:726
+#: plug-ins/common/colormap-remap.c:727
 msgid "Rearranging the colormap"
 msgstr ""
 
@@ -1771,7 +1789,7 @@ msgstr "რეტინექსი"
 msgid "Retinex Image Enhancement"
 msgstr ""
 
-#: plug-ins/common/contrast-retinex.c:651
+#: plug-ins/common/contrast-retinex.c:660
 msgid "Retinex: filtering"
 msgstr "რეტინექსი: გაფილტვრა"
 
@@ -1937,34 +1955,35 @@ msgid "Cannot operate on empty selections."
 msgstr ""
 
 #: plug-ins/common/curve-bend.c:808 plug-ins/common/file-cals.c:203
-#: plug-ins/common/file-cals.c:367 plug-ins/common/file-cel.c:330
-#: plug-ins/common/file-cel.c:382 plug-ins/common/file-dicom.c:361
+#: plug-ins/common/file-cals.c:368 plug-ins/common/file-cel.c:330
+#: plug-ins/common/file-cel.c:382 plug-ins/common/file-dicom.c:362
 #: plug-ins/common/file-drhalo.c:200 plug-ins/common/file-farbfeld.c:267
-#: plug-ins/common/file-gif-load.c:479 plug-ins/common/file-iff.c:332
+#: plug-ins/common/file-gif-load.c:479 plug-ins/common/file-iff.c:333
 #: plug-ins/common/file-lnk.c:200 plug-ins/common/file-macpaint.c:197
-#: plug-ins/common/file-mng.c:1066 plug-ins/common/file-mng.c:1813
+#: plug-ins/common/file-mng.c:1071 plug-ins/common/file-mng.c:1820
 #: plug-ins/common/file-paa.c:191 plug-ins/common/file-pcx.c:487
 #: plug-ins/common/file-pcx.c:530 plug-ins/common/file-png.c:832
 #: plug-ins/common/file-png.c:1417 plug-ins/common/file-ps.c:1158
-#: plug-ins/common/file-ps.c:3756 plug-ins/common/file-psp.c:2846
-#: plug-ins/common/file-psp.c:2896 plug-ins/common/file-pvr.c:257
+#: plug-ins/common/file-ps.c:3801 plug-ins/common/file-psp.c:2867
+#: plug-ins/common/file-psp.c:2917 plug-ins/common/file-pvr.c:257
 #: plug-ins/common/file-qoi.c:275 plug-ins/common/file-raw-data.c:610
-#: plug-ins/common/file-raw-data.c:809 plug-ins/common/file-raw-data.c:1873
+#: plug-ins/common/file-raw-data.c:809 plug-ins/common/file-raw-data.c:1875
 #: plug-ins/common/file-seattle-filmworks.c:230
 #: plug-ins/common/file-sunras.c:434 plug-ins/common/file-svg.c:780
+#: plug-ins/common/file-svg.c:1495 plug-ins/common/file-svg.c:2284
 #: plug-ins/common/file-tga.c:425 plug-ins/common/file-tim.c:277
 #: plug-ins/common/file-wbmp.c:248 plug-ins/common/file-wbmp.c:327
-#: plug-ins/common/file-xbm.c:729 plug-ins/common/file-xmc.c:658
+#: plug-ins/common/file-xbm.c:730 plug-ins/common/file-xmc.c:658
 #: plug-ins/common/file-xmc.c:910 plug-ins/common/file-xwd.c:465
 #: plug-ins/common/sphere-designer.c:2089 plug-ins/file-bmp/bmp-load.c:276
 #: plug-ins/file-cin/cineon-lib.c:90 plug-ins/file-cin/dpx-lib.c:131
 #: plug-ins/file-dds/ddsread.c:169 plug-ins/file-faxg3/faxg3.c:263
 #: plug-ins/file-fits/fits.c:369 plug-ins/file-fli/fli-gimp.c:447
-#: plug-ins/file-fli/fli-gimp.c:498 plug-ins/file-icns/file-icns-load.c:647
-#: plug-ins/file-icns/file-icns-load.c:697 plug-ins/file-ico/ani-load.c:67
+#: plug-ins/file-fli/fli-gimp.c:501 plug-ins/file-icns/file-icns-load.c:651
+#: plug-ins/file-icns/file-icns-load.c:701 plug-ins/file-ico/ani-load.c:67
 #: plug-ins/file-ico/ico-load.c:767 plug-ins/file-ico/ico-load.c:977
-#: plug-ins/file-jpeg/jpeg-load.c:110 plug-ins/file-jpeg/jpeg-load.c:713
-#: plug-ins/file-psd/psd-export.c:2540 plug-ins/file-psd/psd-export.c:2708
+#: plug-ins/file-jpeg/jpeg-load.c:110 plug-ins/file-jpeg/jpeg-load.c:722
+#: plug-ins/file-psd/psd-export.c:2548 plug-ins/file-psd/psd-export.c:2717
 #: plug-ins/file-psd/psd-load.c:257 plug-ins/file-psd/psd-load.c:262
 #: plug-ins/file-psd/psd-thumb-load.c:82 plug-ins/file-psd/psd-thumb-load.c:87
 #: plug-ins/flame/flame.c:538
@@ -1994,7 +2013,7 @@ msgstr "მორგება"
 #. Preview area, top of column
 #. preview
 #: plug-ins/common/curve-bend.c:1200 plug-ins/gimpressionist/orientmap.c:589
-#: plug-ins/gimpressionist/sizemap.c:462 plug-ins/print/print-page-layout.c:180
+#: plug-ins/gimpressionist/sizemap.c:462 plug-ins/print/print-page-layout.c:183
 msgid "Preview"
 msgstr "მინიატურა"
 
@@ -2042,7 +2061,7 @@ msgstr "ორი მრუდის მიმოცვლა"
 
 #. The Reset button
 #: plug-ins/common/curve-bend.c:1337 plug-ins/common/sphere-designer.c:2642
-#: plug-ins/common/tile-small.c:517 plug-ins/gimpressionist/preview.c:182
+#: plug-ins/common/tile-small.c:514 plug-ins/gimpressionist/preview.c:182
 #: plug-ins/ifs-compose/ifs-compose.c:914
 msgid "_Reset"
 msgstr "_განულება"
@@ -2419,30 +2438,19 @@ msgstr "_თეთრის დონე"
 msgid "White level"
 msgstr "თეთრის დონე"
 
-#: plug-ins/common/despeckle.c:358 plug-ins/common/file-dicom.c:1656
-#: plug-ins/common/file-farbfeld.c:292 plug-ins/common/file-iff.c:673
-#: plug-ins/common/file-iff.c:724 plug-ins/common/file-mng.c:1120
-#: plug-ins/common/file-pcx.c:720 plug-ins/common/file-pcx.c:857
-#: plug-ins/common/file-raw-data.c:1519 plug-ins/common/file-xmc.c:705
-#: plug-ins/common/file-xmc.c:1036 plug-ins/file-bmp/bmp-load.c:800
-#: plug-ins/file-cin/cineon-lib.c:114 plug-ins/file-cin/dpx-lib.c:185
+#: plug-ins/common/despeckle.c:355 plug-ins/common/file-dicom.c:1676
+#: plug-ins/common/file-farbfeld.c:292 plug-ins/common/file-gif-load.c:540
+#: plug-ins/common/file-iff.c:671 plug-ins/common/file-iff.c:723
+#: plug-ins/common/file-mng.c:1125 plug-ins/common/file-pcx.c:734
+#: plug-ins/common/file-pcx.c:872 plug-ins/common/file-raw-data.c:1521
+#: plug-ins/common/file-xmc.c:705 plug-ins/common/file-xmc.c:1036
+#: plug-ins/file-bmp/bmp-load.c:800 plug-ins/file-cin/cineon-lib.c:114
+#: plug-ins/file-cin/dpx-lib.c:185
 #, c-format
 msgid "Image dimensions too large: width %d x height %d"
 msgstr ""
 
-#: plug-ins/common/despeckle.c:369 plug-ins/common/file-cals.c:276
-#: plug-ins/common/file-drhalo.c:253 plug-ins/common/file-farbfeld.c:310
-#: plug-ins/common/file-macpaint.c:259 plug-ins/file-fits/fits.c:499
-#: plug-ins/file-fits/fits.c:581 plug-ins/file-psd/psd-load.c:5847
-#: plug-ins/file-tiff/file-tiff-load.c:2000
-#: plug-ins/file-tiff/file-tiff-load.c:2104
-#: plug-ins/file-tiff/file-tiff-load.c:2126
-#: plug-ins/file-tiff/file-tiff-load.c:2319
-#, c-format
-msgid "There was not enough memory to complete the operation."
-msgstr "ოპერაციის დასასრულებლად მეხსიერება საკმარისი არაა."
-
-#: plug-ins/common/despeckle.c:414 plug-ins/common/despeckle.c:792
+#: plug-ins/common/despeckle.c:413 plug-ins/common/despeckle.c:787
 msgid "Despeckle"
 msgstr "ლაქების მოცილება"
 
@@ -2534,21 +2542,21 @@ msgstr "ფაილის ჩატვირთვა CALS ფაილის �
 #. * Open the file for reading...
 #.
 #: plug-ins/common/file-cals.c:208 plug-ins/common/file-cel.c:373
-#: plug-ins/common/file-dicom.c:353 plug-ins/common/file-gegl.c:333
+#: plug-ins/common/file-dicom.c:354 plug-ins/common/file-gegl.c:333
 #: plug-ins/common/file-gif-load.c:471 plug-ins/common/file-heif.c:1054
-#: plug-ins/common/file-jp2.c:1376 plug-ins/common/file-mng.c:1058
+#: plug-ins/common/file-jp2.c:1376 plug-ins/common/file-mng.c:1063
 #: plug-ins/common/file-pcx.c:479 plug-ins/common/file-pcx.c:522
 #: plug-ins/common/file-pdf-load.c:780 plug-ins/common/file-pix.c:364
 #: plug-ins/common/file-png.c:824 plug-ins/common/file-pnm.c:688
 #: plug-ins/common/file-ps.c:1148 plug-ins/common/file-raw-data.c:800
-#: plug-ins/common/file-raw-data.c:1865 plug-ins/common/file-sunras.c:426
+#: plug-ins/common/file-raw-data.c:1867 plug-ins/common/file-sunras.c:426
 #: plug-ins/common/file-tga.c:417 plug-ins/common/file-wbmp.c:240
 #: plug-ins/common/file-wbmp.c:319 plug-ins/common/file-wmf.c:616
-#: plug-ins/common/file-xbm.c:721 plug-ins/common/file-xmc.c:648
+#: plug-ins/common/file-xbm.c:722 plug-ins/common/file-xmc.c:648
 #: plug-ins/common/file-xpm.c:360 plug-ins/common/file-xwd.c:457
 #: plug-ins/file-bmp/bmp-load.c:265 plug-ins/file-exr/file-exr.c:197
-#: plug-ins/file-faxg3/faxg3.c:247 plug-ins/file-fli/fli-gimp.c:490
-#: plug-ins/file-icns/file-icns-load.c:639 plug-ins/file-ico/ani-load.c:59
+#: plug-ins/file-faxg3/faxg3.c:247 plug-ins/file-fli/fli-gimp.c:493
+#: plug-ins/file-icns/file-icns-load.c:643 plug-ins/file-ico/ani-load.c:59
 #: plug-ins/file-ico/ico-load.c:759 plug-ins/file-jpeg/jpeg-load.c:101
 #: plug-ins/file-psd/psd-load.c:270
 #: plug-ins/file-raw/file-another-rawtherapee.c:353
@@ -2559,18 +2567,18 @@ msgstr "ფაილის ჩატვირთვა CALS ფაილის �
 msgid "Opening '%s'"
 msgstr "'%s'-ის გახსნა"
 
-#: plug-ins/common/file-cals.c:221 plug-ins/common/file-cals.c:286
+#: plug-ins/common/file-cals.c:221 plug-ins/common/file-cals.c:287
 #: plug-ins/common/file-paa.c:233 plug-ins/common/file-paa.c:270
-#: plug-ins/common/file-paa.c:291 plug-ins/common/file-pcx.c:647
+#: plug-ins/common/file-paa.c:291 plug-ins/common/file-pcx.c:661
 #: plug-ins/common/file-pvr.c:311 plug-ins/common/file-pvr.c:354
 #: plug-ins/common/file-pvr.c:366 plug-ins/common/file-tim.c:363
-#: plug-ins/common/file-tim.c:391 plug-ins/common/file-tim.c:478
-#: plug-ins/common/file-tim.c:538
+#: plug-ins/common/file-tim.c:391 plug-ins/common/file-tim.c:483
+#: plug-ins/common/file-tim.c:543
 #, c-format
 msgid "Could not read header from '%s'"
 msgstr ""
 
-#: plug-ins/common/file-cals.c:264
+#: plug-ins/common/file-cals.c:265
 #, c-format
 msgid "CALS type %d not yet supported"
 msgstr ""
@@ -2667,18 +2675,18 @@ msgstr ""
 #.
 #: plug-ins/common/file-cel.c:825 plug-ins/common/file-farbfeld.c:358
 #: plug-ins/common/file-gif-export.c:945 plug-ins/common/file-html-table.c:358
-#: plug-ins/common/file-jp2.c:1819 plug-ins/common/file-jpegxl.c:1387
-#: plug-ins/common/file-pcx.c:1112 plug-ins/common/file-pix.c:645
-#: plug-ins/common/file-png.c:1985 plug-ins/common/file-pnm.c:1634
+#: plug-ins/common/file-jp2.c:1819 plug-ins/common/file-jpegxl.c:1401
+#: plug-ins/common/file-pcx.c:1127 plug-ins/common/file-pix.c:645
+#: plug-ins/common/file-png.c:1986 plug-ins/common/file-pnm.c:1634
 #: plug-ins/common/file-ps.c:1372 plug-ins/common/file-qoi.c:351
 #: plug-ins/common/file-sunras.c:606 plug-ins/common/file-svg.c:818
-#: plug-ins/common/file-tga.c:1215 plug-ins/common/file-tim.c:760
-#: plug-ins/common/file-xbm.c:1030 plug-ins/common/file-xpm.c:720
+#: plug-ins/common/file-tga.c:1208 plug-ins/common/file-tim.c:770
+#: plug-ins/common/file-xbm.c:1041 plug-ins/common/file-xpm.c:720
 #: plug-ins/common/file-xwd.c:693 plug-ins/file-bmp/bmp-export.c:293
-#: plug-ins/file-fits/fits.c:679 plug-ins/file-fli/fli-gimp.c:787
-#: plug-ins/file-icns/file-icns-export.c:821 plug-ins/file-ico/ani-export.c:159
+#: plug-ins/file-fits/fits.c:686 plug-ins/file-fli/fli-gimp.c:788
+#: plug-ins/file-icns/file-icns-export.c:867 plug-ins/file-ico/ani-export.c:167
 #: plug-ins/file-ico/ico-export.c:1265 plug-ins/file-jpeg/jpeg-export.c:274
-#: plug-ins/file-psd/psd-export.c:2472 plug-ins/file-sgi/sgi.c:631
+#: plug-ins/file-psd/psd-export.c:2478 plug-ins/file-sgi/sgi.c:631
 #: plug-ins/file-tiff/file-tiff-export.c:1102
 #, c-format
 msgid "Exporting '%s'"
@@ -2911,52 +2919,52 @@ msgid ""
 "DICOM tags are filled with default dummy values."
 msgstr ""
 
-#: plug-ins/common/file-dicom.c:387
+#: plug-ins/common/file-dicom.c:374 plug-ins/common/file-dicom.c:397
 #, c-format
 msgid "'%s' is not a DICOM file."
 msgstr "'%s' DICOM ფაილი არაა."
 
-#: plug-ins/common/file-dicom.c:509
+#: plug-ins/common/file-dicom.c:526
 #, c-format
 msgid "'%s' has an incorrect value for field size. Possibly corrupt image."
 msgstr ""
 
-#: plug-ins/common/file-dicom.c:570
+#: plug-ins/common/file-dicom.c:587
 #, c-format
 msgid "Transfer syntax %s is not supported by GIMP."
 msgstr ""
 
-#: plug-ins/common/file-dicom.c:625
+#: plug-ins/common/file-dicom.c:642
 #, c-format
 msgid "%s is not supported by GIMP in combination with samples per pixel: %d"
 msgstr ""
 
-#: plug-ins/common/file-dicom.c:708
+#: plug-ins/common/file-dicom.c:725
 #, c-format
 msgid "'%s' has a bpp of %d which GIMP cannot handle."
 msgstr ""
 
-#: plug-ins/common/file-dicom.c:719 plug-ins/file-fits/fits.c:484
+#: plug-ins/common/file-dicom.c:736 plug-ins/file-fits/fits.c:484
 #, c-format
 msgid "'%s' has a larger image size (%d x %d) than GIMP can handle."
 msgstr ""
 
-#: plug-ins/common/file-dicom.c:730
+#: plug-ins/common/file-dicom.c:747
 #, c-format
 msgid "'%s' has samples per pixel of %d which GIMP cannot handle."
 msgstr ""
 
-#: plug-ins/common/file-dicom.c:741
+#: plug-ins/common/file-dicom.c:761
 #, c-format
 msgid "'%s' has not enough pixel data. Possibly corrupt image."
 msgstr ""
 
-#: plug-ins/common/file-dicom.c:1544
+#: plug-ins/common/file-dicom.c:1564
 msgid "Cannot save images with alpha channel."
 msgstr ""
 
-#: plug-ins/common/file-dicom.c:1563 plug-ins/common/file-ps.c:1367
-#: plug-ins/common/file-xwd.c:688 plug-ins/file-fits/fits.c:674
+#: plug-ins/common/file-dicom.c:1583 plug-ins/common/file-ps.c:1367
+#: plug-ins/common/file-xwd.c:688 plug-ins/file-fits/fits.c:681
 #, c-format
 msgid "Cannot operate on unknown image types."
 msgstr ""
@@ -2979,10 +2987,10 @@ msgstr "ფაილის წასაკითხად გახსნა შ
 msgid "Invalid dimensions: %d x %d"
 msgstr "არასწორი ზომები: %d x %d"
 
-#: plug-ins/common/file-drhalo.c:277 plug-ins/common/file-drhalo.c:283
-#: plug-ins/common/file-drhalo.c:298 plug-ins/common/file-drhalo.c:304
-#: plug-ins/common/file-pnm.c:718 plug-ins/file-icns/file-icns-load.c:116
-#: plug-ins/file-jpeg/jpeg-load.c:137 plug-ins/file-jpeg/jpeg-load.c:735
+#: plug-ins/common/file-drhalo.c:274 plug-ins/common/file-drhalo.c:281
+#: plug-ins/common/file-drhalo.c:296 plug-ins/common/file-drhalo.c:303
+#: plug-ins/common/file-pnm.c:718 plug-ins/file-icns/file-icns-load.c:110
+#: plug-ins/file-jpeg/jpeg-load.c:137 plug-ins/file-jpeg/jpeg-load.c:744
 #: plug-ins/file-raw/file-libraw.c:278 plug-ins/file-raw/file-libraw.c:363
 #: plug-ins/file-raw/file-libraw.c:388 plug-ins/file-raw/file-libraw.c:425
 #: plug-ins/file-raw/file-libraw.c:443 plug-ins/file-raw/file-libraw.c:501
@@ -2992,8 +3000,8 @@ msgstr "არასწორი ზომები: %d x %d"
 msgid "Error reading data. Image may be corrupt."
 msgstr "მონაცემების წაკითხვის შეცდომა. გამოსახულება, შეიძლება, დაზიანებულია."
 
-#: plug-ins/common/file-drhalo.c:319 plug-ins/common/file-drhalo.c:335
-#: plug-ins/common/file-drhalo.c:347
+#: plug-ins/common/file-drhalo.c:318 plug-ins/common/file-drhalo.c:334
+#: plug-ins/common/file-drhalo.c:346
 msgid "Invalid data: image may be corrupt."
 msgstr "არასოწრი მონაცემები: გამოსახულება, შეიძლება, დაზიანებულია."
 
@@ -3247,21 +3255,21 @@ msgid ""
 "of the layers to the image borders, or cancel this export."
 msgstr ""
 
-#: plug-ins/common/file-gif-export.c:1317
+#: plug-ins/common/file-gif-export.c:1313
 msgid ""
 "The GIF format only supports 8 bit integer precision.\n"
 "Your image will be converted on export, which may change the pixel values."
 msgstr ""
 
-#: plug-ins/common/file-gif-export.c:1385 plug-ins/common/file-mng.c:2050
+#: plug-ins/common/file-gif-export.c:1381 plug-ins/common/file-mng.c:2068
 msgid "milliseconds"
 msgstr "მილიწამი"
 
-#: plug-ins/common/file-gif-export.c:1420
+#: plug-ins/common/file-gif-export.c:1416
 msgid "Animated GIF"
 msgstr "ანიმირებული GIF"
 
-#: plug-ins/common/file-gif-export.c:1427
+#: plug-ins/common/file-gif-export.c:1423
 msgid ""
 "You can only export as animation when the image has more than one layer.\n"
 "The image you are trying to export only has one layer."
@@ -3294,142 +3302,143 @@ msgstr ""
 msgid "screen descriptor"
 msgstr "ეკრანის დესკრიპტორი"
 
-#: plug-ins/common/file-gif-load.c:542
+#: plug-ins/common/file-gif-load.c:552
 msgid "global colormap"
 msgstr "გლობალური ფერების რუკა"
 
-#: plug-ins/common/file-gif-load.c:554 plug-ins/common/file-gif-load.c:1189
-#: plug-ins/common/file-gif-load.c:1531 plug-ins/common/file-gif-load.c:1550
-#: plug-ins/common/file-gif-load.c:1564 plug-ins/common/file-gif-load.c:1574
-#: plug-ins/common/file-gif-load.c:1584 plug-ins/common/file-gif-load.c:1606
+#: plug-ins/common/file-gif-load.c:564 plug-ins/common/file-gif-load.c:1200
+#: plug-ins/common/file-gif-load.c:1550 plug-ins/common/file-gif-load.c:1567
+#: plug-ins/common/file-gif-load.c:1583 plug-ins/common/file-gif-load.c:1593
+#: plug-ins/common/file-gif-load.c:1603 plug-ins/common/file-gif-load.c:1625
 msgid "image data"
 msgstr "გამოსახულების მონაცემები"
 
-#: plug-ins/common/file-gif-load.c:571
+#: plug-ins/common/file-gif-load.c:581
 msgid "extension data"
 msgstr "გაფართოების მონაცემები"
 
-#: plug-ins/common/file-gif-load.c:591
+#: plug-ins/common/file-gif-load.c:601
 msgid "frame info"
 msgstr "კადრის ინფორმაცია"
 
-#: plug-ins/common/file-gif-load.c:604
+#: plug-ins/common/file-gif-load.c:614
 msgid "local colormap"
 msgstr "ლოკალური ფერების რუკა"
 
-#: plug-ins/common/file-gif-load.c:649
+#: plug-ins/common/file-gif-load.c:659
 msgid ""
 "Non-square pixels. Image might look squashed if Dot for Dot mode is enabled."
 msgstr ""
 
-#: plug-ins/common/file-gif-load.c:705 plug-ins/common/file-gif-load.c:710
+#: plug-ins/common/file-gif-load.c:715 plug-ins/common/file-gif-load.c:720
 #, c-format
 msgid "Error reading %s. %s"
 msgstr "შეცდომა '%s'-ის კითხვისას. %s"
 
-#: plug-ins/common/file-gif-load.c:706 plug-ins/common/file-gif-load.c:711
-#: plug-ins/common/file-gif-load.c:871 plug-ins/common/file-gif-load.c:879
-#: plug-ins/common/file-gif-load.c:910 plug-ins/common/file-gif-load.c:964
-#: plug-ins/common/file-gif-load.c:1054 plug-ins/common/file-gif-load.c:1073
-#: plug-ins/common/file-gif-load.c:1175 plug-ins/common/file-gif-load.c:1179
-#: plug-ins/common/file-gif-load.c:1325
+#: plug-ins/common/file-gif-load.c:716 plug-ins/common/file-gif-load.c:721
+#: plug-ins/common/file-gif-load.c:881 plug-ins/common/file-gif-load.c:889
+#: plug-ins/common/file-gif-load.c:920 plug-ins/common/file-gif-load.c:974
+#: plug-ins/common/file-gif-load.c:1064 plug-ins/common/file-gif-load.c:1083
+#: plug-ins/common/file-gif-load.c:1186 plug-ins/common/file-gif-load.c:1190
+#: plug-ins/common/file-gif-load.c:1336 plug-ins/file-ico/ani-load.c:262
+#, c-format
 msgid "Image may be corrupt!"
 msgstr "გამოსახულება შეიძლება დაზიანებულია!"
 
-#: plug-ins/common/file-gif-load.c:871
+#: plug-ins/common/file-gif-load.c:881
 msgid "Error reading data size"
 msgstr "მონაცემთა ზომის წაკითხვის შეცდომა"
 
-#: plug-ins/common/file-gif-load.c:879
+#: plug-ins/common/file-gif-load.c:889
 msgid "Error reading data"
 msgstr "მონაცემების წაკითხვის შეცდომა"
 
-#: plug-ins/common/file-gif-load.c:910
+#: plug-ins/common/file-gif-load.c:920
 msgid "Not enough compressed data"
 msgstr "არასაკმარისი შეკუმშული მონაცემები"
 
-#: plug-ins/common/file-gif-load.c:964
+#: plug-ins/common/file-gif-load.c:974
 msgid "Value out of range for code size"
 msgstr ""
 
-#: plug-ins/common/file-gif-load.c:1053
+#: plug-ins/common/file-gif-load.c:1063
 msgid "Invalid code, expecting end of data marker"
 msgstr ""
 
-#: plug-ins/common/file-gif-load.c:1073
+#: plug-ins/common/file-gif-load.c:1083
 msgid "Unexpected extra data"
 msgstr "მოულოდნელი დამატებითი მონაცემები"
 
-#: plug-ins/common/file-gif-load.c:1092
+#: plug-ins/common/file-gif-load.c:1102
 msgid "Invalid table entry"
 msgstr "ცხრილის არასწორი ჩანაწერი"
 
-#: plug-ins/common/file-gif-load.c:1092 plug-ins/common/file-gif-load.c:1098
+#: plug-ins/common/file-gif-load.c:1102 plug-ins/common/file-gif-load.c:1108
 msgid "Image is corrupt!"
 msgstr "გამოსახულება დაზიანებულია!"
 
-#: plug-ins/common/file-gif-load.c:1098
+#: plug-ins/common/file-gif-load.c:1108
 msgid "Circular table entry"
 msgstr ""
 
-#: plug-ins/common/file-gif-load.c:1174
+#: plug-ins/common/file-gif-load.c:1185
 #, c-format
 msgid "%s. %s"
 msgstr "%s. %s"
 
-#: plug-ins/common/file-gif-load.c:1175 plug-ins/common/file-gif-load.c:1179
+#: plug-ins/common/file-gif-load.c:1186 plug-ins/common/file-gif-load.c:1190
 msgid "Invalid frame dimensions"
 msgstr "არასწორი კადრების ზომები"
 
-#: plug-ins/common/file-gif-load.c:1196
+#: plug-ins/common/file-gif-load.c:1207
 msgid "compressed image data"
 msgstr "შეკუმშული სურათის მონაცემები"
 
-#: plug-ins/common/file-gif-load.c:1229
+#: plug-ins/common/file-gif-load.c:1240
 #, c-format
 msgid "Background (%d%s)"
 msgstr "ფონი (%d%s)"
 
-#: plug-ins/common/file-gif-load.c:1256
+#: plug-ins/common/file-gif-load.c:1267
 #, c-format
 msgid "Opening '%s' (frame %d)"
 msgstr "'%s'-ის გახსნა (კადრი %d)"
 
-#: plug-ins/common/file-gif-load.c:1285
+#: plug-ins/common/file-gif-load.c:1296
 #, c-format
 msgid "Frame %d"
 msgstr "კადრი %d"
 
-#: plug-ins/common/file-gif-load.c:1287 plug-ins/common/file-mng.c:1139
-#: plug-ins/common/file-png.c:3065 plug-ins/file-webp/file-webp-load.c:227
+#: plug-ins/common/file-gif-load.c:1298 plug-ins/common/file-mng.c:1144
+#: plug-ins/common/file-png.c:3066 plug-ins/file-webp/file-webp-load.c:227
 #, c-format
 msgid "Frame %d (%d%s)"
 msgstr "კადრი %d (%d%s)"
 
-#: plug-ins/common/file-gif-load.c:1318
+#: plug-ins/common/file-gif-load.c:1329
 #, c-format
 msgid ""
 "GIF: Undocumented GIF composite type %d is not handled.  Animation might not "
 "play or re-save perfectly."
 msgstr ""
 
-#: plug-ins/common/file-gif-load.c:1324
+#: plug-ins/common/file-gif-load.c:1335
 #, c-format
 msgid "Unknown composite type %d. %s"
 msgstr ""
 
-#: plug-ins/common/file-gif-load.c:1367
+#: plug-ins/common/file-gif-load.c:1378
 #, c-format
 msgid ""
 "Can't handle non-alpha RGB frames.\n"
 "Please file a bug report at https://gitlab.gnome.org/GNOME/gimp/issues"
 msgstr ""
 
-#: plug-ins/common/file-gif-load.c:1496
+#: plug-ins/common/file-gif-load.c:1514
 msgid "Too much compressed data, ignoring extra..."
 msgstr ""
 
-#: plug-ins/common/file-gif-load.c:1614
+#: plug-ins/common/file-gif-load.c:1633
 msgid "inflate failed"
 msgstr "გაბერვა ჩავარდა"
 
@@ -3535,27 +3544,27 @@ msgid "Describe how the layers will be split"
 msgstr ""
 
 #: plug-ins/common/file-gih.c:246
-msgid "D_imension"
-msgstr "_განზომილება"
+msgid "D_imensions"
+msgstr "_განზომილებები"
 
 #: plug-ins/common/file-gih.c:247
 msgid "How many dimensions the animated brush has"
 msgstr ""
 
-#: plug-ins/common/file-gih.c:529
+#: plug-ins/common/file-gih.c:545
 msgid "Width Mismatch!"
 msgstr "სიგანის შეუსაბამობა!"
 
-#: plug-ins/common/file-gih.c:530
+#: plug-ins/common/file-gih.c:546
 msgid "Height Mismatch!"
 msgstr "სიმაღლის შეუსაბამობა!"
 
-#: plug-ins/common/file-gih.c:577
+#: plug-ins/common/file-gih.c:593
 #, c-format
 msgid "Displays as a %d × %d grid on each layer"
 msgstr ""
 
-#: plug-ins/common/file-gih.c:763
+#: plug-ins/common/file-gih.c:779
 msgid "Ranks:"
 msgstr "რანგები:"
 
@@ -3762,42 +3771,42 @@ msgstr ""
 msgid "image content"
 msgstr "გამოსახულების შემცველობა"
 
-#: plug-ins/common/file-heif.c:1705
+#: plug-ins/common/file-heif.c:1713
 #, c-format
 msgid "Exporting '%s' using %s encoder"
 msgstr ""
 
-#: plug-ins/common/file-heif.c:1753 plug-ins/common/file-heif.c:2146
+#: plug-ins/common/file-heif.c:1761 plug-ins/common/file-heif.c:2154
 #, c-format
 msgid "Encoding HEIF image failed: %s"
 msgstr ""
 
-#: plug-ins/common/file-heif.c:2267
+#: plug-ins/common/file-heif.c:2275
 #, c-format
 msgid "Writing HEIF image failed: %s"
 msgstr ""
 
-#: plug-ins/common/file-heif.c:2356
+#: plug-ins/common/file-heif.c:2364
 msgid "primary"
 msgstr "ძირითადი"
 
-#: plug-ins/common/file-heif.c:2501
+#: plug-ins/common/file-heif.c:2509
 msgid "Load HEIF Image"
 msgstr "HEIF გამოსახულების ჩატვირთვა"
 
-#: plug-ins/common/file-heif.c:2522
+#: plug-ins/common/file-heif.c:2530
 msgid "Select Image"
 msgstr "სურათის ამორჩევა"
 
-#: plug-ins/common/file-heif.c:2671 plug-ins/common/file-jpegxl.c:2016
+#: plug-ins/common/file-heif.c:2679 plug-ins/common/file-jpegxl.c:2030
 msgid "8 bit/channel"
 msgstr "8 ბიტი/არხი"
 
-#: plug-ins/common/file-heif.c:2672
+#: plug-ins/common/file-heif.c:2680
 msgid "10 bit/channel"
 msgstr "10 ბიტი/არხი"
 
-#: plug-ins/common/file-heif.c:2673
+#: plug-ins/common/file-heif.c:2681
 msgid "12 bit/channel"
 msgstr "12 ბიტი/არხი"
 
@@ -3934,24 +3943,24 @@ msgstr "ცხრილის შექმნის პარამეტრე�
 msgid "Table Options"
 msgstr "ცხრილის პარამეტრები"
 
-#: plug-ins/common/file-iff.c:197
+#: plug-ins/common/file-iff.c:198
 msgid "Amiga IFF"
 msgstr "Amiga IFF"
 
-#: plug-ins/common/file-iff.c:200
+#: plug-ins/common/file-iff.c:201
 msgid "Load file in the IFF file format"
 msgstr "IFF ფორმატის ფაილის ჩატვირთვა"
 
-#: plug-ins/common/file-iff.c:225
+#: plug-ins/common/file-iff.c:226
 msgid "Load IFF file as thumbnail"
 msgstr ""
 
-#: plug-ins/common/file-iff.c:382 plug-ins/common/file-iff.c:601
+#: plug-ins/common/file-iff.c:383 plug-ins/common/file-iff.c:599
 #, c-format
 msgid "Invalid ILBM colormap size"
 msgstr "არასწორი ILBM ფერების რუკის ზომა"
 
-#: plug-ins/common/file-iff.c:558
+#: plug-ins/common/file-iff.c:556
 #, c-format
 msgid "ILBM contains no image data - likely a palette file"
 msgstr ""
@@ -3990,7 +3999,7 @@ msgid "xvYCC"
 msgstr "xvYCC"
 
 #: plug-ins/common/file-jp2.c:249 plug-ins/common/file-jp2.c:295
-#: plug-ins/metadata/metadata-editor.c:2729
+#: plug-ins/metadata/metadata-editor.c:2735
 #: plug-ins/metadata/metadata-tags.c:312 plug-ins/metadata/metadata-tags.c:348
 #: plug-ins/metadata/metadata-tags.c:357 plug-ins/metadata/metadata-tags.c:366
 msgid "Unknown"
@@ -4118,19 +4127,19 @@ msgid "Unsupported JPEG 2000%s '%s' with %d components."
 msgstr ""
 
 #: plug-ins/common/file-jp2.c:1298 plug-ins/file-jpeg/jpeg-export.c:940
-#: plug-ins/file-psd/psd-export.c:3022
+#: plug-ins/file-psd/psd-export.c:3031
 #: plug-ins/file-tiff/file-tiff-export.c:1402
 msgid "No soft-proofing profile"
 msgstr ""
 
-#: plug-ins/common/file-jp2.c:1306 plug-ins/common/file-jpegxl.c:2033
-#: plug-ins/file-jpeg/jpeg-export.c:948 plug-ins/file-psd/psd-export.c:3030
+#: plug-ins/common/file-jp2.c:1306 plug-ins/common/file-jpegxl.c:2047
+#: plug-ins/file-jpeg/jpeg-export.c:948 plug-ins/file-psd/psd-export.c:3039
 #: plug-ins/file-tiff/file-tiff-export.c:1411
 msgid "Name of the color profile used for CMYK export."
 msgstr ""
 
-#: plug-ins/common/file-jp2.c:1317 plug-ins/common/file-jpegxl.c:2052
-#: plug-ins/file-jpeg/jpeg-export.c:959 plug-ins/file-psd/psd-export.c:3041
+#: plug-ins/common/file-jp2.c:1317 plug-ins/common/file-jpegxl.c:2066
+#: plug-ins/file-jpeg/jpeg-export.c:959 plug-ins/file-psd/psd-export.c:3050
 #: plug-ins/file-tiff/file-tiff-export.c:1433
 #, c-format
 msgid "Profile: %s"
@@ -4276,11 +4285,11 @@ msgstr "CMYK-ის სახით _გატანა"
 msgid "Create a CMYK JPEG XL image using the soft-proofing color profile"
 msgstr ""
 
-#: plug-ins/common/file-jpegxl.c:2017
+#: plug-ins/common/file-jpegxl.c:2031
 msgid "16 bit/channel"
 msgstr "16 ბიტი/არხი"
 
-#: plug-ins/common/file-jpegxl.c:2025
+#: plug-ins/common/file-jpegxl.c:2039
 msgid "CMYK profile required for export"
 msgstr ""
 
@@ -4300,7 +4309,8 @@ msgstr ""
 
 #: plug-ins/common/file-lnk.c:210 plug-ins/common/file-lnk.c:225
 #: plug-ins/common/file-lnk.c:234 plug-ins/common/file-lnk.c:247
-#: plug-ins/common/file-lnk.c:264 plug-ins/common/file-pnm.c:730
+#: plug-ins/common/file-lnk.c:257 plug-ins/common/file-lnk.c:273
+#: plug-ins/common/file-lnk.c:283 plug-ins/common/file-pnm.c:730
 #: plug-ins/common/file-raw-data.c:825
 #: plug-ins/common/file-seattle-filmworks.c:242
 #: plug-ins/common/file-seattle-filmworks.c:283
@@ -4471,19 +4481,19 @@ msgstr ""
 #. Inform the user that we couldn't losslessly save the
 #. * transparency & just use the full palette
 #.
-#: plug-ins/common/file-mng.c:993 plug-ins/common/file-png.c:2854
+#: plug-ins/common/file-mng.c:998 plug-ins/common/file-png.c:2855
 msgid "Couldn't losslessly save transparency, saving opacity instead."
 msgstr ""
 
-#: plug-ins/common/file-mng.c:2002
+#: plug-ins/common/file-mng.c:2020
 msgid "MNG Options"
 msgstr "MNG პარამეტრები"
 
-#: plug-ins/common/file-mng.c:2063
+#: plug-ins/common/file-mng.c:2081
 msgid "Animated MNG Options"
 msgstr ""
 
-#: plug-ins/common/file-mng.c:2073
+#: plug-ins/common/file-mng.c:2091
 msgid ""
 "These options are only available when the exported image has more than one "
 "layer. The image you are exporting only has one layer."
@@ -4507,12 +4517,17 @@ msgid "Currently unsupported PAA format: '%d'"
 msgstr "ამჟამად მხარდაუჭერელი PAA ფორმატი: \"%d\""
 
 #: plug-ins/common/file-paa.c:306 plug-ins/common/file-paa.c:348
-#: plug-ins/common/file-paa.c:360 plug-ins/common/file-tim.c:421
-#: plug-ins/common/file-tim.c:451 plug-ins/common/file-tim.c:498
-#: plug-ins/common/file-tim.c:577 plug-ins/common/file-tim.c:644
-#: plug-ins/file-cin/cineon-lib.c:169 plug-ins/file-cin/dpx-lib.c:280
-#: plug-ins/file-fli/fli-gimp.c:557 plug-ins/file-fli/fli-gimp.c:834
-#: plug-ins/file-tiff/file-tiff-export.c:796
+#: plug-ins/common/file-paa.c:360 plug-ins/common/file-ps.c:2364
+#: plug-ins/common/file-ps.c:3036 plug-ins/common/file-ps.c:3196
+#: plug-ins/common/file-ps.c:3421 plug-ins/common/file-sunras.c:1101
+#: plug-ins/common/file-sunras.c:1231 plug-ins/common/file-sunras.c:1312
+#: plug-ins/common/file-sunras.c:1409 plug-ins/common/file-sunras.c:1527
+#: plug-ins/common/file-sunras.c:1705 plug-ins/common/file-tim.c:421
+#: plug-ins/common/file-tim.c:454 plug-ins/common/file-tim.c:503
+#: plug-ins/common/file-tim.c:582 plug-ins/common/file-tim.c:652
+#: plug-ins/common/file-xbm.c:908 plug-ins/file-cin/cineon-lib.c:169
+#: plug-ins/file-cin/dpx-lib.c:280 plug-ins/file-fli/fli-gimp.c:556
+#: plug-ins/file-fli/fli-gimp.c:835 plug-ins/file-tiff/file-tiff-export.c:796
 #, c-format
 msgid "Memory could not be allocated."
 msgstr ""
@@ -4606,95 +4621,95 @@ msgstr ""
 msgid "Could not load PCX image: "
 msgstr "PCX გამოსახულების ჩატვირთვის შეცდომა: "
 
-#: plug-ins/common/file-pcx.c:546
+#: plug-ins/common/file-pcx.c:541 plug-ins/common/file-pcx.c:561
+msgid "Could not load DCX image: "
+msgstr "DCX გამოსახულების ჩატვირთვის შეცდომა: "
+
+#: plug-ins/common/file-pcx.c:550
 #, c-format
 msgid "DCX image offset exceeds the file size"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:557
-msgid "Could not load DCX image: "
-msgstr "DCX გამოსახულების ჩატვირთვის შეცდომა: "
-
-#: plug-ins/common/file-pcx.c:579
+#: plug-ins/common/file-pcx.c:585
 #, c-format
 msgid "%s: DCX image offset exceeds the file size: %s\n"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:596
+#: plug-ins/common/file-pcx.c:606
 msgid "Mixed-mode DCX image not loaded"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:604
+#: plug-ins/common/file-pcx.c:617
 #, c-format
 msgid "%s: Could not load all DCX images: %s\n"
 msgstr "%s: ყველა DCX გამოსახულების ჩატვირთვა შეუძლებელია: %s\n"
 
-#: plug-ins/common/file-pcx.c:657
+#: plug-ins/common/file-pcx.c:671
 #, c-format
 msgid "'%s' is not a PCX file"
 msgstr "'%s' PCX ფაილი არაა"
 
-#: plug-ins/common/file-pcx.c:673 plug-ins/common/file-wbmp.c:462
+#: plug-ins/common/file-pcx.c:687 plug-ins/common/file-wbmp.c:466
 #: plug-ins/common/file-xpm.c:390 plug-ins/file-bmp/bmp-load.c:606
 #: plug-ins/file-psd/psd-load.c:740
 #, c-format
 msgid "Unsupported or invalid image width: %d"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:680 plug-ins/common/file-wbmp.c:468
+#: plug-ins/common/file-pcx.c:694 plug-ins/common/file-wbmp.c:472
 #: plug-ins/common/file-xpm.c:398 plug-ins/file-bmp/bmp-load.c:615
 #: plug-ins/file-psd/psd-load.c:732
 #, c-format
 msgid "Unsupported or invalid image height: %d"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:690
+#: plug-ins/common/file-pcx.c:704
 #, c-format
 msgid "Unusual PCX flavour, giving up"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:703
+#: plug-ins/common/file-pcx.c:717
 msgid "Invalid number of bytes per line in PCX header"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:710
+#: plug-ins/common/file-pcx.c:724
 msgid "Resolution out of bounds in XCX header, using 72x72"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:869
+#: plug-ins/common/file-pcx.c:884
 #, c-format
 msgid "Unusual PCX flavor, giving up"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:894
+#: plug-ins/common/file-pcx.c:909
 msgid "Import from PCX"
 msgstr "PCX-დან შემოტანა"
 
-#: plug-ins/common/file-pcx.c:1180 plug-ins/common/file-pnm.c:1630
+#: plug-ins/common/file-pcx.c:1195 plug-ins/common/file-pnm.c:1630
 msgid "Cannot export images with alpha channel."
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:1205
+#: plug-ins/common/file-pcx.c:1220
 #, c-format
 msgid "Invalid X offset: %d"
 msgstr "არასწორი X წანაცვლება: %d"
 
-#: plug-ins/common/file-pcx.c:1213
+#: plug-ins/common/file-pcx.c:1228
 #, c-format
 msgid "Invalid Y offset: %d"
 msgstr "არასწორი Y წანაცვლება: %d"
 
-#: plug-ins/common/file-pcx.c:1221
+#: plug-ins/common/file-pcx.c:1236
 #, c-format
 msgid "Right border out of bounds (must be < %d): %d"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:1230
+#: plug-ins/common/file-pcx.c:1245
 #, c-format
 msgid "Bottom border out of bounds (must be < %d): %d"
 msgstr ""
 
-#: plug-ins/common/file-pcx.c:1312 plug-ins/common/file-qoi.c:361
+#: plug-ins/common/file-pcx.c:1327 plug-ins/common/file-qoi.c:361
 #: plug-ins/common/file-qoi.c:378 plug-ins/common/file-svg.c:827
 #: plug-ins/common/file-svg.c:843
 #, c-format
@@ -4808,7 +4823,7 @@ msgid ""
 "read only!"
 msgstr ""
 
-#: plug-ins/common/file-pdf-export.c:962
+#: plug-ins/common/file-pdf-export.c:964
 #, c-format
 msgid ""
 "The following fonts cannot be found: %s.\n"
@@ -4816,48 +4831,48 @@ msgid ""
 "missing fonts before exporting, otherwise your design may not look right."
 msgstr ""
 
-#: plug-ins/common/file-pdf-export.c:1033
+#: plug-ins/common/file-pdf-export.c:1035
 msgid "Export Image as Multi-Page PDF"
 msgstr ""
 
-#: plug-ins/common/file-pdf-export.c:1034
-#: plug-ins/metadata/metadata-editor.c:3849
+#: plug-ins/common/file-pdf-export.c:1036
+#: plug-ins/metadata/metadata-editor.c:3855
 msgid "_Export"
 msgstr "გატანა"
 
-#: plug-ins/common/file-pdf-export.c:1043
+#: plug-ins/common/file-pdf-export.c:1045
 msgid "Save to:"
 msgstr "შენახვა მისამართზე:"
 
-#: plug-ins/common/file-pdf-export.c:1047
+#: plug-ins/common/file-pdf-export.c:1049
 msgid "Browse..."
 msgstr "მოძებნა..."
 
-#: plug-ins/common/file-pdf-export.c:1048
+#: plug-ins/common/file-pdf-export.c:1050
 msgid "Multipage PDF export"
 msgstr "მულტიგვერდიან PDF-ში გატანა"
 
-#: plug-ins/common/file-pdf-export.c:1090
+#: plug-ins/common/file-pdf-export.c:1092
 msgid "Remove the selected pages"
 msgstr ""
 
-#: plug-ins/common/file-pdf-export.c:1104
+#: plug-ins/common/file-pdf-export.c:1106
 msgid "Add this image"
 msgstr "ამ გამოსახულების დამატება"
 
-#: plug-ins/common/file-pdf-export.c:1202
-#: plug-ins/common/file-pdf-export.c:1275
-#: plug-ins/common/file-pdf-export.c:1373 plug-ins/common/file-ps.c:2233
+#: plug-ins/common/file-pdf-export.c:1204
+#: plug-ins/common/file-pdf-export.c:1277
+#: plug-ins/common/file-pdf-export.c:1375 plug-ins/common/file-ps.c:2237
 #: plug-ins/file-tiff/file-tiff-load.c:1681
 #, c-format
 msgid "Page %d"
 msgstr "%d გვერდი"
 
-#: plug-ins/common/file-pdf-export.c:1242
+#: plug-ins/common/file-pdf-export.c:1244
 msgid "Error! In order to save the file, at least one image should be added!"
 msgstr ""
 
-#: plug-ins/common/file-pdf-export.c:1420 plug-ins/print/print-draw-page.c:125
+#: plug-ins/common/file-pdf-export.c:1422 plug-ins/print/print-draw-page.c:125
 msgid "Cannot handle the size (either width or height) of the image."
 msgstr ""
 
@@ -5118,51 +5133,51 @@ msgid "Importing APNG frames from '%s'"
 msgstr ""
 
 #: plug-ins/common/file-png.c:1446 plug-ins/common/file-png.c:1483
-#: plug-ins/common/file-png.c:1510
+#: plug-ins/common/file-png.c:1507
 #, c-format
 msgid "Could not read APNG frames. They will be discarded."
 msgstr ""
 
-#: plug-ins/common/file-png.c:1574
+#: plug-ins/common/file-png.c:1575
 #, c-format
 msgid "Invalid APNG: fcTL frame dimensions exceed IHDR allocation"
 msgstr ""
 
-#: plug-ins/common/file-png.c:1619
+#: plug-ins/common/file-png.c:1620
 #, c-format
 msgid "Invalid APNG: Image data appeared before actTL chunk."
 msgstr ""
 
-#: plug-ins/common/file-png.c:1708
+#: plug-ins/common/file-png.c:1709
 msgid "Apply PNG Offset"
 msgstr ""
 
-#: plug-ins/common/file-png.c:1712
+#: plug-ins/common/file-png.c:1713
 msgid "Ignore PNG offset"
 msgstr ""
 
-#: plug-ins/common/file-png.c:1713
+#: plug-ins/common/file-png.c:1714
 msgid "Apply PNG offset to layer"
 msgstr ""
 
-#: plug-ins/common/file-png.c:1738
+#: plug-ins/common/file-png.c:1739
 #, c-format
 msgid ""
 "The PNG image you are importing specifies an offset of %d, %d. Do you want "
 "to apply this offset to the layer?"
 msgstr ""
 
-#: plug-ins/common/file-png.c:1950
+#: plug-ins/common/file-png.c:1951
 #, c-format
 msgid "Error creating PNG write struct while exporting '%s'."
 msgstr ""
 
-#: plug-ins/common/file-png.c:1959
+#: plug-ins/common/file-png.c:1960
 #, c-format
 msgid "Error while exporting '%s'. Could not create PNG header info structure."
 msgstr ""
 
-#: plug-ins/common/file-png.c:1967
+#: plug-ins/common/file-png.c:1968
 #, c-format
 msgid "Error while exporting '%s'. Could not export image."
 msgstr ""
@@ -5579,46 +5594,46 @@ msgstr "%s-გვერდი"
 msgid "PostScript export cannot handle images with alpha channels"
 msgstr ""
 
-#: plug-ins/common/file-ps.c:3844
+#: plug-ins/common/file-ps.c:3890
 msgid "Pages:"
 msgstr "გვერდები:"
 
-#: plug-ins/common/file-ps.c:3848
+#: plug-ins/common/file-ps.c:3894
 msgid "Pages to load (e.g.: 1-4 or 1,3,5-7)"
 msgstr ""
 
-#: plug-ins/common/file-ps.c:3854
+#: plug-ins/common/file-ps.c:3900
 msgid "Open as"
 msgstr "გახსნა, როგორც"
 
-#: plug-ins/common/file-ps.c:3942
+#: plug-ins/common/file-ps.c:3988
 msgid ""
 "When toggled, the resulting image will be scaled to fit into the given size "
 "without changing the aspect ratio."
 msgstr ""
 
-#: plug-ins/common/file-ps.c:3948
+#: plug-ins/common/file-ps.c:3994
 msgid "Image Size"
 msgstr "გამოსახულების ზომა"
 
 #. Rotation
-#: plug-ins/common/file-ps.c:3965
+#: plug-ins/common/file-ps.c:4011
 msgid "_0"
 msgstr "_0"
 
-#: plug-ins/common/file-ps.c:3966
+#: plug-ins/common/file-ps.c:4012
 msgid "_90"
 msgstr "_90"
 
-#: plug-ins/common/file-ps.c:3967
+#: plug-ins/common/file-ps.c:4013
 msgid "_180"
 msgstr "_180"
 
-#: plug-ins/common/file-ps.c:3968
+#: plug-ins/common/file-ps.c:4014
 msgid "_270"
 msgstr "_270"
 
-#: plug-ins/common/file-ps.c:3975
+#: plug-ins/common/file-ps.c:4021
 msgid "Output"
 msgstr "გამოტანა"
 
@@ -5728,183 +5743,183 @@ msgstr "შეცდომა: მხარდაუჭერელი პალ
 msgid "Error reading color palette"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:1639 plug-ins/common/file-psp.c:1662
+#: plug-ins/common/file-psp.c:1640 plug-ins/common/file-psp.c:1663
 #: plug-ins/file-psd/psd-util.c:293
 #, c-format
 msgid "Error reading data. Most likely unexpected end of file."
 msgstr ""
 
-#: plug-ins/common/file-psp.c:1754 plug-ins/common/file-psp.c:1768
+#: plug-ins/common/file-psp.c:1759 plug-ins/common/file-psp.c:1773
 #, c-format
 msgid "zlib error"
 msgstr "zlib-ის შეცდომა"
 
-#: plug-ins/common/file-psp.c:1831 plug-ins/common/file-psp.c:1865
-#: plug-ins/common/file-psp.c:1875
+#: plug-ins/common/file-psp.c:1838 plug-ins/common/file-psp.c:1872
+#: plug-ins/common/file-psp.c:1882
 #, c-format
 msgid "Error reading layer extension information"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:1852
+#: plug-ins/common/file-psp.c:1859
 #, c-format
 msgid "Error reading block information"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:1934
+#: plug-ins/common/file-psp.c:1941
 #, c-format
 msgid "Invalid layer sub-block %s, should be LAYER"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:1967 plug-ins/common/file-psp.c:2033
+#: plug-ins/common/file-psp.c:1974 plug-ins/common/file-psp.c:2040
 #, c-format
 msgid "Error reading layer information chunk"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:2076
+#: plug-ins/common/file-psp.c:2083
 #, c-format
 msgid "Invalid layer dimensions: %dx%d"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:2146
+#: plug-ins/common/file-psp.c:2153
 #, c-format
 msgid "Error creating layer"
 msgstr "ფენის შექმნის სეცდომა"
 
-#: plug-ins/common/file-psp.c:2186 plug-ins/common/file-psp.c:2233
-#: plug-ins/common/file-psp.c:2576 plug-ins/common/file-psp.c:2600
-#: plug-ins/common/file-psp.c:2615
+#: plug-ins/common/file-psp.c:2193 plug-ins/common/file-psp.c:2240
+#: plug-ins/common/file-psp.c:2585 plug-ins/common/file-psp.c:2612
+#: plug-ins/common/file-psp.c:2623 plug-ins/common/file-psp.c:2635
 #, c-format
 msgid "Error reading channel information chunk"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:2217
+#: plug-ins/common/file-psp.c:2224
 #, c-format
 msgid "Invalid layer sub-block %s, should be CHANNEL"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:2257
+#: plug-ins/common/file-psp.c:2264
 #, c-format
 msgid "Invalid channel type %d in channel information chunk"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:2377 plug-ins/common/file-psp.c:2394
+#: plug-ins/common/file-psp.c:2384 plug-ins/common/file-psp.c:2401
 #, c-format
 msgid "Error reading tube data chunk"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:2499 plug-ins/common/file-psp.c:2516
-#: plug-ins/common/file-psp.c:2538 plug-ins/common/file-psp.c:2546
+#: plug-ins/common/file-psp.c:2508 plug-ins/common/file-psp.c:2525
+#: plug-ins/common/file-psp.c:2547 plug-ins/common/file-psp.c:2555
 #, c-format
 msgid "Error reading selection chunk"
 msgstr "მონიშნული ნაგლეჯის წაკითხვის შეცდომა"
 
-#: plug-ins/common/file-psp.c:2508
+#: plug-ins/common/file-psp.c:2517
 #, c-format
 msgid "Invalid selection chunk size"
 msgstr "არასწორი მონიშნული ნაგლეჯის ზომა"
 
-#: plug-ins/common/file-psp.c:2530 plug-ins/common/file-psp.c:2554
-#: plug-ins/common/file-psp.c:2588 plug-ins/common/file-psp.c:2631
+#: plug-ins/common/file-psp.c:2539 plug-ins/common/file-psp.c:2563
+#: plug-ins/common/file-psp.c:2597 plug-ins/common/file-psp.c:2652
 #, c-format
 msgid "Error reading end of selection chunk"
 msgstr "მონიშნული ნაგლეჯის ბოლოს წაკითხვის შეცდომა"
 
-#: plug-ins/common/file-psp.c:2563
+#: plug-ins/common/file-psp.c:2572
 #, c-format
 msgid "Invalid selection sub-block %s, should be CHANNEL"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:2656
+#: plug-ins/common/file-psp.c:2677
 #, c-format
 msgid "Error reading extended block chunk header"
 msgstr "გაფართოებული ბლოკის ნაგლეჯის თავსართის წაკითხვის შეცდომა"
 
-#: plug-ins/common/file-psp.c:2663
+#: plug-ins/common/file-psp.c:2684
 #, c-format
 msgid "Invalid extended block chunk header"
 msgstr "არასწორი გაფართოებული ბლოკის ნაგლეჯის თავსართი"
 
-#: plug-ins/common/file-psp.c:2674
+#: plug-ins/common/file-psp.c:2695
 #, c-format
 msgid "Invalid extended block chunk size"
 msgstr "არასწორი გაფართოებული ბლოკის ნაგლეჯის ზომა"
 
-#: plug-ins/common/file-psp.c:2695
+#: plug-ins/common/file-psp.c:2716
 #, c-format
 msgid "Error reading extended chunk grid data"
 msgstr "გაფართოებული ბლოკის ნაგლეჯის ბადის მონაცემების წაკითხვის შეცდომა"
 
-#: plug-ins/common/file-psp.c:2723
+#: plug-ins/common/file-psp.c:2744
 #, c-format
 msgid "Error reading extended chunk guide data"
 msgstr "გაფართოებული ბლოკის ნაგლეჯის გიდის მონაცემების წაკითხვის შეცდომა"
 
-#: plug-ins/common/file-psp.c:2741
+#: plug-ins/common/file-psp.c:2762
 #, c-format
 msgid "Invalid guide orientation"
 msgstr "არასწორი გიდის ზომები"
 
-#: plug-ins/common/file-psp.c:2755
+#: plug-ins/common/file-psp.c:2776
 #, c-format
 msgid "Error reading extended block chunk"
 msgstr "გაფართოებული ბლოკის ნაგლეჯის წაკითხვის შეცდომა"
 
-#: plug-ins/common/file-psp.c:2781 plug-ins/common/file-psp.c:2793
-#: plug-ins/common/file-psp.c:2804
+#: plug-ins/common/file-psp.c:2802 plug-ins/common/file-psp.c:2814
+#: plug-ins/common/file-psp.c:2825
 #, c-format
 msgid "Error reading colorprofile chunk"
 msgstr "ფერის პროფილის ნაწილის წაკითხვა შეუძლებელია"
 
-#: plug-ins/common/file-psp.c:2857 plug-ins/file-icns/file-icns-load.c:130
+#: plug-ins/common/file-psp.c:2878 plug-ins/file-icns/file-icns-load.c:124
 #, c-format
 msgid "Error reading file header."
 msgstr "ფაილის თავსართის წაკითხვის შეცდომა."
 
-#: plug-ins/common/file-psp.c:2864
+#: plug-ins/common/file-psp.c:2885
 #, c-format
 msgid "Incorrect file signature."
 msgstr "არასწორი ფაილის ხელმოწერა."
 
-#: plug-ins/common/file-psp.c:2878
+#: plug-ins/common/file-psp.c:2899
 #, c-format
 msgid "Unsupported PSP file format version %d.%d."
 msgstr ""
 
-#: plug-ins/common/file-psp.c:2898
+#: plug-ins/common/file-psp.c:2919
 msgid "invalid block size"
 msgstr "ბლოკის არასწორი ზომა"
 
-#: plug-ins/common/file-psp.c:2907
+#: plug-ins/common/file-psp.c:2928
 #, c-format
 msgid "Duplicate General Image Attributes block."
 msgstr ""
 
-#: plug-ins/common/file-psp.c:2935
+#: plug-ins/common/file-psp.c:2956
 #, c-format
 msgid "Missing General Image Attributes block."
 msgstr ""
 
-#: plug-ins/common/file-psp.c:3060
+#: plug-ins/common/file-psp.c:3081
 #, c-format
 msgid "Exporting not implemented yet."
 msgstr ""
 
-#: plug-ins/common/file-psp.c:3087 plug-ins/common/file-psp.c:3106
-#: plug-ins/common/file-psp.c:3115 plug-ins/common/file-psp.c:3139
-#: plug-ins/common/file-psp.c:3212 plug-ins/common/file-psp.c:3254
-#: plug-ins/common/file-psp.c:3273 plug-ins/common/file-psp.c:3305
-#: plug-ins/common/file-psp.c:3361 plug-ins/common/file-psp.c:3440
-#: plug-ins/common/file-psp.c:3502 plug-ins/common/file-psp.c:3528
+#: plug-ins/common/file-psp.c:3108 plug-ins/common/file-psp.c:3127
+#: plug-ins/common/file-psp.c:3136 plug-ins/common/file-psp.c:3160
+#: plug-ins/common/file-psp.c:3233 plug-ins/common/file-psp.c:3275
+#: plug-ins/common/file-psp.c:3294 plug-ins/common/file-psp.c:3326
+#: plug-ins/common/file-psp.c:3382 plug-ins/common/file-psp.c:3461
+#: plug-ins/common/file-psp.c:3523 plug-ins/common/file-psp.c:3549
 #, c-format
 msgid "Error reading adjustment layer extension information"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:3096
+#: plug-ins/common/file-psp.c:3117
 #, c-format
 msgid "Invalid layer sub-block %s, should be ADJUSTMENT EXTENSION"
 msgstr ""
 
-#: plug-ins/common/file-psp.c:3547
+#: plug-ins/common/file-psp.c:3568
 #, c-format
 msgid "Unsupported adjustment layer type %d"
 msgstr "მხარდაუჭერელი გასწორების ფენის ტიპი %d"
@@ -6188,7 +6203,7 @@ msgstr "_პალიტრის ფაილი"
 msgid "The file containing palette data"
 msgstr ""
 
-#: plug-ins/common/file-raw-data.c:459 plug-ins/common/file-raw-data.c:2988
+#: plug-ins/common/file-raw-data.c:459 plug-ins/common/file-raw-data.c:2995
 msgid "Digital Elevation Model data"
 msgstr ""
 
@@ -6256,12 +6271,12 @@ msgid ""
 "SRTM-1 and SRTM-3. If you know the variant, run with argument 1 or 3."
 msgstr ""
 
-#: plug-ins/common/file-raw-data.c:1749
+#: plug-ins/common/file-raw-data.c:1751
 #, c-format
 msgid "Could not open '%s' for size verification: %s"
 msgstr ""
 
-#: plug-ins/common/file-raw-data.c:2867
+#: plug-ins/common/file-raw-data.c:2874
 msgid "Load Image from Raw Data"
 msgstr ""
 
@@ -6269,43 +6284,43 @@ msgstr ""
 #. * used for 3D surface modeling or relief maps; so it must be
 #. * translated by the proper technical term in your language.
 #.
-#: plug-ins/common/file-raw-data.c:2982
+#: plug-ins/common/file-raw-data.c:2989
 msgid "Digital Elevation Model data (1 arc-second)"
 msgstr ""
 
-#: plug-ins/common/file-raw-data.c:2985
+#: plug-ins/common/file-raw-data.c:2992
 msgid "Digital Elevation Model data (3 arc-seconds)"
 msgstr ""
 
-#: plug-ins/common/file-raw-data.c:2992
+#: plug-ins/common/file-raw-data.c:2999
 msgid "Image"
 msgstr "გამოსახულება"
 
-#: plug-ins/common/file-raw-data.c:3004
+#: plug-ins/common/file-raw-data.c:3011
 msgid "Palette"
 msgstr "პალიტრა"
 
 #. TRANSLATORS: %s is a sample to describe the planar configuration
 #. * (e.g. RGB,RGB,RGB vs RRR,GGG,BBB).
 #.
-#: plug-ins/common/file-raw-data.c:3094
+#: plug-ins/common/file-raw-data.c:3101
 #, c-format
 msgid "_Contiguous (%s)"
 msgstr ""
 
-#: plug-ins/common/file-raw-data.c:3096
+#: plug-ins/common/file-raw-data.c:3103
 msgid "_Contiguous"
 msgstr ""
 
 #. TRANSLATORS: %s is a sample to describe the planar configuration
 #. * (e.g. RGB,RGB,RGB vs RRR,GGG,BBB).
 #.
-#: plug-ins/common/file-raw-data.c:3102
+#: plug-ins/common/file-raw-data.c:3109
 #, c-format
 msgid "_Planar (%s)"
 msgstr ""
 
-#: plug-ins/common/file-raw-data.c:3104
+#: plug-ins/common/file-raw-data.c:3111
 msgid "_Planar"
 msgstr ""
 
@@ -6364,7 +6379,7 @@ msgstr ""
 
 #: plug-ins/common/file-sunras.c:332
 msgid "Run-Length Encoding"
-msgstr ""
+msgstr "Run-Length Encoding"
 
 #: plug-ins/common/file-sunras.c:445
 #, c-format
@@ -6384,7 +6399,7 @@ msgstr ""
 msgid "Type of colormap not supported"
 msgstr ""
 
-#: plug-ins/common/file-sunras.c:502 plug-ins/common/file-xbm.c:817
+#: plug-ins/common/file-sunras.c:502 plug-ins/common/file-xbm.c:818
 #: plug-ins/common/file-xwd.c:569
 #, c-format
 msgid ""
@@ -6392,7 +6407,7 @@ msgid ""
 "No image width specified"
 msgstr ""
 
-#: plug-ins/common/file-sunras.c:510 plug-ins/common/file-xbm.c:825
+#: plug-ins/common/file-sunras.c:510 plug-ins/common/file-xbm.c:826
 #: plug-ins/common/file-xwd.c:578
 #, c-format
 msgid ""
@@ -6400,7 +6415,7 @@ msgid ""
 "Image width is larger than GIMP can handle"
 msgstr ""
 
-#: plug-ins/common/file-sunras.c:518 plug-ins/common/file-xbm.c:833
+#: plug-ins/common/file-sunras.c:518 plug-ins/common/file-xbm.c:834
 #: plug-ins/common/file-xwd.c:586
 #, c-format
 msgid ""
@@ -6408,7 +6423,7 @@ msgid ""
 "No image height specified"
 msgstr ""
 
-#: plug-ins/common/file-sunras.c:526 plug-ins/common/file-xbm.c:841
+#: plug-ins/common/file-sunras.c:526 plug-ins/common/file-xbm.c:842
 #: plug-ins/common/file-xwd.c:594
 #, c-format
 msgid ""
@@ -6429,16 +6444,16 @@ msgstr ""
 msgid "Can't operate on unknown image types"
 msgstr ""
 
-#: plug-ins/common/file-sunras.c:1170 plug-ins/common/file-sunras.c:1265
-#: plug-ins/common/file-sunras.c:1349 plug-ins/common/file-sunras.c:1449
-#: plug-ins/common/file-xwd.c:1512 plug-ins/common/file-xwd.c:1626
-#: plug-ins/common/file-xwd.c:1816 plug-ins/common/file-xwd.c:2058
-#: plug-ins/common/file-xwd.c:2247 plug-ins/common/file-xwd.c:2564
+#: plug-ins/common/file-sunras.c:1177 plug-ins/common/file-sunras.c:1278
+#: plug-ins/common/file-sunras.c:1369 plug-ins/common/file-sunras.c:1476
+#: plug-ins/common/file-xwd.c:1521 plug-ins/common/file-xwd.c:1643
+#: plug-ins/common/file-xwd.c:1854 plug-ins/common/file-xwd.c:2105
+#: plug-ins/common/file-xwd.c:2303 plug-ins/common/file-xwd.c:2627
 #, c-format
 msgid "EOF encountered on reading"
 msgstr ""
 
-#: plug-ins/common/file-sunras.c:1628 plug-ins/common/file-sunras.c:1749
+#: plug-ins/common/file-sunras.c:1667 plug-ins/common/file-sunras.c:1799
 msgid "Write error occurred"
 msgstr "ჩაწერის შეცდომა"
 
@@ -6713,23 +6728,23 @@ msgstr "პალიტრის Y კოორდინატი"
 msgid "Unsupported TIM image type: %d"
 msgstr ""
 
-#: plug-ins/common/file-tim.c:519
+#: plug-ins/common/file-tim.c:524
 #, c-format
 msgid "Could not read palette from '%s'"
 msgstr "'%s'-დან პალიტრის წაკითხვა შეუძლებელია"
 
-#: plug-ins/common/file-tim.c:752
+#: plug-ins/common/file-tim.c:762
 #, c-format
 msgid ""
 "Unable to export '%s'.  The TIM file format does not support images that are "
 "more than %d pixels wide or tall."
 msgstr ""
 
-#: plug-ins/common/file-tim.c:970
+#: plug-ins/common/file-tim.c:982
 msgid "Image Origin"
 msgstr "გამოსახულების წყარო"
 
-#: plug-ins/common/file-tim.c:985
+#: plug-ins/common/file-tim.c:997
 msgid "Palette Origin"
 msgstr "პალიტრის წყარო"
 
@@ -6775,12 +6790,12 @@ msgstr ""
 msgid "'%s': Invalid OTA header value"
 msgstr "'%s': არასწორი OTA-ის თავსართის მნიშვნელობა"
 
-#: plug-ins/common/file-wbmp.c:389
+#: plug-ins/common/file-wbmp.c:393
 #, c-format
 msgid "'%s': Invalid dimensions %u x %u"
 msgstr "'%s': არასწორი ზომები %u x %u"
 
-#: plug-ins/common/file-wbmp.c:515
+#: plug-ins/common/file-wbmp.c:519
 #, c-format
 msgid "Read failure at position %u. Possibly corrupt image."
 msgstr ""
@@ -6898,14 +6913,14 @@ msgstr ""
 msgid "Suffix of the mask file"
 msgstr ""
 
-#: plug-ins/common/file-xbm.c:809
+#: plug-ins/common/file-xbm.c:810
 #, c-format
 msgid ""
 "'%s':\n"
 "Could not read header (ftell == %ld)"
 msgstr ""
 
-#: plug-ins/common/file-xbm.c:849
+#: plug-ins/common/file-xbm.c:850
 #, c-format
 msgid ""
 "'%s':\n"
@@ -6913,7 +6928,7 @@ msgid ""
 msgstr ""
 
 #. The image is not black-and-white.
-#: plug-ins/common/file-xbm.c:994
+#: plug-ins/common/file-xbm.c:1005
 msgid ""
 "The image which you are trying to export as an XBM contains more than two "
 "colors.\n"
@@ -6921,13 +6936,13 @@ msgid ""
 "Please convert it to a black and white (1-bit) indexed image and try again."
 msgstr ""
 
-#: plug-ins/common/file-xbm.c:1006
+#: plug-ins/common/file-xbm.c:1017
 msgid ""
 "You cannot save a cursor mask for an image\n"
 "which has no alpha channel."
 msgstr ""
 
-#: plug-ins/common/file-xbm.c:1238
+#: plug-ins/common/file-xbm.c:1254
 msgid ""
 "Writing a comment will make the XBM file unreadable by some applications.\n"
 "The comment will not affect embedding the XBM in C source code."
@@ -7286,18 +7301,18 @@ msgstr "'%s'-ის გატანის შეცდომა: "
 msgid "Seek error"
 msgstr "გადახვევის შეცდომა"
 
-#: plug-ins/common/file-xwd.c:1711 plug-ins/common/file-xwd.c:1739
+#: plug-ins/common/file-xwd.c:1749 plug-ins/common/file-xwd.c:1777
 #, c-format
 msgid "Invalid colormap offset. Possibly corrupt image."
 msgstr ""
 
-#: plug-ins/common/file-xwd.c:1898 plug-ins/common/file-xwd.c:2149
-#: plug-ins/common/file-xwd.c:2354
+#: plug-ins/common/file-xwd.c:1937 plug-ins/common/file-xwd.c:2205
+#: plug-ins/common/file-xwd.c:2410
 #, c-format
 msgid "XWD-file %s is corrupt."
 msgstr "XWD-ფაილი %s დაზიანებულია."
 
-#: plug-ins/common/file-xwd.c:2097
+#: plug-ins/common/file-xwd.c:2145
 #, c-format
 msgid ""
 "'%s':\n"
@@ -7454,7 +7469,7 @@ msgstr ""
 msgid "_Add"
 msgstr "_დამატება"
 
-#: plug-ins/common/film.c:1046 plug-ins/imagemap/imap_polygon.c:531
+#: plug-ins/common/film.c:1046 plug-ins/imagemap/imap_polygon.c:537
 msgid "_Remove"
 msgstr "_წაშლა"
 
@@ -7649,6 +7664,11 @@ msgstr "ახალი ფენის შექმნა"
 msgid "Hot"
 msgstr "ცხელი"
 
+#: plug-ins/common/ikscanner.c:163 plug-ins/common/ikscanner.c:365
+#: plug-ins/common/wia.c:124 plug-ins/twain/twain.c:206
+msgid "_Scanner/Camera..."
+msgstr "_სკანერი/კამერა..."
+
 #: plug-ins/common/jigsaw.c:468
 msgid "_Jigsaw..."
 msgstr "_მოზაიკა..."
@@ -7661,7 +7681,7 @@ msgstr ""
 msgid "Jigsaw puzzle look"
 msgstr ""
 
-#: plug-ins/common/jigsaw.c:483 plug-ins/common/tile-small.c:497
+#: plug-ins/common/jigsaw.c:483 plug-ins/common/tile-small.c:494
 msgid "_Horizontal"
 msgstr "_ჰორიზონტალური"
 
@@ -7669,7 +7689,7 @@ msgstr "_ჰორიზონტალური"
 msgid "Number of pieces going across"
 msgstr ""
 
-#: plug-ins/common/jigsaw.c:489 plug-ins/common/tile-small.c:507
+#: plug-ins/common/jigsaw.c:489 plug-ins/common/tile-small.c:504
 msgid "_Vertical"
 msgstr "_ვერტიკალური"
 
@@ -8002,159 +8022,159 @@ msgstr ""
 msgid "_Undo"
 msgstr "გა_უქმება"
 
-#: plug-ins/common/sample-colorize.c:325
+#: plug-ins/common/sample-colorize.c:324
 msgid "_Sample Colorize..."
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:329
+#: plug-ins/common/sample-colorize.c:328
 msgid "Colorize image using a sample image as a guide"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:339
+#: plug-ins/common/sample-colorize.c:338
 msgid "Sample drawable"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:340
+#: plug-ins/common/sample-colorize.c:339
 msgid "Sample drawable (should be of Type RGB or RGBA)"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:345
+#: plug-ins/common/sample-colorize.c:344
 msgid "Hold _intensity"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:346
+#: plug-ins/common/sample-colorize.c:345
 msgid "Hold brightness intensity levels"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:351
+#: plug-ins/common/sample-colorize.c:350
 msgid "Original i_ntensity"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:352
+#: plug-ins/common/sample-colorize.c:351
 msgid ""
 "TRUE: hold brightness of original intensity levels, FALSE: Hold Intensity of "
 "input levels"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:359
+#: plug-ins/common/sample-colorize.c:358
 msgid "Us_e subcolors"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:360
+#: plug-ins/common/sample-colorize.c:359
 msgid ""
 "TRUE: Use all subcolors of same intensity, FALSE: Use only one color per "
 "intensity"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:366
+#: plug-ins/common/sample-colorize.c:365
 msgid "Smooth sam_ples"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:367
+#: plug-ins/common/sample-colorize.c:366
 msgid ""
 "TRUE: guess samplecolors for the missing intensity values, FALSE: use only "
 "colors found in the sample"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:374
+#: plug-ins/common/sample-colorize.c:373
 msgid "_Low"
 msgstr "_დაბალი"
 
-#: plug-ins/common/sample-colorize.c:375
+#: plug-ins/common/sample-colorize.c:374
 msgid "Intensity of lowest input"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:380
+#: plug-ins/common/sample-colorize.c:379
 msgid "_High"
 msgstr "_მაღალი"
 
-#: plug-ins/common/sample-colorize.c:381
+#: plug-ins/common/sample-colorize.c:380
 msgid "Intensity of highest input"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:386
+#: plug-ins/common/sample-colorize.c:385
 msgid "Ga_mma"
 msgstr "გა_მა"
 
-#: plug-ins/common/sample-colorize.c:387
+#: plug-ins/common/sample-colorize.c:386
 msgid "Gamma adjustment factor, 1.0 is linear"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:392
+#: plug-ins/common/sample-colorize.c:391
 msgid "Lo_w"
 msgstr "_დაბალი"
 
-#: plug-ins/common/sample-colorize.c:393
+#: plug-ins/common/sample-colorize.c:392
 msgid "Lowest sample color intensity"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:398
+#: plug-ins/common/sample-colorize.c:397
 msgid "Hi_gh"
 msgstr "_მაღალი"
 
-#: plug-ins/common/sample-colorize.c:399
+#: plug-ins/common/sample-colorize.c:398
 msgid "Highest sample color intensity"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:1417
+#: plug-ins/common/sample-colorize.c:1416
 msgid "Sample Colorize"
 msgstr ""
 
 #. layer combo_box (Dst)
-#: plug-ins/common/sample-colorize.c:1429
+#: plug-ins/common/sample-colorize.c:1428
 msgid "Destination:"
 msgstr "დანიშნულება:"
 
 #. layer combo_box (Sample)
-#: plug-ins/common/sample-colorize.c:1444
+#: plug-ins/common/sample-colorize.c:1443
 msgid "Sample:"
 msgstr "მაგალითი:"
 
-#: plug-ins/common/sample-colorize.c:1453
+#: plug-ins/common/sample-colorize.c:1452
 msgid "From reverse gradient"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:1458
+#: plug-ins/common/sample-colorize.c:1457
 msgid "From gradient"
 msgstr ""
 
 #. check button
-#: plug-ins/common/sample-colorize.c:1476
+#: plug-ins/common/sample-colorize.c:1475
 msgid "Sho_w selection"
 msgstr "_მონიშნულის ჩვენება"
 
 #. check button
-#: plug-ins/common/sample-colorize.c:1487
+#: plug-ins/common/sample-colorize.c:1486
 msgid "Show co_lor"
 msgstr "_ფერის ჩვენება"
 
 #. check button
-#: plug-ins/common/sample-colorize.c:1502
+#: plug-ins/common/sample-colorize.c:1501
 msgid "Show selec_tion"
 msgstr "_მონიშნულის ჩვენება"
 
 #. check button
-#: plug-ins/common/sample-colorize.c:1513
+#: plug-ins/common/sample-colorize.c:1512
 msgid "Show c_olor"
 msgstr "ფერის _ჩვენება"
 
-#: plug-ins/common/sample-colorize.c:1636
+#: plug-ins/common/sample-colorize.c:1635
 msgid "Input levels:"
 msgstr "შეყვანის დონეები:"
 
-#: plug-ins/common/sample-colorize.c:1666
+#: plug-ins/common/sample-colorize.c:1665
 msgid "Output levels:"
 msgstr "დონეები გამოსავალზე:"
 
-#: plug-ins/common/sample-colorize.c:1716
+#: plug-ins/common/sample-colorize.c:1715
 msgid "Get _Sample Colors"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:2590
+#: plug-ins/common/sample-colorize.c:2591
 msgid "Sample analyze"
 msgstr ""
 
-#: plug-ins/common/sample-colorize.c:3001
+#: plug-ins/common/sample-colorize.c:3002
 msgid "Remap colorized"
 msgstr ""
 
@@ -8206,13 +8226,13 @@ msgstr ""
 
 #: plug-ins/common/smooth-palette.c:496 plug-ins/imagemap/imap_cmd_guides.c:173
 #: plug-ins/imagemap/imap_rectangle.c:398
-#: plug-ins/print/print-page-layout.c:286
+#: plug-ins/print/print-page-layout.c:289
 msgid "_Width:"
 msgstr "_სიგანე:"
 
 #: plug-ins/common/smooth-palette.c:501 plug-ins/imagemap/imap_cmd_guides.c:183
 #: plug-ins/imagemap/imap_rectangle.c:405
-#: plug-ins/print/print-page-layout.c:288
+#: plug-ins/print/print-page-layout.c:291
 msgid "_Height:"
 msgstr "_სიმაღლე:"
 
@@ -8456,7 +8476,7 @@ msgstr "_დუბლირება"
 #: plug-ins/fractal-explorer/fractal-explorer.c:887
 #: plug-ins/fractal-explorer/fractal-explorer.c:1369
 #: plug-ins/gimpressionist/orientmap.c:623
-#: plug-ins/gimpressionist/presets.c:1079 plug-ins/gimpressionist/sizemap.c:499
+#: plug-ins/gimpressionist/presets.c:1083 plug-ins/gimpressionist/sizemap.c:499
 #: plug-ins/gradient-flare/gradient-flare.c:3077
 #: plug-ins/gradient-flare/gradient-flare.c:3360
 msgid "_Delete"
@@ -8550,11 +8570,11 @@ msgstr "მდებარეობის Y"
 msgid "Position Z"
 msgstr "მდებარეობა Z"
 
-#: plug-ins/common/sphere-designer.c:3082
+#: plug-ins/common/sphere-designer.c:3087
 msgid "Rendering sphere"
 msgstr "სფეროს რენდერი"
 
-#: plug-ins/common/sphere-designer.c:3201
+#: plug-ins/common/sphere-designer.c:3206
 msgid "Region selected for plug-in is empty"
 msgstr ""
 
@@ -8595,7 +8615,7 @@ msgstr "_ახალი გამოსახულება"
 msgid "Create a new image"
 msgstr "ახალი გამოსახულების შექმნა"
 
-#: plug-ins/common/tile.c:258 plug-ins/common/tile-small.c:374
+#: plug-ins/common/tile.c:258 plug-ins/common/tile-small.c:371
 msgid "Tiling"
 msgstr "მოზაიკური"
 
@@ -8627,49 +8647,49 @@ msgstr "შესაქმნელი ფილების რაოდენ�
 msgid "Region selected for filter is empty."
 msgstr ""
 
-#: plug-ins/common/tile-small.c:440
+#: plug-ins/common/tile-small.c:437
 msgid "Small Tiles"
 msgstr "პატარა ფილები"
 
 #. Area for buttons etc
 #. Flip
-#: plug-ins/common/tile-small.c:484 plug-ins/ifs-compose/ifs-compose.c:726
+#: plug-ins/common/tile-small.c:481 plug-ins/ifs-compose/ifs-compose.c:726
 msgid "Flip"
 msgstr "გადაბრუნება"
 
-#: plug-ins/common/tile-small.c:533
+#: plug-ins/common/tile-small.c:530
 msgid "A_ll tiles"
 msgstr ""
 
-#: plug-ins/common/tile-small.c:546
+#: plug-ins/common/tile-small.c:543
 msgid "Al_ternate tiles"
 msgstr ""
 
-#: plug-ins/common/tile-small.c:559
+#: plug-ins/common/tile-small.c:556
 msgid "_Explicit tile"
 msgstr ""
 
-#: plug-ins/common/tile-small.c:564
+#: plug-ins/common/tile-small.c:561
 msgid "Ro_w:"
 msgstr "_მწკრივი:"
 
-#: plug-ins/common/tile-small.c:589
+#: plug-ins/common/tile-small.c:586
 msgid "Col_umn:"
 msgstr "_სვეტი:"
 
-#: plug-ins/common/tile-small.c:621
+#: plug-ins/common/tile-small.c:618
 #: plug-ins/fractal-explorer/fractal-explorer.c:1358
 #: plug-ins/gimpressionist/orientmap.c:527
-#: plug-ins/gimpressionist/presets.c:1072 plug-ins/gimpressionist/sizemap.c:400
+#: plug-ins/gimpressionist/presets.c:1076 plug-ins/gimpressionist/sizemap.c:400
 #: plug-ins/imagemap/imap_default_dialog.c:103
 msgid "_Apply"
 msgstr "_დაგატარება"
 
-#: plug-ins/common/tile-small.c:638
+#: plug-ins/common/tile-small.c:635
 msgid "O_pacity"
 msgstr "_გაუმჭვირვალობა"
 
-#: plug-ins/common/tile-small.c:649
+#: plug-ins/common/tile-small.c:646
 msgid "Number of Segments"
 msgstr "სეგმენტების რაოდენობა"
 
@@ -8744,7 +8764,7 @@ msgstr "_დახმარება"
 #. Put buttons in
 #: plug-ins/common/unit-editor.c:282
 #: plug-ins/fractal-explorer/fractal-explorer.c:1347
-#: plug-ins/gimpressionist/presets.c:1085
+#: plug-ins/gimpressionist/presets.c:1089
 msgid "_Refresh"
 msgstr "_განახლება"
 
@@ -9120,10 +9140,6 @@ msgstr ""
 #: plug-ins/common/wia.c:39
 msgid "This plug-in will capture an image from a WIA datasource"
 msgstr ""
-
-#: plug-ins/common/wia.c:124 plug-ins/twain/twain.c:206
-msgid "_Scanner/Camera..."
-msgstr "_სკანერი/კამერა..."
 
 #: plug-ins/common/wia.c:258
 #, c-format
@@ -9677,73 +9693,73 @@ msgstr "ახალი გამოსახულების გამოყ�
 msgid "Error reading palette."
 msgstr "პალიტრის კითხვის შეცდომა."
 
-#: plug-ins/file-dds/ddsread.c:874
+#: plug-ins/file-dds/ddsread.c:876
 #, c-format
 msgid "Invalid DDS format magic number."
 msgstr ""
 
-#: plug-ins/file-dds/ddsread.c:890
+#: plug-ins/file-dds/ddsread.c:892
 msgid ""
 "File lacks expected pixel format flags! Image may not be decoded correctly."
 msgstr ""
 
-#: plug-ins/file-dds/ddsread.c:925
+#: plug-ins/file-dds/ddsread.c:927
 #, c-format
 msgid "Invalid pixel format."
 msgstr "არასწორი პიქსელის ფორმატი."
 
-#: plug-ins/file-dds/ddsread.c:954
+#: plug-ins/file-dds/ddsread.c:956
 #, c-format
 msgid "Unsupported format (FourCC hex: %08x)"
 msgstr "მხარდაუჭერელი ფორმატი (FourCC თექვსმ: %08x)"
 
-#: plug-ins/file-dds/ddsread.c:958
+#: plug-ins/file-dds/ddsread.c:960
 #, c-format
 msgid "Unsupported format (FourCC: %c%c%c%c, hex: %08x)"
 msgstr ""
 
-#: plug-ins/file-dds/ddsread.c:980
+#: plug-ins/file-dds/ddsread.c:982
 #, c-format
 msgid "Invalid bpp value for RGB data: %d"
 msgstr ""
 
-#: plug-ins/file-dds/ddsread.c:991
+#: plug-ins/file-dds/ddsread.c:993
 #, c-format
 msgid "Invalid bpp value for luminance data: %d"
 msgstr ""
 
-#: plug-ins/file-dds/ddsread.c:1001 plug-ins/file-faxg3/faxg3.c:569
+#: plug-ins/file-dds/ddsread.c:1003 plug-ins/file-faxg3/faxg3.c:569
 #, c-format
 msgid "Invalid image dimensions (%d x %d). Image may be corrupt."
 msgstr ""
 
-#: plug-ins/file-dds/ddsread.c:1025
+#: plug-ins/file-dds/ddsread.c:1027
 #, c-format
 msgid "Invalid DX10 header"
 msgstr "არასწორი DX10 თავსართი"
 
-#: plug-ins/file-dds/ddsread.c:1063
+#: plug-ins/file-dds/ddsread.c:1065
 #, c-format
 msgid "Unsupported DXGI Format: %u"
 msgstr ""
 
-#: plug-ins/file-dds/ddsread.c:1081
+#: plug-ins/file-dds/ddsread.c:1083
 #, c-format
 msgid "Invalid bpp value %d for pixel format %d"
 msgstr "არასწორი bpp-ის მნიშვნელობა %d პიქსელის ფორმატისთვის %d"
 
-#: plug-ins/file-dds/ddsread.c:1268 plug-ins/file-dds/ddsread.c:1333
-#: plug-ins/file-dds/ddsread.c:1353
+#: plug-ins/file-dds/ddsread.c:1270 plug-ins/file-dds/ddsread.c:1335
+#: plug-ins/file-dds/ddsread.c:1355
 #, c-format
 msgid "Requested data exceeds size of file.\n"
 msgstr ""
 
-#: plug-ins/file-dds/ddsread.c:1276 plug-ins/file-dds/ddsread.c:1360
+#: plug-ins/file-dds/ddsread.c:1278 plug-ins/file-dds/ddsread.c:1362
 #, c-format
 msgid "Unexpected EOF.\n"
 msgstr "მოულოდნელი EOF.\n"
 
-#: plug-ins/file-dds/ddsread.c:1690
+#: plug-ins/file-dds/ddsread.c:1692
 msgid "Open DDS"
 msgstr "DDS-ის გახსნა"
 
@@ -9757,16 +9773,16 @@ msgid "Mipmap Options"
 msgstr ""
 
 #. Translators: Do not translate YCoCg, it's the name of a colorspace
-#: plug-ins/file-dds/misc.c:70
+#: plug-ins/file-dds/misc.c:73
 msgid "Decoding YCoCg pixels..."
 msgstr ""
 
 #. Translators: Do not translate YCoCg, it's the name of a colorspace
-#: plug-ins/file-dds/misc.c:137
+#: plug-ins/file-dds/misc.c:143
 msgid "Decoding YCoCg (scaled) pixels..."
 msgstr ""
 
-#: plug-ins/file-dds/misc.c:204
+#: plug-ins/file-dds/misc.c:213
 msgid "Decoding Alpha-exponent pixels..."
 msgstr ""
 
@@ -9865,7 +9881,7 @@ msgstr ""
 msgid "Error during opening of FITS file"
 msgstr ""
 
-#: plug-ins/file-fits/fits.c:395 plug-ins/file-fits/fits.c:633
+#: plug-ins/file-fits/fits.c:395 plug-ins/file-fits/fits.c:640
 msgid "FITS file keeps no displayable images"
 msgstr ""
 
@@ -9873,17 +9889,17 @@ msgstr ""
 msgid "FITS HDU"
 msgstr "FITS HDU"
 
-#: plug-ins/file-fits/fits.c:663
+#: plug-ins/file-fits/fits.c:670
 msgid "FITS export cannot handle images with alpha channels"
 msgstr ""
 
-#: plug-ins/file-fits/fits.c:1090
+#: plug-ins/file-fits/fits.c:1097
 msgid "Open FITS File"
 msgstr "FITS ფაილის გახსნა"
 
 #: plug-ins/file-fli/fli.c:45 plug-ins/file-fli/fli.c:59
-#: plug-ins/file-fli/fli.c:75 plug-ins/file-fli/fli.c:933
-#: plug-ins/file-fli/fli.c:1254 plug-ins/file-fli/fli.c:1535
+#: plug-ins/file-fli/fli.c:75 plug-ins/file-fli/fli.c:934
+#: plug-ins/file-fli/fli.c:1255 plug-ins/file-fli/fli.c:1536
 #, c-format
 msgid "Error reading from file."
 msgstr ""
@@ -9923,72 +9939,72 @@ msgstr "თავსართის ჩაწერის შეცდომა.
 msgid "Invalid header: unrecognized magic number!"
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:322 plug-ins/file-fli/fli.c:354
+#: plug-ins/file-fli/fli.c:323 plug-ins/file-fli/fli.c:355
 msgid "Error reading frame. "
 msgstr "კადრის წაკითხვის შეცდომა. "
 
-#: plug-ins/file-fli/fli.c:332
+#: plug-ins/file-fli/fli.c:333
 #, c-format
 msgid "Invalid frame size points past end of file!"
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:362
+#: plug-ins/file-fli/fli.c:363
 #, c-format
 msgid "Invalid chunk size points past end of file!"
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:485
+#: plug-ins/file-fli/fli.c:486
 #, c-format
 msgid "Invalid header: magic number is wrong!"
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:522
+#: plug-ins/file-fli/fli.c:523
 msgid "Error writing frame header. "
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:546 plug-ins/file-fli/fli.c:556
-#: plug-ins/file-fli/fli.c:565 plug-ins/file-fli/fli.c:584
-#: plug-ins/file-fli/fli.c:724 plug-ins/file-fli/fli.c:735
-#: plug-ins/file-fli/fli.c:744 plug-ins/file-fli/fli.c:765
+#: plug-ins/file-fli/fli.c:547 plug-ins/file-fli/fli.c:557
+#: plug-ins/file-fli/fli.c:566 plug-ins/file-fli/fli.c:585
+#: plug-ins/file-fli/fli.c:725 plug-ins/file-fli/fli.c:736
+#: plug-ins/file-fli/fli.c:745 plug-ins/file-fli/fli.c:766
 msgid "Error reading palette. "
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:620 plug-ins/file-fli/fli.c:628
-#: plug-ins/file-fli/fli.c:666 plug-ins/file-fli/fli.c:675
-#: plug-ins/file-fli/fli.c:694 plug-ins/file-fli/fli.c:798
-#: plug-ins/file-fli/fli.c:806 plug-ins/file-fli/fli.c:841
-#: plug-ins/file-fli/fli.c:851 plug-ins/file-fli/fli.c:871
+#: plug-ins/file-fli/fli.c:621 plug-ins/file-fli/fli.c:629
+#: plug-ins/file-fli/fli.c:667 plug-ins/file-fli/fli.c:676
+#: plug-ins/file-fli/fli.c:695 plug-ins/file-fli/fli.c:799
+#: plug-ins/file-fli/fli.c:807 plug-ins/file-fli/fli.c:842
+#: plug-ins/file-fli/fli.c:852 plug-ins/file-fli/fli.c:872
 msgid "Error writing color map. "
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:914
+#: plug-ins/file-fli/fli.c:915
 msgid "Error writing black. "
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:953 plug-ins/file-fli/fli.c:964
-#: plug-ins/file-fli/fli.c:974 plug-ins/file-fli/fli.c:1094
-#: plug-ins/file-fli/fli.c:1103 plug-ins/file-fli/fli.c:1117
-#: plug-ins/file-fli/fli.c:1132 plug-ins/file-fli/fli.c:1141
-#: plug-ins/file-fli/fli.c:1155 plug-ins/file-fli/fli.c:1165
-#: plug-ins/file-fli/fli.c:1310 plug-ins/file-fli/fli.c:1337
-#: plug-ins/file-fli/fli.c:1353 plug-ins/file-fli/fli.c:1385
-#: plug-ins/file-fli/fli.c:1395 plug-ins/file-fli/fli.c:1409
-#: plug-ins/file-fli/fli.c:1419
+#: plug-ins/file-fli/fli.c:954 plug-ins/file-fli/fli.c:965
+#: plug-ins/file-fli/fli.c:975 plug-ins/file-fli/fli.c:1095
+#: plug-ins/file-fli/fli.c:1104 plug-ins/file-fli/fli.c:1118
+#: plug-ins/file-fli/fli.c:1133 plug-ins/file-fli/fli.c:1142
+#: plug-ins/file-fli/fli.c:1156 plug-ins/file-fli/fli.c:1166
+#: plug-ins/file-fli/fli.c:1311 plug-ins/file-fli/fli.c:1338
+#: plug-ins/file-fli/fli.c:1354 plug-ins/file-fli/fli.c:1386
+#: plug-ins/file-fli/fli.c:1396 plug-ins/file-fli/fli.c:1410
+#: plug-ins/file-fli/fli.c:1420
 msgid "Error writing frame. "
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:1001 plug-ins/file-fli/fli.c:1013
-#: plug-ins/file-fli/fli.c:1024 plug-ins/file-fli/fli.c:1043
-#: plug-ins/file-fli/fli.c:1196 plug-ins/file-fli/fli.c:1210
-#: plug-ins/file-fli/fli.c:1223 plug-ins/file-fli/fli.c:1236
-#: plug-ins/file-fli/fli.c:1255 plug-ins/file-fli/fli.c:1451
-#: plug-ins/file-fli/fli.c:1467 plug-ins/file-fli/fli.c:1486
-#: plug-ins/file-fli/fli.c:1501 plug-ins/file-fli/fli.c:1514
-#: plug-ins/file-fli/fli.c:1536
+#: plug-ins/file-fli/fli.c:1002 plug-ins/file-fli/fli.c:1014
+#: plug-ins/file-fli/fli.c:1025 plug-ins/file-fli/fli.c:1044
+#: plug-ins/file-fli/fli.c:1197 plug-ins/file-fli/fli.c:1211
+#: plug-ins/file-fli/fli.c:1224 plug-ins/file-fli/fli.c:1237
+#: plug-ins/file-fli/fli.c:1256 plug-ins/file-fli/fli.c:1452
+#: plug-ins/file-fli/fli.c:1468 plug-ins/file-fli/fli.c:1487
+#: plug-ins/file-fli/fli.c:1502 plug-ins/file-fli/fli.c:1515
+#: plug-ins/file-fli/fli.c:1537
 msgid "Error reading compressed data. "
 msgstr ""
 
-#: plug-ins/file-fli/fli.c:1031
+#: plug-ins/file-fli/fli.c:1032
 #, c-format
 msgid "Overflow reading compressed data. Possibly corrupt file."
 msgstr ""
@@ -10041,17 +10057,17 @@ msgstr ""
 msgid "End exporting with this frame (or -1 for all frames)"
 msgstr ""
 
-#: plug-ins/file-fli/fli-gimp.c:584
+#: plug-ins/file-fli/fli-gimp.c:585
 #, c-format
 msgid "Frame %d (%ums)"
 msgstr ""
 
-#: plug-ins/file-fli/fli-gimp.c:611
+#: plug-ins/file-fli/fli-gimp.c:612
 #, c-format
 msgid "Failed to read frame %d. Possibly corrupt animation.\n"
 msgstr ""
 
-#: plug-ins/file-fli/fli-gimp.c:960
+#: plug-ins/file-fli/fli-gimp.c:961
 msgid "Open FLIC Animation"
 msgstr ""
 
@@ -10082,39 +10098,41 @@ msgstr ""
 msgid "Export Icons"
 msgstr ""
 
-#: plug-ins/file-icns/file-icns-export.c:521
-#: plug-ins/file-icns/file-icns-export.c:539
-#: plug-ins/file-icns/file-icns-export.c:632
+#: plug-ins/file-icns/file-icns-export.c:504
+#: plug-ins/file-icns/file-icns-export.c:535
+#: plug-ins/file-icns/file-icns-export.c:556
+#: plug-ins/file-icns/file-icns-export.c:659
+#: plug-ins/file-icns/file-icns-export.c:672
 #, c-format
 msgid "Error writing icns: %s"
 msgstr "ხატულის ჩაწერის შეცდომა: %s"
 
-#: plug-ins/file-icns/file-icns-export.c:791
+#: plug-ins/file-icns/file-icns-export.c:837
 #, c-format
 msgid ""
 "No valid sized layers. Only valid layer sizes are 16x12, 16x16, 18x18, "
 "24x24, 32x32, 36x36, 48x48, 64x64, 128x128, 256x256, 512x512, or 1024x1024."
 msgstr ""
 
-#: plug-ins/file-icns/file-icns-export.c:809
+#: plug-ins/file-icns/file-icns-export.c:855
 #, c-format
 msgid ""
 "Invalid layer size(s). Only valid layer sizes are 16x12, 16x16, 18x18, "
 "24x24, 32x32, 36x36, 48x48, 64x64, 128x128, 256x256, 512x512, or 1024x1024."
 msgstr ""
 
-#: plug-ins/file-icns/file-icns-load.c:124
+#: plug-ins/file-icns/file-icns-load.c:118
 #, c-format
 msgid "Invalid header. Possibly corrupt image."
 msgstr ""
 
-#: plug-ins/file-icns/file-icns-load.c:551
+#: plug-ins/file-icns/file-icns-load.c:550
 #, c-format
 msgid "Error trying to open temporary %s file '%s' for icns loading: %s"
 msgstr ""
 
 #. ----- Open PSD file -----
-#: plug-ins/file-icns/file-icns-load.c:689 plug-ins/file-jpeg/jpeg-load.c:699
+#: plug-ins/file-icns/file-icns-load.c:693 plug-ins/file-jpeg/jpeg-load.c:708
 #: plug-ins/file-psd/psd-thumb-load.c:72
 #: plug-ins/file-raw/file-another-rawtherapee.c:469
 #: plug-ins/file-raw/file-darktable.c:623
@@ -10123,7 +10141,7 @@ msgstr ""
 msgid "Opening thumbnail for '%s'"
 msgstr ""
 
-#: plug-ins/file-icns/file-icns-load.c:768
+#: plug-ins/file-icns/file-icns-load.c:772
 #, c-format
 msgid "Invalid or corrupt icns resource file."
 msgstr "არასწორი ან დაზიანებული icns რესურსის ფაილი."
@@ -10144,8 +10162,8 @@ msgstr "ჩატვირთავს Apple-ის ხატულას გა
 msgid "Apple Icon Image"
 msgstr "Apple-ის ხატულის გამოსახულება"
 
-#: plug-ins/file-ico/ani-load.c:113 plug-ins/file-ico/ani-load.c:125
-#: plug-ins/file-ico/ani-load.c:169 plug-ins/file-ico/ani-load.c:181
+#: plug-ins/file-ico/ani-load.c:118 plug-ins/file-ico/ani-load.c:130
+#: plug-ins/file-ico/ani-load.c:174 plug-ins/file-ico/ani-load.c:186
 #, c-format
 msgid "Invalid ANI metadata"
 msgstr "არასწორი ANI მეტამონაცემები"
@@ -10283,7 +10301,7 @@ msgstr ""
 msgid "JPEG preview"
 msgstr "JPEG მინიატურა"
 
-#: plug-ins/file-jpeg/jpeg-load.c:586
+#: plug-ins/file-jpeg/jpeg-load.c:595
 #, c-format
 msgid ""
 "Error trying to open temporary %s file '%s' for jpeg metadata loading: %s"
@@ -10468,61 +10486,61 @@ msgstr ""
 msgid "Error: Can't convert GIMP base imagetype to PSD mode"
 msgstr ""
 
-#: plug-ins/file-psd/psd-export.c:2459 plug-ins/file-psd/psd-export.c:2629
+#: plug-ins/file-psd/psd-export.c:2465 plug-ins/file-psd/psd-export.c:2637
 #, c-format
 msgid ""
 "Unable to export '%s'.  The PSD file format does not support images that are "
 "more than 30,000 pixels wide or tall."
 msgstr ""
 
-#: plug-ins/file-psd/psd-export.c:2465 plug-ins/file-psd/psd-export.c:2635
+#: plug-ins/file-psd/psd-export.c:2471 plug-ins/file-psd/psd-export.c:2643
 #, c-format
 msgid ""
 "Unable to export '%s'.  The PSB file format does not support images that are "
 "more than 300,000 pixels wide or tall."
 msgstr ""
 
-#: plug-ins/file-psd/psd-export.c:2507 plug-ins/file-psd/psd-export.c:2675
+#: plug-ins/file-psd/psd-export.c:2513 plug-ins/file-psd/psd-export.c:2683
 #, c-format
 msgid ""
 "Unable to export '%s'.  The PSD file format does not support images with "
 "layers that are more than 30,000 pixels wide or tall."
 msgstr ""
 
-#: plug-ins/file-psd/psd-export.c:2513 plug-ins/file-psd/psd-export.c:2681
+#: plug-ins/file-psd/psd-export.c:2519 plug-ins/file-psd/psd-export.c:2689
 #, c-format
 msgid ""
 "Unable to export '%s'.  The PSB file format does not support images with "
 "layers that are more than 300,000 pixels wide or tall."
 msgstr ""
 
-#: plug-ins/file-psd/psd-export.c:3065
+#: plug-ins/file-psd/psd-export.c:3074
 msgid ""
 "Duotone color space information from the original\n"
 "imported image will be used."
 msgstr ""
 
-#: plug-ins/file-psd/psd-export.c:3134
+#: plug-ins/file-psd/psd-export.c:3143
 msgid ""
 "PSD files can store up to 998 paths. \n"
 "The rest will be discarded."
 msgstr ""
 
-#: plug-ins/file-psd/psd-export.c:3244
+#: plug-ins/file-psd/psd-export.c:3253
 msgid "Indexed Image Warning"
 msgstr ""
 
-#: plug-ins/file-psd/psd-export.c:3245
+#: plug-ins/file-psd/psd-export.c:3254
 msgid ""
 "Photoshop does not support indexed images that have more than one layer. "
 "Layers will be merged on export."
 msgstr ""
 
-#: plug-ins/file-psd/psd-export.c:3266 plug-ins/file-psd/psd-load.c:6331
+#: plug-ins/file-psd/psd-export.c:3275 plug-ins/file-psd/psd-load.c:6356
 msgid "Compatibility Notice"
 msgstr "თავსებადობის შენიშვნა"
 
-#: plug-ins/file-psd/psd-export.c:3267
+#: plug-ins/file-psd/psd-export.c:3276
 msgid ""
 "Legacy layer modes have better compatibility with Photoshop, but do not "
 "support Clip to Backdrop, which is needed for using Photoshop's 'Blend "
@@ -10556,8 +10574,8 @@ msgid "Too many channels in file: %d"
 msgstr ""
 
 #: plug-ins/file-psd/psd-load.c:710 plug-ins/file-psd/psd-load.c:718
-#: plug-ins/file-psd/psd-load.c:725 plug-ins/file-psd/psd-load.c:5297
-#: plug-ins/file-psd/psd-load.c:5311 plug-ins/file-psd/psd-load.c:5324
+#: plug-ins/file-psd/psd-load.c:725 plug-ins/file-psd/psd-load.c:5301
+#: plug-ins/file-psd/psd-load.c:5315 plug-ins/file-psd/psd-load.c:5328
 #, c-format
 msgid "Not enough channels: %d"
 msgstr "არასაკმარისი არხები: %d"
@@ -10634,7 +10652,7 @@ msgstr ""
 msgid "Invalid block size."
 msgstr "ბლოკის არასწორი ზომა."
 
-#: plug-ins/file-psd/psd-load.c:1986 plug-ins/file-psd/psd-load.c:5839
+#: plug-ins/file-psd/psd-load.c:1986 plug-ins/file-psd/psd-load.c:5864
 #, c-format
 msgid "Unsupported or invalid channel size"
 msgstr ""
@@ -10644,7 +10662,7 @@ msgstr ""
 msgid "Invalid channel dimensions %u x %u"
 msgstr "არასწორი არხის ზომები %u x %u"
 
-#: plug-ins/file-psd/psd-load.c:2811 plug-ins/file-psd/psd-load.c:5437
+#: plug-ins/file-psd/psd-load.c:2811 plug-ins/file-psd/psd-load.c:5441
 #, c-format
 msgid "Unsupported compression mode: %d"
 msgstr ""
@@ -10670,27 +10688,27 @@ msgstr "გამოძრავება"
 msgid "Unhandled Stroke type: expect incorrect rendering."
 msgstr ""
 
-#: plug-ins/file-psd/psd-load.c:5614
+#: plug-ins/file-psd/psd-load.c:5629
 msgid "Extra"
 msgstr "დამატებით"
 
-#: plug-ins/file-psd/psd-load.c:5916
+#: plug-ins/file-psd/psd-load.c:5941
 #, c-format
 msgid "Failed to decompress data"
 msgstr ""
 
-#: plug-ins/file-psd/psd-load.c:6308
+#: plug-ins/file-psd/psd-load.c:6333
 msgid "Duotone Import"
 msgstr ""
 
-#: plug-ins/file-psd/psd-load.c:6309
+#: plug-ins/file-psd/psd-load.c:6334
 msgid ""
 "Image will be imported as Grayscale.\n"
 "Duotone color space data has been saved\n"
 "and can be reapplied on export."
 msgstr ""
 
-#: plug-ins/file-psd/psd-load.c:6332
+#: plug-ins/file-psd/psd-load.c:6357
 msgid ""
 "This PSD file contains features that\n"
 "are not yet fully supported in GIMP:"
@@ -11510,28 +11528,28 @@ msgid ""
 "Error trying to open temporary %s file '%s' for tiff metadata loading: %s"
 msgstr ""
 
-#: plug-ins/file-tiff/file-tiff-load.c:3370
+#: plug-ins/file-tiff/file-tiff-load.c:3373
 msgid "Import from TIFF"
 msgstr ""
 
 #. Show Reduced
-#: plug-ins/file-tiff/file-tiff-load.c:3393
+#: plug-ins/file-tiff/file-tiff-load.c:3396
 msgid "_Show reduced images"
 msgstr "შემცირებული გამოსახულებების _ჩვენება"
 
-#: plug-ins/file-tiff/file-tiff-load.c:3445
+#: plug-ins/file-tiff/file-tiff-load.c:3448
 msgid "Process extra channel as:"
 msgstr ""
 
-#: plug-ins/file-tiff/file-tiff-load.c:3448
+#: plug-ins/file-tiff/file-tiff-load.c:3451
 msgid "_Non-premultiplied alpha"
 msgstr ""
 
-#: plug-ins/file-tiff/file-tiff-load.c:3449
+#: plug-ins/file-tiff/file-tiff-load.c:3452
 msgid "Pre_multiplied alpha"
 msgstr ""
 
-#: plug-ins/file-tiff/file-tiff-load.c:3450
+#: plug-ins/file-tiff/file-tiff-load.c:3453
 msgid "Channe_l"
 msgstr "_არხი"
 
@@ -12464,7 +12482,7 @@ msgid "Create line"
 msgstr "ხაზის შექმნა"
 
 #: plug-ins/gfig/gfig-dialog.c:382 plug-ins/gfig/gfig-dialog.c:1408
-#: plug-ins/gfig/gfig-menu.ui:49 plug-ins/imagemap/imap_main.c:1630
+#: plug-ins/gfig/gfig-menu.ui:49 plug-ins/imagemap/imap_main.c:1632
 #: plug-ins/imagemap/imap-menu.ui.in:163 plug-ins/imagemap/imap-menu.ui.in:251
 msgid "Rectangle"
 msgstr "მართკუთხედი"
@@ -12475,7 +12493,7 @@ msgstr "მართხკუთხედის შექმნა"
 
 #: plug-ins/gfig/gfig-dialog.c:384 plug-ins/gfig/gfig-menu.ui:54
 #: plug-ins/gradient-flare/gradient-flare.c:4013
-#: plug-ins/imagemap/imap_main.c:1632 plug-ins/imagemap/imap-menu.ui.in:168
+#: plug-ins/imagemap/imap_main.c:1634 plug-ins/imagemap/imap-menu.ui.in:168
 #: plug-ins/imagemap/imap-menu.ui.in:256
 msgid "Circle"
 msgstr "წრე"
@@ -12502,7 +12520,7 @@ msgstr "რკალის შექმნა"
 
 #: plug-ins/gfig/gfig-dialog.c:390 plug-ins/gfig/gfig-menu.ui:69
 #: plug-ins/gradient-flare/gradient-flare.c:4030
-#: plug-ins/imagemap/imap_main.c:1634 plug-ins/imagemap/imap-menu.ui.in:173
+#: plug-ins/imagemap/imap_main.c:1636 plug-ins/imagemap/imap-menu.ui.in:173
 #: plug-ins/imagemap/imap-menu.ui.in:261
 msgid "Polygon"
 msgstr "მრავალკუთხედი"
@@ -12550,7 +12568,7 @@ msgstr "ერთი წერტილის გადატანა"
 #: plug-ins/gfig/gfig-dialog.c:403 plug-ins/gfig/gfig-dialog.c:1265
 #: plug-ins/gfig/gfig-menu.ui:99 plug-ins/imagemap/imap_cmd_copy.c:53
 #: plug-ins/imagemap/imap_cmd_copy_object.c:54
-#: plug-ins/imagemap/imap_main.c:1595 plug-ins/imagemap/imap-menu.ui.in:44
+#: plug-ins/imagemap/imap_main.c:1597 plug-ins/imagemap/imap-menu.ui.in:44
 #: plug-ins/imagemap/imap-menu.ui.in:322 plug-ins/imagemap/imap-menu.ui.in:359
 msgid "Copy"
 msgstr "კოპირება"
@@ -12860,11 +12878,11 @@ msgstr ""
 msgid "File"
 msgstr "ფაილი"
 
-#: plug-ins/gfig/gfig-menu.ui:8 plug-ins/imagemap/imap_main.c:1579
+#: plug-ins/gfig/gfig-menu.ui:8 plug-ins/imagemap/imap_main.c:1581
 msgid "Open"
 msgstr "გახსენი"
 
-#: plug-ins/gfig/gfig-menu.ui:12 plug-ins/imagemap/imap_main.c:1582
+#: plug-ins/gfig/gfig-menu.ui:12 plug-ins/imagemap/imap_main.c:1584
 #: plug-ins/imagemap/imap-menu.ui.in:9
 msgid "Save"
 msgstr "შენახვა"
@@ -12878,7 +12896,7 @@ msgid "Edit"
 msgstr "ჩასწორება"
 
 #: plug-ins/gfig/gfig-menu.ui:23 plug-ins/ifs-compose/ifs-compose.c:963
-#: plug-ins/ifs-compose/ifs-menus.ui:31 plug-ins/imagemap/imap_main.c:1588
+#: plug-ins/ifs-compose/ifs-menus.ui:31 plug-ins/imagemap/imap_main.c:1590
 #: plug-ins/imagemap/imap-menu.ui.in:32
 msgid "Undo"
 msgstr "დაბრუნება"
@@ -12888,7 +12906,7 @@ msgstr "დაბრუნება"
 msgid "Clear"
 msgstr "გაწმენდა"
 
-#: plug-ins/gfig/gfig-menu.ui:35 plug-ins/imagemap/imap_main.c:1585
+#: plug-ins/gfig/gfig-menu.ui:35 plug-ins/imagemap/imap_main.c:1587
 #: plug-ins/imagemap/imap-menu.ui.in:74
 msgid "Preferences"
 msgstr "მორგება"
@@ -13353,49 +13371,49 @@ msgstr ""
 #. * gimp_filename_to_utf8 () and g_strerror () return temporary strings
 #. * that need not and should not be freed. So this call is OK.
 #. *
-#: plug-ins/gimpressionist/ppmtool.c:648
+#: plug-ins/gimpressionist/ppmtool.c:690
 #, c-format
 msgid "Failed to save PPM file '%s': %s"
 msgstr ""
 
-#: plug-ins/gimpressionist/presets.c:650
+#: plug-ins/gimpressionist/presets.c:654
 msgid "Save Current"
 msgstr "მიმდინარის შენახვა"
 
-#: plug-ins/gimpressionist/presets.c:677
+#: plug-ins/gimpressionist/presets.c:681
 msgid "Description:"
 msgstr "აღწერა:"
 
-#: plug-ins/gimpressionist/presets.c:905
+#: plug-ins/gimpressionist/presets.c:909
 msgid "Gimpressionist Defaults"
 msgstr "გიმპრესიონისტის ნაგულისხმები მნიშვნელობები"
 
-#: plug-ins/gimpressionist/presets.c:1026
+#: plug-ins/gimpressionist/presets.c:1030
 msgid "_Presets"
 msgstr "_პრესეტების"
 
-#: plug-ins/gimpressionist/presets.c:1041
+#: plug-ins/gimpressionist/presets.c:1045
 msgid "Save Current..."
 msgstr "მიმდინარის შენახვა..."
 
-#: plug-ins/gimpressionist/presets.c:1049
+#: plug-ins/gimpressionist/presets.c:1053
 msgid "Save the current settings to the specified file"
 msgstr ""
 
-#: plug-ins/gimpressionist/presets.c:1077
+#: plug-ins/gimpressionist/presets.c:1081
 msgid "Reads the selected Preset into memory"
 msgstr ""
 
-#: plug-ins/gimpressionist/presets.c:1083
+#: plug-ins/gimpressionist/presets.c:1087
 msgid "Deletes the selected Preset"
 msgstr ""
 
-#: plug-ins/gimpressionist/presets.c:1089
+#: plug-ins/gimpressionist/presets.c:1093
 msgid "Reread the folder of Presets"
 msgstr ""
 
 #: plug-ins/gimpressionist/preview.c:174 plug-ins/gimpressionist/repaint.c:1196
-#: plug-ins/imagemap/imap_polygon.c:513 plug-ins/lighting/lighting-ui.c:240
+#: plug-ins/imagemap/imap_polygon.c:519 plug-ins/lighting/lighting-ui.c:240
 msgid "_Update"
 msgstr "_განახლება"
 
@@ -13931,7 +13949,7 @@ msgid "New"
 msgstr "ახალი"
 
 #: plug-ins/ifs-compose/ifs-compose.c:965 plug-ins/ifs-compose/ifs-menus.ui:35
-#: plug-ins/imagemap/imap_main.c:1590 plug-ins/imagemap/imap-menu.ui.in:36
+#: plug-ins/imagemap/imap_main.c:1592 plug-ins/imagemap/imap-menu.ui.in:36
 msgid "Redo"
 msgstr "გამეოერბა"
 
@@ -13991,37 +14009,37 @@ msgstr ""
 msgid "Transformation %s"
 msgstr ""
 
-#: plug-ins/ifs-compose/ifs-compose.c:2500
+#: plug-ins/ifs-compose/ifs-compose.c:2496
 msgid "Save failed"
 msgstr "შენახვის შეცდომა"
 
-#: plug-ins/ifs-compose/ifs-compose.c:2584
-#: plug-ins/ifs-compose/ifs-compose.c:2598
+#: plug-ins/ifs-compose/ifs-compose.c:2580
+#: plug-ins/ifs-compose/ifs-compose.c:2594
 msgid "Open failed"
 msgstr "გახსნის შეცდომა"
 
-#: plug-ins/ifs-compose/ifs-compose.c:2592
+#: plug-ins/ifs-compose/ifs-compose.c:2588
 #, c-format
 msgid "File '%s' doesn't seem to be an IFS Fractal file."
 msgstr ""
 
-#: plug-ins/ifs-compose/ifs-compose.c:2633
+#: plug-ins/ifs-compose/ifs-compose.c:2629
 msgid "Save as IFS Fractal file"
 msgstr ""
 
-#: plug-ins/ifs-compose/ifs-compose.c:2657
+#: plug-ins/ifs-compose/ifs-compose.c:2653
 msgid "Open IFS Fractal file"
 msgstr ""
 
-#: plug-ins/imagemap/imap_about.c:44
+#: plug-ins/imagemap/imap_about.c:47
 msgid "Image Map Plug-in"
 msgstr ""
 
-#: plug-ins/imagemap/imap_about.c:48
+#: plug-ins/imagemap/imap_about.c:51
 msgid "Copyright © 1999-2005 by Maurits Rijk"
 msgstr ""
 
-#: plug-ins/imagemap/imap_about.c:50
+#: plug-ins/imagemap/imap_about.c:53
 msgid "Released under the GNU General Public License"
 msgstr ""
 
@@ -14035,8 +14053,8 @@ msgstr ""
 
 #: plug-ins/imagemap/imap_circle.c:266 plug-ins/imagemap/imap_circle.c:273
 #: plug-ins/imagemap/imap_circle.c:279 plug-ins/imagemap/imap_grid.c:262
-#: plug-ins/imagemap/imap_grid.c:268 plug-ins/imagemap/imap_polygon.c:503
-#: plug-ins/imagemap/imap_polygon.c:511 plug-ins/imagemap/imap_rectangle.c:389
+#: plug-ins/imagemap/imap_grid.c:268 plug-ins/imagemap/imap_polygon.c:509
+#: plug-ins/imagemap/imap_polygon.c:517 plug-ins/imagemap/imap_rectangle.c:389
 #: plug-ins/imagemap/imap_rectangle.c:396
 #: plug-ins/imagemap/imap_rectangle.c:403
 #: plug-ins/imagemap/imap_rectangle.c:410
@@ -14058,7 +14076,7 @@ msgstr "შექმნა"
 
 #: plug-ins/imagemap/imap_cmd_cut.c:54
 #: plug-ins/imagemap/imap_cmd_cut_object.c:50
-#: plug-ins/imagemap/imap_main.c:1593 plug-ins/imagemap/imap-menu.ui.in:40
+#: plug-ins/imagemap/imap_main.c:1595 plug-ins/imagemap/imap-menu.ui.in:40
 #: plug-ins/imagemap/imap-menu.ui.in:318 plug-ins/imagemap/imap-menu.ui.in:355
 msgid "Cut"
 msgstr "ამოჭრა გაცვლის ბუფერში"
@@ -14201,7 +14219,7 @@ msgstr ""
 msgid "Move Up"
 msgstr "აწევა"
 
-#: plug-ins/imagemap/imap_cmd_paste.c:50 plug-ins/imagemap/imap_main.c:1597
+#: plug-ins/imagemap/imap_cmd_paste.c:50 plug-ins/imagemap/imap_main.c:1599
 #: plug-ins/imagemap/imap-menu.ui.in:48 plug-ins/imagemap/imap-menu.ui.in:293
 msgid "Paste"
 msgstr "ჩასმა"
@@ -14387,89 +14405,89 @@ msgstr ""
 msgid "<Untitled>"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:806
+#: plug-ins/imagemap/imap_main.c:807
 msgid "Some data has been changed!"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:814
+#: plug-ins/imagemap/imap_main.c:815
 msgid "Do you really want to discard your changes?"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1079
+#: plug-ins/imagemap/imap_main.c:1080
 #, c-format
 msgid "File \"%s\" saved."
 msgstr "ფაილი \"%s\" შენახულია."
 
-#: plug-ins/imagemap/imap_main.c:1083
+#: plug-ins/imagemap/imap_main.c:1084
 msgid "Couldn't save file:"
 msgstr "ვერ შევინახე ფაილი:"
 
-#: plug-ins/imagemap/imap_main.c:1098
+#: plug-ins/imagemap/imap_main.c:1100
 msgid "Image size has changed."
 msgstr "გამოსახულების ზომა შეიცვალა."
 
-#: plug-ins/imagemap/imap_main.c:1099
+#: plug-ins/imagemap/imap_main.c:1101
 msgid "Resize area's?"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1151
+#: plug-ins/imagemap/imap_main.c:1153
 msgid "Couldn't read file:"
 msgstr "ვერ წავიკითხე ფაილი:"
 
-#: plug-ins/imagemap/imap_main.c:1204
+#: plug-ins/imagemap/imap_main.c:1206
 #, c-format
 msgid "URL: %s"
 msgstr "URL: %s"
 
-#: plug-ins/imagemap/imap_main.c:1600 plug-ins/imagemap/imap-menu.ui.in:105
+#: plug-ins/imagemap/imap_main.c:1602 plug-ins/imagemap/imap-menu.ui.in:105
 #: plug-ins/imagemap/imap-menu.ui.in:271
 msgid "Zoom In"
 msgstr "გა_დიდება"
 
-#: plug-ins/imagemap/imap_main.c:1602 plug-ins/imagemap/imap-menu.ui.in:109
+#: plug-ins/imagemap/imap_main.c:1604 plug-ins/imagemap/imap-menu.ui.in:109
 #: plug-ins/imagemap/imap-menu.ui.in:275
 msgid "Zoom Out"
 msgstr "დაპატარავება"
 
-#: plug-ins/imagemap/imap_main.c:1605
+#: plug-ins/imagemap/imap_main.c:1607
 msgid "Edit Map Info"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1608
+#: plug-ins/imagemap/imap_main.c:1610
 msgid "Move Area to Front"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1610
+#: plug-ins/imagemap/imap_main.c:1612
 msgid "Move Area to Bottom"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1628 plug-ins/imagemap/imap-menu.ui.in:158
+#: plug-ins/imagemap/imap_main.c:1630 plug-ins/imagemap/imap-menu.ui.in:158
 #: plug-ins/imagemap/imap-menu.ui.in:246
 msgid "Arrow"
 msgstr "ისარი"
 
-#: plug-ins/imagemap/imap_main.c:1628
+#: plug-ins/imagemap/imap_main.c:1630
 msgid "Select Existing Area"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1630
+#: plug-ins/imagemap/imap_main.c:1632
 msgid "Define Rectangle area"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1632
+#: plug-ins/imagemap/imap_main.c:1634
 msgid "Define Circle/Oval area"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1634
+#: plug-ins/imagemap/imap_main.c:1636
 msgid "Define Polygon area"
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1637 plug-ins/imagemap/imap_menu.c:180
+#: plug-ins/imagemap/imap_main.c:1639 plug-ins/imagemap/imap_menu.c:180
 #: plug-ins/imagemap/imap-menu.ui.in:302 plug-ins/imagemap/imap-menu.ui.in:339
 msgid "Edit Area Info..."
 msgstr ""
 
-#: plug-ins/imagemap/imap_main.c:1637 plug-ins/imagemap/imap_menu.c:180
+#: plug-ins/imagemap/imap_main.c:1639 plug-ins/imagemap/imap_menu.c:180
 msgid "Edit selected area info"
 msgstr ""
 
@@ -14487,19 +14505,19 @@ msgstr "%s-ის გამეორება"
 msgid "_Polygon"
 msgstr "_მრავალკუთხედი"
 
-#: plug-ins/imagemap/imap_polygon.c:472
+#: plug-ins/imagemap/imap_polygon.c:478
 msgid "x (pixels)"
 msgstr "x (პიქსელი)"
 
-#: plug-ins/imagemap/imap_polygon.c:481
+#: plug-ins/imagemap/imap_polygon.c:487
 msgid "y (pixels)"
 msgstr "y (პიქსელი)"
 
-#: plug-ins/imagemap/imap_polygon.c:519
+#: plug-ins/imagemap/imap_polygon.c:525
 msgid "_Insert"
 msgstr "_ჩასმა"
 
-#: plug-ins/imagemap/imap_polygon.c:525
+#: plug-ins/imagemap/imap_polygon.c:531
 msgid "A_ppend"
 msgstr "_ბოლოში მიწერა"
 
@@ -14657,7 +14675,7 @@ msgstr "_აღწერა:"
 msgid "Map File Format"
 msgstr "რუკის ფაილის ფორმატი"
 
-#: plug-ins/imagemap/imap_source.c:68
+#: plug-ins/imagemap/imap_source.c:72
 msgid "View Source"
 msgstr "წყაროს ნახვა"
 
@@ -15099,7 +15117,7 @@ msgstr ""
 
 #: plug-ins/lighting/lighting-ui.c:332 plug-ins/map-object/map-object-ui.c:500
 #: plug-ins/map-object/map-object-ui.c:714
-#: plug-ins/print/print-page-layout.c:384
+#: plug-ins/print/print-page-layout.c:387
 msgid "Position"
 msgstr "მდებარეობა"
 
@@ -15475,7 +15493,7 @@ msgstr "არეკვლადობა"
 
 #: plug-ins/map-object/map-object-ui.c:774
 #: plug-ins/map-object/map-object-ui.c:874
-#: plug-ins/print/print-page-layout.c:253
+#: plug-ins/print/print-page-layout.c:256
 msgid "Size"
 msgstr "ზომა"
 
@@ -15952,15 +15970,15 @@ msgstr "მეტამონაცემების შემოტანა..
 msgid "Export Metadata..."
 msgstr "მეტამონაცემების გატანა..."
 
-#: plug-ins/metadata/metadata-editor.c:1554
+#: plug-ins/metadata/metadata-editor.c:1559
 msgid "Choose Date"
 msgstr "აირჩიეთ თარიღი"
 
-#: plug-ins/metadata/metadata-editor.c:1559
+#: plug-ins/metadata/metadata-editor.c:1564
 msgid "Set Date"
 msgstr "თარიღის დაყენება"
 
-#: plug-ins/metadata/metadata-editor.c:2086
+#: plug-ins/metadata/metadata-editor.c:2092
 msgid ""
 "Enter or edit GPS value here.\n"
 "Valid values consist of 1, 2 or 3 numbers (degrees, minutes, seconds), see "
@@ -15970,7 +15988,7 @@ msgid ""
 "Delete all text to remove the current value."
 msgstr ""
 
-#: plug-ins/metadata/metadata-editor.c:2092
+#: plug-ins/metadata/metadata-editor.c:2098
 msgid ""
 "Enter or edit GPS altitude value here.\n"
 "A valid value consists of one number:\n"
@@ -15980,42 +15998,42 @@ msgid ""
 "Delete all text to remove the current value."
 msgstr ""
 
-#: plug-ins/metadata/metadata-editor.c:2897
+#: plug-ins/metadata/metadata-editor.c:2903
 #, c-format
 msgid "Failed to set metadata tag %s: %s"
 msgstr "მეტამონაცემების ჭდის %s დაყენების შეცდომა: %s"
 
-#: plug-ins/metadata/metadata-editor.c:3411
+#: plug-ins/metadata/metadata-editor.c:3417
 #, c-format
 msgid "GPS Longitude Reference not set. Selected choice: %s"
 msgstr ""
 
-#: plug-ins/metadata/metadata-editor.c:3438
+#: plug-ins/metadata/metadata-editor.c:3444
 #, c-format
 msgid "GPS Latitude Reference not set. Selected choice: %s"
 msgstr ""
 
-#: plug-ins/metadata/metadata-editor.c:3488
+#: plug-ins/metadata/metadata-editor.c:3494
 #, c-format
 msgid ""
 "GPS Altitude Reference inconsistent with negative value. Changed choice to: "
 "%s"
 msgstr ""
 
-#: plug-ins/metadata/metadata-editor.c:3512
+#: plug-ins/metadata/metadata-editor.c:3518
 #, c-format
 msgid "GPS Altitude Reference not set. Selected choice: %s"
 msgstr ""
 
-#: plug-ins/metadata/metadata-editor.c:3815
+#: plug-ins/metadata/metadata-editor.c:3821
 msgid "Import Metadata File"
 msgstr "მეტამონაცემების ფაილის შემოტანა"
 
-#: plug-ins/metadata/metadata-editor.c:3818
+#: plug-ins/metadata/metadata-editor.c:3824
 msgid "_Import"
 msgstr "_შემოტანა"
 
-#: plug-ins/metadata/metadata-editor.c:3846
+#: plug-ins/metadata/metadata-editor.c:3852
 msgid "Export Metadata File"
 msgstr "მეტამონაცემების ფაილის გატანა"
 
@@ -16434,99 +16452,99 @@ msgstr ""
 msgid "Page Curl"
 msgstr ""
 
-#: plug-ins/print/print-page-layout.c:158
+#: plug-ins/print/print-page-layout.c:161
 msgid "Ignore Page _Margins"
 msgstr ""
 
 #. crop marks toggle
-#: plug-ins/print/print-page-layout.c:169
+#: plug-ins/print/print-page-layout.c:172
 msgid "_Draw Crop Marks"
 msgstr ""
 
-#: plug-ins/print/print-page-layout.c:307
+#: plug-ins/print/print-page-layout.c:310
 #, c-format
 msgid "pixels/%a"
 msgstr "პიქსელი/%a"
 
-#: plug-ins/print/print-page-layout.c:328
+#: plug-ins/print/print-page-layout.c:331
 msgid "_X resolution:"
 msgstr "_X გარჩევადობა:"
 
-#: plug-ins/print/print-page-layout.c:332
+#: plug-ins/print/print-page-layout.c:335
 msgid "_Y resolution:"
 msgstr "_Y გარჩევადობა:"
 
-#: plug-ins/print/print-page-layout.c:335
+#: plug-ins/print/print-page-layout.c:338
 msgid "_Load Defaults"
 msgstr "ნაგულისხმები მნიშვნელობების _ჩატვირთვა"
 
-#: plug-ins/print/print-page-layout.c:410
+#: plug-ins/print/print-page-layout.c:413
 msgid "_Left:"
 msgstr "_მარცხნივ:"
 
-#: plug-ins/print/print-page-layout.c:431
+#: plug-ins/print/print-page-layout.c:434
 msgid "_Right:"
 msgstr "მარჯვენა:"
 
-#: plug-ins/print/print-page-layout.c:447
+#: plug-ins/print/print-page-layout.c:450
 msgid "_Top:"
 msgstr "_ზედა:"
 
-#: plug-ins/print/print-page-layout.c:468
+#: plug-ins/print/print-page-layout.c:471
 msgid "_Bottom:"
 msgstr "ქვედა:"
 
-#: plug-ins/print/print-page-layout.c:489
+#: plug-ins/print/print-page-layout.c:492
 msgid "C_enter:"
 msgstr "_ცენტრი:"
 
 #. if and how to center the image on the page
-#: plug-ins/print/print-page-layout.c:496
+#: plug-ins/print/print-page-layout.c:499
 msgctxt "center-mode"
 msgid "None"
 msgstr "არაფერი"
 
-#: plug-ins/print/print-page-layout.c:497
+#: plug-ins/print/print-page-layout.c:500
 msgid "Horizontally"
 msgstr "ჰორიზონტალურად"
 
-#: plug-ins/print/print-page-layout.c:498
+#: plug-ins/print/print-page-layout.c:501
 msgid "Vertically"
 msgstr "ვერტიკალურად"
 
-#: plug-ins/print/print-page-layout.c:499
+#: plug-ins/print/print-page-layout.c:502
 msgid "Both"
 msgstr "ორივე"
 
-#: plug-ins/print/print.c:170
+#: plug-ins/print/print.c:212
 msgid "_Print..."
 msgstr "_დაბეჭდვა..."
 
-#: plug-ins/print/print.c:175
+#: plug-ins/print/print.c:217
 msgid "Print the image"
 msgstr "გამოსახულების დაბეჭდვა"
 
-#: plug-ins/print/print.c:194
+#: plug-ins/print/print.c:236
 msgid "Page Set_up..."
 msgstr "გვერდის _მორგება..."
 
-#: plug-ins/print/print.c:199
+#: plug-ins/print/print.c:241
 msgid "Adjust page size and orientation for printing"
 msgstr ""
 
-#: plug-ins/print/print.c:344 plug-ins/print/print.c:499
+#: plug-ins/print/print.c:618 plug-ins/print/print.c:781
 msgid "Image Settings"
 msgstr "გამოსახულების პარამეტრები"
 
-#: plug-ins/print/print.c:455
+#: plug-ins/print/print.c:730
 msgid "An error occurred while trying to print:"
 msgstr ""
 
-#: plug-ins/print/print.c:500
+#: plug-ins/print/print.c:783
 msgid "_Print"
 msgstr "_დაბეჭდვა"
 
-#: plug-ins/print/print.c:524
+#: plug-ins/print/print.c:819
 msgid "Printing"
 msgstr "დაბეჭდვა"
 
