@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-04 16:17+0000\n"
-"PO-Revision-Date: 2026-12-05 06:52+0100\n"
+"POT-Creation-Date: 2026-12-18 16:32+0000\n"
+"PO-Revision-Date: 2026-12-24 04:21+0100\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
 "Language: ka\n"
@@ -168,15 +168,7 @@ msgstr ""
 msgid "If you wanted to quit immediately instead, call GIMP with --quit."
 msgstr "თუ გნებავთ გასვლა დაუყოვნებლივ, გამოიძახეთ GIMP პარამეტრით --quit."
 
-#: app/gimp-update.c:435
-msgid "Perhaps you are missing GIO backends and need to install GVFS?"
-msgstr "ალბათ არ გაქვთ GIO-ის უკანაბოლოები და გჭირდებათ, დააყენოთ GVFS?"
-
-#: app/gimp-update.c:440
-msgid "Perhaps you are missing GIO backends."
-msgstr "ალბათ არ გაქვთ GIO-ის უკანაბოლოები."
-
-#: app/gimp-update.c:477
+#: app/gimp-update.c:418
 #, c-format
 msgid ""
 "A new version of GIMP (%s) was released.\n"
@@ -185,17 +177,17 @@ msgstr ""
 "GIMP-ის ახალი ვერსია (%s) გამოვიდა. \n"
 "განახლება რეკომენდებულია."
 
-#: app/gimp-version.c:72
+#: app/gimp-version.c:75
 #, c-format
 msgid "%s version %s"
 msgstr "%s ვერსია %s"
 
-#: app/gimp-version.c:170 app/gimp-version.c:289
+#: app/gimp-version.c:181 app/gimp-version.c:300
 #, c-format
 msgid "using %s version %s (compiled against version %s)"
 msgstr "გამოიყენება %s ვერსია %s (დაკომპილებულია ვერსიით %s)"
 
-#: app/gimp-version.c:311
+#: app/gimp-version.c:322
 #, c-format
 msgid "using %s version %s"
 msgstr "გამოიყენება %s-ის ვერსია %s"
@@ -474,7 +466,7 @@ msgstr "ხელსაწყოების პრესეტების ჩ�
 
 #. Help
 #. fix native search bar not appearing on non-Enligsh locales
-#: app/actions/actions.c:189 app/menus/menus.c:722
+#: app/actions/actions.c:189 app/menus/menus.c:736
 msgid "Help"
 msgstr "დახმარება"
 
@@ -548,7 +540,7 @@ msgstr "ტექსტის ხელსაწყო"
 msgid "Text Editor"
 msgstr "ტექსტური რედაქტორი"
 
-#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:621
+#: app/actions/actions.c:234 app/dialogs/dialogs.c:316 app/gui/gui.c:634
 msgid "Tool Options"
 msgstr "ხელსაწყოების გამართვა"
 
@@ -571,7 +563,7 @@ msgstr "ხედი"
 
 #. Windows
 #. fix native windows list not appearing on dock. See: #428
-#: app/actions/actions.c:249 app/menus/menus.c:711
+#: app/actions/actions.c:249 app/menus/menus.c:725
 msgid "Windows"
 msgstr "ფანჯრები"
 
@@ -2524,7 +2516,7 @@ msgstr "შეიყვანეთ სანიშნის აღწერა"
 #: app/dialogs/file-open-location-dialog.c:219
 #: app/dialogs/file-open-location-dialog.c:235
 #: app/dialogs/welcome-dialog.c:1266 app/display/gimpdisplayshell-dnd.c:726
-#: app/display/gimpimagewindow.c:2557 app/widgets/gimplayertreeview.c:864
+#: app/display/gimpimagewindow.c:2555 app/widgets/gimplayertreeview.c:864
 #: app/widgets/gimptoolbox.c:852 app/widgets/gimptoolbox-dnd.c:170
 #: app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -3101,7 +3093,7 @@ msgid "Show some helpful tips on using GIMP"
 msgstr "რამდენიმე გამოსადეგი რჩევა GIMP-ის მოხმარების შესახებ"
 
 #. Welcome Dialog
-#: app/actions/dialogs-actions.c:353 app/menus/menus.c:660
+#: app/actions/dialogs-actions.c:353 app/menus/menus.c:667
 msgctxt "dialogs-action"
 msgid "Welcome Dialog"
 msgstr "პირველი ფანჯარა"
@@ -3131,29 +3123,30 @@ msgctxt "dialogs-action"
 msgid "Search commands by keyword, and run them"
 msgstr "ბრძანებების პირობით ძებნა და მათი გაშვება"
 
-#: app/actions/dialogs-actions.c:379
+#. Extensions
+#: app/actions/dialogs-actions.c:378 app/menus/menus.c:679
 msgctxt "dialogs-action"
 msgid "Manage _Extensions"
 msgstr "გაფართოებების მართვა"
 
-#: app/actions/dialogs-actions.c:381
+#: app/actions/dialogs-actions.c:380
 msgctxt "dialogs-action"
 msgid "Manage Extensions: search, install, uninstall, update."
 msgstr "გაფართოებების მართვა: მოძებნეთ, დააყენეთ, წაშალეთ, განაახლეთ."
 
-#: app/actions/dialogs-actions.c:445
+#: app/actions/dialogs-actions.c:443
 msgid "Tool_box"
 msgstr "ხელს_აწყოები"
 
-#: app/actions/dialogs-actions.c:446
+#: app/actions/dialogs-actions.c:444
 msgid "Raise the toolbox"
 msgstr "ხელსაწყოების აწევა"
 
-#: app/actions/dialogs-actions.c:450
+#: app/actions/dialogs-actions.c:448
 msgid "New Tool_box"
 msgstr "ხელსაწყოების ა_ხალი პანელი"
 
-#: app/actions/dialogs-actions.c:451
+#: app/actions/dialogs-actions.c:449
 msgid "Create a new toolbox"
 msgstr "ხელსაწყოების ახალი პანელის შექმნა"
 
@@ -5108,7 +5101,7 @@ msgstr ""
 
 #: app/actions/filters-commands.c:282 app/display/gimpdisplayshell-dnd.c:393
 #: app/tools/gimpfiltertool.c:335 app/tools/gimppainttool.c:355
-#: app/tools/gimptransformtool.c:739
+#: app/tools/gimptransformtool.c:740
 #: app/widgets/gimpdrawabletreeview-filters.c:824
 msgid "A selected layer is not visible."
 msgstr "მონიშნული ფენა უხილავია."
@@ -5593,7 +5586,7 @@ msgstr "გრადაციის ჩასწორება"
 msgid "Save '%s' as POV-Ray"
 msgstr "'%s'-ის POV-Ray-ის სახით შენახვა"
 
-#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:903
+#: app/actions/help-actions.c:39 menus/image-menu.ui.in.in:904
 msgctxt "help-action"
 msgid "_Help"
 msgstr "_დახმარება"
@@ -10240,7 +10233,7 @@ msgstr "ამ ფანჯრის %s-ე ეკრანზე წაღე�
 msgid "Open Display"
 msgstr "ეკრანის გახსნა"
 
-#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:79
+#: app/actions/window-commands.c:78 app/dialogs/extensions-dialog.c:90
 #: app/dialogs/file-save-dialog.c:682 app/dialogs/grid-dialog.c:103
 #: app/dialogs/image-new-dialog.c:107 app/dialogs/image-new-dialog.c:327
 #: app/dialogs/input-devices-dialog.c:67 app/dialogs/item-options-dialog.c:148
@@ -10250,7 +10243,7 @@ msgstr "ეკრანის გახსნა"
 #: app/dialogs/template-options-dialog.c:119
 #: app/display/gimpdisplayshell-filter-dialog.c:88
 #: app/display/gimpdisplayshell-rotate-dialog.c:124
-#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:200
+#: app/display/gimpdisplayshell-scale-dialog.c:132 app/gui/gui.c:213
 #: app/tools/gimpfiltertool.c:372 app/widgets/gimpcolordialog.c:493
 #: app/widgets/gimpcontrollereditor.c:666
 #: app/widgets/gimpdeviceinfoeditor.c:838 app/widgets/gimperrordialog.c:76
@@ -10296,7 +10289,7 @@ msgctxt "windows-action"
 msgid "Switch to the previous image"
 msgstr "წინა გამოსახულებაზე გადართვა"
 
-#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:892
+#: app/actions/windows-actions.c:124 menus/image-menu.ui.in.in:893
 msgctxt "windows-action"
 msgid "_Tabs Position"
 msgstr "_ჩანართის პოზიცია"
@@ -10627,7 +10620,7 @@ msgstr ""
 "'%s' ფაილის დამუშვებისას დაშვებულია შეცდომა. გამოყენებული იქნება "
 "ნაგულისხმევი პარამეტრები. თქვენი კონფიგურაციის '%s'."
 
-#: app/config/gimpcoreconfig.c:835 app/dialogs/preferences-dialog.c:1972
+#: app/config/gimpcoreconfig.c:843 app/dialogs/preferences-dialog.c:1972
 msgid "Pattern syntax for searching and selecting items:"
 msgstr "შაბლონის სინტაქსი ელემენტების ძებნისა და მონიშვნისთვის:"
 
@@ -12804,7 +12797,7 @@ msgstr "პარაზიტები"
 #. initialize the module list
 #. Modules
 #: app/core/gimp.c:879 app/dialogs/preferences-dialog.c:3654
-#: app/menus/menus.c:686
+#: app/menus/menus.c:700
 msgid "Modules"
 msgstr "მოდულები"
 
@@ -12900,7 +12893,7 @@ msgstr "ჩასმული ფენა"
 msgid "Global Buffer"
 msgstr "გლობალური ბუფერი"
 
-#: app/core/gimpextension.c:285
+#: app/core/gimpextension.c:293
 #, c-format
 msgid ""
 "Invalid AppStream metadata: failed to find default screenshot for extension "
@@ -12909,40 +12902,40 @@ msgstr ""
 "AppStream-ის არასწორი მეტამონაცემები: გაფართოებისთვის \"%s\" ნაგულისხმევი "
 "ეკრანის ანაბეჭდის მოძებნა ჩავარდა"
 
-#: app/core/gimpextension.c:311
+#: app/core/gimpextension.c:319
 #, c-format
 msgid "Invalid AppStream metadata: Error loading image: \"%s\""
 msgstr ""
 "AppStream-ის არასწორი მეტამონაცემები: ჩატვირთვის შეცდომა გამოსახულებისთვის: "
 "\"%s\""
 
-#: app/core/gimpextension.c:438
+#: app/core/gimpextension.c:446
 #, c-format
 msgid "Extension AppData must be of type \"addon\", found \"%s\" instead."
 msgstr "გაფართოების AppData-ის ტიპი უნდა იყოს \"addon\". ნაპოვნია %s."
 
-#: app/core/gimpextension.c:454
+#: app/core/gimpextension.c:462
 #, c-format
 msgid "Extension AppData must extend \"org.gimp.GIMP\"."
 msgstr "გაფართოების AppData უნდა აფართოებდეს \"org.gimp.GIMP\"-ს."
 
-#: app/core/gimpextension.c:468
+#: app/core/gimpextension.c:476
 #, c-format
 msgid "Extension AppData id (\"%s\") and directory (\"%s\") must be the same."
 msgstr ""
 "გაფართოების AppData-ის ID(%s) და საქაღალდე (%s) ერთმანეთს უნდა ემთხვეოდნენ."
 
-#: app/core/gimpextension.c:496
+#: app/core/gimpextension.c:504
 #, c-format
 msgid "Extension AppData must advertise a version in a <release> tag."
 msgstr "გაფართოების AppData უნდა აცხადებდეს ვერსიას <release>ჭდით."
 
-#: app/core/gimpextension.c:522
+#: app/core/gimpextension.c:530
 #, c-format
 msgid "Unsupported <relation> \"%s\" (type %s)."
 msgstr "მხარდაუჭერელი <ურთიერთობა> \"%s\" (ტიპი %s)."
 
-#: app/core/gimpextension.c:537
+#: app/core/gimpextension.c:545
 #, c-format
 msgid ""
 "<requires><id>org.gimp.GIMP</id></requires> for version comparison is "
@@ -12951,40 +12944,131 @@ msgstr ""
 "<requires><id>org.gimp.GIMP</id></requires> -ის გამოყენება აუცილებელია "
 "ვერსიების შესადარებლად.."
 
-#: app/core/gimpextension.c:863
+#: app/core/gimpextension.c:871
 #, c-format
 msgid "'%s' is not a relative path."
 msgstr "%s არ წარმოადგენს შეფარდებით ბილიკს."
 
-#: app/core/gimpextension.c:879
+#: app/core/gimpextension.c:887
 #, c-format
 msgid "'%s' is not a child of the extension."
 msgstr "%s არ წარმოადგენს გაფართოების შვილეულს."
 
-#: app/core/gimpextension.c:895
+#: app/core/gimpextension.c:903
 #, c-format
 msgid "'%s' is not a directory."
 msgstr "არასწორი საქაღალდე %s."
 
-#: app/core/gimpextension.c:909
+#: app/core/gimpextension.c:917
 #, c-format
 msgid "'%s' is not a valid file."
 msgstr "არასწორი ფაილი %s."
 
-#: app/core/gimpextensionmanager.c:880
+#: app/core/gimpextensionmanager.c:949
+#, c-format
+msgid ""
+"The extension file was swapped during installation. We expected to install "
+"\"%s\" version %s, but '%s' contains \"%s\" version %s."
+msgstr ""
+
+#: app/core/gimpextensionmanager.c:1034
 #, c-format
 msgid "System extensions cannot be uninstalled."
 msgstr "სისტემური გაფართოებების წაშლა შეუძლებელია."
 
-#: app/core/gimpextensionmanager.c:1131
+#: app/core/gimpextensionmanager.c:1179
+#, c-format
+msgid "The extension \"%s\" is already installed with a newer version."
+msgstr ""
+
+#: app/core/gimpextensionmanager.c:1183
+#, c-format
+msgid "The extension \"%s\" is already installed with an older version."
+msgstr ""
+
+#: app/core/gimpextensionmanager.c:1187
+#, c-format
+msgid "The extension \"%s\" is already installed with the same version."
+msgstr ""
+
+#: app/core/gimpextensionmanager.c:1379
 #, c-format
 msgid "Skipping extension '%s': %s\n"
 msgstr "გაფართოების (\"%s\") გამოტოვება: %s\n"
 
-#: app/core/gimpextensionmanager.c:1139
+#: app/core/gimpextensionmanager.c:1387
 #, c-format
 msgid "Skipping unknown file '%s' in extension directory.\n"
 msgstr "გაფართოებების საქაღალდეში არსებული უცნობი ფაილის (%s) გამოტოვება.\n"
+
+#: app/core/gimpextensionmanager.c:1491
+#, c-format
+msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
+msgstr ""
+"ფაილი \"mimetype\" ჩვეულებრივი ფაილი უნდა იყოს GIMP-ის გაფართოებაში '%s'."
+
+#: app/core/gimpextensionmanager.c:1498
+#, c-format
+msgid ""
+"The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
+"file size: %llu bytes)."
+msgstr ""
+
+#: app/core/gimpextensionmanager.c:1516 app/core/gimpextensionmanager.c:1557
+#: app/core/gimpextensionmanager.c:1727 app/core/gimpextensionmanager.c:1745
+#: app/core/gimpextensionmanager.c:1762 app/core/gimpextensionmanager.c:1776
+#, c-format
+msgid "Fatal error when uncompressing GIMP extension '%s': %s"
+msgstr "ფატალური შეცდომა GIMP-ის გაფართოების ('%s') გაშლისას: %s"
+
+#: app/core/gimpextensionmanager.c:1535
+#, c-format
+msgid "The \"mimetype\" file in GIMP extension '%s' does not contain \"%s\"."
+msgstr "\"mimetype\" ფაილი GIMP-ის გაფართოებაში '%s' არ შეიცავს \"%s\"-ს."
+
+#: app/core/gimpextensionmanager.c:1601
+#, c-format
+msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
+msgstr ""
+"GIMP-ის გაფართოების %s საქაღალდე (%s) განსხვავდება AppsStream-ის id-გან: %s"
+
+#: app/core/gimpextensionmanager.c:1618
+#, c-format
+msgid "GIMP extension '%s' requires an AppStream file: %s"
+msgstr "GIMP-ის გაფართოება %s მოითხოვს AppStream-ის ფაილ %s-ს"
+
+#: app/core/gimpextensionmanager.c:1631 app/core/gimpextensionmanager.c:1786
+#, c-format
+msgid "Invalid GIMP extension '%s': %s"
+msgstr "GIMP-ის არასწორი გაფართოება '%s':'%s'"
+
+#: app/core/gimpextensionmanager.c:1649 app/core/gimpextensionmanager.c:1809
+#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
+#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
+#: app/xcf/xcf.c:406
+#, c-format
+msgid "Could not open '%s' for reading: "
+msgstr "შეცდომა %s-ის წასაკითხად გახსნისას: "
+
+#: app/core/gimpextensionmanager.c:1754
+#, c-format
+msgid "Warning when uncompressing GIMP extension '%s': %s\n"
+msgstr "ფატალური შეცდომა GIMP-ის გაფართოების ('%s') გაშლისას: %s\n"
+
+#: app/core/gimpextensionmanager.c:1928
+#, c-format
+msgid "Absolute path are forbidden in GIMP extension '%s': %s"
+msgstr "აბსოლუტური ბილიკები GIMP-ის გაფართოებაში %s აკრძალულია: %s"
+
+#: app/core/gimpextensionmanager.c:1943
+#, c-format
+msgid "File not allowed in root of GIMP extension '%s': %s"
+msgstr "ფაილი დაუშვებელია GIMP-ის გაფართოების (%s) ძირითად საქაღალდეში: %s"
+
+#: app/core/gimpextensionmanager.c:1956
+#, c-format
+msgid "File not in GIMP extension '%s' folder id '%s': %s"
+msgstr "ფაილი GIMP-ის გაფართოებების(%s) საქაღალდეში(%s) არაა: %s"
 
 #: app/core/gimp-gradients.c:65
 msgid "Custom"
@@ -13095,11 +13179,11 @@ msgstr "საქაღალდის შექმნა '%s'..."
 msgid "Cannot create folder '%s': %s"
 msgstr "შეცდომა საქაღალდის შექმნისას  '%s': %s"
 
-#: app/core/gimp-utils.c:651 app/core/gimpfilloptions.c:585
+#: app/core/gimp-utils.c:671 app/core/gimpfilloptions.c:585
 msgid "No patterns available for this operation."
 msgstr "ამ ოპერაციებისთვის შაბლონები ხელმიუწვდომელია."
 
-#: app/core/gimp-utils.c:1228
+#: app/core/gimp-utils.c:1248
 #, c-format
 msgid ""
 "Fatal parse error in Photoshop resource file: RLE compressed data is corrupt."
@@ -13107,20 +13191,28 @@ msgstr ""
 "ფატალური დამუშავების შეცდომა Photoshop-ის რესურსის ფაილი: RLE-ით შეკუმშული "
 "მონაცემები დაზიანებულია."
 
-#: app/core/gimp-utils.c:1899
+#: app/core/gimp-utils.c:2030
 #, c-format
 msgid "This parser does not support imbricated lists."
 msgstr "ამ დამმუშავებელს ერთმანეთში ჩალაგებული სიების მხარდაჭერა არ გააჩნია."
 
-#: app/core/gimp-utils.c:1922
+#: app/core/gimp-utils.c:2053
 #, c-format
 msgid "<li> must be inside <ol> or <ul> tags."
 msgstr "<li> უნდა იყოს <ol> ან <ul> ჭდის შიგნით."
 
-#: app/core/gimp-utils.c:1927
+#: app/core/gimp-utils.c:2058
 #, c-format
 msgid "Unknown tag <%s>."
 msgstr "უცნობი ჭდე <%s>."
+
+#: app/core/gimp-utils.c:2271
+msgid "Perhaps you are missing GIO backends and need to install GVFS?"
+msgstr "ალბათ არ გაქვთ GIO-ის უკანაბოლოები და გჭირდებათ, დააყენოთ GVFS?"
+
+#: app/core/gimp-utils.c:2276
+msgid "Perhaps you are missing GIO backends."
+msgstr "ალბათ არ გაქვთ GIO-ის უკანაბოლოები."
 
 #: app/core/gimpbrush-load.c:159
 #, c-format
@@ -13638,14 +13730,6 @@ msgstr "შეცდომა %s-ის კითხვისას: "
 msgid "Error loading '%s'"
 msgstr "%s-ის კითხვის შეცდომა"
 
-#: app/core/gimpdataloaderfactory.c:492 app/file-data/file-data-gbr.c:101
-#: app/file-data/file-data-gex.c:418 app/file-data/file-data-gex.c:573
-#: app/file-data/file-data-gih.c:99 app/file-data/file-data-pat.c:102
-#: app/xcf/xcf.c:406
-#, c-format
-msgid "Could not open '%s' for reading: "
-msgstr "შეცდომა %s-ის წასაკითხად გახსნისას: "
-
 #: app/core/gimpdataloaderfactory.c:552
 #, c-format
 msgid ""
@@ -13777,7 +13861,7 @@ msgstr "ეფექტის ნიღბების სახელის გ
 msgid "%s mask"
 msgstr "ნიღაბი %s"
 
-#: app/core/gimpdynamicsoutput.c:141
+#: app/core/gimpdynamicsoutput.c:148
 msgid "Output type"
 msgstr "გამოსვლის ტიპი"
 
@@ -14548,7 +14632,7 @@ msgid "Could not open thumbnail '%s': %s"
 msgstr "მინიატურის გახსნის შეცდომა %s:%s"
 
 #: app/core/gimpitem.c:2015 app/core/gimpitem.c:2082
-#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:730
+#: app/display/gimpdisplayshell-dnd.c:383 app/tools/gimptransformtool.c:731
 #: app/widgets/gimpdrawabletreeview-filters.c:831
 msgid "A selected layer's pixels are locked."
 msgstr "მონიშნული ფენის პიქსელები ჩაკეტილია."
@@ -14763,43 +14847,43 @@ msgstr "ფენის ნიღბიდან მონიშვნამდ�
 msgid "Cannot rename layer masks."
 msgstr "ფენის ნიღბის სახელის გადარქმევის შეცდომა."
 
-#: app/core/gimplineart.c:342 app/core/gimplineart.c:343
+#: app/core/gimplineart.c:345 app/core/gimplineart.c:346
 msgid "Select transparent pixels instead of gray ones"
 msgstr "შავთეთრის მაგიერ გამჭვირვალე პიქსელების მონიშვნა"
 
-#: app/core/gimplineart.c:349 app/tools/gimpbucketfilloptions.c:236
+#: app/core/gimplineart.c:352 app/tools/gimpbucketfilloptions.c:236
 msgid "Line art detection threshold"
 msgstr "კონტურის გარჩევის ზღვარი"
 
-#: app/core/gimplineart.c:350 app/tools/gimpbucketfilloptions.c:237
+#: app/core/gimplineart.c:353 app/tools/gimpbucketfilloptions.c:237
 msgid "Threshold to detect contour (higher values will include more pixels)"
 msgstr ""
 
-#: app/core/gimplineart.c:356 app/tools/gimpbucketfilloptions.c:243
+#: app/core/gimplineart.c:359 app/tools/gimpbucketfilloptions.c:243
 msgid "Maximum growing size"
 msgstr "ზრდის მაქსიმალური ზომა"
 
-#: app/core/gimplineart.c:357 app/tools/gimpbucketfilloptions.c:244
+#: app/core/gimplineart.c:360 app/tools/gimpbucketfilloptions.c:244
 msgid "Maximum number of pixels grown under the line art"
 msgstr ""
 
-#: app/core/gimplineart.c:363 app/core/gimplineart.c:364
+#: app/core/gimplineart.c:366 app/core/gimplineart.c:367
 msgid "Whether or not we should perform the closing step"
 msgstr ""
 
-#: app/core/gimplineart.c:370
+#: app/core/gimplineart.c:373
 msgid "Maximum curved closing length"
 msgstr "მრუდი ბოლოს მაქსიმალური სიგრძე"
 
-#: app/core/gimplineart.c:371
+#: app/core/gimplineart.c:374
 msgid "Maximum curved length (in pixels) to close the line art"
 msgstr "ხაზის ახლო დასახურად მრუდი ბოლოს მაქსიმალური სიგრძე(პიქსელებში)"
 
-#: app/core/gimplineart.c:377
+#: app/core/gimplineart.c:380
 msgid "Maximum straight closing length"
 msgstr "მაქს. პირდაპირი დახურვის სიგრძე"
 
-#: app/core/gimplineart.c:378
+#: app/core/gimplineart.c:381
 msgid "Maximum straight length (in pixels) to close the line art"
 msgstr ""
 
@@ -15987,7 +16071,7 @@ msgid ""
 "Are you sure you want to remove '%s' from the list and delete it on disk?"
 msgstr "დარწმუნებული ხართ, რომ გსურთ '%s'-ის წაშლა სიიდან და დისკიდან?"
 
-#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:197
+#: app/dialogs/dialogs-constructors.c:238 app/gui/gui.c:210
 #: app/gui/gui-message.c:276
 msgid "GIMP Message"
 msgstr "GIMP-ის შეტყობინება"
@@ -16061,31 +16145,69 @@ msgstr "FG/BG"
 msgid "FG/BG Color"
 msgstr "FG/BG ფერები"
 
-#: app/dialogs/extensions-dialog.c:76
+#: app/dialogs/extensions-dialog.c:87
 msgctxt "GIMP extensions"
 msgid "Extensions"
 msgstr "გაფართოებები"
 
 #. "gimp-extensions-installed",
-#: app/dialogs/extensions-dialog.c:111 app/dialogs/extensions-dialog.c:112
+#: app/dialogs/extensions-dialog.c:142 app/dialogs/extensions-dialog.c:143
 msgid "Installed Extensions"
 msgstr "დაყენებული გაფართოებები"
 
-#: app/dialogs/extensions-dialog.c:127 app/dialogs/extensions-dialog.c:128
+#: app/dialogs/extensions-dialog.c:159 app/dialogs/extensions-dialog.c:160
 msgid "System Extensions"
 msgstr "სისტემური გაფართოებები"
 
-#: app/dialogs/extensions-dialog.c:143 app/dialogs/extensions-dialog.c:144
+#: app/dialogs/extensions-dialog.c:176 app/dialogs/extensions-dialog.c:177
 msgid "Install Extensions"
 msgstr "გადართოებების დაყენება"
 
-#: app/dialogs/extensions-dialog.c:161
+#: app/dialogs/extensions-dialog.c:194
 msgid "Search extension:"
 msgstr "გაფართოების ძებნა:"
 
-#: app/dialogs/extensions-dialog.c:177
+#: app/dialogs/extensions-dialog.c:210
 msgid "Search extensions matching these keywords"
 msgstr "გაფართოებების საკვანძო სიტყვებით ძებნა"
+
+#: app/dialogs/extensions-dialog.c:269
+#, c-format
+msgid "You just installed: %s (%s)"
+msgstr "თქვენ დააყენეთ %s (%s)"
+
+#: app/dialogs/extensions-dialog.c:313
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. You are trying to "
+"downgrade to version %s. Proceed anyway?"
+msgstr ""
+
+#: app/dialogs/extensions-dialog.c:316
+msgid "Downgrade"
+msgstr "ვერსიის დაწევა"
+
+#: app/dialogs/extensions-dialog.c:320
+#, c-format
+msgid ""
+"The extension \"%s\" (version %s) is already installed. Upgrade to version "
+"%s?"
+msgstr ""
+"გაფართოება \"%s\" (ვერსია %s) უკვე დაყენებულია. გნებავთ განახლება ვერსიამდე "
+"%s?"
+
+#: app/dialogs/extensions-dialog.c:325
+msgid "Upgrade"
+msgstr "განახლება"
+
+#: app/dialogs/extensions-dialog.c:329
+#, c-format
+msgid "The extension \"%s\" (version %s) is already installed. Overwrite?"
+msgstr ""
+
+#: app/dialogs/extensions-dialog.c:332
+msgid "Overwrite"
+msgstr "თავზე გადაწერა"
 
 #: app/dialogs/file-open-dialog.c:142 app/dialogs/file-open-dialog.c:168
 #: app/dialogs/file-open-dialog.c:291
@@ -17328,7 +17450,7 @@ msgid "Item search"
 msgstr "ობიექტის ძებნა"
 
 #. Keyboard Shortcuts
-#: app/dialogs/preferences-dialog.c:1976 app/menus/menus.c:679
+#: app/dialogs/preferences-dialog.c:1976 app/menus/menus.c:693
 msgid "Keyboard Shortcuts"
 msgstr "კლავიატურის მალსახმობები"
 
@@ -18080,7 +18202,7 @@ msgstr "გამოსახულების სტატუსის ზო�
 
 #. Input Devices
 #: app/dialogs/preferences-dialog.c:3402 app/dialogs/preferences-dialog.c:3403
-#: app/menus/menus.c:672
+#: app/menus/menus.c:686
 msgid "Input Devices"
 msgstr "შემომტანი მოწყობილობები"
 
@@ -19067,7 +19189,7 @@ msgid "Y"
 msgstr "Y"
 
 #. Units
-#: app/display/gimpcursorview.c:249 app/menus/menus.c:693
+#: app/display/gimpcursorview.c:249 app/menus/menus.c:707
 msgid "Units"
 msgstr "საზომი ერთეულები"
 
@@ -19308,7 +19430,7 @@ msgid "(clean)"
 msgstr "(სუფთა)"
 
 #: app/display/gimpdisplayshell-title.c:410
-#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1205
+#: app/display/gimpdisplayshell-title.c:419 app/widgets/gimpactiongroup.c:1219
 #: app/widgets/gimpbuffersourcebox.c:166 app/widgets/gimpbuffersourcebox.c:296
 #: app/widgets/gimpdeviceinfo.c:1150 app/widgets/gimpdeviceinfo.c:1175
 msgid "(none)"
@@ -19856,62 +19978,6 @@ msgstr "%s არ წარმოადგენს სწორ URI-ის"
 msgid "Invalid character sequence in URI"
 msgstr "URI-ის სიმბოლოების არასწორი თანამიმდევრობა"
 
-#: app/file-data/file-data-gex.c:147
-#, c-format
-msgid "Absolute path are forbidden in GIMP extension '%s': %s"
-msgstr "აბსოლუტური ბილიკები GIMP-ის გაფართოებაში %s აკრძალულია: %s"
-
-#: app/file-data/file-data-gex.c:162
-#, c-format
-msgid "File not allowed in root of GIMP extension '%s': %s"
-msgstr "ფაილი დაუშვებელია GIMP-ის გაფართოების (%s) ძირითად საქაღალდეში: %s"
-
-#: app/file-data/file-data-gex.c:175
-#, c-format
-msgid "File not in GIMP extension '%s' folder id '%s': %s"
-msgstr "ფაილი GIMP-ის გაფართოებების(%s) საქაღალდეში(%s) არაა: %s"
-
-#: app/file-data/file-data-gex.c:266 app/file-data/file-data-gex.c:273
-#, c-format
-msgid "The file \"mimetype\" should be a regular file in GIMP extension '%s'."
-msgstr ""
-"ფაილი \"mimetype\" ჩვეულებრივი ფაილი უნდა იყოს GIMP-ის გაფართოებაში '%s'."
-
-#: app/file-data/file-data-gex.c:289 app/file-data/file-data-gex.c:330
-#: app/file-data/file-data-gex.c:491 app/file-data/file-data-gex.c:509
-#: app/file-data/file-data-gex.c:526 app/file-data/file-data-gex.c:540
-#, c-format
-msgid "Fatal error when uncompressing GIMP extension '%s': %s"
-msgstr "ფატალური შეცდომა GIMP-ის გაფართოების ('%s') გაშლისას: %s"
-
-#: app/file-data/file-data-gex.c:308
-#, c-format
-msgid ""
-"The \"mimetype\" file in GIMP extension '%s' does not contain \"image/gimp-x-"
-"gex\"."
-msgstr ""
-
-#: app/file-data/file-data-gex.c:373
-#, c-format
-msgid "GIMP extension '%s' directory (%s) different from AppStream id: %s"
-msgstr ""
-"GIMP-ის გაფართოების %s საქაღალდე (%s) განსხვავდება AppsStream-ის id-გან: %s"
-
-#: app/file-data/file-data-gex.c:387
-#, c-format
-msgid "GIMP extension '%s' requires an AppStream file: %s"
-msgstr "GIMP-ის გაფართოება %s მოითხოვს AppStream-ის ფაილ %s-ს"
-
-#: app/file-data/file-data-gex.c:400 app/file-data/file-data-gex.c:550
-#, c-format
-msgid "Invalid GIMP extension '%s': %s"
-msgstr "GIMP-ის არასწორი გაფართოება '%s':'%s'"
-
-#: app/file-data/file-data-gex.c:518
-#, c-format
-msgid "Warning when uncompressing GIMP extension '%s': %s\n"
-msgstr "ფატალური შეცდომა GIMP-ის გაფართოების ('%s') გაშლისას: %s\n"
-
 #: app/file-data/file-data-gih.c:300
 #, c-format
 msgid "Negative x offset: %d for layer %s corrected."
@@ -19922,19 +19988,19 @@ msgstr "უარყოფითი X წანაცვლება: %d ფე�
 msgid "Negative y offset: %d for layer %s corrected."
 msgstr "უარყოფითი Y წანაცვლება: %d ფენისთვის %s გასწორდა."
 
-#: app/file-data/file-data.c:60 app/file-data/file-data.c:116
+#: app/file-data/file-data.c:61 app/file-data/file-data.c:117
 msgid "GIMP brush"
 msgstr "GIMP-ის ფუნჯი"
 
-#: app/file-data/file-data.c:192 app/file-data/file-data.c:245
+#: app/file-data/file-data.c:193 app/file-data/file-data.c:246
 msgid "GIMP brush (animated)"
 msgstr "GIMP-ის ანიმირებული ფუნჯი"
 
-#: app/file-data/file-data.c:328 app/file-data/file-data.c:380
+#: app/file-data/file-data.c:329 app/file-data/file-data.c:381
 msgid "GIMP pattern"
 msgstr "GIMP შაბლონი"
 
-#: app/file-data/file-data.c:450
+#: app/file-data/file-data.c:451
 msgid "GIMP extension"
 msgstr "GIMP-ის გაფართოება"
 
@@ -19944,7 +20010,7 @@ msgstr "GIMP-ის გაფართოება"
 #: app/gegl/gimp-babl.c:193 app/gegl/gimp-babl.c:194 app/gegl/gimp-babl.c:195
 #: app/gegl/gimp-babl.c:196 app/gegl/gimp-babl.c:197 app/gegl/gimp-babl.c:198
 #: app/gegl/gimp-babl.c:199 app/gegl/gimp-babl.c:200 app/gegl/gimp-babl.c:201
-#: app/plug-in/gimppluginprocedure.c:1166
+#: app/plug-in/gimppluginprocedure.c:1170
 msgid "RGB"
 msgstr "RGB"
 
@@ -19963,7 +20029,7 @@ msgstr "RGB-ალფა"
 #: app/gegl/gimp-babl.c:231 app/gegl/gimp-babl.c:232 app/gegl/gimp-babl.c:233
 #: app/gegl/gimp-babl.c:234 app/gegl/gimp-babl.c:235 app/gegl/gimp-babl.c:236
 #: app/gegl/gimp-babl.c:237 app/gegl/gimp-babl.c:238 app/gegl/gimp-babl.c:239
-#: app/plug-in/gimppluginprocedure.c:1184
+#: app/plug-in/gimppluginprocedure.c:1188
 msgid "Grayscale"
 msgstr "ნაცრისფერი"
 
@@ -20012,7 +20078,7 @@ msgstr "ალფა ნაწილი"
 msgid "Indexed-alpha"
 msgstr "დაინდექსებული - ალფა"
 
-#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1202
+#: app/gegl/gimp-babl.c:352 app/plug-in/gimppluginprocedure.c:1206
 msgid "Indexed"
 msgstr "დაინდექსებული"
 
@@ -20905,19 +20971,19 @@ msgstr "მნიშვნელობა"
 msgid "The alpha value"
 msgstr "ალფა მნიშვნელობა"
 
-#: app/gui/gui.c:349
+#: app/gui/gui.c:362
 msgid "Image Recovery"
 msgstr "გამოსახულების აღდგენა"
 
-#: app/gui/gui.c:351
+#: app/gui/gui.c:364
 msgid "_Discard"
 msgstr "_გადაყრა"
 
-#: app/gui/gui.c:352
+#: app/gui/gui.c:365
 msgid "_Recover"
 msgstr "_აღდგენა"
 
-#: app/gui/gui.c:367
+#: app/gui/gui.c:380
 msgid "Eeek! It looks like GIMP recovered from a crash!"
 msgstr "აუფ! როგორც ჩანს, GIMP აღდგა ავარიის შემდეგ!"
 
@@ -20927,7 +20993,7 @@ msgstr "აუფ! როგორც ჩანს, GIMP აღდგა ავ�
 #. * suited. It will just work and be replaced by the
 #. * number of images as expected.
 #.
-#: app/gui/gui.c:376
+#: app/gui/gui.c:389
 #, c-format
 msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
@@ -20938,7 +21004,7 @@ msgstr[0] ""
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
 #.
-#: app/gui/gui.c:647
+#: app/gui/gui.c:667
 msgid "Documents"
 msgstr "დოკუმენტები"
 
@@ -20998,7 +21064,7 @@ msgid "No patterns available for use with this tool."
 msgstr "ამ ხელსაწყოსთან ერთად გამოსაყენებელი შაბლონები ხელმიუწვდომელია."
 
 #: app/paint/gimpcloneoptions.c:67 app/tools/gimpbucketfilloptions.c:214
-#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:246
+#: app/tools/gimpbucketfilloptions.c:760 app/tools/gimpcloneoptions-gui.c:243
 msgid "Source"
 msgstr "წყარო"
 
@@ -21393,7 +21459,7 @@ msgstr "ჯერ გამოსახულების წყარო და
 msgid "\"Registered\" alignment cannot paint on multiple drawables."
 msgstr ""
 
-#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:301
+#: app/paint/gimpsourceoptions.c:102 app/tools/gimpcloneoptions-gui.c:298
 #: app/tools/gimphealtool.c:106
 msgid "Alignment"
 msgstr "სწორება"
@@ -21683,7 +21749,7 @@ msgctxt "undo-type"
 msgid "Threshold"
 msgstr "ზღვარი"
 
-#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:378 app/pdb/edit-cmds.c:461
+#: app/pdb/edit-cmds.c:93 app/pdb/edit-cmds.c:380 app/pdb/edit-cmds.c:463
 msgid "All specified drawables must belong to the same image."
 msgstr ""
 
@@ -22342,35 +22408,35 @@ msgstr "დამატებების ინიციალიზაცი�
 msgid "Starting Extensions"
 msgstr "გაფართოებების გაშვება"
 
-#: app/plug-in/gimppluginprocedure.c:1170
+#: app/plug-in/gimppluginprocedure.c:1174
 msgid "RGB without alpha"
 msgstr "RGB ალფას გარეშე"
 
-#: app/plug-in/gimppluginprocedure.c:1174
+#: app/plug-in/gimppluginprocedure.c:1178
 msgid "RGB with alpha"
 msgstr "RGB-ალფა"
 
-#: app/plug-in/gimppluginprocedure.c:1188
+#: app/plug-in/gimppluginprocedure.c:1192
 msgid "Grayscale without alpha"
 msgstr "ნაცრისფერი ალფას გარეშე"
 
-#: app/plug-in/gimppluginprocedure.c:1192
+#: app/plug-in/gimppluginprocedure.c:1196
 msgid "Grayscale with alpha"
 msgstr "ნაცრისფერი-ალფა"
 
-#: app/plug-in/gimppluginprocedure.c:1206
+#: app/plug-in/gimppluginprocedure.c:1210
 msgid "Indexed without alpha"
 msgstr "ინდექსირებული ალფას გარეშე"
 
-#: app/plug-in/gimppluginprocedure.c:1210
+#: app/plug-in/gimppluginprocedure.c:1214
 msgid "Indexed with alpha"
 msgstr "ინდექსირებული-ალფა"
 
-#: app/plug-in/gimppluginprocedure.c:1221
+#: app/plug-in/gimppluginprocedure.c:1225
 msgid "This plug-in only works on the following layer types:"
 msgstr "ეს დამატება ფენების მხოლოდ შემდეგ ტიპებზე მუშაობს:"
 
-#: app/plug-in/gimppluginprocedure.c:1586
+#: app/plug-in/gimppluginprocedure.c:1590
 #, c-format
 msgid ""
 "Calling error for '%s':\n"
@@ -22379,7 +22445,7 @@ msgstr ""
 "%s-ის გამოძახების შეცდომა: \n"
 "%s"
 
-#: app/plug-in/gimppluginprocedure.c:1598
+#: app/plug-in/gimppluginprocedure.c:1602
 #, c-format
 msgid ""
 "Execution error for '%s':\n"
@@ -23292,7 +23358,7 @@ msgid ""
 "of the cage with a color"
 msgstr ""
 
-#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1258
+#: app/tools/gimpcagetool.c:164 app/tools/gimpcagetool.c:1263
 msgid "Cage Transform"
 msgstr "ჩარჩოს მიხედვით გარდაქმნა"
 
@@ -23321,40 +23387,40 @@ msgstr "აქტიური ჩანაწერი უხილავია.
 msgid "Press ENTER to commit the transform"
 msgstr "გარდაქმნის დასაწყებად დააჭირეთ ENTER-ს"
 
-#: app/tools/gimpcagetool.c:1172
+#: app/tools/gimpcagetool.c:1177
 msgid "Computing Cage Coefficients"
 msgstr "ჩარჩოს კოეფიციენტის გამოთვლა"
 
-#: app/tools/gimpcagetool.c:1301
+#: app/tools/gimpcagetool.c:1306
 msgid "Cage transform"
 msgstr "ჩარჩოს მიხედვით გარდაქმნა"
 
-#: app/tools/gimpcloneoptions-gui.c:159 app/tools/gimpcloneoptions-gui.c:267
+#: app/tools/gimpcloneoptions-gui.c:156 app/tools/gimpcloneoptions-gui.c:264
 msgid "No source selected"
 msgstr "წყარო არჩეული არაა"
 
-#: app/tools/gimpcloneoptions-gui.c:175
+#: app/tools/gimpcloneoptions-gui.c:172
 #, c-format
 msgid "Source: %d item to itself"
 msgid_plural "Source: %d items to themselves"
 msgstr[0] "წყარო: %d ობიექტი, თავის თავში"
 
-#: app/tools/gimpcloneoptions-gui.c:189
+#: app/tools/gimpcloneoptions-gui.c:186
 msgid "All composited visible layers"
 msgstr "ყველა კომპოზიტური ხილული ფენა"
 
-#: app/tools/gimpcloneoptions-gui.c:191
+#: app/tools/gimpcloneoptions-gui.c:188
 #, c-format
 msgid "All composited visible layers from '%s'"
 msgstr "ყველა კომპოზიტური ხილული ფენა %s-დან"
 
-#: app/tools/gimpcloneoptions-gui.c:197
+#: app/tools/gimpcloneoptions-gui.c:194
 #, c-format
 msgid "Source: %d item"
 msgid_plural "Source: %d items"
 msgstr[0] "წყარო: %d ობიექტი"
 
-#: app/tools/gimpcloneoptions-gui.c:202
+#: app/tools/gimpcloneoptions-gui.c:199
 #, c-format
 msgid "Source: %d item from '%s'"
 msgid_plural "Source: %d items from '%s'"
@@ -23862,7 +23928,7 @@ msgstr "%s-ის პარამეტრების შემოტანა"
 msgid "Export '%s' Settings"
 msgstr "%s-ის პარამეტრების გატანა"
 
-#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1389
+#: app/tools/gimpfiltertool.c:2242 app/tools/gimpgradienttool.c:1388
 #, c-format
 msgid "Editing '%s'..."
 msgstr "'%s'-ის ჩასწორება..."
@@ -25649,7 +25715,7 @@ msgstr "ფენის გარეშე."
 msgid "Exactly one path must be selected."
 msgstr "არჩიეთ მხოლოდ ერთი კონტური."
 
-#: app/tools/gimptexttool-editor.c:1563
+#: app/tools/gimptexttool-editor.c:1565
 msgid "GIMP Text Editor"
 msgstr "GIMP-ის ტექსტური რედაქტორი"
 
@@ -26000,39 +26066,39 @@ msgstr "გარდაქმნა უზარმაზარ გამოს�
 msgid "Applying the transformation will enlarge the image by a factor of %g."
 msgstr "ამ გარდაქმნის გადატარება გამოსახულებას %g-ჯერ გაადიდებს."
 
-#: app/tools/gimptransformtool.c:723
+#: app/tools/gimptransformtool.c:724
 msgid "There is no layer to transform."
 msgstr "გარდასაქმნელი ფენის გარეშე."
 
-#: app/tools/gimptransformtool.c:732
+#: app/tools/gimptransformtool.c:733
 msgid "A selected layer's position and size are locked."
 msgstr "მონიშნული ფენის მდებარეობა და ზომა ჩაკეტილი არაა."
 
-#: app/tools/gimptransformtool.c:746
+#: app/tools/gimptransformtool.c:747
 msgid "The selection does not intersect with a selected layer."
 msgstr "მონიშნული არჩეულ ფენასთან არ იკვეთება."
 
-#: app/tools/gimptransformtool.c:753
+#: app/tools/gimptransformtool.c:754
 msgid "There is no selection to transform."
 msgstr "გარდასაქმნელი მონიშნულის გარეშე."
 
-#: app/tools/gimptransformtool.c:768
+#: app/tools/gimptransformtool.c:769
 msgid "There is no path to transform."
 msgstr "გარდასაქმნელი ბილიკის გარეშე."
 
-#: app/tools/gimptransformtool.c:775
+#: app/tools/gimptransformtool.c:776
 msgid "The selected path's strokes are locked."
 msgstr "მონიშნული ბილიკის განძრევა ჩაკეტილია."
 
-#: app/tools/gimptransformtool.c:777
+#: app/tools/gimptransformtool.c:778
 msgid "The selected path's position is locked."
 msgstr "მონიშნული ბილიკის მდებარეობა დაბლოკილია."
 
-#: app/tools/gimptransformtool.c:779
+#: app/tools/gimptransformtool.c:780
 msgid "The selected path has no strokes."
 msgstr "მონიშნულ ბილიკს გადატანები არ გააჩნია."
 
-#: app/tools/gimptransformtool.c:859
+#: app/tools/gimptransformtool.c:860
 msgid "The current transform is invalid"
 msgstr "მიმდინარე გარდაქმნა არასწორია"
 
@@ -26367,7 +26433,7 @@ msgstr "დამახინჯების დარბილება"
 msgid "_Search:"
 msgstr "_ძებნა:"
 
-#: app/widgets/gimpactiongroup.c:1200
+#: app/widgets/gimpactiongroup.c:1214
 #, c-format
 msgid "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
 msgstr "sRGB+A (%0.3f, %0.3f, %0.3f, %0.3f)"
@@ -28939,12 +29005,12 @@ msgstr "%s (სცადეთ %s, %s, %s)"
 #. * (e.g. a checkbox settings) displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1483
+#: app/widgets/gimpwidgets-utils.c:1508
 #, c-format
 msgid "Switch \"%s\" ON"
 msgstr "\"%s\"-ის ჩართვა"
 
-#: app/widgets/gimpwidgets-utils.c:1485
+#: app/widgets/gimpwidgets-utils.c:1510
 #, c-format
 msgid "Switch \"%s\" OFF"
 msgstr "\"%s\"-ის გამორთვა"
@@ -28954,7 +29020,7 @@ msgstr "\"%s\"-ის გამორთვა"
 #. * multi-choice settings displayed
 #. * in some dockable GUI.
 #.
-#: app/widgets/gimpwidgets-utils.c:1504
+#: app/widgets/gimpwidgets-utils.c:1529
 #, c-format
 msgid "Select \"%s\""
 msgstr "მოვნიშნო '%s' ?"
@@ -28962,27 +29028,27 @@ msgstr "მოვნიშნო '%s' ?"
 #. TRANSLATORS: %s will be a tool name, so we'll get a
 #. * final string looking like 'Activate the "Bucket fill" tool'.
 #.
-#: app/widgets/gimpwidgets-utils.c:1535
+#: app/widgets/gimpwidgets-utils.c:1560
 #, c-format
 msgid "Activate the \"%s\" tool"
 msgstr "ხელსაწყოს აქტივაცია:\"%s\""
 
-#: app/widgets/gimpwidgets-utils.c:2134
+#: app/widgets/gimpwidgets-utils.c:2159
 #, c-format
 msgid "Built-in grayscale (%s)"
 msgstr "ჩაშენებული შავთეთრი (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2141
+#: app/widgets/gimpwidgets-utils.c:2166
 #, c-format
 msgid "Built-in RGB (%s)"
 msgstr "ჩაშენებული RGB(%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2161
+#: app/widgets/gimpwidgets-utils.c:2186
 #, c-format
 msgid "Preferred grayscale (%s)"
 msgstr "მირჩევნია შავთეთრი (%s)"
 
-#: app/widgets/gimpwidgets-utils.c:2170
+#: app/widgets/gimpwidgets-utils.c:2195
 #, c-format
 msgid "Preferred RGB (%s)"
 msgstr "მირჩევნია RGB (%s)"
@@ -29369,307 +29435,307 @@ msgctxt "edit-action"
 msgid "_Buffer"
 msgstr "_ბუფერი"
 
-#: menus/image-menu.ui.in.in:153
+#: menus/image-menu.ui.in.in:154
 msgctxt "select-action"
 msgid "_Select"
 msgstr "_მონიშვნა"
 
-#: menus/image-menu.ui.in.in:159
+#: menus/image-menu.ui.in.in:160
 msgctxt "view-action"
 msgid "_Float"
 msgstr "_მცურავი"
 
-#: menus/image-menu.ui.in.in:186
+#: menus/image-menu.ui.in.in:187
 msgctxt "view-action"
 msgid "_View"
 msgstr "_ხედი"
 
-#: menus/image-menu.ui.in.in:191
+#: menus/image-menu.ui.in.in:192
 msgctxt "view-action"
 msgid "_Zoom"
 msgstr "_გადიდება"
 
-#: menus/image-menu.ui.in.in:216
+#: menus/image-menu.ui.in.in:217
 msgctxt "view-action"
 msgid "_Flip & Rotate"
 msgstr "ამო_ბრუნება და შემობრუნება"
 
-#: menus/image-menu.ui.in.in:240
+#: menus/image-menu.ui.in.in:241
 msgctxt "view-action"
 msgid "Move to Screen"
 msgstr "ეკრანზე გატანა"
 
-#: menus/image-menu.ui.in.in:249
+#: menus/image-menu.ui.in.in:250
 msgctxt "view-action"
 msgid "_Color Management"
 msgstr "ფერების მართვა"
 
-#: menus/image-menu.ui.in.in:256
+#: menus/image-menu.ui.in.in:257
 msgctxt "view-action"
 msgid "Display _Rendering Intent"
 msgstr "ეკრანზე რენდერის დანიშნულება"
 
-#: menus/image-menu.ui.in.in:288
+#: menus/image-menu.ui.in.in:289
 msgctxt "view-action"
 msgid "_Padding Color"
 msgstr "_ფანჯრის ფონის ფერი"
 
-#: menus/image-menu.ui.in.in:312
+#: menus/image-menu.ui.in.in:313
 msgctxt "image-action"
 msgid "_Image"
 msgstr "_გამოსახულება"
 
-#: menus/image-menu.ui.in.in:319
+#: menus/image-menu.ui.in.in:320
 msgctxt "image-action"
 msgid "_Mode"
 msgstr "_რეჟიმი"
 
-#: menus/image-menu.ui.in.in:325
+#: menus/image-menu.ui.in.in:326
 msgctxt "image-action"
 msgid "_Encoding"
 msgstr "_კოდირება"
 
-#: menus/image-menu.ui.in.in:341
+#: menus/image-menu.ui.in.in:342
 msgctxt "image-action"
 msgid "Color Ma_nagement"
 msgstr "ფერების მართვა"
 
-#: menus/image-menu.ui.in.in:358
+#: menus/image-menu.ui.in.in:359
 msgctxt "image-action"
 msgid "Soft-Proofing Re_ndering Intent"
 msgstr "ფერების გადაცე_მის ტიპი"
 
-#: menus/image-menu.ui.in.in:372
+#: menus/image-menu.ui.in.in:373
 msgctxt "image-action"
 msgid "_Transform"
 msgstr "_გარდაქმნა"
 
-#: menus/image-menu.ui.in.in:405
+#: menus/image-menu.ui.in.in:406
 msgctxt "image-action"
 msgid "_Guides"
 msgstr "_გიდები"
 
-#: menus/image-menu.ui.in.in:413
+#: menus/image-menu.ui.in.in:414
 msgctxt "image-action"
 msgid "Meta_data"
 msgstr "_მეტა_ინფორმაცია"
 
-#: menus/image-menu.ui.in.in:421
+#: menus/image-menu.ui.in.in:422
 msgctxt "layers-action"
 msgid "_Layer"
 msgstr "_ფენა"
 
-#: menus/image-menu.ui.in.in:447
+#: menus/image-menu.ui.in.in:448
 msgctxt "layers-action"
 msgid "Stac_k"
 msgstr "_შეკვრა"
 
-#: menus/image-menu.ui.in.in:464
+#: menus/image-menu.ui.in.in:465
 msgctxt "layers-action"
 msgid "_Mask"
 msgstr "_ნიღაბი"
 
-#: menus/image-menu.ui.in.in:486
+#: menus/image-menu.ui.in.in:487
 msgctxt "layers-action"
 msgid "Tr_ansparency"
 msgstr "გ_ამჭვირვალობა"
 
-#: menus/image-menu.ui.in.in:504
+#: menus/image-menu.ui.in.in:505
 msgctxt "layers-action"
 msgid "_Transform"
 msgstr "_გარდაქმნა"
 
-#: menus/image-menu.ui.in.in:534
+#: menus/image-menu.ui.in.in:535
 msgctxt "image-action"
 msgid "_Colors"
 msgstr "_ფერები"
 
-#: menus/image-menu.ui.in.in:555
+#: menus/image-menu.ui.in.in:556
 msgctxt "image-action"
 msgid "_Auto"
 msgstr "ავტო"
 
-#: menus/image-menu.ui.in.in:563
+#: menus/image-menu.ui.in.in:564
 msgctxt "image-action"
 msgid "C_omponents"
 msgstr "კო_მპონენტები"
 
-#: menus/image-menu.ui.in.in:569
+#: menus/image-menu.ui.in.in:570
 msgctxt "image-action"
 msgid "D_esaturate"
 msgstr "გაუფერუ_ლება"
 
-#: menus/image-menu.ui.in.in:576
+#: menus/image-menu.ui.in.in:577
 msgctxt "image-action"
 msgid "_Map"
 msgstr "რუ_კა"
 
-#: menus/image-menu.ui.in.in:587
+#: menus/image-menu.ui.in.in:588
 msgctxt "image-action"
 msgid "_Tone Mapping"
 msgstr "_ტონალური პროექტია"
 
-#: menus/image-menu.ui.in.in:594
+#: menus/image-menu.ui.in.in:595
 msgctxt "image-action"
 msgid "I_nfo"
 msgstr "ი_ნფო"
 
-#: menus/image-menu.ui.in.in:612
+#: menus/image-menu.ui.in.in:613
 msgctxt "tools-action"
 msgid "_Tools"
 msgstr "_ხელსაწყოები"
 
-#: menus/image-menu.ui.in.in:615
+#: menus/image-menu.ui.in.in:616
 msgctxt "tools-action"
 msgid "_Selection Tools"
 msgstr "მონიშვნის ხელსაწყოები"
 
-#: menus/image-menu.ui.in.in:628
+#: menus/image-menu.ui.in.in:629
 msgctxt "tools-action"
 msgid "_Paint Tools"
 msgstr "_სახატავი ხელსაწყოები"
 
-#: menus/image-menu.ui.in.in:646
+#: menus/image-menu.ui.in.in:647
 msgctxt "tools-action"
 msgid "_Transform Tools"
 msgstr "_გარდაქმნის ხელსაწყოები"
 
-#: menus/image-menu.ui.in.in:685
+#: menus/image-menu.ui.in.in:686
 msgctxt "filters-action"
 msgid "Filte_rs"
 msgstr "ფილტ_რები"
 
-#: menus/image-menu.ui.in.in:690
+#: menus/image-menu.ui.in.in:691
 msgctxt "filters-action"
 msgid "Recently Used"
 msgstr "ახლახანს გამოყენებული"
 
-#: menus/image-menu.ui.in.in:699
+#: menus/image-menu.ui.in.in:700
 msgctxt "filters-action"
 msgid "_Blur"
 msgstr "_ბუნდოვნება"
 
-#: menus/image-menu.ui.in.in:714
+#: menus/image-menu.ui.in.in:715
 msgctxt "filters-action"
 msgid "En_hance"
 msgstr "გაუმჯობესება"
 
-#: menus/image-menu.ui.in.in:724
+#: menus/image-menu.ui.in.in:725
 msgctxt "filters-action"
 msgid "_Distorts"
 msgstr "_დამახინჯებები"
 
-#: menus/image-menu.ui.in.in:743
+#: menus/image-menu.ui.in.in:744
 msgctxt "filters-action"
 msgid "_Light and Shadow"
 msgstr "_სინათლე და ჩრდილი"
 
-#: menus/image-menu.ui.in.in:758
+#: menus/image-menu.ui.in.in:759
 msgctxt "filters-action"
 msgid "_Noise"
 msgstr "_ხმაური"
 
-#: menus/image-menu.ui.in.in:768
+#: menus/image-menu.ui.in.in:769
 msgctxt "filters-action"
 msgid "Edge-De_tect"
 msgstr "კუთხ_ის პოვნა"
 
-#: menus/image-menu.ui.in.in:777
+#: menus/image-menu.ui.in.in:778
 msgctxt "filters-action"
 msgid "_Generic"
 msgstr "ზოგადი"
 
-#: menus/image-menu.ui.in.in:788
+#: menus/image-menu.ui.in.in:789
 msgctxt "filters-action"
 msgid "C_ombine"
 msgstr "შეერთება"
 
-#: menus/image-menu.ui.in.in:791
+#: menus/image-menu.ui.in.in:792
 msgctxt "filters-action"
 msgid "_Artistic"
 msgstr "_არტისტული"
 
-#: menus/image-menu.ui.in.in:803
+#: menus/image-menu.ui.in.in:804
 msgctxt "filters-action"
 msgid "_Decor"
 msgstr "ორნ_ამენტი"
 
-#: menus/image-menu.ui.in.in:806
+#: menus/image-menu.ui.in.in:807
 msgctxt "filters-action"
 msgid "_Map"
 msgstr "რუ_კა"
 
-#: menus/image-menu.ui.in.in:818
+#: menus/image-menu.ui.in.in:819
 msgctxt "filters-action"
 msgid "_Render"
 msgstr "რენდერი"
 
-#: menus/image-menu.ui.in.in:821
+#: menus/image-menu.ui.in.in:822
 msgctxt "filters-action"
 msgid "_Fractals"
 msgstr "_ფრაქტალები"
 
-#: menus/image-menu.ui.in.in:824
+#: menus/image-menu.ui.in.in:825
 msgctxt "filters-action"
 msgid "N_oise"
 msgstr "_ხმაური"
 
-#: menus/image-menu.ui.in.in:832
+#: menus/image-menu.ui.in.in:833
 msgctxt "filters-action"
 msgid "_Pattern"
 msgstr "_შაბლონი"
 
-#: menus/image-menu.ui.in.in:845
+#: menus/image-menu.ui.in.in:846
 msgctxt "filters-action"
 msgid "_Web"
 msgstr "_ვები"
 
-#: menus/image-menu.ui.in.in:851
+#: menus/image-menu.ui.in.in:852
 msgctxt "filters-action"
 msgid "An_imation"
 msgstr "ან_იმაცია"
 
-#: menus/image-menu.ui.in.in:854
+#: menus/image-menu.ui.in.in:855
 msgctxt "filters-action"
 msgid "De_velopment"
 msgstr "_პროგრამირება"
 
-#: menus/image-menu.ui.in.in:856
+#: menus/image-menu.ui.in.in:857
 msgctxt "filters-action"
 msgid "Plug-In _Examples"
 msgstr "დამატების _მაგალითები"
 
-#: menus/image-menu.ui.in.in:859
+#: menus/image-menu.ui.in.in:860
 msgctxt "filters-action"
 msgid "_Python-Fu"
 msgstr "_Python-Fu"
 
-#: menus/image-menu.ui.in.in:862
+#: menus/image-menu.ui.in.in:863
 msgctxt "filters-action"
 msgid "_Script-Fu"
 msgstr "_Script-Fu"
 
-#: menus/image-menu.ui.in.in:869
+#: menus/image-menu.ui.in.in:870
 msgctxt "windows-action"
 msgid "_Windows"
 msgstr "_ფანჯრები"
 
-#: menus/image-menu.ui.in.in:872
+#: menus/image-menu.ui.in.in:873
 msgctxt "windows-action"
 msgid "_Recently Closed Docks"
 msgstr "ახლა_ხანს დახურული მიმაგრებები"
 
-#: menus/image-menu.ui.in.in:876
+#: menus/image-menu.ui.in.in:877
 msgctxt "windows-action"
 msgid "_Dockable Dialogs"
 msgstr "_მიმაგრებადი ფანჯრები"
 
-#: menus/image-menu.ui.in.in:908
+#: menus/image-menu.ui.in.in:909
 msgctxt "help-action"
 msgid "_User Manual"
 msgstr "მომხმარებლის სახელმძღვ_ანელო"
 
-#: menus/image-menu.ui.in.in:927
+#: menus/image-menu.ui.in.in:928
 msgctxt "help-action"
 msgid "_GIMP Online"
 msgstr "_GIMP-ის ონლაინ რესურსები"
@@ -30159,10 +30225,6 @@ msgstr "დაბრუნების ისტორია"
 #~ msgctxt "undo-type"
 #~ msgid "Emboss"
 #~ msgstr "ამოტვიფრვა"
-
-#~ msgctxt "undo-type"
-#~ msgid "Engrave"
-#~ msgstr "გრავირება"
 
 #~ msgctxt "undo-type"
 #~ msgid "Color Exchange"
