@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gimp-windows-installer\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
 "POT-Creation-Date: 2026-10-14 13:34+0000\n"
-"PO-Revision-Date: 2026-10-24 21:25+0200\n"
+"PO-Revision-Date: 2026-12-24 12:18+0100\n"
 "Last-Translator: Mateusz Jastrząb <matti161@gmail.com>\n"
 "Language-Team: Polish <https://l10n.gnome.org/teams/pl/>\n"
 "Language: pl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Gtranslator 51.0\n"
 
 #: build/windows/installer/lang/setup.isl.xml.in:7
 msgid "License Agreement"
@@ -27,15 +27,15 @@ msgstr "Umowa licencyjna"
 
 #: build/windows/installer/lang/setup.isl.xml.in:10
 msgid "Setup built by GIMP team, gimp.org"
-msgstr "Stworzone przez zespół GIMP-a, gimp.org"
+msgstr "Instalator stworzony przez zespół GIMP-a, gimp.org"
 
 #: build/windows/installer/lang/setup.isl.xml.in:17
 msgid ""
 "You are trying to directly downgrade from GIMP %1 to %2.%n%nPlease remove "
 "GIMP yourself before installing this version."
 msgstr ""
-"Próbujesz przywrócić starszą wersję GIMP-a %2 w miejsce wersji "
-"%1.%n%nOdinstaluj aplikację własnoręcznie przed instalacją tej wersji."
+"Mając wersję GIMP-a %1 próbujesz zainstalować starszą wersję "
+"%2.%n%nOdinstaluj aplikację własnoręcznie przed instalacją tej wersji."
 
 #: build/windows/installer/lang/setup.isl.xml.in:22
 msgid "Development version"
@@ -70,7 +70,7 @@ msgstr "Zakończ"
 
 #: build/windows/installer/lang/setup.isl.xml.in:37
 msgid "Display settings problem"
-msgstr "Problem ustawień ekranu"
+msgstr "Problem ustawień wyświetlacza"
 
 #: build/windows/installer/lang/setup.isl.xml.in:40
 msgid ""
@@ -79,10 +79,9 @@ msgid ""
 "it's recommended to change the display colour depth to 32BPP before "
 "continuing."
 msgstr ""
-"Instalator wykrył, że system Windows nie działa w trybie wyświetlania 32 "
-"bitów głębi kolorów. Powoduje to problemy ze stabilnością programu GIMP. "
-"Zalecana jest zmiana głębi kolorów ekranu na 32 bity na piksel przed "
-"kontynuowaniem."
+"Instalator wykrył, że system Windows nie działa w trybie wyświetlania 32-"
+"bitowej głębi kolorów. Powoduje to problemy ze stabilnością GIMP-a. Zalecana "
+"jest zmiana głębi kolorów ekranu na 32-bity na piksel przed kontynuowaniem."
 
 #: build/windows/installer/lang/setup.isl.xml.in:46
 msgid "E&xit"
@@ -110,11 +109,11 @@ msgstr "&Dostosuj"
 
 #: build/windows/installer/lang/setup.isl.xml.in:67
 msgid "Compact installation"
-msgstr "Instalacja podstawowa"
+msgstr "Podstawowa instalacja"
 
 #: build/windows/installer/lang/setup.isl.xml.in:71
 msgid "Custom installation"
-msgstr "Instalacja użytkownika"
+msgstr "Niestandardowa instalacja"
 
 #: build/windows/installer/lang/setup.isl.xml.in:75
 msgid "Full installation"
@@ -139,8 +138,7 @@ msgstr "Biblioteki wykonawcze"
 #: build/windows/installer/lang/setup.isl.xml.in:96
 msgid "Run-time libraries used by GIMP, including GTK Run-time Environment"
 msgstr ""
-"Biblioteki wykonawcze używane przez program GIMP, w tym środowisko "
-"wykonawcze GTK"
+"Biblioteki wykonawcze używane przez GIMP-a, w tym środowisko wykonawcze GTK"
 
 #: build/windows/installer/lang/setup.isl.xml.in:100
 msgid "Debug symbols"
@@ -152,7 +150,7 @@ msgstr "Dołącz informacje pomagające debugować GIMP-a"
 
 #: build/windows/installer/lang/setup.isl.xml.in:108
 msgid "Resource development files"
-msgstr "Pliki zasobów programowania"
+msgstr "Pliki zasobów deweloperskich"
 
 #: build/windows/installer/lang/setup.isl.xml.in:112
 msgid ""
@@ -173,8 +171,7 @@ msgstr "Język skryptowy Python"
 #: build/windows/installer/lang/setup.isl.xml.in:128
 msgid "Allows you to use GIMP plugins written in Python scripting language."
 msgstr ""
-"Umożliwia używanie wtyczek programu GIMP napisanych w języku skryptowym "
-"Python."
+"Umożliwia używanie wtyczek GIMP-a napisanych w języku skryptowym Python."
 
 #: build/windows/installer/lang/setup.isl.xml.in:132
 msgid "Lua scripting"
@@ -182,8 +179,7 @@ msgstr "Język skryptowy Lua"
 
 #: build/windows/installer/lang/setup.isl.xml.in:136
 msgid "Allows you to use GIMP plugins written in Lua scripting language."
-msgstr ""
-"Umożliwia używanie wtyczek programu GIMP napisanych w języku skryptowym Lua."
+msgstr "Umożliwia używanie wtyczek GIMP-a napisanych w języku skryptowym Lua."
 
 #: build/windows/installer/lang/setup.isl.xml.in:140
 msgid "JavaScript scripting"
@@ -193,8 +189,7 @@ msgstr "Język skryptowy JavaScript"
 msgid ""
 "Allows you to use GIMP plugins written in JavaScript scripting language."
 msgstr ""
-"Umożliwia używanie wtyczek programu GIMP napisanych w języku skryptowym "
-"JavaScript."
+"Umożliwia używanie wtyczek GIMP-a napisanych w języku skryptowym JavaScript."
 
 #: build/windows/installer/lang/setup.isl.xml.in:148
 msgid "MyPaint brushes"
@@ -202,7 +197,7 @@ msgstr "Pędzle MyPaint"
 
 #: build/windows/installer/lang/setup.isl.xml.in:152
 msgid "Install the default set of MyPaint brushes"
-msgstr "Instaluje domyślny zestaw pędzli MyPaint"
+msgstr "Zainstaluj domyślny zestaw pędzli MyPaint"
 
 #: build/windows/installer/lang/setup.isl.xml.in:156
 msgid "PostScript support"
@@ -210,7 +205,7 @@ msgstr "Obsługa plików PostScript"
 
 #: build/windows/installer/lang/setup.isl.xml.in:160
 msgid "Allow GIMP to load PostScript files"
-msgstr "Umożliwia programowi GIMP wczytywanie plików w formacie PostScript"
+msgstr "Zezwól GIMP-owi na wczytywanie plików w formacie PostScript"
 
 #: build/windows/installer/lang/setup.isl.xml.in:165
 msgid "Additional icons:"
@@ -218,16 +213,16 @@ msgstr "Dodatkowe ikony:"
 
 #: build/windows/installer/lang/setup.isl.xml.in:169
 msgid "Create a &desktop icon"
-msgstr "&Na pulpicie"
+msgstr "Utwórz ikonę na &pulpicie"
 
 #: build/windows/installer/lang/setup.isl.xml.in:174
 msgid ""
 "There was a problem updating GIMP's environment in %1. If you get any errors "
 "loading the plug-ins, try uninstalling and re-installing GIMP."
 msgstr ""
-"Wystąpił problem podczas aktualizowania środowiska programu GIMP w %1. Jeśli "
-"wystąpią błędy podczas wczytywania wtyczek, to należy odinstalować i "
-"ponownie zainstalować program GIMP."
+"Wystąpił problem podczas aktualizacji środowiska GIMP-a w %1. Jeśli wystąpią "
+"błędy podczas wczytywania wtyczek, należy odinstalować i ponownie "
+"zainstalować aplikację."
 
 #: build/windows/installer/lang/setup.isl.xml.in:178
 msgid "Error extracting temporary data."
@@ -248,8 +243,8 @@ msgstr "Usuwanie nieużywanych starych plików..."
 #: build/windows/installer/lang/setup.isl.xml.in:195
 msgid "Remember: GIMP is Free Software.%n%nPlease visit"
 msgstr ""
-"Prosimy pamiętać: GIMP jest wolnym oprogramowaniem.%n%nZapraszamy do "
-"odwiedzenia witryny"
+"Pamiętaj: GIMP jest wolnym oprogramowaniem.%n%nZapraszamy do odwiedzenia "
+"witryny"
 
 #: build/windows/installer/lang/setup.isl.xml.in:199
 msgid "for free updates."
@@ -257,7 +252,7 @@ msgstr "zawierającej bezpłatne aktualizacje."
 
 #: build/windows/installer/lang/setup.isl.xml.in:203
 msgid "Setting up environment for GIMP Python extension..."
-msgstr "Ustawianie środowiska dla rozszerzenia języka Python programu GIMP..."
+msgstr "Ustawianie środowiska dla rozszerzenia języka Python aplikacji GIMP..."
 
 #: build/windows/installer/lang/setup.isl.xml.in:206
 msgid "Setting up GIMP environment..."
@@ -265,7 +260,7 @@ msgstr "Ustawianie środowiska GIMP-a..."
 
 #: build/windows/installer/lang/setup.isl.xml.in:211
 msgid "Launch GIMP"
-msgstr "Uruchom GIMP"
+msgstr "Uruchom GIMP-a"
 
 #: build/windows/installer/lang/setup.isl.xml.in:216
 msgid "Removing add-on"
@@ -282,4 +277,4 @@ msgstr ""
 
 #: build/windows/installer/lang/setup.isl.xml.in:225
 msgid "Internal error (%1)."
-msgstr "Wewnętrzny błąd (%1)."
+msgstr "Błąd wewnętrzny (%1)."
