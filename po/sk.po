@@ -4423,13 +4423,13 @@ msgstr "Otvorí obrázok zo súboru"
 #: app/actions/file-actions.c:80
 msgctxt "file-action"
 msgid "Op_en as Layers..."
-msgstr "Otvoriť ako _vrstvu..."
+msgstr "Otvoriť ako _vrstvy..."
 
 # tooltip
 #: app/actions/file-actions.c:81
 msgctxt "file-action"
 msgid "Open an image file as layers"
-msgstr "Otvorí obrázok zo súboru ako vrstvu"
+msgstr "Otvorí obrázok zo súboru ako vrstvy"
 
 #: app/actions/file-actions.c:86
 msgctxt "file-action"
@@ -8699,7 +8699,7 @@ msgstr "Invertuje výber"
 #: app/actions/select-actions.c:62
 msgctxt "select-action"
 msgid "Cu_t and Float"
-msgstr "Vystrih_núť a plávať"
+msgstr "Vystrih_núť ako plávajúci výber"
 
 # toolip
 #: app/actions/select-actions.c:63
@@ -8711,7 +8711,7 @@ msgstr "Vystrihne výber priamo do plávajúceho výberu"
 #: app/actions/select-actions.c:68
 msgctxt "select-action"
 msgid "_Copy and Float"
-msgstr "_Kopírovať a plávať"
+msgstr "_Kopírovať ako plávajúci výber"
 
 #: app/actions/select-actions.c:69
 msgctxt "select-action"
@@ -8743,7 +8743,7 @@ msgstr "Odstráni neostrosti z výberu"
 #: app/actions/select-actions.c:87
 msgctxt "select-action"
 msgid "S_hrink..."
-msgstr "Z_mrštiť..."
+msgstr "Z_menšiť..."
 
 # tooltip
 #: app/actions/select-actions.c:88
@@ -8754,7 +8754,7 @@ msgstr "Zmenší výber"
 #: app/actions/select-actions.c:93
 msgctxt "select-action"
 msgid "_Grow..."
-msgstr "_Roztiahnuť..."
+msgstr "_Zväčšiť..."
 
 # tooltip
 #: app/actions/select-actions.c:94
