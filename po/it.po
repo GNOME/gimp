@@ -50,8 +50,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp 2.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 11:00+0100\n"
-"PO-Revision-Date: 2026-12-21 11:11+0100\n"
+"POT-Creation-Date: 2026-12-25 11:24+0100\n"
+"PO-Revision-Date: 2026-12-25 11:23+0100\n"
 "Last-Translator: Marco Ciampa <ciampix@posteo.net>\n"
 "Language-Team: gimp@erlug.linux.it\n"
 "Language: it\n"
@@ -1020,7 +1020,7 @@ msgid "_Fill opacity:"
 msgstr "_Opacità riempimento:"
 
 #: ../app/actions/channels-commands.c:167
-#: ../app/widgets/gimpchanneltreeview.c:327
+#: ../app/widgets/gimpchanneltreeview.c:331
 msgid "New Channel"
 msgstr "Nuovo canale"
 
@@ -1058,8 +1058,8 @@ msgstr[1] "Abbassa i canali fino in fondo"
 
 #: ../app/actions/channels-commands.c:401 ../app/core/gimpimage-new.c:535
 #: ../app/display/gimpdisplayshell-dnd.c:787
-#: ../app/widgets/gimpchanneltreeview.c:260
-#: ../app/widgets/gimplayertreeview.c:906
+#: ../app/widgets/gimpchanneltreeview.c:264
+#: ../app/widgets/gimplayertreeview.c:910
 #, c-format
 msgid "%s Channel Copy"
 msgstr "Copia canale %s"
@@ -2517,7 +2517,7 @@ msgstr "Inserire una descrizione per il marcatore"
 #: ../app/dialogs/file-open-location-dialog.c:235
 #: ../app/dialogs/welcome-dialog.c:1266
 #: ../app/display/gimpdisplayshell-dnd.c:726
-#: ../app/display/gimpimagewindow.c:2555 ../app/widgets/gimplayertreeview.c:864
+#: ../app/display/gimpimagewindow.c:2555 ../app/widgets/gimplayertreeview.c:868
 #: ../app/widgets/gimptoolbox.c:852 ../app/widgets/gimptoolbox-dnd.c:170
 #: ../app/widgets/gimptoolbox-dnd.c:195
 #, c-format
@@ -3377,7 +3377,7 @@ msgstr "Ricarica tutte le anteprime"
 #: ../app/actions/documents-actions.c:96
 msgctxt "documents-action"
 msgid "Remove Dangling E_ntries"
-msgstr "Rimuovi voci sco_llegate"
+msgstr "Rimuovi voci orfa_ne"
 
 #: ../app/actions/documents-actions.c:98
 msgctxt "documents-action"
@@ -3997,7 +3997,7 @@ msgstr "Il canale alfa di un livello selezionato è bloccato."
 
 #: ../app/actions/edit-commands.c:781 ../app/display/gimpdisplayshell-dnd.c:676
 #: ../app/widgets/gimpitemtreeview.c:1600
-#: ../app/widgets/gimplayertreeview.c:855
+#: ../app/widgets/gimplayertreeview.c:859
 msgid "Drop layers"
 msgstr "Rilascia i livelli"
 
@@ -5107,7 +5107,8 @@ msgstr "%s..."
 
 #: ../app/actions/filters-actions.c:1422
 msgid "This filter only works on color layers, not grayscale items"
-msgstr "Questo filtro funziona solo sui livelli a colori, non in scala di grigi"
+msgstr ""
+"Questo filtro funziona solo sui livelli a colori, non in scala di grigi"
 
 #: ../app/actions/filters-actions.c:1424
 msgid "This filter only works on color layers, not channels"
@@ -6394,7 +6395,7 @@ msgctxt "layers-action"
 msgid "_Anchor Floating Layer or Mask"
 msgstr "Àncor_a livello o maschera fluttuante "
 
-#: ../app/actions/layers-actions.c:142 ../app/widgets/gimplayertreeview.c:1318
+#: ../app/actions/layers-actions.c:142 ../app/widgets/gimplayertreeview.c:1322
 msgctxt "layers-action"
 msgid "Anchor the floating layer or mask"
 msgstr "Àncora livello o maschera fluttuante"
@@ -7282,7 +7283,7 @@ msgid "Empty Selection"
 msgstr "Svuota selezione"
 
 #: ../app/actions/layers-commands.c:2022 ../app/actions/layers-commands.c:2066
-#: ../app/widgets/gimplayertreeview.c:1159
+#: ../app/widgets/gimplayertreeview.c:1163
 msgid "Set layers opacity"
 msgstr "Imposta l'opacità dei livelli"
 
@@ -10717,7 +10718,7 @@ msgstr "Livello"
 #: ../app/operations/gimpcurvesconfig.c:120
 #: ../app/operations/gimplevelsconfig.c:135
 #: ../app/operations/gimpoperationthreshold.c:95
-#: ../app/widgets/gimpchanneltreeview.c:333
+#: ../app/widgets/gimpchanneltreeview.c:337
 msgid "Channel"
 msgstr "Canale"
 
@@ -13257,7 +13258,10 @@ msgstr "\"%s\" non è un file valido."
 msgid ""
 "The extension file was swapped during installation. We expected to install "
 "\"%s\" version %s, but '%s' contains \"%s\" version %s."
-msgstr "Il file di estensione è stato scambiato durante l'installazione. Ci si aspettava di installare la versione %s di \"%s\", ma '%s' contiene la versione %s di \"%s\"."
+msgstr ""
+"Il file di estensione è stato scambiato durante l'installazione. Ci si "
+"aspettava di installare la versione %s di \"%s\", ma '%s' contiene la "
+"versione %s di \"%s\"."
 
 #: ../app/core/gimpextensionmanager.c:1034
 #, c-format
@@ -13300,7 +13304,9 @@ msgstr ""
 msgid ""
 "The file \"mimetype\" in GIMP extension '%s' contains %llu bytes (expected "
 "file size: %llu bytes)."
-msgstr "Il file \"mimetype\" con estensione '%s' di GIMP contiene %llu byte (dimensione prevista del file: %llu byte)."
+msgstr ""
+"Il file \"mimetype\" con estensione '%s' di GIMP contiene %llu byte "
+"(dimensione prevista del file: %llu byte)."
 
 #: ../app/core/gimpextensionmanager.c:1516
 #: ../app/core/gimpextensionmanager.c:1557
@@ -16535,7 +16541,9 @@ msgstr "È stato installato: %s (%s)"
 msgid ""
 "The extension \"%s\" (version %s) is already installed. You are trying to "
 "downgrade to version %s. Proceed anyway?"
-msgstr "L'estensione \"%s\" (versione %s) è già installata. Si sta effettuando la retrocessione alla versione %s. Procedere comunque?"
+msgstr ""
+"L'estensione \"%s\" (versione %s) è già installata. Si sta effettuando la "
+"retrocessione alla versione %s. Procedere comunque?"
 
 #: ../app/dialogs/extensions-dialog.c:316
 msgid "Downgrade"
@@ -16546,7 +16554,9 @@ msgstr "Retrocedi"
 msgid ""
 "The extension \"%s\" (version %s) is already installed. Upgrade to version "
 "%s?"
-msgstr "L'estensione \"%s\" (versione %s) è già installata. Aggiornare alla versione %s?"
+msgstr ""
+"L'estensione \"%s\" (versione %s) è già installata. Aggiornare alla versione "
+"%s?"
 
 #: ../app/dialogs/extensions-dialog.c:325
 msgid "Upgrade"
@@ -19750,7 +19760,7 @@ msgid "Drop New Path"
 msgstr "Nuovo tracciato"
 
 #: ../app/display/gimpdisplayshell-dnd.c:374
-#: ../app/tools/gimpbucketfilltool.c:613 ../app/tools/gimpcagetool.c:243
+#: ../app/tools/gimpbucketfilltool.c:624 ../app/tools/gimpcagetool.c:243
 #: ../app/tools/gimpgradienttool.c:287 ../app/tools/gimpselectiontool.c:587
 #, c-format
 msgid "Cannot modify the pixels of layer groups."
@@ -19793,7 +19803,7 @@ msgstr "Rilascia il colore sul livello"
 
 #: ../app/display/gimpdisplayshell-dnd.c:823
 #: ../app/display/gimpdisplayshell-dnd.c:840
-#: ../app/widgets/gimplayertreeview.c:932 ../app/widgets/gimptoolbox-dnd.c:298
+#: ../app/widgets/gimplayertreeview.c:936 ../app/widgets/gimptoolbox-dnd.c:298
 msgid "Dropped Buffer"
 msgstr "Buffer rilasciato"
 
@@ -23916,28 +23926,28 @@ msgstr "Chiusura linea"
 msgid "Fill borders"
 msgstr "Riempi i bordi"
 
-#: ../app/tools/gimpbucketfilltool.c:171
+#: ../app/tools/gimpbucketfilltool.c:172
 msgid "Bucket Fill"
 msgstr "Riempimento colore"
 
-#: ../app/tools/gimpbucketfilltool.c:172
+#: ../app/tools/gimpbucketfilltool.c:173
 msgid "Bucket Fill Tool: Fill selected area with a color or pattern"
 msgstr ""
 "Riempimento di colore: riempie con un colore o un motivo l'area selezionata"
 
-#: ../app/tools/gimpbucketfilltool.c:173
+#: ../app/tools/gimpbucketfilltool.c:174
 msgid "_Bucket Fill"
 msgstr "_Riempimento di colore"
 
-#: ../app/tools/gimpbucketfilltool.c:374
+#: ../app/tools/gimpbucketfilltool.c:375
 msgid "Bucket fill"
 msgstr "Riempimento di colore"
 
-#: ../app/tools/gimpbucketfilltool.c:599
+#: ../app/tools/gimpbucketfilltool.c:610
 msgid "Cannot fill multiple layers. Select only one layer."
 msgstr "Impossibile riempire più livelli. Selezionare solo un livello."
 
-#: ../app/tools/gimpbucketfilltool.c:601 ../app/tools/gimpcagetool.c:231
+#: ../app/tools/gimpbucketfilltool.c:612 ../app/tools/gimpcagetool.c:231
 #: ../app/tools/gimpcurvestool.c:215 ../app/tools/gimpfiltertool.c:312
 #: ../app/tools/gimpforegroundselecttool.c:297
 #: ../app/tools/gimplevelstool.c:213 ../app/tools/gimpoffsettool.c:191
@@ -23947,22 +23957,22 @@ msgstr "Impossibile riempire più livelli. Selezionare solo un livello."
 msgid "No selected drawables."
 msgstr "Nessuna area disegnabile selezionata."
 
-#: ../app/tools/gimpbucketfilltool.c:621
+#: ../app/tools/gimpbucketfilltool.c:632
 #: ../app/tools/gimpforegroundselecttool.c:309
 #: ../app/tools/gimppaintselecttool.c:440
 msgid "The active layer is not visible."
 msgstr "Il livello attivo non è visibile."
 
-#: ../app/tools/gimpbucketfilltool.c:629
+#: ../app/tools/gimpbucketfilltool.c:640
 msgid "No valid line art source selected."
 msgstr "Nessuna valida sorgente tratteggio selezionata."
 
-#: ../app/tools/gimpbucketfilltool.c:813 ../app/tools/gimpbucketfilltool.c:954
+#: ../app/tools/gimpbucketfilltool.c:824 ../app/tools/gimpbucketfilltool.c:965
 #: ../app/tools/gimpcolorpickertool.c:272 ../app/tools/gimppainttool.c:500
 msgid "Click in any image to pick the background color"
 msgstr "Fare clic sull'immagine per prelevare il colore di sfondo"
 
-#: ../app/tools/gimpbucketfilltool.c:820 ../app/tools/gimpbucketfilltool.c:963
+#: ../app/tools/gimpbucketfilltool.c:831 ../app/tools/gimpbucketfilltool.c:974
 #: ../app/tools/gimpcolorpickertool.c:264 ../app/tools/gimppainttool.c:494
 msgid "Click in any image to pick the foreground color"
 msgstr "Fare clic sull'immagine per prelevare il colore di primo piano"
@@ -28577,7 +28587,7 @@ msgstr ""
 "Impossibile selezionare elementi mentre una selezione fluttuante è attiva."
 
 #: ../app/widgets/gimpdrawabletreeview.c:677
-#: ../app/widgets/gimplayertreeview.c:983
+#: ../app/widgets/gimplayertreeview.c:987
 msgctxt "singular"
 msgid "New Layer"
 msgstr "Nuovo livello"
@@ -29095,36 +29105,36 @@ msgstr "Espressione regolare non valida: %s\n"
 msgid "Switch to another group of modes"
 msgstr "Passa ad un altro gruppo di modalità"
 
-#: ../app/widgets/gimplayertreeview.c:429
-#: ../app/widgets/gimplayertreeview.c:432
+#: ../app/widgets/gimplayertreeview.c:433
+#: ../app/widgets/gimplayertreeview.c:436
 msgid "Lock alpha channel"
 msgstr "Blocca il canale alfa"
 
-#: ../app/widgets/gimplayertreeview.c:430
+#: ../app/widgets/gimplayertreeview.c:434
 msgid "Unlock alpha channel"
 msgstr "Sblocca canale alfa"
 
-#: ../app/widgets/gimplayertreeview.c:431
+#: ../app/widgets/gimplayertreeview.c:435
 msgid "Set Item Exclusive Alpha Channel lock"
 msgstr "Imposta blocco canale alfa esclusivo elemento"
 
-#: ../app/widgets/gimplayertreeview.c:1102
+#: ../app/widgets/gimplayertreeview.c:1106
 msgid "Set layers mode"
 msgstr "Imposta la modalità dei livelli"
 
-#: ../app/widgets/gimplayertreeview.c:1310
+#: ../app/widgets/gimplayertreeview.c:1314
 msgctxt "layers-action"
 msgid "Anchor the floating mask"
 msgstr "Àncora la maschera fluttuante"
 
-#: ../app/widgets/gimplayertreeview.c:1313
+#: ../app/widgets/gimplayertreeview.c:1317
 msgctxt "layers-action"
 msgid "Anchor the floating layer"
 msgstr "Àncora il livello fluttuante"
 
 #. No channel. We cannot perform the add
 #. * mask action.
-#: ../app/widgets/gimplayertreeview.c:1586
+#: ../app/widgets/gimplayertreeview.c:1590
 msgid "No channels to create a layer mask from."
 msgstr "Nessun canale da cui creare una maschera di livello."
 
