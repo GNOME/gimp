@@ -28,6 +28,7 @@
 
 #include "widgets-types.h"
 
+#include "core/gimp.h"
 #include "core/gimpfilloptions.h"
 
 #include "gimpcolorpanel.h"
@@ -136,9 +137,11 @@ gimp_fill_editor_constructed (GObject *object)
 
   if (editor->edit_context)
     {
-      GtkWidget *color_button;
-      GtkWidget *pattern_box;
+      GimpContext *context;
+      GtkWidget   *color_button;
+      GtkWidget   *pattern_box;
 
+      context = gimp_get_user_context (GIMP_CONTEXT (editor->options)->gimp);
       if (editor->use_custom_style)
         {
           color_button = gimp_prop_color_button_new (G_OBJECT (editor->options),
@@ -146,8 +149,7 @@ gimp_fill_editor_constructed (GObject *object)
                                                      _("Fill Color"), TRUE,
                                                      1, 24,
                                                      GIMP_COLOR_AREA_SMALL_CHECKS);
-          gimp_color_panel_set_context (GIMP_COLOR_PANEL (color_button),
-                                        GIMP_CONTEXT (editor->options));
+          gimp_color_panel_set_context (GIMP_COLOR_PANEL (color_button), context);
           gimp_enum_radio_box_add (GTK_BOX (box), color_button,
                                    GIMP_CUSTOM_STYLE_SOLID_COLOR, FALSE);
 
@@ -165,8 +167,7 @@ gimp_fill_editor_constructed (GObject *object)
                                                      _("Fill Color"), TRUE,
                                                      1, 24,
                                                      GIMP_COLOR_AREA_SMALL_CHECKS);
-          gimp_color_panel_set_context (GIMP_COLOR_PANEL (color_button),
-                                        GIMP_CONTEXT (editor->options));
+          gimp_color_panel_set_context (GIMP_COLOR_PANEL (color_button), context);
           gimp_enum_radio_box_add (GTK_BOX (box), color_button,
                                    GIMP_FILL_STYLE_FG_COLOR, FALSE);
           gimp_color_button_set_update (GIMP_COLOR_BUTTON (color_button), TRUE);
