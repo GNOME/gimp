@@ -15701,17 +15701,17 @@ msgstr "(Náhľad môže byť neaktuálny)"
 #, c-format
 msgid "%d × %d pixel"
 msgid_plural "%d × %d pixels"
-msgstr[0] "%d x %d pixelov"
-msgstr[1] "%d x %d pixel"
-msgstr[2] "%d x %d pixely"
+msgstr[0] "%d × %d pixel"
+msgstr[1] "%d × %d pixely"
+msgstr[2] "%d × %d pixelov"
 
 #: app/core/gimpimagefile.c:934 app/display/gimpdisplayshell-title.c:394
 #, c-format
 msgid "%d layer"
 msgid_plural "%d layers"
-msgstr[0] "%d vrstiev"
-msgstr[1] "%d vrstva"
-msgstr[2] "%d vrstvy"
+msgstr[0] "%d vrstva"
+msgstr[1] "%d vrstvy"
+msgstr[2] "%d vrstiev"
 
 #: app/core/gimpimagefile.c:1009
 #, c-format
@@ -19787,9 +19787,9 @@ msgstr "Ak teraz zavriete tieto obrázky, vykonané zmeny budú stratené."
 #, c-format
 msgid "There is one image with unsaved changes:"
 msgid_plural "There are %d images with unsaved changes:"
-msgstr[0] "Existuje %d obrázkov s neuloženými zmenami:"
-msgstr[1] "Existuje jeden obrázok s neuloženými zmenami:"
-msgstr[2] "Existujú %d obrázky s neuloženými zmenami:"
+msgstr[0] "Existuje jeden obrázok s neuloženými zmenami:"
+msgstr[1] "Existujú %d obrázky s neuloženými zmenami:"
+msgstr[2] "Existuje %d obrázkov s neuloženými zmenami:"
 
 #: app/dialogs/quit-dialog.c:389
 #, c-format
@@ -20565,9 +20565,9 @@ msgstr "Uložiť zmeny do obrázka „%s“ pred zatvorením?"
 msgid "If you don't save the image, changes from the last hour will be lost."
 msgid_plural ""
 "If you don't save the image, changes from the last %d hours will be lost."
-msgstr[0] "Ak obrázok neuložíte, zmeny za posledných %d hodín budú stratené."
-msgstr[1] "Ak obrázok neuložíte, zmeny za poslednú hodinu budú stratené."
-msgstr[2] "Ak obrázok neuložíte, zmeny za posledné %d hodiny budú stratené."
+msgstr[0] "Ak obrázok neuložíte, zmeny za poslednú hodinu budú stratené."
+msgstr[1] "Ak obrázok neuložíte, zmeny za posledné %d hodiny budú stratené."
+msgstr[2] "Ak obrázok neuložíte, zmeny za posledných %d hodín budú stratené."
 
 #: app/display/gimpdisplayshell-close.c:320
 #, c-format
@@ -20577,21 +20577,18 @@ msgid ""
 msgid_plural ""
 "If you don't save the image, changes from the last hour and %d minutes will "
 "be lost."
-msgstr[0] ""
-"Ak obrázok neuložíte, zmeny za poslednú hodinu a %d minút budú stratené."
-msgstr[1] ""
-"Ak obrázok neuložíte, zmeny za poslednú hodinu a %d minútu budú stratené."
-msgstr[2] ""
-"Ak obrázok neuložíte, zmeny za poslednú hodinu a %d minúty budú stratené."
+msgstr[0] "Ak obrázok neuložíte, zmeny za poslednú hodinu a %d minútu budú stratené."
+msgstr[1] "Ak obrázok neuložíte, zmeny za poslednú hodinu a %d minúty budú stratené."
+msgstr[2] "Ak obrázok neuložíte, zmeny za poslednú hodinu a %d minút budú stratené."
 
 #: app/display/gimpdisplayshell-close.c:332
 #, c-format
 msgid "If you don't save the image, changes from the last minute will be lost."
 msgid_plural ""
 "If you don't save the image, changes from the last %d minutes will be lost."
-msgstr[0] "Ak obrázok neuložíte, zmeny za posledných %d minút budú stratené."
-msgstr[1] "Ak obrázok neuložíte, zmeny za poslednú minútu budú stratené."
-msgstr[2] "Ak obrázok neuložíte, zmeny za posledné %d minúty budú stratené."
+msgstr[0] "Ak obrázok neuložíte, zmeny za poslednú minútu budú stratené."
+msgstr[1] "Ak obrázok neuložíte, zmeny za posledné %d minúty budú stratené."
+msgstr[2] "Ak obrázok neuložíte, zmeny za posledných %d minút budú stratené."
 
 #: app/display/gimpdisplayshell-close.c:350
 #, c-format
@@ -22493,12 +22490,11 @@ msgid ""
 "An image was salvaged from the crash. Do you want to try and recover it?"
 msgid_plural ""
 "%d images were salvaged from the crash. Do you want to try and recover them?"
-msgstr[0] ""
-"%d obrázkov bolo zachránených po spadnutí. Chcete sa pokúsiť o ich obnovenie?"
-msgstr[1] ""
-"Obrázok bol zachránený po spadnutí. Chcete sa pokúsiť o jeho obnovenie?"
+msgstr[0] "Obrázok bol zachránený po spadnutí. Chcete sa pokúsiť o jeho obnovenie?"
+msgstr[1] "%d obrázky boli zachránené po spadnutí. Chcete sa pokúsiť o ich obnovenie?"
 msgstr[2] ""
-"%d obrázky boli zachránené po spadnutí. Chcete sa pokúsiť o ich obnovenie?"
+"%d obrázkov bolo zachránených po spadnutí. Chcete sa pokúsiť o ich "
+"obnovenie?"
 
 #. load the recent documents after gimp_real_restore() because we
 #. *  need the mime-types implemented by plug-ins
@@ -30123,8 +30119,8 @@ msgstr "Nie sú žiadne kanály na vytvorenie masky vrstvy."
 #, c-format
 msgid "Message repeated once."
 msgid_plural "Message repeated %d times."
-msgstr[0] "Správa zopakovaná %d-krát."
-msgstr[1] "Správa zopakovaná raz."
+msgstr[0] "Správa zopakovaná raz."
+msgstr[1] "Správa zopakovaná %d-krát."
 msgstr[2] "Správa zopakovaná %d-krát."
 
 #: app/widgets/gimpmodifierseditor.c:196
