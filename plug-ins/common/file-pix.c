@@ -397,7 +397,7 @@ load_image (GFile   *file,
   else
     {
       /* Check if this is Esm Software PIX file format */
-      gchar esm_header[22];
+      gchar esm_header[22] = { 0 };
       gsize bytes_read;
 
       g_seekable_seek (G_SEEKABLE (input), 0, G_SEEK_SET, NULL, NULL);
@@ -546,7 +546,13 @@ load_esm_image (GInputStream  *input,
 
   g_seekable_seek (G_SEEKABLE (input), 0, G_SEEK_END, NULL, error);
   file_size = g_seekable_tell (G_SEEKABLE (input));
-  g_seekable_seek (G_SEEKABLE (input), 21, G_SEEK_SET, NULL, error);
+  if (! g_seekable_seek (G_SEEKABLE (input), 21, G_SEEK_SET, NULL, error))
+    {
+      g_set_error (error, G_FILE_ERROR, 0,
+                   _("Invalid Esm Software PIX file"));
+      return NULL;
+    }
+  file_size -= 21;
 
   /* Esm Software PIX format is just a JPEG with an extra 21 byte header */
   temp_file = gimp_temp_file ("jpeg");
@@ -554,13 +560,14 @@ load_esm_image (GInputStream  *input,
 
   if (! fp)
     {
+      g_set_error (error, G_FILE_ERROR, 0,
+                   _("Error trying to open temporary JPEG file '%s' "
+                     "for Esm Software pix loading: %s"),
+                   gimp_file_get_utf8_name (temp_file),
+                   g_strerror (errno));
+
       g_file_delete (temp_file, NULL, NULL);
       g_object_unref (temp_file);
-
-      g_message (_("Error trying to open temporary JPEG file '%s' "
-                   "for Esm Software pix loading: %s"),
-                 gimp_file_get_utf8_name (temp_file),
-                 g_strerror (errno));
       return NULL;
     }
   else
@@ -568,26 +575,29 @@ load_esm_image (GInputStream  *input,
       GimpProcedure  *procedure;
       GimpValueArray *return_vals;
       guchar         *buffer;
-      
-      buffer = g_try_malloc0 (file_size - 21);
-      if (! buffer)
+
+      if (! (buffer = g_try_malloc0 (file_size)))
         {
           g_set_error (error, G_FILE_ERROR, 0,
                        "Memory could not be allocated.");
-          
+
+          g_file_delete (temp_file, NULL, NULL);
+          g_object_unref (temp_file);
           fclose (fp);
           return NULL;
         }
 
-      if (! g_input_stream_read_all (input, buffer, (file_size - 21),
-                                     NULL, NULL, error))
+      if (! g_input_stream_read_all (input, buffer, file_size, NULL, NULL,
+                                     error))
         {
+          g_set_error (error, G_FILE_ERROR, 0,
+                       _("Invalid Esm Software PIX file"));
+
           g_file_delete (temp_file, NULL, NULL);
           g_object_unref (temp_file);
 
           g_free (buffer);
           fclose (fp);
-          g_printerr (_("Invalid Esm Software PIX file"));
           return NULL;
         }
 
