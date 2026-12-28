@@ -1627,7 +1627,7 @@ read_channel_data (FILE        *f,
         }
       else
         {
-          buf = g_malloc (line_width);
+          buf = g_malloc0 (line_width);
           if (ia->bytes_per_sample == 1)
             {
               for (y = 0; y < height; y++)
@@ -2628,6 +2628,9 @@ read_selection_block (FILE      *f,
     }
   else
     {
+      guint16 image_bytes_per_sample = ia->bytes_per_sample;
+      
+      ia->bytes_per_sample = 1;
       if (read_channel_data (f, ia, &pixels, 1, 0, buffer, compressed_len,
                              error) == -1)
         {
@@ -2637,6 +2640,7 @@ read_selection_block (FILE      *f,
           g_free (pixels);
           return -1;
         }
+      ia->bytes_per_sample = image_bytes_per_sample;
     }
 
   gegl_buffer_set (buffer, GEGL_RECTANGLE (0, 0, width, height), 0,
