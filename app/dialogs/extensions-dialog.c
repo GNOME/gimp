@@ -85,8 +85,8 @@ extensions_dialog_new (Gimp *gimp)
   GtkTreeIter  top_iter;
 
   dialog = gimp_dialog_new (C_("GIMP extensions", "Extensions"), "gimp-extensions",
-                            NULL, 0, NULL,
-                            GIMP_HELP_EXTENSIONS_DIALOG,
+                            NULL, 0,
+                            gimp_standard_help_func, GIMP_HELP_EXTENSIONS_DIALOG,
                             _("_OK"), GTK_RESPONSE_OK,
                             NULL);
   g_object_set_data (G_OBJECT (dialog), "extension-manager", gimp->extension_manager);
