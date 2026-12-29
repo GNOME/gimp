@@ -1,9 +1,20 @@
 #!/usr/bin/env python3
-# GIMP Plug-in for the Comic Book Archive File Format
-# This program is free software: you can redistribute it and/or modify
-# it under the terms of the GNU General Public License as published by
-# the Free Software Foundation; either version 3 of the License, or
-# (at your option) any later version.
+
+#   GIMP Plug-in for the Comic Book Archive File Format
+#
+#   This program is free software: you can redistribute it and/or modify
+#   it under the terms of the GNU General Public License as published by
+#   the Free Software Foundation; either version 3 of the License, or
+#   (at your option) any later version.
+#
+#   This program is distributed in the hope that it will be useful,
+#   but WITHOUT ANY WARRANTY; without even the implied warranty of
+#   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+#   GNU General Public License for more details.
+#
+#   You should have received a copy of the GNU General Public License
+#   along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
 import io
 import os
 import sys
@@ -19,7 +30,10 @@ gi.require_version("GimpUi", "3.0")
 
 from gi.repository import Gio, GLib, Gimp, GimpUi, GObject
 
-SUPPORTED_FORMATS = ["jpg", "jpeg", "png", "tiff", "gif", "bmp"]
+def N_(message): return message
+def _(message): return GLib.dgettext(None, message)
+
+SUPPORTED_FORMATS = ["jpg", "jpeg", "png", "tiff", "tif", "gif", "bmp"]
 
 # Thumbnail functions
 def thumbnail_cbz(procedure, file, thumb_size, args, data):
@@ -34,7 +48,7 @@ def thumbnail_cbz(procedure, file, thumb_size, args, data):
     tempdir = tempfile.mkdtemp('gimp-plugin-comic-book-archive')
     try:
         file_info_list = cbaffFile.infolist()
-        filename = None
+        filename       = None
 
         for file_info in file_info_list:
             if (not file_info.is_dir()
@@ -240,18 +254,9 @@ def load_image(procedure, run_mode, file, metadata, flags, config, data, compres
             os.remove(tmp)
             continue
 
-        if (layer.get_width() <= 0
-            or layer.get_width() > Gimp.MAX_IMAGE_SIZE
-            or layer.get_height() <= 0
-            or layer.get_height() > Gimp.MAX_IMAGE_SIZE
-        ):
-            print(f"Image dimensions too large: {file}")
-            os.remove(tmp)
-            continue
-
         # Get the layer dimensions
-        w = max(w, layer.get_width())
-        h = max(h, layer.get_height())
+        w = max (w, layer.get_width())
+        h = max (h, layer.get_height())
 
         # Set the layer name
         layer.set_name(file)
@@ -261,116 +266,101 @@ def load_image(procedure, run_mode, file, metadata, flags, config, data, compres
 
         os.remove(tmp)
 
-    # Resize the image to fit the layers
     img.resize(w, h, 0, 0)
 
-    # Delete the temporary folder
     remove_temp_directory(tempdir)
 
-    # Finally, send the completed image to the software to be drawn on the screen
     return Gimp.ValueArray.new_from_values([
         GObject.Value(Gimp.PDBStatusType, Gimp.PDBStatusType.SUCCESS),
         GObject.Value(Gimp.Image, img)
     ]), flags
 
 
-# Saving functions
-def save_cbz(procedure, run_mode, image, file, options, metadata, config, data):
+# Exporting functions
+def export_cbz (procedure, run_mode, image, file, options, metadata, config, data):
     Gimp.progress_init("Exporting Comic Book Archive (cbz) image")
+
     cbaffFile = zipfile.ZipFile(file.peek_path() + '.tmpsave', 'w',
                                 compression=zipfile.ZIP_STORED)
-    tempdir = tempfile.mkdtemp('gimp-plugin-file-cbz')
-    return save_image(procedure, run_mode, image, file, config,
-                      tempdir, cbaffFile, 'python-fu-file-cbz-export')
+    return export_image(procedure, run_mode, image, file, config,
+                        'gimp-plugin-file-cbz', cbaffFile,
+                        'python-fu-file-cbz-export')
 
 
-def save_cbt(procedure, run_mode, image, file, options, metadata, config, data):
+def export_cbt (procedure, run_mode, image, file, options, metadata, config, data):
     Gimp.progress_init("Exporting Comic Book Archive (cbt) image")
+
     cbaffFile = tarfile.open(file.peek_path() + '.tmpsave', 'w')
-    tempdir = tempfile.mkdtemp('gimp-plugin-file-cbt')
-    return save_image(procedure, run_mode, image, file, config,
-                      tempdir, cbaffFile, 'python-fu-file-cbt-export')
+    return export_image(procedure, run_mode, image, file, config,
+                        'gimp-plugin-file-cbt', cbaffFile,
+                        'python-fu-file-cbt-export')
 
 
-def save_image(procedure, run_mode, image, file, config,
-               tempdir, cbaffFile, procedure_name):
+def export_image(procedure, run_mode, image, file, config, dirname, cbaffFile, procedure_name):
     if run_mode == Gimp.RunMode.INTERACTIVE:
-        GimpUi.init(procedure_name)
+        GimpUi.init (procedure_name)
 
         dialog = GimpUi.ProcedureDialog(procedure=procedure, config=config)
 
-        dialog.fill_box("comic-info-box", [
-            "title",
-            "series",
-            "genre",
-            "pagecount",
-            "year",
-            "month",
-            "day",
-            "tags"
-        ])
+        dialog.fill_box("comic-info-box", ["title", "series", "genre",
+                                           "pagecount", "year", "month",
+                                           "day", "tags"])
 
-        dialog.fill(["save-metadata", "comic-info-box", "format"])
+        dialog.fill_frame ("comic-info-frame", "save-metadata", False,
+                           "comic-info-box")
 
-        dialog.set_sensitive("comic-info-box", True, config, "save-metadata", False)
+        dialog.fill(["format", "comic-info-frame"])
 
         if not dialog.run():
             dialog.destroy()
-            return procedure.new_return_values(Gimp.PDBStatusType.CANCEL, GLib.Error())
+            cbaffFile.close()
+            os.remove (file.peek_path() + '.tmpsave')
+
+            return procedure.new_return_values(Gimp.PDBStatusType.CANCEL,
+                                               GLib.Error())
         dialog.destroy()
+
     extension = config.get_property("format")
     file_extension = "." + extension
 
     # Save metadata only if the checkbox is checked
     if config.get_property('save-metadata'):
-        day = config.get_property('day')
-
-        if day != -1 and not 1 <= day <= 31:
-            print("Invalid publication day. Enter -1 (unknown) or a day from 1 to 31.")
-            cbaffFile.close()
-            remove_temp_directory(tempdir)
-            os.remove(file.peek_path() + '.tmpsave')
-
-            return procedure.new_return_values(
-                Gimp.PDBStatusType.EXECUTION_ERROR,
-                GLib.Error()
-            )
-        # Create a xml file and add the user input from the GUI to it
         comic_info = ET.Element('ComicInfo')
-        elements = {
-            'Title': config.get_property('title'),
-            'Series': config.get_property('series'),
-            'Genre': config.get_property('genre'),
-            'PageCount': config.get_property('pagecount'),
-            'Year': config.get_property('year'),
-            'Month': config.get_choice_id('month'),
-            'Day': day,
-            'Tags': config.get_property('tags'),
-        }
+        elements = {'Title':     config.get_property('title'),
+                    'Series':    config.get_property('series'),
+                    'Genre':     config.get_property('genre'),
+                    'PageCount': config.get_property('pagecount'),
+                    'Year':      config.get_property('year'),
+                    'Month':     config.get_choice_id('month'),
+                    'Day':       config.get_property('day'),
+                    'Tags':      config.get_property('tags')}
 
         for tag, value in elements.items():
+            # Only print values if user entered information
+            if (type(value) == int and value <= 0) or len (str (value)) == 0:
+              continue
+
             child = ET.SubElement(comic_info, tag)
             child.text = str(value)
 
-        # Convert the XML to a string and include the XML declaration
         xml = ET.tostring(comic_info, encoding='UTF-8', xml_declaration=True)
 
         # Write XML to the archive
         if isinstance(cbaffFile, zipfile.ZipFile):
             cbaffFile.writestr('ComicInfo.xml', xml)
         elif(isinstance(cbaffFile, tarfile.TarFile)):
-            tarinfo = tarfile.TarInfo('ComicInfo.xml')
+            tarinfo      = tarfile.TarInfo('ComicInfo.xml')
             tarinfo.size = len(xml)
             cbaffFile.addfile(tarinfo, io.BytesIO(xml))
 
-
+    tempdir = tempfile.mkdtemp(dirname)
     def store_layer(image, drawable, path):
         tmp = os.path.join(tempdir, 'tmp' + file_extension)
+
         archive_path = os.path.splitext(path)[0] + file_extension
 
         # Create a temporary image with the same dimensions and base type
-        temp_image = Gimp.Image.new(image.get_width(),
-                                    image.get_height(),
+        temp_image = Gimp.Image.new(image.get_width(), image.get_height(),
                                     image.get_base_type())
 
         # Copy the individual drawable into the temporary image
@@ -400,6 +390,7 @@ def save_image(procedure, run_mode, image, file, config,
 
         # Close the temporary image
         temp_image.delete()
+
     # Get all layers from the original image
     layers = image.get_layers()
 
@@ -412,8 +403,7 @@ def save_image(procedure, run_mode, image, file, config,
     cbaffFile.close()
 
     # Replace the temporary archive with the final file
-    os.replace(file.peek_path() + '.tmpsave',
-                file.peek_path())
+    os.replace(file.peek_path() + '.tmpsave', file.peek_path())
 
     # Remove the temporary directory
     os.rmdir(tempdir)
@@ -438,16 +428,14 @@ class FileComicBookArchive(Gimp.PlugIn):
                 'file-cbz-export',
                 'file-cbt-export']
 
-
     def do_create_procedure(self, name):
         if name == 'file-cbz-load':
             procedure = Gimp.LoadProcedure.new(self, name,
                                                Gimp.PDBProcType.PLUGIN,
                                                load_cbz, None)
             procedure.set_menu_label('CBZ')
-            procedure.set_documentation('load a Comic Book Archive (.cbz) file',
-                                        'load a Comic Book Archive (.cbz) file',
-                                        name)
+            procedure.set_documentation(_('Load a Comic Book Archive (.cbz) file'),
+                                        None, name)
             procedure.set_mime_types("application/vnd.comicbook+zip")
             procedure.set_extensions("cbz")
             procedure.set_thumbnail_loader('file-cbz-thumb')
@@ -457,88 +445,81 @@ class FileComicBookArchive(Gimp.PlugIn):
                                                Gimp.PDBProcType.PLUGIN,
                                                load_cbt, None)
             procedure.set_menu_label('CBT')
-            procedure.set_documentation('load a Comic Book Archive (.cbt) file',
-                                        'load a Comic Book Archive (.cbt) file',
-                                        name)
+            procedure.set_documentation(_('Load a Comic Book Archive (.cbt) file'),
+                                        None, name)
             procedure.set_mime_types("application/vnd.comicbook+tar")
             procedure.set_extensions("cbt")
             procedure.set_thumbnail_loader('file-cbt-thumb')
 
         elif name == 'file-cbz-export' or name == 'file-cbt-export':
             if name == 'file-cbz-export':
-                save_function = save_cbz
-                archive_format = 'CBZ'
-                extension = 'cbz'
+                export_function  = export_cbz
+                archive_format   = 'CBZ'
+                doc              = _("Export a Comic Book Archive (.cbz) file")
             elif name == 'file-cbt-export':
-                save_function = save_cbt
-                archive_format = 'CBT'
-                extension = 'cbt'
+                export_function  = export_cbt
+                archive_format   = 'CBT'
+                doc              = _("Export a Comic Book Archive (.cbt) file")
 
             procedure = Gimp.ExportProcedure.new(self, name, Gimp.PDBProcType.PLUGIN,
-                                                 False, save_function, None)
+                                                 False, export_function, None)
 
             procedure.set_image_types("*")
-            procedure.set_documentation(f'export a Comic Book Archive (.{extension}) file',
-                                        f'export a Comic Book Archive (.{extension}) file',
-                                        name)
+            procedure.set_documentation(doc, None, name)
             procedure.set_menu_label(archive_format)
-            procedure.set_extensions(extension)
+            procedure.set_extensions(archive_format.lower())
 
             procedure.add_boolean_argument("save-metadata",
-                                            "Save ComicInfo",
-                                            "Save comic book metadata in ComicInfo.xml",
+                                            _("Save ComicInfo metadata"),
+                                            _("Save comic book metadata in ComicInfo.xml"),
                                             False,
                                             GObject.ParamFlags.READWRITE)
 
-            procedure.add_string_argument("title", "Title", "Book title", "",
+            procedure.add_string_argument("title", _("_Title"), _("Book title"), "",
                                           GObject.ParamFlags.READWRITE)
-            procedure.add_string_argument("series", "Series", "Series title", "",
+            procedure.add_string_argument("series", _("Se_ries"), _("Series title"), "",
                                           GObject.ParamFlags.READWRITE)
-            procedure.add_string_argument("genre", "Genre", "Book genre", "",
+            procedure.add_string_argument("genre", _("_Genre"), _("Book genre"), "",
                                           GObject.ParamFlags.READWRITE)
 
-            procedure.add_int_argument("pagecount", "Page count", "Number of pages",
+            procedure.add_int_argument("pagecount", _("_Page count"), _("Number of pages"),
                                        0, GLib.MAXINT, 0,
                                        GObject.ParamFlags.READWRITE)
 
-            procedure.add_int_argument("year", "Year", "Publication year",
+            procedure.add_int_argument("year", _("Year"), _("Pu_blication year (use -1 if unknown)"),
                                        -1, 9999, -1,
                                        GObject.ParamFlags.READWRITE)
 
             month_choice = Gimp.Choice.new()
-            month_choice.add("unspecified", -1, "Not specified",
-                             "No publication month specified")
+            month_choice.add("unspecified", 0, _("Not specified"), "")
 
-            months = [
-                "January", "February", "March", "April",
-                "May", "June", "July", "August",
-                "September", "October", "November", "December"
-            ]
+            months = [_("January"), _("February"), _("March"), _("April"),
+                      _("May"), _("June"), _("July"), _("August"),
+                      _("September"), _("October"), _("November"), _("December")]
 
             for month_id, month_name in enumerate(months, start=1):
-                month_choice.add(month_name.lower(), month_id, month_name,
-                                 f"Publication month: {month_name}")
+                month_choice.add(month_name.lower(), month_id, month_name, "")
 
-            procedure.add_choice_argument("month", "Month", "Publication month",
+            procedure.add_choice_argument("month", "_Month", "Publication month",
                                           month_choice, "unspecified",
                                           GObject.ParamFlags.READWRITE)
 
-            procedure.add_int_argument("day", "Day", "Publication day (use -1 if unknown)",
-                                       -1, 31, -1,
+            procedure.add_int_argument("day", _("_Day"), _("Publication day (use 0 if unknown)"),
+                                       0, 31, 0,
                                        GObject.ParamFlags.READWRITE)
 
-            procedure.add_string_argument("tags", "Tags", "Book tags", "",
+            procedure.add_string_argument("tags", _("_Tags"), _("Book tags"), "",
                                           GObject.ParamFlags.READWRITE)
             format_choice = Gimp.Choice.new()
-            format_choice.add("jpg", 0, "JPEG", "Export pages as JPEG images")
-            format_choice.add("png", 1, "PNG", "Export pages as PNG images")
-            format_choice.add("tiff", 2, "TIFF", "Export pages as TIFF images")
-            format_choice.add("gif", 3, "GIF", "Export pages as GIF images")
-            format_choice.add("bmp", 4, "BMP", "Export pages as BMP images")
+            format_choice.add("jpg",  0, "JPEG", _("Export pages as JPEG images"))
+            format_choice.add("png",  1, "PNG",  _("Export pages as PNG images"))
+            format_choice.add("tiff", 2, "TIFF", _("Export pages as TIFF images"))
+            format_choice.add("gif",  3, "GIF",  _("Export pages as GIF images"))
+            format_choice.add("bmp",  4, "BMP",  _("Export pages as BMP images"))
 
             procedure.add_choice_argument("format",
-                                          "Page format",
-                                          "Choose the image format for comic book pages",
+                                          _("Page _format"),
+                                          _("Choose the image format for comic book pages"),
                                           format_choice,
                                           "jpg",
                                           GObject.ParamFlags.READWRITE)
@@ -547,9 +528,8 @@ class FileComicBookArchive(Gimp.PlugIn):
             procedure = Gimp.ThumbnailProcedure.new(self, name,
                                                     Gimp.PDBProcType.PLUGIN,
                                                     thumbnail_cbz, None)
-            procedure.set_documentation('loads a thumbnail from a Comic Book Archive (.cbz) file',
-                                        'loads a thumbnail from a Comic Book Archive (.cbz) file',
-                                        name)
+            procedure.set_documentation(_('Load a thumbnail from a Comic Book Archive (.cbz) file'),
+                                        None, name)
 
             procedure.set_attribution('Krish Patel, Dymon West, Robert Whittle, Jill McCauley',
                                       'Krish Patel, Dymon West, Robert Whittle, Jill McCauley',
@@ -560,9 +540,8 @@ class FileComicBookArchive(Gimp.PlugIn):
             procedure = Gimp.ThumbnailProcedure.new(self, name,
                                                     Gimp.PDBProcType.PLUGIN,
                                                     thumbnail_cbt, None)
-            procedure.set_documentation('loads a thumbnail from a Comic Book Archive (.cbt) file',
-                                        'loads a thumbnail from a Comic Book Archive (.cbt) file',
-                                        name)
+            procedure.set_documentation(_('Load a thumbnail from a Comic Book Archive (.cbt) file'),
+                                        None, name)
 
             procedure.set_attribution('Krish Patel, Dymon West, Robert Whittle, Jill McCauley',
                                       'Krish Patel, Dymon West, Robert Whittle, Jill McCauley',
