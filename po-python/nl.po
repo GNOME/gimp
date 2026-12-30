@@ -10,8 +10,8 @@
 msgid ""
 msgstr "Project-Id-Version: GIMP 3.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-20 23:19+0000\n"
-"PO-Revision-Date: 2026-11-21 10:47+0100\n"
+"POT-Creation-Date: 2026-12-30 12:04+0000\n"
+"PO-Revision-Date: 2026-12-30 15:50+0100\n"
 "Last-Translator: Dick Groskamp <dikgro@ziggo.nl>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -97,23 +97,199 @@ msgstr "een bestand OpenRaster (.ora) laden"
 msgid "loads a thumbnail from an OpenRaster (.ora) file"
 msgstr "laadt een miniatuur uit een bestand OpenRaster (.ora)"
 
-#: plug-ins/python/file-krita.py:851
+#: plug-ins/python/file-cbarchive.py:437
+msgid "Load a Comic Book Archive (.cbz) file"
+msgstr "Laad een Comic Book Archive (.cbz)-bestand"
+
+#: plug-ins/python/file-cbarchive.py:448
+msgid "Load a Comic Book Archive (.cbt) file"
+msgstr "Laad een Comic Book Archive (.cbt)-bestand"
+
+#: plug-ins/python/file-cbarchive.py:458
+msgid "Export a Comic Book Archive (.cbz) file"
+msgstr "Exporteer een Comic Book Archive (.cbz)-bestand"
+
+#: plug-ins/python/file-cbarchive.py:462
+msgid "Export a Comic Book Archive (.cbt) file"
+msgstr "Exporteer een Comic Book Archive (.cbt)-bestand"
+
+#: plug-ins/python/file-cbarchive.py:473
+msgid "Save ComicInfo metadata"
+msgstr "Sla metadata van ComicInfo op"
+
+#: plug-ins/python/file-cbarchive.py:474
+msgid "Save comic book metadata in ComicInfo.xml"
+msgstr "Sla metadata van comic book op in ComicInfo.xml"
+
+#: plug-ins/python/file-cbarchive.py:478
+msgid "_Title"
+msgstr "_Titel"
+
+#: plug-ins/python/file-cbarchive.py:478
+msgid "Book title"
+msgstr "Boektitel"
+
+#: plug-ins/python/file-cbarchive.py:480
+msgid "Se_ries"
+msgstr "Se_rie"
+
+#: plug-ins/python/file-cbarchive.py:480
+msgid "Series title"
+msgstr "Serietitel"
+
+#: plug-ins/python/file-cbarchive.py:482
+msgid "_Genre"
+msgstr "_Genre"
+
+#: plug-ins/python/file-cbarchive.py:482
+msgid "Book genre"
+msgstr "Boekgenre"
+
+#: plug-ins/python/file-cbarchive.py:485
+msgid "_Page count"
+msgstr "_Pagina's"
+
+#: plug-ins/python/file-cbarchive.py:485
+msgid "Number of pages"
+msgstr "Aantal pagina's"
+
+#: plug-ins/python/file-cbarchive.py:489
+msgid "_Year"
+msgstr "_Jaar"
+
+#: plug-ins/python/file-cbarchive.py:489
+msgid "Publication year (use -1 if unknown)"
+msgstr "Jaar van publicatie (gebruik -1 indien onbekend)"
+
+#: plug-ins/python/file-cbarchive.py:494
+msgid "Not specified"
+msgstr "Niet gespecificeerd"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "January"
+msgstr "januari"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "February"
+msgstr "februari"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "March"
+msgstr "maart"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "April"
+msgstr "april"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "May"
+msgstr "mei"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "June"
+msgstr "juni"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "July"
+msgstr "juli"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "August"
+msgstr "augustus"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "September"
+msgstr "september"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "October"
+msgstr "oktober"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "November"
+msgstr "november"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "December"
+msgstr "december"
+
+#: plug-ins/python/file-cbarchive.py:503
+msgid "_Month"
+msgstr "_Maand"
+
+#: plug-ins/python/file-cbarchive.py:503
+msgid "Publication month"
+msgstr "Maand publicatie"
+
+#: plug-ins/python/file-cbarchive.py:507
+msgid "_Day"
+msgstr "_Dag"
+
+#: plug-ins/python/file-cbarchive.py:507
+msgid "Publication day (use 0 if unknown)"
+msgstr "Dag publicatie (gebruik 0 indien onbekend)"
+
+#: plug-ins/python/file-cbarchive.py:511
+msgid "_Tags"
+msgstr "_Tags"
+
+#: plug-ins/python/file-cbarchive.py:511
+msgid "Book tags"
+msgstr "Boektags"
+
+#: plug-ins/python/file-cbarchive.py:514
+msgid "Export pages as JPEG images"
+msgstr "Exporteer pagina's als JPEG-afbeeldingen"
+
+#: plug-ins/python/file-cbarchive.py:515
+msgid "Export pages as PNG images"
+msgstr "Exporteer pagina's als PNG-afbeeldingen"
+
+#: plug-ins/python/file-cbarchive.py:516
+msgid "Export pages as TIFF images"
+msgstr "Exporteer pagina's als TIFF-afbeeldingen"
+
+#: plug-ins/python/file-cbarchive.py:517
+msgid "Export pages as GIF images"
+msgstr "Exporteer pagina's als GIF-afbeeldingen"
+
+#: plug-ins/python/file-cbarchive.py:518
+msgid "Export pages as BMP images"
+msgstr "Exporteer pagina's als BMP-afbeeldingen"
+
+#: plug-ins/python/file-cbarchive.py:521
+msgid "Page _format"
+msgstr "Pagina_indeling"
+
+#: plug-ins/python/file-cbarchive.py:522
+msgid "Choose the image format for comic book pages"
+msgstr "Kies de afbeeldingsindeling voor de pagina's van comic book"
+
+#: plug-ins/python/file-cbarchive.py:531
+msgid "Load a thumbnail from a Comic Book Archive (.cbz) file"
+msgstr "Laad een miniatuur vanuit een Comic Book Archive (.cbz)-bestand"
+
+#: plug-ins/python/file-cbarchive.py:543
+msgid "Load a thumbnail from a Comic Book Archive (.cbt) file"
+msgstr "Laad een miniatuur vanuit een Comic Book Archive (.cbt)-bestand"
+
+#: plug-ins/python/file-krita.py:853
 msgid "Krita"
 msgstr "Krita"
 
-#: plug-ins/python/file-krita.py:852
+#: plug-ins/python/file-krita.py:854
 msgid "Loads a Krita (.kra) file"
 msgstr "Laad een Kritabestand (.kra)"
 
-#: plug-ins/python/file-krita.py:862
+#: plug-ins/python/file-krita.py:864
 msgid "Krita (merged)"
 msgstr "Krita (samengevoegd)"
 
-#: plug-ins/python/file-krita.py:863
+#: plug-ins/python/file-krita.py:865
 msgid "Loads the merged image from a Krita (.kra) file"
 msgstr "Laad de samengevoegde afbeelding uit een Kritabestand (.kra)"
 
-#: plug-ins/python/file-krita.py:874
+#: plug-ins/python/file-krita.py:876
 msgid "Loads a thumbnail from a Krita (.kra) file"
 msgstr "Laad een miniatuur uit een Kritabestand (.kra)"
 
@@ -604,7 +780,7 @@ msgid "Save Python-Fu Console Output"
 msgstr "Uitvoer van Python-Fu-opdrachtregel opslaan"
 
 #: plug-ins/python/python-console/python-console.py:280
-#: plug-ins/python/spyro-plus.py:1748
+#: plug-ins/python/spyro-plus.py:1744
 msgid "_Cancel"
 msgstr "_Annuleren"
 
@@ -620,133 +796,133 @@ msgstr "Interactieve GIMP-Python- interpreter"
 msgid "Type in commands and see results"
 msgstr "Typ opdrachten in en bekijk de resultaten"
 
-#: plug-ins/python/spyro-plus.py:49
+#: plug-ins/python/spyro-plus.py:45
 msgid "Spyro Layer"
 msgstr "Spirolaag"
 
-#: plug-ins/python/spyro-plus.py:50
+#: plug-ins/python/spyro-plus.py:46
 msgid "Spyro Path"
 msgstr "Pad Spirograaf"
 
-#: plug-ins/python/spyro-plus.py:60
+#: plug-ins/python/spyro-plus.py:56
 msgid "As New Layer"
 msgstr "Als nieuwe laag"
 
-#: plug-ins/python/spyro-plus.py:61
+#: plug-ins/python/spyro-plus.py:57
 msgid "Redraw on last active layer"
 msgstr "Opnieuw tekenen op de actieve laag"
 
-#: plug-ins/python/spyro-plus.py:62
+#: plug-ins/python/spyro-plus.py:58
 msgid "As Path"
 msgstr "Als pad"
 
-#: plug-ins/python/spyro-plus.py:110 plug-ins/python/spyro-plus.py:2269
+#: plug-ins/python/spyro-plus.py:106 plug-ins/python/spyro-plus.py:2265
 msgid "Circle"
 msgstr "Cirkel"
 
-#: plug-ins/python/spyro-plus.py:146 plug-ins/python/spyro-plus.py:2273
+#: plug-ins/python/spyro-plus.py:142 plug-ins/python/spyro-plus.py:2269
 msgid "Polygon-Star"
 msgstr "Veelhoekige ster"
 
 #. Sine wave on a circle ring.
-#: plug-ins/python/spyro-plus.py:162 plug-ins/python/spyro-plus.py:1009
-#: plug-ins/python/spyro-plus.py:2264 plug-ins/python/spyro-plus.py:2274
+#: plug-ins/python/spyro-plus.py:158 plug-ins/python/spyro-plus.py:1005
+#: plug-ins/python/spyro-plus.py:2260 plug-ins/python/spyro-plus.py:2270
 msgid "Sine"
 msgstr "Sinus"
 
 #. Semi-circles, based on a polygon
-#: plug-ins/python/spyro-plus.py:172 plug-ins/python/spyro-plus.py:2275
+#: plug-ins/python/spyro-plus.py:168 plug-ins/python/spyro-plus.py:2271
 msgid "Bumps"
 msgstr "Bobbels"
 
-#: plug-ins/python/spyro-plus.py:277
+#: plug-ins/python/spyro-plus.py:273
 msgid "Rack"
 msgstr "Rek"
 
-#: plug-ins/python/spyro-plus.py:321
+#: plug-ins/python/spyro-plus.py:317
 msgid "Frame"
 msgstr "Frame"
 
-#: plug-ins/python/spyro-plus.py:434 plug-ins/python/spyro-plus.py:2272
+#: plug-ins/python/spyro-plus.py:430 plug-ins/python/spyro-plus.py:2268
 msgid "Selection"
 msgstr "Selectie"
 
-#: plug-ins/python/spyro-plus.py:539 plug-ins/python/spyro-plus.py:2309
+#: plug-ins/python/spyro-plus.py:535 plug-ins/python/spyro-plus.py:2305
 msgid "Pencil"
 msgstr "Potlood"
 
-#: plug-ins/python/spyro-plus.py:555 plug-ins/python/spyro-plus.py:2310
+#: plug-ins/python/spyro-plus.py:551 plug-ins/python/spyro-plus.py:2306
 msgid "AirBrush"
 msgstr "Verfspuit"
 
-#: plug-ins/python/spyro-plus.py:622 plug-ins/python/spyro-plus.py:2307
+#: plug-ins/python/spyro-plus.py:618 plug-ins/python/spyro-plus.py:2303
 msgid "Preview"
 msgstr "Voorbeeld"
 
-#: plug-ins/python/spyro-plus.py:627 plug-ins/python/spyro-plus.py:2311
+#: plug-ins/python/spyro-plus.py:623 plug-ins/python/spyro-plus.py:2307
 msgid "Stroke"
 msgstr "Lijn"
 
-#: plug-ins/python/spyro-plus.py:674 plug-ins/python/spyro-plus.py:2308
+#: plug-ins/python/spyro-plus.py:670 plug-ins/python/spyro-plus.py:2304
 msgid "PaintBrush"
 msgstr "Penseel"
 
-#: plug-ins/python/spyro-plus.py:678 plug-ins/python/spyro-plus.py:2312
+#: plug-ins/python/spyro-plus.py:674 plug-ins/python/spyro-plus.py:2308
 msgid "Ink"
 msgstr "Inktpot"
 
-#: plug-ins/python/spyro-plus.py:679 plug-ins/python/spyro-plus.py:2313
+#: plug-ins/python/spyro-plus.py:675 plug-ins/python/spyro-plus.py:2309
 msgid "MyPaintBrush"
 msgstr "MijnPenseel"
 
-#: plug-ins/python/spyro-plus.py:995 plug-ins/python/spyro-plus.py:2262
+#: plug-ins/python/spyro-plus.py:991 plug-ins/python/spyro-plus.py:2258
 msgid "Spyrograph"
 msgstr "Spirograaf"
 
-#: plug-ins/python/spyro-plus.py:1002 plug-ins/python/spyro-plus.py:2263
+#: plug-ins/python/spyro-plus.py:998 plug-ins/python/spyro-plus.py:2259
 msgid "Epitrochoid"
 msgstr "Epitrochoïde"
 
-#: plug-ins/python/spyro-plus.py:1029 plug-ins/python/spyro-plus.py:2265
+#: plug-ins/python/spyro-plus.py:1025 plug-ins/python/spyro-plus.py:2261
 msgid "Lissajous"
 msgstr "Lissajousfiguur"
 
-#: plug-ins/python/spyro-plus.py:1485
+#: plug-ins/python/spyro-plus.py:1481
 msgid "Curve type"
 msgstr "Type boog"
 
-#: plug-ins/python/spyro-plus.py:1486
+#: plug-ins/python/spyro-plus.py:1482
 msgid ""
 "An Epitrochoid pattern is when the moving gear is on the outside of the "
 "fixed gear."
 msgstr "Een epitrochoïde-patroon ontstaat wanneer de bewegende cirkel zich aan de buitenzijde van de vaste cirkel bevindt."
 
 #. TODO: Add Clone option once it's fixed
-#: plug-ins/python/spyro-plus.py:1491 plug-ins/python/spyro-plus.py:2315
+#: plug-ins/python/spyro-plus.py:1487 plug-ins/python/spyro-plus.py:2311
 msgid "Tool"
 msgstr "Gereedschap"
 
-#: plug-ins/python/spyro-plus.py:1492
+#: plug-ins/python/spyro-plus.py:1488
 msgid ""
 "The tool with which to draw the pattern. The Preview tool just draws quickly."
 msgstr "Het gereedschap waarmee het patroon moet worden getekend. Het gereedschap Voorbeeld tekent slechts snel."
 
-#: plug-ins/python/spyro-plus.py:1497
+#: plug-ins/python/spyro-plus.py:1493
 msgid "Long Gradient"
 msgstr "Lang kleurverloop"
 
-#: plug-ins/python/spyro-plus.py:1499
+#: plug-ins/python/spyro-plus.py:1495
 msgid ""
 "When unchecked, the current tool settings will be used. When checked, will "
 "use a long gradient to match the length of the pattern, based on current "
 "gradient and repeat mode from the gradient tool settings."
 msgstr "Indien niet geselecteerd zullen de huidige instellingen voor het gereedschap worden gebruikt. Indien geselecteerd zal een lang kleurverloop worden gebruikt om overeen te komen met de lengte van het patroon, gebaseerd op het huidige kleurverloop en modus voor herhalen vanuit de instellingen voor het kleurverloop."
 
-#: plug-ins/python/spyro-plus.py:1519
+#: plug-ins/python/spyro-plus.py:1515
 msgid "Specify pattern using one of the following tabs:"
 msgstr "Geef het patroon op via een van de volgende tabs:"
 
-#: plug-ins/python/spyro-plus.py:1521
+#: plug-ins/python/spyro-plus.py:1517
 msgid ""
 "The pattern is specified only by the active tab. Toy Kit is similar to "
 "Gears, but it uses gears and hole numbers which are found in toy kits. If "
@@ -754,111 +930,111 @@ msgid ""
 "similar."
 msgstr "Het patroon wordt alleen gespecificeerd door de actieve tab. Toy Kit is soortgelijk aan Gears, maar het gebruikt tandwielen en gatnummers die te vinden zijn in de speelgoedkits. Als u de instructies uit de handleidingen van de speelgoedkit volgt, zouden de resultaten soortgelijk moeten zijn."
 
-#: plug-ins/python/spyro-plus.py:1545
+#: plug-ins/python/spyro-plus.py:1541
 msgid ""
 "Number of teeth of fixed gear. The size of the fixed gear is proportional to "
 "the number of teeth."
 msgstr "Aantal tanden van vaste tandwiel. De grootte van het vaste tandwiel is proportioneel aan het aantal tanden."
 
-#: plug-ins/python/spyro-plus.py:1548 plug-ins/python/spyro-plus.py:1576
+#: plug-ins/python/spyro-plus.py:1544 plug-ins/python/spyro-plus.py:1572
 msgid "Fixed gear teeth"
 msgstr "Tanden vaste tandwiel"
 
-#: plug-ins/python/spyro-plus.py:1556
+#: plug-ins/python/spyro-plus.py:1552
 msgid ""
 "Number of teeth of moving gear. The size of the moving gear is proportional "
 "to the number of teeth."
 msgstr "Aantal tanden van bewegend tandwiel. De grootte van het bewegende tandwiel is proportioneel aan het aantal tanden."
 
-#: plug-ins/python/spyro-plus.py:1559 plug-ins/python/spyro-plus.py:1581
+#: plug-ins/python/spyro-plus.py:1555 plug-ins/python/spyro-plus.py:1577
 msgid "Moving gear teeth"
 msgstr "Tanden bewegend tandwiel"
 
-#: plug-ins/python/spyro-plus.py:1564
+#: plug-ins/python/spyro-plus.py:1560
 msgid "Hole percent"
 msgstr "Gat (percentage)"
 
-#: plug-ins/python/spyro-plus.py:1565
+#: plug-ins/python/spyro-plus.py:1561
 msgid ""
 "How far is the hole from the center of the moving gear. 100% means that the "
 "hole is at the gear's edge."
 msgstr "Hoe ver staat het gat van het midden van het bewegende tandwiel. 100% betekent dat het gat aan de rand van het tandwiel zit."
 
-#: plug-ins/python/spyro-plus.py:1586
+#: plug-ins/python/spyro-plus.py:1582
 msgid "Hole number"
 msgstr "Gatnummer"
 
-#: plug-ins/python/spyro-plus.py:1587
+#: plug-ins/python/spyro-plus.py:1583
 msgid ""
 "Hole #1 is at the edge of the gear. The maximum hole number is near the "
 "center. The maximum hole number is different for each gear."
 msgstr "Gat #1 zit aan de rand van het tandwiel. Het maximale gatnummer zit nabij het midden. Het maximale gatnummer is verschillend voor elk tandwiel."
 
-#: plug-ins/python/spyro-plus.py:1598
+#: plug-ins/python/spyro-plus.py:1594
 msgid "Flower petals"
 msgstr "Bloemblaadjes"
 
-#: plug-ins/python/spyro-plus.py:1599
+#: plug-ins/python/spyro-plus.py:1595
 msgid "The number of petals in the pattern."
 msgstr "Aantal blaadjes van het patroon."
 
-#: plug-ins/python/spyro-plus.py:1604
+#: plug-ins/python/spyro-plus.py:1600
 msgid "Petal skip"
 msgstr "Blaadjes overslaan"
 
-#: plug-ins/python/spyro-plus.py:1605
+#: plug-ins/python/spyro-plus.py:1601
 msgid "The number of petals to advance for drawing the next petal."
 msgstr "Het aantal bloemblaadjes dat vooruit moet worden gegaan om het volgende bloemblad te tekenen."
 
-#: plug-ins/python/spyro-plus.py:1610
+#: plug-ins/python/spyro-plus.py:1606
 msgid "Hole radius(%)"
 msgstr "Straal van het gat (%)"
 
-#: plug-ins/python/spyro-plus.py:1611
+#: plug-ins/python/spyro-plus.py:1607
 msgid ""
 "The radius of the hole in the center of the pattern where nothing will be "
 "drawn. Given as a percentage of the size of the pattern. A value of 0 will "
 "produce no hole. A Value of 99 will produce a thin line on the edge."
 msgstr "De straal van het gat in het midden van het patroon, waar niets zal worden getekend. Opgegeven als percentage van de grootte van het patroon. De waarde 0 zal geen gat maken. De waarde 99 zal een hele dunne lijn aan de rand produceren."
 
-#: plug-ins/python/spyro-plus.py:1632
+#: plug-ins/python/spyro-plus.py:1628
 msgid "Width(%)"
 msgstr "Breedte (%)"
 
-#: plug-ins/python/spyro-plus.py:1633
+#: plug-ins/python/spyro-plus.py:1629
 msgid ""
 "The width of the pattern as a percentage of the size of the pattern. A Value "
 "of 1 will just draw a thin pattern. A Value of 100 will fill the entire "
 "fixed gear."
 msgstr "De breedte van het patroon als percentage van de grootte van het patroon. De waarde 1 zal slechts een dun patroon tekenen. De waarde 100 zal het gehele vaste tandwiel vullen."
 
-#: plug-ins/python/spyro-plus.py:1644
+#: plug-ins/python/spyro-plus.py:1640
 msgid "Visual"
 msgstr "Visueel"
 
-#: plug-ins/python/spyro-plus.py:1650
+#: plug-ins/python/spyro-plus.py:1646
 msgid "Toy Kit"
 msgstr "Speelgoedkit"
 
-#: plug-ins/python/spyro-plus.py:1656
+#: plug-ins/python/spyro-plus.py:1652
 msgid "Gears"
 msgstr "Tandwielen"
 
-#: plug-ins/python/spyro-plus.py:1669 plug-ins/python/spyro-plus.py:1713
+#: plug-ins/python/spyro-plus.py:1665 plug-ins/python/spyro-plus.py:1709
 msgid "Rotation"
 msgstr "Draaiing"
 
-#: plug-ins/python/spyro-plus.py:1670
+#: plug-ins/python/spyro-plus.py:1666
 msgid ""
 "Rotation of the pattern, in degrees. The starting position of the moving "
 "gear in the fixed gear."
 msgstr "Draaiing van het patroon, in graden. De startpositie van het bewegende tandwiel in het vaste tandwiel."
 
-#: plug-ins/python/spyro-plus.py:1693 plug-ins/python/spyro-plus.py:2276
+#: plug-ins/python/spyro-plus.py:1689 plug-ins/python/spyro-plus.py:2272
 msgid "Shape"
 msgstr "Vorm"
 
-#: plug-ins/python/spyro-plus.py:1694
+#: plug-ins/python/spyro-plus.py:1690
 msgid ""
 "The shape of the fixed gear to be used inside current selection. Rack is a "
 "long round-edged shape provided in the toy kits. Frame hugs the boundaries "
@@ -867,186 +1043,186 @@ msgid ""
 "non-rectangular."
 msgstr "De vorm van het te gebruiken vaste tandwiel binnen de huidige selectie. Rek is een lange vorm met afgeronde ronden in de speelgoedkits. Frame omhelst de grenzen van de rechthoekige selectie, gebruik gat=100 in notatie van Gear om de grens te raken. Selectie zal de grenzen van de huidige selectie omhelzen - probeer iets dat niet rechthoekig is."
 
-#: plug-ins/python/spyro-plus.py:1703
+#: plug-ins/python/spyro-plus.py:1699
 msgid "Sides"
 msgstr "Zijden"
 
-#: plug-ins/python/spyro-plus.py:1703
+#: plug-ins/python/spyro-plus.py:1699
 msgid "Number of sides of the shape."
 msgstr "Aantal zijden van de vorm."
 
-#: plug-ins/python/spyro-plus.py:1708
+#: plug-ins/python/spyro-plus.py:1704
 msgid "Morph"
 msgstr "Transformeren"
 
-#: plug-ins/python/spyro-plus.py:1708
+#: plug-ins/python/spyro-plus.py:1704
 msgid "Morph fixed gear shape. Only affects some of the shapes."
 msgstr "Vorm vast tandwiel transformeren. Beïnvloedt slechts enkele vormen."
 
-#: plug-ins/python/spyro-plus.py:1713
+#: plug-ins/python/spyro-plus.py:1709
 msgid "Rotation of the fixed gear, in degrees"
 msgstr "Draaiing van de vaste tandwielen, in graden"
 
-#: plug-ins/python/spyro-plus.py:1728
+#: plug-ins/python/spyro-plus.py:1724
 msgid "Margin (px)"
 msgstr "Marge (px)"
 
-#: plug-ins/python/spyro-plus.py:1728
+#: plug-ins/python/spyro-plus.py:1724
 msgid "Margin from edge of selection."
 msgstr "Marge vanaf de rand van de selectie."
 
-#: plug-ins/python/spyro-plus.py:1733 plug-ins/python/spyro-plus.py:2297
-#: plug-ins/python/spyro-plus.py:2298
+#: plug-ins/python/spyro-plus.py:1729 plug-ins/python/spyro-plus.py:2293
+#: plug-ins/python/spyro-plus.py:2294
 msgid "Make width and height equal"
 msgstr "Maak breedte en hoogte gelijk"
 
-#: plug-ins/python/spyro-plus.py:1735
+#: plug-ins/python/spyro-plus.py:1731
 msgid ""
 "When unchecked, the pattern will fill the current image or selection. When "
 "checked, the pattern will have same width and height, and will be centered."
 msgstr "Indien niet geselecteerd zal het patroon de huidige afbeelding of selectie vullen. Indien geselecteerd zal het patroon dezelfde breedte en hoogte hebben, en zal worden gecentreerd."
 
-#: plug-ins/python/spyro-plus.py:1749
+#: plug-ins/python/spyro-plus.py:1745
 msgid "_OK"
 msgstr "_Oké"
 
-#: plug-ins/python/spyro-plus.py:1750
+#: plug-ins/python/spyro-plus.py:1746
 msgid "Re_draw"
 msgstr "Opnieuw _tekenen"
 
-#: plug-ins/python/spyro-plus.py:1752
+#: plug-ins/python/spyro-plus.py:1748
 msgid ""
 "If you change the settings of a tool, change color, or change the selection, "
 "press this to preview how the pattern looks."
 msgstr "Als u de instellingen van een gereedschap verandert, of de kleur of de selectie, klik dan hier om een voorbeeld te zien hoe het patroon eruit zal zien."
 
-#: plug-ins/python/spyro-plus.py:1755
+#: plug-ins/python/spyro-plus.py:1751
 msgid "_Reset"
 msgstr "Te_rug naar standaardwaarden"
 
-#: plug-ins/python/spyro-plus.py:1763
+#: plug-ins/python/spyro-plus.py:1759
 msgid "Save"
 msgstr "Opslaan"
 
-#: plug-ins/python/spyro-plus.py:1764
+#: plug-ins/python/spyro-plus.py:1760
 msgid ""
 "Choose whether to save as new layer, redraw on last active layer, or save to "
 "path"
 msgstr "Kies uit opslaan als nieuwe laag, opnieuw tekenen op de actieve laag of opslaan als nieuw pad"
 
-#: plug-ins/python/spyro-plus.py:1778
+#: plug-ins/python/spyro-plus.py:1774
 msgid "Spyrogimp"
 msgstr "Spirogimp"
 
-#: plug-ins/python/spyro-plus.py:1788 plug-ins/python/spyro-plus.py:2251
+#: plug-ins/python/spyro-plus.py:1784 plug-ins/python/spyro-plus.py:2247
 msgid "Draw spyrographs using current tool settings and selection."
 msgstr "Teken spirografen met de huidige instellingen van gereedschappen en selectie."
 
-#: plug-ins/python/spyro-plus.py:1801
+#: plug-ins/python/spyro-plus.py:1797
 msgid "Curve Pattern"
 msgstr "Boog-patroon"
 
-#: plug-ins/python/spyro-plus.py:1804
+#: plug-ins/python/spyro-plus.py:1800
 msgid "Fixed Gear"
 msgstr "Vaste tandwielen"
 
-#: plug-ins/python/spyro-plus.py:1807
+#: plug-ins/python/spyro-plus.py:1803
 msgid "Size"
 msgstr "Grootte"
 
-#: plug-ins/python/spyro-plus.py:2163
+#: plug-ins/python/spyro-plus.py:2159
 msgid "Rendering Pattern"
 msgstr "Opbouwen patroon"
 
-#: plug-ins/python/spyro-plus.py:2175
+#: plug-ins/python/spyro-plus.py:2171
 msgid "Please wait : Rendering Pattern"
 msgstr "Even geduld, het patroon wordt opgebouwd"
 
-#: plug-ins/python/spyro-plus.py:2252
+#: plug-ins/python/spyro-plus.py:2248
 msgid ""
 "Uses current tool settings to draw Spyrograph patterns. The size and "
 "location of the pattern is based on the current selection."
 msgstr "Gebruikt de huidige instellingen van het gereedschap om spirografische patronen te tekenen. De grootte en locatie van het patroon is gebaseerd op de huidige selectie."
 
-#: plug-ins/python/spyro-plus.py:2255
+#: plug-ins/python/spyro-plus.py:2251
 msgid "Spyrogimp..."
 msgstr "Spirogimp…"
 
-#: plug-ins/python/spyro-plus.py:2266
+#: plug-ins/python/spyro-plus.py:2262
 msgid "Curve Type"
 msgstr "Type boog"
 
-#: plug-ins/python/spyro-plus.py:2270
+#: plug-ins/python/spyro-plus.py:2266
 msgid "rack"
 msgstr "rek"
 
-#: plug-ins/python/spyro-plus.py:2271
+#: plug-ins/python/spyro-plus.py:2267
 msgid "frame"
 msgstr "frame"
 
-#: plug-ins/python/spyro-plus.py:2278
+#: plug-ins/python/spyro-plus.py:2274
 msgid "Si_des"
 msgstr "Zij_den"
 
-#: plug-ins/python/spyro-plus.py:2279
+#: plug-ins/python/spyro-plus.py:2275
 msgid "Number of sides of fixed gear (3 or greater). Only used by some shapes."
 msgstr "Aantal zijden van vaste tandwiel (3 of meer). Alleen gebruikt voor sommige vormen."
 
-#: plug-ins/python/spyro-plus.py:2281
+#: plug-ins/python/spyro-plus.py:2277
 msgid "_Morph"
 msgstr "_Transformeren"
 
-#: plug-ins/python/spyro-plus.py:2282
+#: plug-ins/python/spyro-plus.py:2278
 msgid "Morph shape of fixed gear, between 0 and 1. Only used by some shapes."
 msgstr "Vervormde vorm van vaste tandwiel, tussen 0 en 1. Alleen gebruikt voor sommige vormen."
 
-#: plug-ins/python/spyro-plus.py:2284
+#: plug-ins/python/spyro-plus.py:2280
 msgid "Fi_xed gear teeth"
 msgstr "Ta_nden vaste tandwiel"
 
-#: plug-ins/python/spyro-plus.py:2285 plug-ins/python/spyro-plus.py:2288
+#: plug-ins/python/spyro-plus.py:2281 plug-ins/python/spyro-plus.py:2284
 msgid "Number of teeth for fixed gear."
 msgstr "Aantal tanden van vaste tandwiel."
 
-#: plug-ins/python/spyro-plus.py:2287
+#: plug-ins/python/spyro-plus.py:2283
 msgid "Mo_ving gear teeth"
 msgstr "Tanden be_wegend tandwiel"
 
-#: plug-ins/python/spyro-plus.py:2290
+#: plug-ins/python/spyro-plus.py:2286
 msgid "_Hole radius (%)"
 msgstr "Straa_l gat (%)"
 
-#: plug-ins/python/spyro-plus.py:2291
+#: plug-ins/python/spyro-plus.py:2287
 msgid ""
 "Location of hole in moving gear in percent, where 100 means that the hole is "
 "at the edge of the gear, and 0 means the hole is at the center"
 msgstr "Locatie van het gat in het bewegend tandwiel, in percentage, waar 100 betekent dat het gat aan de rand van het tandwiel zit en 0 betekent dat het gat in het midden zit"
 
-#: plug-ins/python/spyro-plus.py:2294
+#: plug-ins/python/spyro-plus.py:2290
 msgid "Margin (_px)"
 msgstr "Marge (_px)"
 
-#: plug-ins/python/spyro-plus.py:2295
+#: plug-ins/python/spyro-plus.py:2291
 msgid "Margin from selection, in pixels"
 msgstr "Marge van selectie, in pixels"
 
-#: plug-ins/python/spyro-plus.py:2300 plug-ins/python/spyro-plus.py:2303
+#: plug-ins/python/spyro-plus.py:2296 plug-ins/python/spyro-plus.py:2299
 msgid "_Rotation"
 msgstr "D_raaien"
 
-#: plug-ins/python/spyro-plus.py:2301
+#: plug-ins/python/spyro-plus.py:2297
 msgid "Pattern rotation, in degrees"
 msgstr "Draaien van patroon, in graden"
 
-#: plug-ins/python/spyro-plus.py:2304
+#: plug-ins/python/spyro-plus.py:2300
 msgid "Shape rotation of fixed gear, in degrees"
 msgstr "Draaien van vorm van vaste tandwiel, in graden"
 
-#: plug-ins/python/spyro-plus.py:2318
+#: plug-ins/python/spyro-plus.py:2314
 msgid "Long _Gradient"
 msgstr "Lang _kleurverloop"
 
-#: plug-ins/python/spyro-plus.py:2319
+#: plug-ins/python/spyro-plus.py:2315
 msgid ""
 "Whether to apply a long gradient to match the length of the pattern. Only "
 "applicable to some of the tools."
