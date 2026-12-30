@@ -755,7 +755,7 @@ gimp_curves_tool_settings_import (GimpFilterTool  *filter_tool,
       /* A Photoshop .acv curves preset file might be smaller than
        * 64 bytes, so we'll check if that's the case */
       if (bytes_read > 2 && header[0] == 0 &&
-          (header[1] == 1 || header[1] == 4))
+          (header[1] == 1 || header[1] == 4 || header[1] == 5))
         {
           g_seekable_seek (G_SEEKABLE (input), 0, G_SEEK_SET, NULL, NULL);
 
@@ -776,7 +776,7 @@ gimp_curves_tool_settings_import (GimpFilterTool  *filter_tool,
     return gimp_curves_config_load_cruft (config, input, error);
 
   if (bytes_read > 2 && header[0] == 0 &&
-      (header[1] == 1 || header[1] == 4))
+      (header[1] == 1 || header[1] == 4 || header[1] == 5))
     return gimp_curves_config_load_acv (config, input, error);
 
   return GIMP_FILTER_TOOL_CLASS (parent_class)->settings_import (filter_tool,
