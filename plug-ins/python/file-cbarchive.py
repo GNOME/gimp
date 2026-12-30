@@ -486,7 +486,7 @@ class FileComicBookArchive(Gimp.PlugIn):
                                        0, GLib.MAXINT, 0,
                                        GObject.ParamFlags.READWRITE)
 
-            procedure.add_int_argument("year", _("Year"), _("Pu_blication year (use -1 if unknown)"),
+            procedure.add_int_argument("year", _("_Year"), _("Publication year (use -1 if unknown)"),
                                        -1, 9999, -1,
                                        GObject.ParamFlags.READWRITE)
 
@@ -500,7 +500,7 @@ class FileComicBookArchive(Gimp.PlugIn):
             for month_id, month_name in enumerate(months, start=1):
                 month_choice.add(month_name.lower(), month_id, month_name, "")
 
-            procedure.add_choice_argument("month", "_Month", "Publication month",
+            procedure.add_choice_argument("month", _("_Month"), _("Publication month"),
                                           month_choice, "unspecified",
                                           GObject.ParamFlags.READWRITE)
 
