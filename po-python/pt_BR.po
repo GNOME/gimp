@@ -15,8 +15,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pt_BR\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-12-06 05:54+0000\n"
-"PO-Revision-Date: 2026-12-21 08:55-0300\n"
+"POT-Creation-Date: 2026-12-30 12:04+0000\n"
+"PO-Revision-Date: 2026-12-30 16:25-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
@@ -102,6 +102,182 @@ msgstr "carregar um arquivo OpenRaster (.ora)"
 #: plug-ins/python/file-openraster.py:530
 msgid "loads a thumbnail from an OpenRaster (.ora) file"
 msgstr "carrega uma miniatura de um arquivo OpenRaster (.ora)"
+
+#: plug-ins/python/file-cbarchive.py:437
+msgid "Load a Comic Book Archive (.cbz) file"
+msgstr "Carregar um arquivo de histórias em quadrinhos (.cbz)"
+
+#: plug-ins/python/file-cbarchive.py:448
+msgid "Load a Comic Book Archive (.cbt) file"
+msgstr "Carregar um arquivo de histórias em quadrinhos (.cbt)"
+
+#: plug-ins/python/file-cbarchive.py:458
+msgid "Export a Comic Book Archive (.cbz) file"
+msgstr "Exportar um arquivo de histórias em quadrinhos (.cbz)"
+
+#: plug-ins/python/file-cbarchive.py:462
+msgid "Export a Comic Book Archive (.cbt) file"
+msgstr "Exportar um arquivo de histórias em quadrinhos (.cbt)"
+
+#: plug-ins/python/file-cbarchive.py:473
+msgid "Save ComicInfo metadata"
+msgstr "Salvar metadados ComicInfo"
+
+#: plug-ins/python/file-cbarchive.py:474
+msgid "Save comic book metadata in ComicInfo.xml"
+msgstr "Salvar metadados de histórias em quadrinhos no ComicInfo.xml"
+
+#: plug-ins/python/file-cbarchive.py:478
+msgid "_Title"
+msgstr "_Título"
+
+#: plug-ins/python/file-cbarchive.py:478
+msgid "Book title"
+msgstr "Título do quadrinho"
+
+#: plug-ins/python/file-cbarchive.py:480
+msgid "Se_ries"
+msgstr "Sé_rie"
+
+#: plug-ins/python/file-cbarchive.py:480
+msgid "Series title"
+msgstr "Título da série"
+
+#: plug-ins/python/file-cbarchive.py:482
+msgid "_Genre"
+msgstr "_Gênero"
+
+#: plug-ins/python/file-cbarchive.py:482
+msgid "Book genre"
+msgstr "Gênero do quadrinho"
+
+#: plug-ins/python/file-cbarchive.py:485
+msgid "_Page count"
+msgstr "_Contagem de páginas"
+
+#: plug-ins/python/file-cbarchive.py:485
+msgid "Number of pages"
+msgstr "Número de páginas"
+
+#: plug-ins/python/file-cbarchive.py:489
+msgid "_Year"
+msgstr "_Ano"
+
+#: plug-ins/python/file-cbarchive.py:489
+msgid "Publication year (use -1 if unknown)"
+msgstr "Ano de publicação (use -1 se desconhecido)"
+
+#: plug-ins/python/file-cbarchive.py:494
+msgid "Not specified"
+msgstr "Não especificado"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "January"
+msgstr "Janeiro"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "February"
+msgstr "Fevereiro"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "March"
+msgstr "Março"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "April"
+msgstr "Abril"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "May"
+msgstr "Maio"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "June"
+msgstr "Junho"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "July"
+msgstr "Julho"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "August"
+msgstr "Agosto"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "September"
+msgstr "Setembro"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "October"
+msgstr "Outubro"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "November"
+msgstr "Novembro"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "December"
+msgstr "Dezembro"
+
+#: plug-ins/python/file-cbarchive.py:503
+msgid "_Month"
+msgstr "_Mês"
+
+#: plug-ins/python/file-cbarchive.py:503
+msgid "Publication month"
+msgstr "Mês de publicação"
+
+#: plug-ins/python/file-cbarchive.py:507
+msgid "_Day"
+msgstr "_Dia"
+
+#: plug-ins/python/file-cbarchive.py:507
+msgid "Publication day (use 0 if unknown)"
+msgstr "Dia de publicação (use 0 se desconhecido)"
+
+#: plug-ins/python/file-cbarchive.py:511
+msgid "_Tags"
+msgstr "_Marcadores"
+
+#: plug-ins/python/file-cbarchive.py:511
+msgid "Book tags"
+msgstr "Marcadores de livro"
+
+#: plug-ins/python/file-cbarchive.py:514
+msgid "Export pages as JPEG images"
+msgstr "Exportar as páginas como imagens JPEG"
+
+#: plug-ins/python/file-cbarchive.py:515
+msgid "Export pages as PNG images"
+msgstr "Exportar as páginas como imagens PNG"
+
+#: plug-ins/python/file-cbarchive.py:516
+msgid "Export pages as TIFF images"
+msgstr "Exportar as páginas como imagens TIFF"
+
+#: plug-ins/python/file-cbarchive.py:517
+msgid "Export pages as GIF images"
+msgstr "Exportar as páginas como imagens GIF"
+
+#: plug-ins/python/file-cbarchive.py:518
+msgid "Export pages as BMP images"
+msgstr "Exportar as páginas como imagens BMP"
+
+#: plug-ins/python/file-cbarchive.py:521
+msgid "Page _format"
+msgstr "_Formato da página"
+
+#: plug-ins/python/file-cbarchive.py:522
+msgid "Choose the image format for comic book pages"
+msgstr "Escolher o formato de imagem para as páginas da história em quadrinhos"
+
+#: plug-ins/python/file-cbarchive.py:531
+msgid "Load a thumbnail from a Comic Book Archive (.cbz) file"
+msgstr "Carrega uma miniatura dum arquivo de história em quadrinhos (.cbz)"
+
+#: plug-ins/python/file-cbarchive.py:543
+msgid "Load a thumbnail from a Comic Book Archive (.cbt) file"
+msgstr "Carrega uma miniatura dum arquivo de história em quadrinhos (.cbt)"
 
 #: plug-ins/python/file-krita.py:853
 msgid "Krita"
@@ -1239,9 +1415,6 @@ msgstr ""
 
 #~ msgid "Image name prefix"
 #~ msgstr "Prefixo dos nomes das imagens"
-
-#~ msgid "Image format"
-#~ msgstr "Formato das imagens"
 
 #~ msgid "Separate image folder"
 #~ msgstr "Separar pasta de imagens"
