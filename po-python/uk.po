@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gimp-python\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
-"POT-Creation-Date: 2026-11-20 23:19+0000\n"
-"PO-Revision-Date: 2026-11-21 13:19+0200\n"
+"POT-Creation-Date: 2026-12-30 12:04+0000\n"
+"PO-Revision-Date: 2026-12-31 18:27+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -96,26 +96,203 @@ msgstr "завантажити файл OpenRaster (.ora)"
 msgid "loads a thumbnail from an OpenRaster (.ora) file"
 msgstr "завантажує мініатюру з файла OpenRaster (.ora)"
 
-#: plug-ins/python/file-krita.py:851
+#: plug-ins/python/file-cbarchive.py:437
+msgid "Load a Comic Book Archive (.cbz) file"
+msgstr "Завантажити файл архіву коміксу (.cbz)"
+
+#: plug-ins/python/file-cbarchive.py:448
+msgid "Load a Comic Book Archive (.cbt) file"
+msgstr "Завантажити файл архіву коміксу (.cbt)"
+
+#: plug-ins/python/file-cbarchive.py:458
+msgid "Export a Comic Book Archive (.cbz) file"
+msgstr "Експортувати файл архіву коміксу (.cbz)"
+
+#: plug-ins/python/file-cbarchive.py:462
+msgid "Export a Comic Book Archive (.cbt) file"
+msgstr "Експортувати файл архіву коміксу (.cbt)"
+
+#: plug-ins/python/file-cbarchive.py:473
+msgid "Save ComicInfo metadata"
+msgstr "Зберегти метадані ComicInfo"
+
+#: plug-ins/python/file-cbarchive.py:474
+msgid "Save comic book metadata in ComicInfo.xml"
+msgstr "Зберегти метадані коміксу до ComicInfo.xml"
+
+#: plug-ins/python/file-cbarchive.py:478
+msgid "_Title"
+msgstr "_Заголовок"
+
+#: plug-ins/python/file-cbarchive.py:478
+msgid "Book title"
+msgstr "Назва книги"
+
+#: plug-ins/python/file-cbarchive.py:480
+msgid "Se_ries"
+msgstr "_Цикл"
+
+#: plug-ins/python/file-cbarchive.py:480
+msgid "Series title"
+msgstr "Заголовок циклу"
+
+#: plug-ins/python/file-cbarchive.py:482
+msgid "_Genre"
+msgstr "_Жанр"
+
+#: plug-ins/python/file-cbarchive.py:482
+msgid "Book genre"
+msgstr "Жанр книги"
+
+#: plug-ins/python/file-cbarchive.py:485
+#| msgid "Pixel count"
+msgid "_Page count"
+msgstr "Кількість с_торінок"
+
+#: plug-ins/python/file-cbarchive.py:485
+msgid "Number of pages"
+msgstr "Кількість сторінок"
+
+#: plug-ins/python/file-cbarchive.py:489
+msgid "_Year"
+msgstr "Р_ік"
+
+#: plug-ins/python/file-cbarchive.py:489
+msgid "Publication year (use -1 if unknown)"
+msgstr "Рік публікації (скористайтеся -1, якщо рік є невідомим)"
+
+#: plug-ins/python/file-cbarchive.py:494
+msgid "Not specified"
+msgstr "Не вказано"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "January"
+msgstr "січень"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "February"
+msgstr "лютий"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "March"
+msgstr "березень"
+
+#: plug-ins/python/file-cbarchive.py:496
+msgid "April"
+msgstr "квітень"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "May"
+msgstr "травень"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "June"
+msgstr "червень"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "July"
+msgstr "липень"
+
+#: plug-ins/python/file-cbarchive.py:497
+msgid "August"
+msgstr "серпень"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "September"
+msgstr "вересень"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "October"
+msgstr "жовтень"
+
+#: plug-ins/python/file-cbarchive.py:498
+#| msgid "Hole number"
+msgid "November"
+msgstr "листопад"
+
+#: plug-ins/python/file-cbarchive.py:498
+msgid "December"
+msgstr "грудень"
+
+#: plug-ins/python/file-cbarchive.py:503
+msgid "_Month"
+msgstr "_Місяць"
+
+#: plug-ins/python/file-cbarchive.py:503
+msgid "Publication month"
+msgstr "Місяць видання"
+
+#: plug-ins/python/file-cbarchive.py:507
+msgid "_Day"
+msgstr "_День"
+
+#: plug-ins/python/file-cbarchive.py:507
+msgid "Publication day (use 0 if unknown)"
+msgstr "День публікації (скористайтеся 0, якщо день невідомий)"
+
+#: plug-ins/python/file-cbarchive.py:511
+msgid "_Tags"
+msgstr "_Мітки"
+
+#: plug-ins/python/file-cbarchive.py:511
+msgid "Book tags"
+msgstr "Мітки книги"
+
+#: plug-ins/python/file-cbarchive.py:514
+msgid "Export pages as JPEG images"
+msgstr "Експортувати сторінки як зображення JPEG"
+
+#: plug-ins/python/file-cbarchive.py:515
+msgid "Export pages as PNG images"
+msgstr "Експортувати сторінки як зображення PNG"
+
+#: plug-ins/python/file-cbarchive.py:516
+msgid "Export pages as TIFF images"
+msgstr "Експортувати сторінки як зображення TIFF"
+
+#: plug-ins/python/file-cbarchive.py:517
+msgid "Export pages as GIF images"
+msgstr "Експортувати сторінки як зображення GIF"
+
+#: plug-ins/python/file-cbarchive.py:518
+msgid "Export pages as BMP images"
+msgstr "Експортувати сторінки як зображення BMP"
+
+#: plug-ins/python/file-cbarchive.py:521
+msgid "Page _format"
+msgstr "_Формат сторінок"
+
+#: plug-ins/python/file-cbarchive.py:522
+msgid "Choose the image format for comic book pages"
+msgstr "Виберіть формат зображень для сторінок коміксу"
+
+#: plug-ins/python/file-cbarchive.py:531
+#| msgid "Loads a thumbnail from a Krita (.kra) file"
+msgid "Load a thumbnail from a Comic Book Archive (.cbz) file"
+msgstr "Завантажити мініатюру з файла архіву коміксу (.cbz)"
+
+#: plug-ins/python/file-cbarchive.py:543
+#| msgid "Loads a thumbnail from a Krita (.kra) file"
+msgid "Load a thumbnail from a Comic Book Archive (.cbt) file"
+msgstr "Завантажити мініатюру з файла архіву коміксу (.cbt)"
+
+#: plug-ins/python/file-krita.py:853
 msgid "Krita"
 msgstr "Krita"
 
-#: plug-ins/python/file-krita.py:852
-#| msgid "load an OpenRaster (.ora) file"
+#: plug-ins/python/file-krita.py:854
 msgid "Loads a Krita (.kra) file"
 msgstr "Завантажує файл Krita (.kra)"
 
-#: plug-ins/python/file-krita.py:862
+#: plug-ins/python/file-krita.py:864
 msgid "Krita (merged)"
 msgstr "Krita (об'єднане)"
 
-#: plug-ins/python/file-krita.py:863
-#| msgid "loads a thumbnail from an OpenRaster (.ora) file"
+#: plug-ins/python/file-krita.py:865
 msgid "Loads the merged image from a Krita (.kra) file"
 msgstr "Завантажує об'єднане зображення з файла Krita (.kra)"
 
-#: plug-ins/python/file-krita.py:874
-#| msgid "loads a thumbnail from an OpenRaster (.ora) file"
+#: plug-ins/python/file-krita.py:876
 msgid "Loads a thumbnail from a Krita (.kra) file"
 msgstr "Завантажує мініатюру з файла Krita (.kra)"
 
@@ -610,7 +787,7 @@ msgid "Save Python-Fu Console Output"
 msgstr "Зберегти вивід консолі Python-Fu"
 
 #: plug-ins/python/python-console/python-console.py:280
-#: plug-ins/python/spyro-plus.py:1748
+#: plug-ins/python/spyro-plus.py:1744
 msgid "_Cancel"
 msgstr "_Скасувати"
 
@@ -626,102 +803,102 @@ msgstr "Інтерактивна інтерпретатор Python у GIMP"
 msgid "Type in commands and see results"
 msgstr "Введіть команди і перегляньте результат"
 
-#: plug-ins/python/spyro-plus.py:49
+#: plug-ins/python/spyro-plus.py:45
 msgid "Spyro Layer"
 msgstr "Шар спіро"
 
-#: plug-ins/python/spyro-plus.py:50
+#: plug-ins/python/spyro-plus.py:46
 msgid "Spyro Path"
 msgstr "Спіроконтур"
 
-#: plug-ins/python/spyro-plus.py:60
+#: plug-ins/python/spyro-plus.py:56
 msgid "As New Layer"
 msgstr "Як новий шар"
 
-#: plug-ins/python/spyro-plus.py:61
+#: plug-ins/python/spyro-plus.py:57
 msgid "Redraw on last active layer"
 msgstr "Перемалювати на останньому активному шарі"
 
-#: plug-ins/python/spyro-plus.py:62
+#: plug-ins/python/spyro-plus.py:58
 msgid "As Path"
 msgstr "Як контур"
 
-#: plug-ins/python/spyro-plus.py:110 plug-ins/python/spyro-plus.py:2269
+#: plug-ins/python/spyro-plus.py:106 plug-ins/python/spyro-plus.py:2265
 msgid "Circle"
 msgstr "Коло"
 
-#: plug-ins/python/spyro-plus.py:146 plug-ins/python/spyro-plus.py:2273
+#: plug-ins/python/spyro-plus.py:142 plug-ins/python/spyro-plus.py:2269
 msgid "Polygon-Star"
 msgstr "Зірка-багатокутник"
 
 #. Sine wave on a circle ring.
-#: plug-ins/python/spyro-plus.py:162 plug-ins/python/spyro-plus.py:1009
-#: plug-ins/python/spyro-plus.py:2264 plug-ins/python/spyro-plus.py:2274
+#: plug-ins/python/spyro-plus.py:158 plug-ins/python/spyro-plus.py:1005
+#: plug-ins/python/spyro-plus.py:2260 plug-ins/python/spyro-plus.py:2270
 msgid "Sine"
 msgstr "Синус"
 
 #. Semi-circles, based on a polygon
-#: plug-ins/python/spyro-plus.py:172 plug-ins/python/spyro-plus.py:2275
+#: plug-ins/python/spyro-plus.py:168 plug-ins/python/spyro-plus.py:2271
 msgid "Bumps"
 msgstr "Рельєфність"
 
-#: plug-ins/python/spyro-plus.py:277
+#: plug-ins/python/spyro-plus.py:273
 msgid "Rack"
 msgstr "Кремальєра"
 
-#: plug-ins/python/spyro-plus.py:321
+#: plug-ins/python/spyro-plus.py:317
 msgid "Frame"
 msgstr "Рамка"
 
-#: plug-ins/python/spyro-plus.py:434 plug-ins/python/spyro-plus.py:2272
+#: plug-ins/python/spyro-plus.py:430 plug-ins/python/spyro-plus.py:2268
 msgid "Selection"
 msgstr "Вибране"
 
-#: plug-ins/python/spyro-plus.py:539 plug-ins/python/spyro-plus.py:2309
+#: plug-ins/python/spyro-plus.py:535 plug-ins/python/spyro-plus.py:2305
 msgid "Pencil"
 msgstr "Олівець"
 
-#: plug-ins/python/spyro-plus.py:555 plug-ins/python/spyro-plus.py:2310
+#: plug-ins/python/spyro-plus.py:551 plug-ins/python/spyro-plus.py:2306
 msgid "AirBrush"
 msgstr "Аерограф"
 
-#: plug-ins/python/spyro-plus.py:622 plug-ins/python/spyro-plus.py:2307
+#: plug-ins/python/spyro-plus.py:618 plug-ins/python/spyro-plus.py:2303
 msgid "Preview"
 msgstr "Перегляд"
 
-#: plug-ins/python/spyro-plus.py:627 plug-ins/python/spyro-plus.py:2311
+#: plug-ins/python/spyro-plus.py:623 plug-ins/python/spyro-plus.py:2307
 msgid "Stroke"
 msgstr "Штрих"
 
-#: plug-ins/python/spyro-plus.py:674 plug-ins/python/spyro-plus.py:2308
+#: plug-ins/python/spyro-plus.py:670 plug-ins/python/spyro-plus.py:2304
 msgid "PaintBrush"
 msgstr "Пензель"
 
-#: plug-ins/python/spyro-plus.py:678 plug-ins/python/spyro-plus.py:2312
+#: plug-ins/python/spyro-plus.py:674 plug-ins/python/spyro-plus.py:2308
 msgid "Ink"
 msgstr "Перо"
 
-#: plug-ins/python/spyro-plus.py:679 plug-ins/python/spyro-plus.py:2313
+#: plug-ins/python/spyro-plus.py:675 plug-ins/python/spyro-plus.py:2309
 msgid "MyPaintBrush"
 msgstr "МійПензель"
 
-#: plug-ins/python/spyro-plus.py:995 plug-ins/python/spyro-plus.py:2262
+#: plug-ins/python/spyro-plus.py:991 plug-ins/python/spyro-plus.py:2258
 msgid "Spyrograph"
 msgstr "Спірограф"
 
-#: plug-ins/python/spyro-plus.py:1002 plug-ins/python/spyro-plus.py:2263
+#: plug-ins/python/spyro-plus.py:998 plug-ins/python/spyro-plus.py:2259
 msgid "Epitrochoid"
 msgstr "Епітрохоїда"
 
-#: plug-ins/python/spyro-plus.py:1029 plug-ins/python/spyro-plus.py:2265
+#: plug-ins/python/spyro-plus.py:1025 plug-ins/python/spyro-plus.py:2261
 msgid "Lissajous"
 msgstr "Ліссажу"
 
-#: plug-ins/python/spyro-plus.py:1485
+#: plug-ins/python/spyro-plus.py:1481
 msgid "Curve type"
 msgstr "Тип кривої"
 
-#: plug-ins/python/spyro-plus.py:1486
+#: plug-ins/python/spyro-plus.py:1482
 msgid ""
 "An Epitrochoid pattern is when the moving gear is on the outside of the "
 "fixed gear."
@@ -730,22 +907,22 @@ msgstr ""
 "нерухомої шестерні."
 
 #. TODO: Add Clone option once it's fixed
-#: plug-ins/python/spyro-plus.py:1491 plug-ins/python/spyro-plus.py:2315
+#: plug-ins/python/spyro-plus.py:1487 plug-ins/python/spyro-plus.py:2311
 msgid "Tool"
 msgstr "Інструмент"
 
-#: plug-ins/python/spyro-plus.py:1492
+#: plug-ins/python/spyro-plus.py:1488
 msgid ""
 "The tool with which to draw the pattern. The Preview tool just draws quickly."
 msgstr ""
 "Засіб малювання візерунків. Засіб попереднього перегляду малює візерунок "
 "дещо швидше."
 
-#: plug-ins/python/spyro-plus.py:1497
+#: plug-ins/python/spyro-plus.py:1493
 msgid "Long Gradient"
 msgstr "Довгий градієнт"
 
-#: plug-ins/python/spyro-plus.py:1499
+#: plug-ins/python/spyro-plus.py:1495
 msgid ""
 "When unchecked, the current tool settings will be used. When checked, will "
 "use a long gradient to match the length of the pattern, based on current "
@@ -756,11 +933,11 @@ msgstr ""
 "поточних параметрів градієнта та режиму повторення з параметрів засобу "
 "створення градієнтів."
 
-#: plug-ins/python/spyro-plus.py:1519
+#: plug-ins/python/spyro-plus.py:1515
 msgid "Specify pattern using one of the following tabs:"
 msgstr "Вкажіть параметри візерунка за допомогою однієї із таких вкладок:"
 
-#: plug-ins/python/spyro-plus.py:1521
+#: plug-ins/python/spyro-plus.py:1517
 msgid ""
 "The pattern is specified only by the active tab. Toy Kit is similar to "
 "Gears, but it uses gears and hole numbers which are found in toy kits. If "
@@ -773,7 +950,7 @@ msgstr ""
 "скористаєтеся настановами із підручників щодо іграшкових наборів, результати "
 "мають бути подібними."
 
-#: plug-ins/python/spyro-plus.py:1545
+#: plug-ins/python/spyro-plus.py:1541
 msgid ""
 "Number of teeth of fixed gear. The size of the fixed gear is proportional to "
 "the number of teeth."
@@ -781,11 +958,11 @@ msgstr ""
 "Кількість зубців нерухомої шестерні. Розмір нерухомої шестерні є "
 "пропорційним до кількості зубців."
 
-#: plug-ins/python/spyro-plus.py:1548 plug-ins/python/spyro-plus.py:1576
+#: plug-ins/python/spyro-plus.py:1544 plug-ins/python/spyro-plus.py:1572
 msgid "Fixed gear teeth"
 msgstr "Зубець нерухомої шестерні"
 
-#: plug-ins/python/spyro-plus.py:1556
+#: plug-ins/python/spyro-plus.py:1552
 msgid ""
 "Number of teeth of moving gear. The size of the moving gear is proportional "
 "to the number of teeth."
@@ -793,15 +970,15 @@ msgstr ""
 "Кількість зубців рухомої шестерні. Розмір рухомої шестерні є пропорційним до "
 "кількості зубців."
 
-#: plug-ins/python/spyro-plus.py:1559 plug-ins/python/spyro-plus.py:1581
+#: plug-ins/python/spyro-plus.py:1555 plug-ins/python/spyro-plus.py:1577
 msgid "Moving gear teeth"
 msgstr "Зубець рухомої шестерні"
 
-#: plug-ins/python/spyro-plus.py:1564
+#: plug-ins/python/spyro-plus.py:1560
 msgid "Hole percent"
 msgstr "Відсоток заглиблення"
 
-#: plug-ins/python/spyro-plus.py:1565
+#: plug-ins/python/spyro-plus.py:1561
 msgid ""
 "How far is the hole from the center of the moving gear. 100% means that the "
 "hole is at the gear's edge."
@@ -809,11 +986,11 @@ msgstr ""
 "Наскільки глибоким є заглиблення від центру рухомої шестерні. 100% означає, "
 "що заглиблення розташовано на краю шестерні."
 
-#: plug-ins/python/spyro-plus.py:1586
+#: plug-ins/python/spyro-plus.py:1582
 msgid "Hole number"
 msgstr "Кількість прорізів"
 
-#: plug-ins/python/spyro-plus.py:1587
+#: plug-ins/python/spyro-plus.py:1583
 msgid ""
 "Hole #1 is at the edge of the gear. The maximum hole number is near the "
 "center. The maximum hole number is different for each gear."
@@ -821,27 +998,27 @@ msgstr ""
 "Заглибину 1 розташовано на краю шестерні. Максимальної кількості заглибин "
 "можна досягти поблизу центра."
 
-#: plug-ins/python/spyro-plus.py:1598
+#: plug-ins/python/spyro-plus.py:1594
 msgid "Flower petals"
 msgstr "Квіткові пелюстки"
 
-#: plug-ins/python/spyro-plus.py:1599
+#: plug-ins/python/spyro-plus.py:1595
 msgid "The number of petals in the pattern."
 msgstr "Кількість пелюсток у візерунку."
 
-#: plug-ins/python/spyro-plus.py:1604
+#: plug-ins/python/spyro-plus.py:1600
 msgid "Petal skip"
 msgstr "Пропуск у пелюстках"
 
-#: plug-ins/python/spyro-plus.py:1605
+#: plug-ins/python/spyro-plus.py:1601
 msgid "The number of petals to advance for drawing the next petal."
 msgstr "Пропущені пелюстки між двома послідовними пелюстками"
 
-#: plug-ins/python/spyro-plus.py:1610
+#: plug-ins/python/spyro-plus.py:1606
 msgid "Hole radius(%)"
 msgstr "Радіус дірки (%)"
 
-#: plug-ins/python/spyro-plus.py:1611
+#: plug-ins/python/spyro-plus.py:1607
 msgid ""
 "The radius of the hole in the center of the pattern where nothing will be "
 "drawn. Given as a percentage of the size of the pattern. A value of 0 will "
@@ -851,11 +1028,11 @@ msgstr ""
 "Визначається у відсотках до розміру візерунка. Значення «0» — візерунок без "
 "дірки. Значення «99» — тонка лінія на краю."
 
-#: plug-ins/python/spyro-plus.py:1632
+#: plug-ins/python/spyro-plus.py:1628
 msgid "Width(%)"
 msgstr "Ширина (%)"
 
-#: plug-ins/python/spyro-plus.py:1633
+#: plug-ins/python/spyro-plus.py:1629
 msgid ""
 "The width of the pattern as a percentage of the size of the pattern. A Value "
 "of 1 will just draw a thin pattern. A Value of 100 will fill the entire "
@@ -864,23 +1041,23 @@ msgstr ""
 "Ширина візерунка у відсотках до розміру візерунка. Значення «1» призведе до "
 "створення тонкого візерунка. Значення «100» — до заповнення усього візерунка."
 
-#: plug-ins/python/spyro-plus.py:1644
+#: plug-ins/python/spyro-plus.py:1640
 msgid "Visual"
 msgstr "Візуальний"
 
-#: plug-ins/python/spyro-plus.py:1650
+#: plug-ins/python/spyro-plus.py:1646
 msgid "Toy Kit"
 msgstr "Іграшковий набір"
 
-#: plug-ins/python/spyro-plus.py:1656
+#: plug-ins/python/spyro-plus.py:1652
 msgid "Gears"
 msgstr "Шестерні"
 
-#: plug-ins/python/spyro-plus.py:1669 plug-ins/python/spyro-plus.py:1713
+#: plug-ins/python/spyro-plus.py:1665 plug-ins/python/spyro-plus.py:1709
 msgid "Rotation"
 msgstr "Обертання"
 
-#: plug-ins/python/spyro-plus.py:1670
+#: plug-ins/python/spyro-plus.py:1666
 msgid ""
 "Rotation of the pattern, in degrees. The starting position of the moving "
 "gear in the fixed gear."
@@ -888,11 +1065,11 @@ msgstr ""
 "Кут обертання візерунка у градусах. Початкова позиція рухомої шестерні на "
 "нерухомій шестерні."
 
-#: plug-ins/python/spyro-plus.py:1693 plug-ins/python/spyro-plus.py:2276
+#: plug-ins/python/spyro-plus.py:1689 plug-ins/python/spyro-plus.py:2272
 msgid "Shape"
 msgstr "Форма"
 
-#: plug-ins/python/spyro-plus.py:1694
+#: plug-ins/python/spyro-plus.py:1690
 msgid ""
 "The shape of the fixed gear to be used inside current selection. Rack is a "
 "long round-edged shape provided in the toy kits. Frame hugs the boundaries "
@@ -906,40 +1083,40 @@ msgstr ""
 "заглиблення 100 для шестерні, щоб шестерня торкалася межі ділянки. Якщо "
 "створити правильну ділянку не вдасться, спробуйте щось непрямокутне."
 
-#: plug-ins/python/spyro-plus.py:1703
+#: plug-ins/python/spyro-plus.py:1699
 msgid "Sides"
 msgstr "Сторони"
 
-#: plug-ins/python/spyro-plus.py:1703
+#: plug-ins/python/spyro-plus.py:1699
 msgid "Number of sides of the shape."
 msgstr "Кількість сторін у формі."
 
-#: plug-ins/python/spyro-plus.py:1708
+#: plug-ins/python/spyro-plus.py:1704
 msgid "Morph"
 msgstr "Морфінг"
 
-#: plug-ins/python/spyro-plus.py:1708
+#: plug-ins/python/spyro-plus.py:1704
 msgid "Morph fixed gear shape. Only affects some of the shapes."
 msgstr "Морфінг форми нерухомої шестерні. Працює лише для деяких форм."
 
-#: plug-ins/python/spyro-plus.py:1713
+#: plug-ins/python/spyro-plus.py:1709
 msgid "Rotation of the fixed gear, in degrees"
 msgstr "Кут обертання нерухомої шестерні у градусах"
 
-#: plug-ins/python/spyro-plus.py:1728
+#: plug-ins/python/spyro-plus.py:1724
 msgid "Margin (px)"
 msgstr "Поле (у пікселях)"
 
-#: plug-ins/python/spyro-plus.py:1728
+#: plug-ins/python/spyro-plus.py:1724
 msgid "Margin from edge of selection."
 msgstr "Поле від краю позначеного."
 
-#: plug-ins/python/spyro-plus.py:1733 plug-ins/python/spyro-plus.py:2297
-#: plug-ins/python/spyro-plus.py:2298
+#: plug-ins/python/spyro-plus.py:1729 plug-ins/python/spyro-plus.py:2293
+#: plug-ins/python/spyro-plus.py:2294
 msgid "Make width and height equal"
 msgstr "Зробити ширину і висоту однаковими"
 
-#: plug-ins/python/spyro-plus.py:1735
+#: plug-ins/python/spyro-plus.py:1731
 msgid ""
 "When unchecked, the pattern will fill the current image or selection. When "
 "checked, the pattern will have same width and height, and will be centered."
@@ -948,15 +1125,15 @@ msgstr ""
 "ділянку. Якщо позначено, програма автоматично зберігатиме однакову ширину і "
 "довжину ділянки візерунка і центруватиме його."
 
-#: plug-ins/python/spyro-plus.py:1749
+#: plug-ins/python/spyro-plus.py:1745
 msgid "_OK"
 msgstr "_Гаразд"
 
-#: plug-ins/python/spyro-plus.py:1750
+#: plug-ins/python/spyro-plus.py:1746
 msgid "Re_draw"
 msgstr "_Перемалювати"
 
-#: plug-ins/python/spyro-plus.py:1752
+#: plug-ins/python/spyro-plus.py:1748
 msgid ""
 "If you change the settings of a tool, change color, or change the selection, "
 "press this to preview how the pattern looks."
@@ -965,15 +1142,15 @@ msgstr ""
 "позначені фрагменти, натисніть цю кнопку, щоб переглянути тестову версію "
 "візерунка."
 
-#: plug-ins/python/spyro-plus.py:1755
+#: plug-ins/python/spyro-plus.py:1751
 msgid "_Reset"
 msgstr "_Скинути"
 
-#: plug-ins/python/spyro-plus.py:1763
+#: plug-ins/python/spyro-plus.py:1759
 msgid "Save"
 msgstr "Зберегти"
 
-#: plug-ins/python/spyro-plus.py:1764
+#: plug-ins/python/spyro-plus.py:1760
 msgid ""
 "Choose whether to save as new layer, redraw on last active layer, or save to "
 "path"
@@ -981,37 +1158,37 @@ msgstr ""
 "Виберіть дію: зберегти як новий шар, перемалювати на останньому активному "
 "шарі або зберегти як контур"
 
-#: plug-ins/python/spyro-plus.py:1778
+#: plug-ins/python/spyro-plus.py:1774
 msgid "Spyrogimp"
 msgstr "Спіроґімп"
 
-#: plug-ins/python/spyro-plus.py:1788 plug-ins/python/spyro-plus.py:2251
+#: plug-ins/python/spyro-plus.py:1784 plug-ins/python/spyro-plus.py:2247
 msgid "Draw spyrographs using current tool settings and selection."
 msgstr ""
 "Малює спірографи на основі поточних параметрів засобів та позначених "
 "фрагментів."
 
-#: plug-ins/python/spyro-plus.py:1801
+#: plug-ins/python/spyro-plus.py:1797
 msgid "Curve Pattern"
 msgstr "Візерунок на кривій"
 
-#: plug-ins/python/spyro-plus.py:1804
+#: plug-ins/python/spyro-plus.py:1800
 msgid "Fixed Gear"
 msgstr "Нерухома шестерня"
 
-#: plug-ins/python/spyro-plus.py:1807
+#: plug-ins/python/spyro-plus.py:1803
 msgid "Size"
 msgstr "Розмір"
 
-#: plug-ins/python/spyro-plus.py:2163
+#: plug-ins/python/spyro-plus.py:2159
 msgid "Rendering Pattern"
 msgstr "Обробляємо візерунок"
 
-#: plug-ins/python/spyro-plus.py:2175
+#: plug-ins/python/spyro-plus.py:2171
 msgid "Please wait : Rendering Pattern"
 msgstr "Будь ласка, зачекайте: обробляємо візерунок"
 
-#: plug-ins/python/spyro-plus.py:2252
+#: plug-ins/python/spyro-plus.py:2248
 msgid ""
 "Uses current tool settings to draw Spyrograph patterns. The size and "
 "location of the pattern is based on the current selection."
@@ -1020,60 +1197,60 @@ msgstr ""
 "спірографів. Розмір і розташування візерунка буде засновано на поточній "
 "позначеній ділянці."
 
-#: plug-ins/python/spyro-plus.py:2255
+#: plug-ins/python/spyro-plus.py:2251
 msgid "Spyrogimp..."
 msgstr "Спіроґімп…"
 
-#: plug-ins/python/spyro-plus.py:2266
+#: plug-ins/python/spyro-plus.py:2262
 msgid "Curve Type"
 msgstr "Тип кривої"
 
-#: plug-ins/python/spyro-plus.py:2270
+#: plug-ins/python/spyro-plus.py:2266
 msgid "rack"
 msgstr "кремальєра"
 
-#: plug-ins/python/spyro-plus.py:2271
+#: plug-ins/python/spyro-plus.py:2267
 msgid "frame"
 msgstr "рамка"
 
-#: plug-ins/python/spyro-plus.py:2278
+#: plug-ins/python/spyro-plus.py:2274
 msgid "Si_des"
 msgstr "С_торони"
 
-#: plug-ins/python/spyro-plus.py:2279
+#: plug-ins/python/spyro-plus.py:2275
 msgid ""
 "Number of sides of fixed gear (3 or greater). Only used by some shapes."
 msgstr ""
 "Кількість сторін нерухомої шестерні (3 або більше). Використовують лише для "
 "деяких форм."
 
-#: plug-ins/python/spyro-plus.py:2281
+#: plug-ins/python/spyro-plus.py:2277
 msgid "_Morph"
 msgstr "_Морфінг"
 
-#: plug-ins/python/spyro-plus.py:2282
+#: plug-ins/python/spyro-plus.py:2278
 msgid "Morph shape of fixed gear, between 0 and 1. Only used by some shapes."
 msgstr ""
 "Морфінг форми нерухомої шестерні, від 0 до 1. Використовують лише для деяких "
 "форм."
 
-#: plug-ins/python/spyro-plus.py:2284
+#: plug-ins/python/spyro-plus.py:2280
 msgid "Fi_xed gear teeth"
 msgstr "З_убець нерухомої шестерні"
 
-#: plug-ins/python/spyro-plus.py:2285 plug-ins/python/spyro-plus.py:2288
+#: plug-ins/python/spyro-plus.py:2281 plug-ins/python/spyro-plus.py:2284
 msgid "Number of teeth for fixed gear."
 msgstr "Кількість зубців нерухомої шестерні."
 
-#: plug-ins/python/spyro-plus.py:2287
+#: plug-ins/python/spyro-plus.py:2283
 msgid "Mo_ving gear teeth"
 msgstr "Зубець _рухомої шестерні"
 
-#: plug-ins/python/spyro-plus.py:2290
+#: plug-ins/python/spyro-plus.py:2286
 msgid "_Hole radius (%)"
 msgstr "Радіус д_ірки (%)"
 
-#: plug-ins/python/spyro-plus.py:2291
+#: plug-ins/python/spyro-plus.py:2287
 msgid ""
 "Location of hole in moving gear in percent, where 100 means that the hole is "
 "at the edge of the gear, and 0 means the hole is at the center"
@@ -1081,31 +1258,31 @@ msgstr ""
 "Розташування отвору у рухомій шестерні у відсотках, де 100 означає отвір на "
 "краю шестерні, а 0 означає отвір у центрі"
 
-#: plug-ins/python/spyro-plus.py:2294
+#: plug-ins/python/spyro-plus.py:2290
 msgid "Margin (_px)"
 msgstr "Поле (у пі_кселях)"
 
-#: plug-ins/python/spyro-plus.py:2295
+#: plug-ins/python/spyro-plus.py:2291
 msgid "Margin from selection, in pixels"
 msgstr "Поле з позначення, у пікселях"
 
-#: plug-ins/python/spyro-plus.py:2300 plug-ins/python/spyro-plus.py:2303
+#: plug-ins/python/spyro-plus.py:2296 plug-ins/python/spyro-plus.py:2299
 msgid "_Rotation"
 msgstr "_Поворот"
 
-#: plug-ins/python/spyro-plus.py:2301
+#: plug-ins/python/spyro-plus.py:2297
 msgid "Pattern rotation, in degrees"
 msgstr "Обертання візерунка у градусах"
 
-#: plug-ins/python/spyro-plus.py:2304
+#: plug-ins/python/spyro-plus.py:2300
 msgid "Shape rotation of fixed gear, in degrees"
 msgstr "Кут обертання форми нерухомої шестерні у градусах"
 
-#: plug-ins/python/spyro-plus.py:2318
+#: plug-ins/python/spyro-plus.py:2314
 msgid "Long _Gradient"
 msgstr "Довгий _градієнт"
 
-#: plug-ins/python/spyro-plus.py:2319
+#: plug-ins/python/spyro-plus.py:2315
 msgid ""
 "Whether to apply a long gradient to match the length of the pattern. Only "
 "applicable to some of the tools."
