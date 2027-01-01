@@ -19,14 +19,13 @@
 # handle манипулатор
 # node възел
 # scale преоразмерявам
+# resize променям размера на, промяна на размера
 # shear килвам
 # drop поставям (за слой, фигура и др)
 # constrained постъпков
 # slider плъзгач
 # release отпускам
-# endpoint крайна точка
 # pan панорамирам
-# segment сегмент
 # vertex връх
 # vanishing point убежна точка
 # stroke щрих, очертавам
@@ -61,7 +60,7 @@
 # double dashed line двойно пунктирана линия
 # stipple пунктир
 # flow струя
-# jitter разпръскване
+# jitter пулсиране
 # parasite изрично свойство
 # abr file файл с четки на Photoshop
 # image precision точност на изображение
@@ -76,9 +75,10 @@
 # fill channel запълване на канал
 # bucket fill заливане
 # floating selection плаваща селекция
-# equalize изравнявам
+# equalize изравняване
 # ICC profile профил по ICC (International Color Consortium)
 # colormap таблица за цветове
+# color map таблица за цветове
 # flatten image сплескване на изображение
 # path flatness гладкост на пътека
 # layer group група от слоеве
@@ -86,7 +86,7 @@
 # line art контур
 # invert channel инверсия на канал
 # MyPaint brush четка от MyPaint
-# rotate завъртам
+# rotate завъртане
 # convert преобразуване
 # offset отместване
 # guide водач
@@ -108,7 +108,7 @@
 # replicate повтарям
 # extract извличане (на компонент)
 # grain extract зърнисто извличане
-# saturate насищане на цветоне
+# saturate насищане на цветове
 # desaturate разреждане на цветове
 # saturation наситеност
 # reset зануляване
@@ -144,7 +144,7 @@
 # layer stack тесте слоеве
 # custom (color/...) друг (цвят и прочее)
 # navigation window прозорец за придвижване
-# ruler ска̀ла 
+# ruler ска̀ла
 # gamut (изобразима) гама
 # airbrush rate дебит на аерограф
 # tool's spacing стъпка на инструмента (не е отстояние на инструмента)
@@ -152,13 +152,12 @@
 # scrollbar лента за придвижване
 # raw image необработено изображение
 # raw digital camera file необработено изображение от камера
-# symbolic icon фигурални икони
+# symbolic icon фигурална икона
 # zoom мащабиране
-# text layer текстов слой
 # boundary граница
-# keep задържам (не е запапазвам)
+# keep задържам (не е запазвам)
 # cage кофраж
-# clip изрязвам, изрзязване
+# clip изрязвам, изрязване
 # clipping изрезка
 # clipping path пътека за изрязване
 # clamp фиксиране (на стойности)
@@ -179,9 +178,8 @@
 # scissors select ножички
 # split guide разделящ водач
 # swirl усукване
-# local frame of reference отправна координатна система
+# local frame of reference локална отправна координатна система
 # instant mode директен режим
-# fade избледняване
 # reshape преоформяне
 # mat/matting мат, матиране
 # black point черна точка
@@ -198,7 +196,6 @@
 # rasterize растеризирам
 # adaptive box адаптивно поле
 # seek позиционирам, позициониране
-# color map цветова карта
 # subsampling разреждане на отчетите
 # supersampling зачестяване на отчетите
 # oversampling прекомерно отчитане
@@ -220,7 +217,7 @@
 # abyss бездна
 # abyss policy политика извън границите
 # characteristic curve характеристична крива
-# f-stop апертура
+# f-stop диафрагмено число
 # tristimulus при три стимула
 # aux image помощно изображение
 # aux channels помощни канали
@@ -244,17 +241,17 @@
 # grayscale степени на сивото
 # plug-in приставка
 # template шаблон
-# soft-proofing коректура
 # clipboard буфер за обмен
 # keyboard shortcut клавишна комбинация
 # floating point плаваща запетая
 # histogram хистограма
 # contrast контраст
 # sharpen изостряне
-# lighten изсветляване
-# darken потъмняване
+# lighten по-светлото
+# darken по-тъмното
 # compression компресия
-# soft light меко осветяване
+# soft light мека светлина
+# hard light силна светлина
 # eraser гума
 # pencil молив
 # filter филтър
@@ -264,7 +261,7 @@
 # grid мрежа
 # seed начална стойност
 # new seed нова начална стойност
-# seed edges начални точки по краищата
+# seed edges начални точки по границите
 # undo отмяна
 # layer слой
 # channel канал
@@ -290,16 +287,14 @@
 # lens distortion дисторсия
 # clone клониране
 # foreground select избиране на предния план
-# hard light силна светлина
 # stretching разтегляне
 # layer mask слоева маска
-# resize преоразмеряване 
 # edit редактиране
 # scroll придвижване
 # preview предварителен преглед
 # position местоположение
 # type вид
-# style
+# style стил
 # loop зацикляне
 # unknown error непозната грешка
 # refresh обновяване
@@ -310,14 +305,14 @@
 # color tag етикет на цвят
 # pointer показалец
 # color space цветово пространство
-# metadata мета-данни
+# metadata метаданни
 # highlights (tones) светли тонове
 # screen (blend mode) режим на покриване
 # highlight отблясък
 # handle transform tool инструмент за трансформиране чрез манипулатори
 # sample point точка на отчет
 # transform трансформиране
-# cage transform кофражна трансформация
+# cage transform кофражно трансформиране
 # snap to прилепям към
 # undo history история на действията
 # preset предварително запазени настройки
@@ -326,7 +321,6 @@
 # bump map карта на релефа
 # X tilt, Y tilt накланяне по X, Y
 # drawable рисуваемо
-# item обект (елемент) – бел.: element също е „елемент“
 # run-length-encoding кодиране по дължина
 # composition guides водачи на композицията
 # intersect сечение (за действие)
@@ -344,7 +338,7 @@ msgstr ""
 "Project-Id-Version: gimp master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gimp/issues\n"
 "POT-Creation-Date: 2026-12-29 16:53+0000\n"
-"PO-Revision-Date: 2026-12-30 17:22+0100\n"
+"PO-Revision-Date: 2027-01-01 17:15+0100\n"
 "Last-Translator: Alexander Shopov <ash@kambanaria.org>\n"
 "Language-Team: Bulgarian <dict@fsa-bg.org>\n"
 "Language: bg\n"
