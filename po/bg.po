@@ -6,21 +6,21 @@
 # Victor Dachev <vdachev@gmail.com>, 2005, 2006, 2007.
 # Alexander Shopov <ash@kambanaria.org>, 2022, 2023, 2024, 2025.
 #
-# selection избрано, селекция
+# selection селекция
+# selected region избрана област
 # bounding box ограждащ правоъгълник
 # quick mask бърза маска
 # anchor опорна точка
-# to anchor selection закотвям селекция
+# to anchor selection фиксирам селекция
 # curve крива
 # path пътека
 # edge граница
 # segment сегмент
 # handle манипулатор
 # node възел
-# scale промяна на размер, мащабиране
+# scale преоразмерявам
 # shear килвам
 # drop поставям (за слой, фигура и др)
-# pattern шаблон, шарка - зависи от контекста
 # constrained постъпков
 # slider плъзгач
 # release отпускам
@@ -32,37 +32,36 @@
 # stroke щрих, очертавам
 # midpoint средна точка
 # endpoint крайна точка
-# bounding box правоъгълник на избраното
-# opacity плътност
-# aspect ratio пропорция на страните
+# opacity непрозрачност
+# layer/color opacity плътност на слой, цвят
 # tile cache кеш за плочки
 # gradient преливка
 # repeating gradient периодична преливка
+# gradient segment сегмент от преливка
 # dialog прозорче
 # worker thread нишка-работник
 # foreground color цвят за рисуване
 # background color цвят за фона
 # pressure натиск
-# X tilt побутване по X
 # fade избледняване
 # mask маска
-# canvas канава, работна площ
+# canvas канава
 # mapping matrix матрица на съответствието
-# layer sets набор от слоеве
+# layer set набор от слоеве
 # alpha channel канал за прозрачност
-# preset запомнени настройки
-# pivot point точка на завъртане, опорна точка
-# layer opacity плътност на слоя
-# luminance яркост
+# pivot point точка на завъртане
+# luminance интензитет
 # pattern шаблон (за текст), шарка (за графика)
-# miter скосяване
+# miter остра връзка
+# bevel скосяване (за връзка), фаска (за ефект)
+# round обла връзка
 # perceptual перцептуално
 # antialiasing заглаждане
 # feather edges смекчаване на границите
-# double dashed line двойно пунктирани линии
+# double dashed line двойно пунктирана линия
 # stipple пунктир
 # flow струя
-# jitter пулс, пулсиране, пръскане????
+# jitter разпръскване
 # parasite изрично свойство
 # abr file файл с четки на Photoshop
 # image precision точност на изображение
@@ -71,30 +70,27 @@
 # brush hardness твърдост на четка
 # aspect ratio пропорция на страните
 # fuzzy select размито избиране по цвят
-# grow channel разширяване на канал
-# shrink channel свиване на канал
-# flood channel запълване на канал
+# grow channel/area/selection разширяване на канал/област/селекция
+# shrink channel/area/selection свиване на канал/област/селекция
+# flood channel заливане на канал
 # fill channel запълване на канал
 # bucket fill заливане
 # floating selection плаваща селекция
-# floating selection плаващи данни
-# equalize изравняване
+# equalize изравнявам
 # ICC profile профил по ICC (International Color Consortium)
 # colormap таблица за цветове
 # flatten image сплескване на изображение
 # path flatness гладкост на пътека
 # layer group група от слоеве
+# to group (layers) групирам слоеве
 # line art контур
-# sample point примерна точка
 # invert channel инверсия на канал
 # MyPaint brush четка от MyPaint
-# rotate завъртане
+# rotate завъртам
 # convert преобразуване
-# transform трансформиране
 # offset отместване
-# drawable нарисуваното
 # guide водач
-# translate преместване
+# translate транслирам
 # item обект
 # element елемент
 # raise повдигам
@@ -102,93 +98,79 @@
 # truncated file непълен файл
 # flip обръщам
 # crop отрязвам
-# blend (layer) смесване (на слой)???
+# blend (layer) смесване (на слой)
 # composite (layer) комбиниране на слой
 # border channel/selection кант на канал/селекция
-# border кант, граница
+# border кант
 # thumbnail миниатюра
-# dot-for-dot (mode) Точка по точка
+# dot-for-dot (mode) точка по точка
 # revert image връщане на изображението в начално състояние
-# gradient segment сегмент от преливка
 # replicate повтарям
-# extract component извеждане на компонент
-# grain extract зървисто извличане
+# extract извличане (на компонент)
+# grain extract зърнисто извличане
 # saturate насищане на цветоне
 # desaturate разреждане на цветове
-# saturate насищане на цветове
 # saturation наситеност
-# reset връщане (към стандартни настройки), зануляване (брояч), изчистване
+# reset зануляване
 # paint dynamics динамика на рисуване
 # файл с... вместо файл на...
 # duplicate дублиране
-# equalize фина настройка
 # dashboard табло
 # float плаваща селекция
 # toolbox кутия с инструменти
-# undo history история на действията
 # color profile цветови профил
 # attributes настройки
-# swatch мостри, образци
-# refernce object еталонен обект (обект към който се подравнява)
+# swatch мостри
+# reference object еталонен обект (обект към който се подравнява)
 # tone тон, тониране
-# hue нюанс
 # chroma цветност
 # lightness осветеност
 # luma яркост
 # blur замъгляване
 # noise шум
-# distorts разкривяване
-# artistic артистични
-# decor декоративни
+# distort разкривявам
+# artistic артистичен
+# decor декоративен
 # render изобразяване
-# rendered image изходно изображение
-# bloom разцъфване
-# displace изместване
-# dock док
-# dockable док
+# rendered image генерирано изображение
 # rendering intent предназначение на изобразяването
+# bloom разцъфване
+# displace измествам, изместване
+# dock док
+# dockable прозорче за дока
 # padding color цвят на подложката
 # proof коректура
-# layer composite mode режим на смесване (на слой) TODO
+# layer composite mode режим на комбиниране на слой
 # layer stack тесте слоеве
 # custom (color/...) друг (цвят и прочее)
 # navigation window прозорец за придвижване
 # ruler ска̀ла 
 # gamut (изобразима) гама
 # airbrush rate дебит на аерограф
-# tool's spacing стъпка на инструмента (отстояния - не)
-# snap to прилепям по
+# tool's spacing стъпка на инструмента (не е отстояние на инструмента)
 # dither полутониране
-# rendering intent цел на изобразяване
 # scrollbar лента за придвижване
-# raw image необработвано изображение
-# seamless clone плавно клониране
+# raw image необработено изображение
+# raw digital camera file необработено изображение от камера
 # symbolic icon фигурални икони
 # zoom мащабиране
 # text layer текстов слой
-# boundary граници
+# boundary граница
 # keep задържам (не е запапазвам)
 # cage кофраж
-# cage transform кофражно трансформиране
-# clip срязване
+# clip изрязвам, изрзязване
 # clipping изрезка
-# clipping path пътека за срязване
+# clipping path пътека за изрязване
 # clamp фиксиране (на стойности)
-# bump map карта на неравностите
 # alien map извънземна карта
-# normalize нормализация
+# normalize нормализирам
 # swap file файл за допълнителна виртуална памет
-# raw digital camera file необработено изображение от камера
-#
 # checkerboard шахматно
 # hue нюанс
-# midpoint междинна точка
 # start/end endpoint начална/завършваща крайна точка
-# heal (image) коригирам/корекции"
-# refinement подобряване, подобрения
+# heal (image) поправям изображение
+# refinement подобряване
 # interpolation mesh мрежа за интерполация
-# spread дифузия
-#
 # split view разделѐн изглед
 # color picker пипета за цвят
 # N-point deformation деформиране по произволни точки
@@ -199,10 +181,9 @@
 # swirl усукване
 # local frame of reference отправна координатна система
 # instant mode директен режим
-# fade избледняванеo
-# supersampling свръхчесто отчитане
+# fade избледняване
 # reshape преоформяне
-# mat/matting матрица
+# mat/matting мат, матиране
 # black point черна точка
 # outline очертаване, очертания
 # warp измятане
@@ -215,12 +196,12 @@
 # smudge замазване
 # client-side decoration клиентска украса
 # rasterize растеризирам
-# oversampling прекомерно отчитане
-# run-length-encoding поточно кодиране
 # adaptive box адаптивно поле
-# seek позициониране
+# seek позиционирам, позициониране
 # color map цветова карта
 # subsampling разреждане на отчетите
+# supersampling зачестяване на отчетите
+# oversampling прекомерно отчитане
 # wavelet decompose разлагане по вълнички
 # recompose пресъставяне
 # frame disposal преход между кадри (за анимиран gif/mng)
@@ -232,17 +213,17 @@
 # magic code/number магичен код
 # baseline jpeg основен jpeg
 # scanline ред
-# bevel фаска (за ефект), скосяване (за връзка)
 # glow сияние
 # exposure експонация
 # preflash предварителна светкавица
 # illuminant осветително средство
 # abyss бездна
+# abyss policy политика извън границите
 # characteristic curve характеристична крива
 # f-stop апертура
 # tristimulus при три стимула
 # aux image помощно изображение
-# aux channels допълнителни канали
+# aux channels помощни канали
 # adjustment layer корекционен слой
 # demosaicing премахване на мозайката
 # correction pass коригиращо преминаване
@@ -252,39 +233,112 @@
 # text layer текстов слой
 # vector layer векторен слой
 # raster layer растерен слой
-# pinch защипване
+# pinch щипване
 # whirl водовъртеж
-# staggered шахматно
-#
-# TODO:
+# staggered като тухли
+# layer mode режим на слой
+# blend mode режим на смесване
+# merge сливане
+# threshold праг
+# palette палитра
+# grayscale степени на сивото
+# plug-in приставка
+# template шаблон
+# soft-proofing коректура
+# clipboard буфер за обмен
+# keyboard shortcut клавишна комбинация
+# floating point плаваща запетая
+# histogram хистограма
+# contrast контраст
+# sharpen изостряне
+# lighten изсветляване
+# darken потъмняване
+# compression компресия
+# soft light меко осветяване
+# eraser гума
+# pencil молив
+# filter филтър
+# frame (animation) кадър
+# tag етикет
+# lock заключване
+# grid мрежа
+# seed начална стойност
+# new seed нова начална стойност
+# seed edges начални точки по краищата
+# undo отмяна
+# layer слой
+# channel канал
+# brush четка
+# inner glow вътрешно сияние
+# vignette винетиране
+# tile плочка
+# statusbar лента за състояние
+# level ниво
+# cancel отказ
+# redo повтаряне
+# none няма
+# browse (button) разглеждане
+# drop shadow хвърлена сянка
+# overlay наслояване
+# noise reduction изчистване на шума
+# tileable с повторение като плочки
+# shift преместване
+# spacing стъпка
+# invert инверсия
+# focus blur извънфокално замъгляване
+# lens blur разфокусиране
+# lens distortion дисторсия
+# clone клониране
+# foreground select избиране на предния план
+# hard light силна светлина
+# stretching разтегляне
+# layer mask слоева маска
+# resize преоразмеряване 
+# edit редактиране
+# scroll придвижване
+# preview предварителен преглед
+# position местоположение
+# type вид
+# style
+# loop зацикляне
+# unknown error непозната грешка
+# refresh обновяване
+# indexed индексиран, индексирано, с индексиран цвят
+# black point compensation компенсиране на черната точка
+# magnitude величина
+# emboss щанцоване
+# color tag етикет на цвят
+# pointer показалец
+# color space цветово пространство
+# metadata мета-данни
+# highlights (tones) светли тонове
+# screen (blend mode) режим на покриване
+# highlight отблясък
+# handle transform tool инструмент за трансформиране чрез манипулатори
+# sample point точка на отчет
+# transform трансформиране
+# cage transform кофражна трансформация
+# snap to прилепям към
+# undo history история на действията
+# preset предварително запазени настройки
+# spread разпръскване
+# seamless clone безшевно клониране
+# bump map карта на релефа
+# X tilt, Y tilt накланяне по X, Y
+# drawable рисуваемо
+# item обект (елемент) – бел.: element също е „елемент“
+# run-length-encoding кодиране по дължина
 # composition guides водачи на композицията
-# stroke щрих, очертавам - май в много случаи е очертавам
-# extract (component) извличане (на компонент)
-# shadows-highlights светлосянка
-# rendering intent предназначение на изобразяването
-# intersect пресичане -> сечение
-# fixed ???
+# intersect сечение (за действие)
 # enhance подобрявам
-# combine обединяване
-# selected region избрана област
+# combine обединявам
 # negation към негатив
+# shadows-highlights светлосенки
 # blend-reflect смесване с отражение
-# seed edges начални стойности за граници
 # FPS кдр./сек.
-#
-#
-# msgid "Enable the N-Point Deformation tool."
-# msgstr "Включване на инструмента за деформиране по произволни точки."
-#
-# Включва
-#
-# #: app/config/gimprc-blurbs.h:489
-# msgid "Sets the Handle Transform tool."
-# msgstr "Задаване на инструмента за преобразуване чрез манипулатори."
-#
-# Задава
-#
-#
+# fixed прикрепен, коригиран
+
+
 msgid ""
 msgstr ""
 "Project-Id-Version: gimp master\n"
