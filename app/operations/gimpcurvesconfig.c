@@ -78,6 +78,13 @@ static gboolean gimp_curves_config_copy         (GimpConfig       *src,
 static void     gimp_curves_config_curve_dirty  (GimpCurve        *curve,
                                                  GimpCurvesConfig *config);
 
+/* External curves formats */
+static gboolean gimp_curves_config_load_acv     (GimpCurvesConfig  *config,
+                                                 GDataInputStream  *data_input,
+                                                 GError           **error);
+static gboolean gimp_curves_config_load_amp     (GimpCurvesConfig  *config,
+                                                 GInputStream      *input,
+                                                 GError           **error);
 
 G_DEFINE_TYPE_WITH_CODE (GimpCurvesConfig, gimp_curves_config,
                          GIMP_TYPE_OPERATION_SETTINGS,
@@ -713,31 +720,68 @@ gimp_curves_config_save_cruft (GimpCurvesConfig  *config,
   return TRUE;
 }
 
-#define PS_CURVE_N_MAX_POINTS 19
-
-/* Loads Photoshop .acv Curves preset */
 gboolean
-gimp_curves_config_load_acv (GimpCurvesConfig  *config,
-                             GInputStream      *input,
-                             GError           **error)
+gimp_curves_config_load_external (GimpCurvesConfig  *config,
+                                  GInputStream      *input,
+                                  gchar             *header,
+                                  GError           **error)
 {
-  GDataInputStream *data_input;
-  guint16           version = 0;
-  guint16           count   = 0;
-  gint              in[5][PS_CURVE_N_MAX_POINTS];
-  gint              out[5][PS_CURVE_N_MAX_POINTS];
+  goffset  file_size = 0;
+  gboolean success   = FALSE;
 
   g_return_val_if_fail (GIMP_IS_CURVES_CONFIG (config), FALSE);
   g_return_val_if_fail (G_IS_INPUT_STREAM (input), FALSE);
   g_return_val_if_fail (error == NULL || *error == NULL, FALSE);
 
-  data_input = g_data_input_stream_new (input);
+  g_seekable_seek (G_SEEKABLE (input), 0, G_SEEK_END, NULL, error);
+  file_size = g_seekable_tell (G_SEEKABLE (input));
+  g_seekable_seek (G_SEEKABLE (input), 0, G_SEEK_SET, NULL, NULL);
 
-  g_data_input_stream_set_byte_order (data_input,
-                                      G_DATA_STREAM_BYTE_ORDER_BIG_ENDIAN);
+  /* Adobe .amp file sizes must be a multiple of 256 */
+  if (file_size > 0 && (file_size % 256) == 0)
+    success = gimp_curves_config_load_amp (config, input, error);
+
+  if (! success)
+    {
+      /* Adobe documented versions 1 and 4 of the ACV format. Version 5
+       * is identical to version 4 with additional HDR mode features */
+      if (header[0] == 0 &&
+          (header[1] == 1 || header[1] == 4 || header[1] == 5))
+        {
+          GDataInputStream *data_input = g_data_input_stream_new (input);
+
+          g_data_input_stream_set_byte_order (data_input,
+                                              G_DATA_STREAM_BYTE_ORDER_BIG_ENDIAN);
+
+          g_clear_error (error);
+
+          success = gimp_curves_config_load_acv (config, data_input, error);
+
+          g_object_unref (data_input);
+        }
+    }
+
+  return success;
+}
+
+#define PS_CURVE_N_MAX_POINTS 19
+
+/* Loads Photoshop .acv Curves preset */
+gboolean
+gimp_curves_config_load_acv (GimpCurvesConfig  *config,
+                             GDataInputStream  *data_input,
+                             GError           **error)
+{
+  guint16 version = 0;
+  guint16 count   = 0;
+  gint    in[5][PS_CURVE_N_MAX_POINTS];
+  gint    out[5][PS_CURVE_N_MAX_POINTS];
 
   version = g_data_input_stream_read_uint16 (data_input, NULL, error);
   if (! version)
+    goto error;
+
+  if (version != 1 && version != 4 && version != 5)
     goto error;
 
   count = g_data_input_stream_read_uint16 (data_input, NULL, error);
@@ -770,8 +814,6 @@ gimp_curves_config_load_acv (GimpCurvesConfig  *config,
           out[i][points] = -1;
         }
     }
-
-  g_object_unref (data_input);
   g_object_freeze_notify (G_OBJECT (config));
 
   for (gint i = 0; i < count; i++)
@@ -801,12 +843,84 @@ gimp_curves_config_load_acv (GimpCurvesConfig  *config,
   return TRUE;
 
   error:
-      if (error && *error)
-        g_prefix_error (error, _("Could not read header: "));
-      else
-        g_set_error (error, GIMP_DATA_ERROR, GIMP_DATA_ERROR_READ,
-                     _("Could not read header: "));
-    g_object_unref (data_input);
+    if (error && *error)
+      g_prefix_error (error, _("Could not read header: "));
+    else
+      g_set_error (error, GIMP_DATA_ERROR, GIMP_DATA_ERROR_READ,
+                   _("Could not read header: "));
+
+    return FALSE;
+}
+
+/* Loads Adobe .amp Curves preset */
+gboolean
+gimp_curves_config_load_amp (GimpCurvesConfig  *config,
+                             GInputStream      *input,
+                             GError           **error)
+{
+  guchar data[5][256];
+  guint  num_tables    = 0;
+  gint   channel_index = 0;
+  gsize  bytes_read;
+
+  /* For now, GIMP supports a maximum of five channels */
+  while (num_tables < 5)
+    {
+      bytes_read = 0;
+
+      /* Per specification, each table is 256 bytes long */
+      if (! g_input_stream_read_all (input,  data[num_tables], 256,
+                                     &bytes_read, NULL, error) ||
+          bytes_read != 256)
+        break;
+
+      num_tables++;
+    }
+
+  if (num_tables == 0)
+    goto error;
+
+  g_clear_error (error);
+
+  /* Per specification, if there are exactly 3 tables, then
+   * they should be applied to the individual RGB channels
+   * rather than the composite channel */
+  if (num_tables == 3)
+    channel_index = 1;
+
+  g_object_freeze_notify (G_OBJECT (config));
+  for (gint i = 0; i < num_tables; i++)
+    {
+      GimpCurve *curve = config->curve[channel_index];
+
+      gimp_data_freeze (GIMP_DATA (curve));
+
+      gimp_curve_set_curve_type (curve, GIMP_CURVE_FREE);
+      gimp_curve_set_n_samples (curve, 256);
+
+      for (gint j = 0; j < 256; j++)
+        {
+          gimp_curve_set_sample (curve, (gdouble) j / 255.0,
+                                 (gdouble) data[i][j] / 255.0);
+        }
+      gimp_data_thaw (GIMP_DATA (curve));
+
+      channel_index++;
+    }
+
+  config->trc = GIMP_TRC_NON_LINEAR;
+  g_object_notify (G_OBJECT (config), "trc");
+
+  g_object_thaw_notify (G_OBJECT (config));
+
+  return TRUE;
+
+  error:
+    if (error && *error)
+      g_prefix_error (error, _("Could not read header: "));
+    else
+      g_set_error (error, GIMP_DATA_ERROR, GIMP_DATA_ERROR_READ,
+                   _("Could not read header: "));
 
     return FALSE;
 }
