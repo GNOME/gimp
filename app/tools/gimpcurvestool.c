@@ -744,9 +744,10 @@ gimp_curves_tool_settings_import (GimpFilterTool  *filter_tool,
                                   GInputStream    *input,
                                   GError         **error)
 {
-  GimpCurvesConfig *config = GIMP_CURVES_CONFIG (filter_tool->config);
-  gchar             header[64];
+  GimpCurvesConfig *config     = GIMP_CURVES_CONFIG (filter_tool->config);
+  gchar             header[64] = { 0 };
   gsize             bytes_read;
+  gboolean          success    = FALSE;
 
   if (! g_input_stream_read_all (input, header, sizeof (header),
                                  &bytes_read, NULL, error) ||
@@ -759,7 +760,8 @@ gimp_curves_tool_settings_import (GimpFilterTool  *filter_tool,
         {
           g_seekable_seek (G_SEEKABLE (input), 0, G_SEEK_SET, NULL, NULL);
 
-          return gimp_curves_config_load_acv (config, input, error);
+          return gimp_curves_config_load_external (config, input, header,
+                                                   error);
         }
 
       if (error && *error)
@@ -775,13 +777,20 @@ gimp_curves_tool_settings_import (GimpFilterTool  *filter_tool,
   if (g_str_has_prefix (header, "# GIMP Curves File\n"))
     return gimp_curves_config_load_cruft (config, input, error);
 
-  if (bytes_read > 2 && header[0] == 0 &&
-      (header[1] == 1 || header[1] == 4 || header[1] == 5))
-    return gimp_curves_config_load_acv (config, input, error);
+  /* Check if we're loading a curves present from external software */
+  if (bytes_read > 2)
+    success = gimp_curves_config_load_external (config, input, header, error);
 
-  return GIMP_FILTER_TOOL_CLASS (parent_class)->settings_import (filter_tool,
-                                                                 input,
-                                                                 error);
+  if (! success)
+    {
+      g_clear_error (error);
+
+      return GIMP_FILTER_TOOL_CLASS (parent_class)->settings_import (filter_tool,
+                                                                     input,
+                                                                     error);
+    }
+
+  return success;
 }
 
 static gboolean

@@ -75,6 +75,7 @@ gboolean   gimp_curves_config_save_cruft          (GimpCurvesConfig  *config,
                                                    GOutputStream     *output,
                                                    GError           **error);
 
-gboolean   gimp_curves_config_load_acv            (GimpCurvesConfig  *config,
+gboolean   gimp_curves_config_load_external       (GimpCurvesConfig  *config,
                                                    GInputStream      *input,
+                                                   gchar             *header,
                                                    GError           **error);
